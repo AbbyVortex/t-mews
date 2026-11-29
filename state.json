@@ -1230,12 +1230,12 @@
     "source_health": [
       {
         "source": "fxtwitter",
-        "state": "offline",
-        "last_success_at": 1795925731,
+        "state": "online",
+        "last_success_at": 1795927534,
         "last_failure_at": 1795926928,
-        "offline_since": 1795926339,
+        "offline_since": null,
         "failure_episodes": 907,
-        "error": "http_404"
+        "error": null
       }
     ],
     "state": [
@@ -1261,15 +1261,11 @@
       },
       {
         "key": "lastCleanup",
-        "value": "1795840536"
+        "value": "1795927534"
       },
       {
         "key": "lastSuccess",
-        "value": "1795925731"
-      },
-      {
-        "key": "outage",
-        "value": "1795926339"
+        "value": "1795927534"
       }
     ],
     "events": [
@@ -1706,12 +1702,6 @@
         "details": "{\"verdict\":{\"classification\":\"CANDIDATE\",\"notify\":true,\"reason\":\"author mentions reset; advisory does not confirm a reset or its timing\",\"display\":\"advisory\",\"evidence\":\"Banked reset is online\"}}"
       },
       {
-        "id": "notification:offline:1794674135",
-        "event_type": "notification_sent",
-        "created_at": 1794675333,
-        "details": "{\"kind\":\"offline\",\"postId\":null}"
-      },
-      {
         "id": "notification:post:x:2122753991000133943",
         "event_type": "notification_sent",
         "created_at": 1794939342,
@@ -1746,12 +1736,6 @@
         "event_type": "notification_sent",
         "created_at": 1795678555,
         "details": "{\"kind\":\"alert\",\"postId\":\"x:2125853628250599730\"}"
-      },
-      {
-        "id": "notification:recovered:1794674135",
-        "event_type": "notification_sent",
-        "created_at": 1794676529,
-        "details": "{\"kind\":\"recovered\",\"postId\":null}"
       }
     ],
     "notifications": [
@@ -2487,9 +2471,9 @@
   },
   "publicStatus": {
     "version": 1,
-    "lastRssSuccessAt": 1795925731,
-    "lastRssAttemptAt": 1795926928,
-    "sourceState": "offline",
-    "error": "http_404"
+    "lastRssSuccessAt": 1795927534,
+    "lastRssAttemptAt": 1795927534,
+    "sourceState": "online",
+    "error": null
   }
 }
