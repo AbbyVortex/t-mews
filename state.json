@@ -3,23 +3,6 @@
   "tables": {
     "posts": [
       {
-        "id": "x:2121845965997101118",
-        "x_status_id": "2121845965997101118",
-        "canonical_url": "https://x.com/thsottiaux/status/2121845965997101118",
-        "fingerprint": "38dafdaf0628bb52390be0b817b31b4646e84baf2d4f3c950c3071d1430643f1",
-        "published_at": 1794722474,
-        "detected_at": 1794723331,
-        "text": "Cyber team wants your feedback on Daybreak. Models, codex plugins, blue/red access, documentation, red teaming & defense factory... What can we do better or improve?",
-        "source": "fxtwitter",
-        "kind": "post",
-        "classification": "IRRELEVANT",
-        "reason": "no usage reset or material allowance signal",
-        "baseline": 0,
-        "notified": 0,
-        "notification_status": "not_relevant",
-        "detection_latency_seconds": 857
-      },
-      {
         "id": "x:2122206990101536852",
         "x_status_id": "2122206990101536852",
         "canonical_url": "https://x.com/thsottiaux/status/2122206990101536852",
@@ -1230,12 +1213,12 @@
     "source_health": [
       {
         "source": "fxtwitter",
-        "state": "offline",
-        "last_success_at": 1796013929,
+        "state": "online",
+        "last_success_at": 1796015137,
         "last_failure_at": 1796014537,
-        "offline_since": 1796014537,
+        "offline_since": null,
         "failure_episodes": 937,
-        "error": "http_404"
+        "error": null
       }
     ],
     "state": [
@@ -1261,24 +1244,14 @@
       },
       {
         "key": "lastCleanup",
-        "value": "1795927534"
+        "value": "1796015137"
       },
       {
         "key": "lastSuccess",
-        "value": "1796013929"
-      },
-      {
-        "key": "outage",
-        "value": "1796014537"
+        "value": "1796015137"
       }
     ],
     "events": [
-      {
-        "id": "analysis:x:2121845965997101118",
-        "event_type": "post_analysis",
-        "created_at": 1794723331,
-        "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"evidence\":\"Cyber team wants your feedback on Daybreak.\"}}"
-      },
       {
         "id": "analysis:x:2122206990101536852",
         "event_type": "post_analysis",
@@ -2475,9 +2448,9 @@
   },
   "publicStatus": {
     "version": 1,
-    "lastRssSuccessAt": 1796013929,
-    "lastRssAttemptAt": 1796014537,
-    "sourceState": "offline",
-    "error": "http_404"
+    "lastRssSuccessAt": 1796015137,
+    "lastRssAttemptAt": 1796015137,
+    "sourceState": "online",
+    "error": null
   }
 }
