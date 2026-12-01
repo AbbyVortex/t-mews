@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "id": "x:2127631648766488900",
+  "status": "claimed",
+  "createdAt": 1796102126,
+  "updatedAt": 1796102126,
+  "model": "gpt-6.1-sol",
+  "reasoning": "medium",
+  "promptVersion": "tibo-live-20261127",
+  "machine": {
+    "classification": "IRRELEVANT",
+    "notify": false,
+    "reason": "no usage reset or material allowance signal",
+    "allowanceScope": "unknown",
+    "evidence": "@rickyfm Let's go."
+  },
+  "candidate": {
+    "id": "x:2127631648766488900",
+    "url": "https://x.com/thsottiaux/status/2127631648766488900",
+    "text": "@rickyfm Let's go. Welcome!!",
+    "related": [],
+    "publishedAt": 1796101889,
+    "kind": "reply",
+    "discoveredAt": 1796102126,
+    "recentContext": [],
+    "rule": {
+      "classification": "IRRELEVANT",
+      "notify": false,
+      "display": null
+    }
+  },
+  "queuedAt": 1796102126
+}
