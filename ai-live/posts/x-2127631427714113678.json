@@ -29,5 +29,27 @@
       "display": null
     }
   },
-  "queuedAt": 1796102126
+  "queuedAt": 1796102126,
+  "input": {
+    "author": "thsottiaux",
+    "id": "x:2127631427714113678",
+    "url": "https://x.com/thsottiaux/status/2127631427714113678",
+    "publishedAt": 1796101836,
+    "text": "@willdepue Strawberry?",
+    "related": [
+      {
+        "relation": "reply",
+        "id": "x:2127325998077321344",
+        "url": "https://x.com/willdepue/status/2127325998077321344",
+        "text": "guys when we talk about whether US AI labs have any security, i just saw someone literally tweet the name of an internal OpenAI codename for a research secret. not even obscured, just the arbitrary name we gave it, so blatant it’s so joever. leakiest orgs ever",
+        "author": "willdepue",
+        "publishedAt": 1796029016,
+        "source": "fxtwitter-api-v2"
+      }
+    ],
+    "recentContext": [],
+    "parentStatus": "fetched"
+  },
+  "inputHash": "0db17be4cc62ce6b01e7aaf2b146d80bec54ab8d5585f5ff3aad1161867da8a1",
+  "requestPreparedAt": 1796102152189
 }
