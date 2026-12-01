@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "id": "x:2127647342405054646",
+  "status": "claimed",
+  "createdAt": 1796105731,
+  "updatedAt": 1796105731,
+  "model": "gpt-6.1-sol",
+  "reasoning": "medium",
+  "promptVersion": "tibo-live-20261127",
+  "machine": {
+    "classification": "CANDIDATE",
+    "notify": true,
+    "reason": "author mentions reset; advisory does not confirm a reset or its timing",
+    "display": "advisory",
+    "evidence": "Global reset tomorrow around 4pm PST."
+  },
+  "candidate": {
+    "id": "x:2127647342405054646",
+    "url": "https://x.com/thsottiaux/status/2127647342405054646",
+    "text": "Global reset tomorrow around 4pm PST. We're so back",
+    "related": [],
+    "publishedAt": 1796105630,
+    "kind": "post",
+    "discoveredAt": 1796105731,
+    "recentContext": [],
+    "rule": {
+      "classification": "CANDIDATE",
+      "notify": true,
+      "display": "advisory"
+    }
+  },
+  "queuedAt": 1796105731
+}
