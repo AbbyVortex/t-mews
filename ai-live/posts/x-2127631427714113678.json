@@ -1,9 +1,9 @@
 {
   "version": 1,
   "id": "x:2127631427714113678",
-  "status": "claimed",
+  "status": "decided",
   "createdAt": 1796102126,
-  "updatedAt": 1796102126,
+  "updatedAt": 1796102158,
   "model": "gpt-6.1-sol",
   "reasoning": "medium",
   "promptVersion": "tibo-live-20261127",
@@ -51,5 +51,29 @@
     "parentStatus": "fetched"
   },
   "inputHash": "0db17be4cc62ce6b01e7aaf2b146d80bec54ab8d5585f5ff3aad1161867da8a1",
-  "requestPreparedAt": 1796102152189
+  "requestPreparedAt": 1796102152189,
+  "apiStartedAt": 1796102155172,
+  "actualModel": "gpt-6.1-sol",
+  "responseStatus": "completed",
+  "usage": {
+    "input_tokens": 1282,
+    "output_tokens": 96,
+    "total_tokens": 1378,
+    "cached_tokens": 1082,
+    "reasoning_tokens": 0
+  },
+  "referenceCostUsd": 0.0014682,
+  "result": {
+    "startsResetWatch": false,
+    "allowanceScope": "not_applicable",
+    "category": "unrelated",
+    "rationale": "取得済みの親投稿はOpenAI内部の研究コードネーム漏洩についての話題。「Strawberry?」はそれへの返信で、利用枠・リセット・有料プラン変更との関連はない。",
+    "confidence": 0.99,
+    "uncertainty": ""
+  },
+  "apiRequests": 1,
+  "apiCompletedAt": 1796102158119,
+  "elapsedMs": 6177,
+  "decidedAt": 1796102158119,
+  "detectedToDecisionMs": 32119
 }
