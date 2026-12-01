@@ -1317,6 +1317,10 @@
       {
         "key": "lastSuccess",
         "value": "1796105731"
+      },
+      {
+        "key": "radarWatch",
+        "value": "{\"version\":1,\"id\":\"x:2127647342405054646\",\"kind\":\"announcement\",\"publishedAt\":1796105630000,\"observedAt\":1796105731000,\"dueAt\":null}"
       }
     ],
     "events": [
@@ -2407,6 +2411,14 @@
         "created_at": 1795678554,
         "status": "sent",
         "sent_at": 1795678555
+      },
+      {
+        "id": "post:x:2127647342405054646",
+        "post_id": "x:2127647342405054646",
+        "kind": "alert",
+        "created_at": 1796105742,
+        "status": "sending",
+        "sent_at": null
       },
       {
         "id": "recovered:1791101351",
