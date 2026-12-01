@@ -38,5 +38,36 @@
       "display": null
     }
   },
-  "queuedAt": 1796106341
+  "queuedAt": 1796106341,
+  "input": {
+    "author": "thsottiaux",
+    "id": "x:2127649353124954552",
+    "url": "https://x.com/thsottiaux/status/2127649353124954552",
+    "publishedAt": 1796106110,
+    "text": "@Voelori Plenty of time",
+    "related": [
+      {
+        "relation": "reply",
+        "id": "x:2127648459318788401",
+        "url": "https://x.com/Voelori/status/2127648459318788401",
+        "text": "@thsottiaux Tibo what the fuck",
+        "author": "Voelori",
+        "publishedAt": 1796105897,
+        "source": "fxtwitter-api-v2"
+      }
+    ],
+    "recentContext": [
+      {
+        "id": "x:2127647342405054646",
+        "url": "https://x.com/thsottiaux/status/2127647342405054646",
+        "text": "Global reset tomorrow around 4pm PST. We're so back",
+        "publishedAt": 1796105630,
+        "author": "thsottiaux",
+        "source": "saved-history"
+      }
+    ],
+    "parentStatus": "fetched"
+  },
+  "inputHash": "c21410c5f4c9e3915b0db75e2b3b638b0b80135d00c1d90d004c2e61608e4ce0",
+  "requestPreparedAt": 1796106349811
 }
