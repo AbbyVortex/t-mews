@@ -1,9 +1,9 @@
 {
   "version": 1,
   "id": "x:2127649228642279840",
-  "status": "claimed",
+  "status": "decided",
   "createdAt": 1796106341,
-  "updatedAt": 1796106341,
+  "updatedAt": 1796106355,
   "model": "gpt-6.1-sol",
   "reasoning": "medium",
   "promptVersion": "tibo-live-20261127",
@@ -69,5 +69,29 @@
     "parentStatus": "fetched"
   },
   "inputHash": "fb3fe8946e85a93f295f27c7e72801aa08823708738b169e9345f4341dc9f07c",
-  "requestPreparedAt": 1796106347073
+  "requestPreparedAt": 1796106347073,
+  "apiStartedAt": 1796106350587,
+  "actualModel": "gpt-6.1-sol",
+  "responseStatus": "completed",
+  "usage": {
+    "input_tokens": 1298,
+    "output_tokens": 106,
+    "total_tokens": 1404,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0
+  },
+  "referenceCostUsd": 0.003656,
+  "result": {
+    "startsResetWatch": false,
+    "allowanceScope": "not_applicable",
+    "category": "unrelated",
+    "rationale": "親指についての軽い返信で、リセットや利用枠に関する新情報はない。直前のリセット告知だけでは、この返信との関連は確認できない。",
+    "confidence": 0.95,
+    "uncertainty": "取得された返信先はメンションのみで、画像などの文脈は不明。"
+  },
+  "apiRequests": 1,
+  "apiCompletedAt": 1796106355041,
+  "elapsedMs": 8174,
+  "decidedAt": 1796106355041,
+  "detectedToDecisionMs": 14041
 }
