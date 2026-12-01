@@ -1,9 +1,9 @@
 {
   "version": 1,
   "id": "x:2127631076126507144",
-  "status": "claimed",
+  "status": "decided",
   "createdAt": 1796102126,
-  "updatedAt": 1796102126,
+  "updatedAt": 1796102143,
   "model": "gpt-6.1-sol",
   "reasoning": "medium",
   "promptVersion": "tibo-live-20261127",
@@ -51,5 +51,29 @@
     "parentStatus": "fetched"
   },
   "inputHash": "9e858790dc1f2fcc2cd8c4fd025f0c424d36d92ce423e52772bb575a3d2ecdab",
-  "requestPreparedAt": 1796102137436
+  "requestPreparedAt": 1796102137436,
+  "apiStartedAt": 1796102140036,
+  "actualModel": "gpt-6.1-sol",
+  "responseStatus": "completed",
+  "usage": {
+    "input_tokens": 1329,
+    "output_tokens": 88,
+    "total_tokens": 1417,
+    "cached_tokens": 1082,
+    "reasoning_tokens": 0
+  },
+  "referenceCostUsd": 0.0014822,
+  "result": {
+    "startsResetWatch": false,
+    "allowanceScope": "not_applicable",
+    "category": "unrelated",
+    "rationale": "暗号化LLM「Bel-0」の公開への祝辞であり、Codex/ChatGPTの利用枠、リセット付与、有料プラン変更に関する情報はない。",
+    "confidence": 0.99,
+    "uncertainty": ""
+  },
+  "apiRequests": 1,
+  "apiCompletedAt": 1796102143817,
+  "elapsedMs": 6693,
+  "decidedAt": 1796102143817,
+  "detectedToDecisionMs": 17817
 }
