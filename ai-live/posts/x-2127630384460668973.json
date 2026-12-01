@@ -1,0 +1,43 @@
+{
+  "version": 1,
+  "id": "x:2127630384460668973",
+  "status": "claimed",
+  "createdAt": 1796102126,
+  "updatedAt": 1796102126,
+  "model": "gpt-6.1-sol",
+  "reasoning": "medium",
+  "promptVersion": "tibo-live-20261127",
+  "machine": {
+    "classification": "IRRELEVANT",
+    "notify": false,
+    "reason": "no usage reset or material allowance signal",
+    "allowanceScope": "unknown",
+    "evidence": "2027 will be the year of codex cloud."
+  },
+  "candidate": {
+    "id": "x:2127630384460668973",
+    "url": "https://x.com/thsottiaux/status/2127630384460668973",
+    "text": "2027 will be the year of codex cloud. Teams that take the 5 mins to set it up seem to be quite a bit more productive than teams developing locally.",
+    "related": [
+      {
+        "relation": "quote",
+        "text": "Codex can now use a browser and desktop in Codex Cloud to build and test features or reproduce bugs. Try the app yourself via a private preview link or connect over SSH. Start in the Default environment without a repo, or create an environment with a @github or @gitlab repo.",
+        "author": "OpenAIDevs",
+        "id": "x:2127535412822659537",
+        "url": "https://x.com/OpenAIDevs/status/2127535412822659537",
+        "publishedAt": null,
+        "source": "feed"
+      }
+    ],
+    "publishedAt": 1796101587,
+    "kind": "post",
+    "discoveredAt": 1796102126,
+    "recentContext": [],
+    "rule": {
+      "classification": "IRRELEVANT",
+      "notify": false,
+      "display": null
+    }
+  },
+  "queuedAt": 1796102126
+}
