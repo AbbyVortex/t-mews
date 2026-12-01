@@ -39,5 +39,27 @@
       "display": null
     }
   },
-  "queuedAt": 1796102126
+  "queuedAt": 1796102126,
+  "input": {
+    "author": "thsottiaux",
+    "id": "x:2127630384460668973",
+    "url": "https://x.com/thsottiaux/status/2127630384460668973",
+    "publishedAt": 1796101587,
+    "text": "2027 will be the year of codex cloud. Teams that take the 5 mins to set it up seem to be quite a bit more productive than teams developing locally.",
+    "related": [
+      {
+        "relation": "quote",
+        "text": "Codex can now use a browser and desktop in Codex Cloud to build and test features or reproduce bugs. Try the app yourself via a private preview link or connect over SSH. Start in the Default environment without a repo, or create an environment with a @github or @gitlab repo.",
+        "author": "OpenAIDevs",
+        "id": "x:2127535412822659537",
+        "url": "https://x.com/OpenAIDevs/status/2127535412822659537",
+        "publishedAt": null,
+        "source": "feed"
+      }
+    ],
+    "recentContext": [],
+    "parentStatus": "not_applicable;quote:x:2127535412822659537=present"
+  },
+  "inputHash": "4863ef2b29cc4077c0683b516dd0b93569e16b591e154ab62878c5b9cad74bad",
+  "requestPreparedAt": 1796102136228
 }
