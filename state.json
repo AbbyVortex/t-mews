@@ -1319,6 +1319,10 @@
         "value": "1796105731"
       },
       {
+        "key": "radarPublishedId",
+        "value": "\"x:2127647342405054646\""
+      },
+      {
         "key": "radarWatch",
         "value": "{\"version\":1,\"id\":\"x:2127647342405054646\",\"kind\":\"announcement\",\"publishedAt\":1796105630000,\"observedAt\":1796105731000,\"dueAt\":null}"
       }
