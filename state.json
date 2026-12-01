@@ -1276,13 +1276,64 @@
         "notified": 1,
         "notification_status": "sent",
         "detection_latency_seconds": 101
+      },
+      {
+        "id": "x:2127649228642279840",
+        "x_status_id": "2127649228642279840",
+        "canonical_url": "https://x.com/thsottiaux/status/2127649228642279840",
+        "fingerprint": "ef3a7290c1022854360ea1da0782da332afa89b2ee3a60d10ceffddcb7cfd281",
+        "published_at": 1796106080,
+        "detected_at": 1796106341,
+        "text": "@MrTacticalX Nice thumb you've got there",
+        "source": "fxtwitter",
+        "kind": "reply",
+        "classification": "IRRELEVANT",
+        "reason": "no usage reset or material allowance signal",
+        "baseline": 0,
+        "notified": 0,
+        "notification_status": "not_relevant",
+        "detection_latency_seconds": 261
+      },
+      {
+        "id": "x:2127649353124954552",
+        "x_status_id": "2127649353124954552",
+        "canonical_url": "https://x.com/thsottiaux/status/2127649353124954552",
+        "fingerprint": "2bb6053f96ff56ad3d7cb583876f83cb6423d1b37a0bb0d7ae07cf3ba97eb7bb",
+        "published_at": 1796106110,
+        "detected_at": 1796106341,
+        "text": "@Voelori Plenty of time",
+        "source": "fxtwitter",
+        "kind": "reply",
+        "classification": "IRRELEVANT",
+        "reason": "no usage reset or material allowance signal",
+        "baseline": 0,
+        "notified": 0,
+        "notification_status": "not_relevant",
+        "detection_latency_seconds": 231
+      },
+      {
+        "id": "x:2127649979397525698",
+        "x_status_id": "2127649979397525698",
+        "canonical_url": "https://x.com/thsottiaux/status/2127649979397525698",
+        "fingerprint": "555fa25ea0098d2135a98bab3a222958a8165f323ac3b92197a4c70f2e894778",
+        "published_at": 1796106259,
+        "detected_at": 1796106341,
+        "text": "@local0ptimist Are you sure one of the TPUs isn't failing you right now. Better check",
+        "source": "fxtwitter",
+        "kind": "reply",
+        "classification": "IRRELEVANT",
+        "reason": "no usage reset or material allowance signal",
+        "baseline": 0,
+        "notified": 0,
+        "notification_status": "not_relevant",
+        "detection_latency_seconds": 82
       }
     ],
     "source_health": [
       {
         "source": "fxtwitter",
         "state": "online",
-        "last_success_at": 1796105731,
+        "last_success_at": 1796106341,
         "last_failure_at": 1796105128,
         "offline_since": null,
         "failure_episodes": 962,
@@ -1300,7 +1351,7 @@
       },
       {
         "key": "aiLiveQueue",
-        "value": "[]"
+        "value": "[{\"id\":\"x:2127649979397525698\",\"queuedAt\":1796106341,\"radar\":true},{\"id\":\"x:2127649353124954552\",\"queuedAt\":1796106341,\"radar\":true},{\"id\":\"x:2127649228642279840\",\"queuedAt\":1796106341,\"radar\":true}]"
       },
       {
         "key": "baselineAt",
@@ -1316,7 +1367,7 @@
       },
       {
         "key": "lastSuccess",
-        "value": "1796105731"
+        "value": "1796106341"
       },
       {
         "key": "radarPublishedId",
@@ -1777,6 +1828,24 @@
         "event_type": "post_analysis",
         "created_at": 1796105731,
         "details": "{\"verdict\":{\"classification\":\"CANDIDATE\",\"notify\":true,\"reason\":\"author mentions reset; advisory does not confirm a reset or its timing\",\"display\":\"advisory\",\"evidence\":\"Global reset tomorrow around 4pm PST.\"}}"
+      },
+      {
+        "id": "analysis:x:2127649228642279840",
+        "event_type": "post_analysis",
+        "created_at": 1796106341,
+        "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"@MrTacticalX Nice thumb you've got there\"}}"
+      },
+      {
+        "id": "analysis:x:2127649353124954552",
+        "event_type": "post_analysis",
+        "created_at": 1796106341,
+        "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"@Voelori Plenty of time\"}}"
+      },
+      {
+        "id": "analysis:x:2127649979397525698",
+        "event_type": "post_analysis",
+        "created_at": 1796106341,
+        "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"@local0ptimist Are you sure one of the TPUs isn't failing you right now.\"}}"
       },
       {
         "id": "notification:post:x:2122753991000133943",
@@ -2562,8 +2631,8 @@
   },
   "publicStatus": {
     "version": 1,
-    "lastRssSuccessAt": 1796105731,
-    "lastRssAttemptAt": 1796105731,
+    "lastRssSuccessAt": 1796106341,
+    "lastRssAttemptAt": 1796106341,
     "sourceState": "online",
     "error": null
   }
