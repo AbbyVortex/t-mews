@@ -1,9 +1,9 @@
 {
   "version": 1,
   "id": "x:2127631648766488900",
-  "status": "claimed",
+  "status": "decided",
   "createdAt": 1796102126,
-  "updatedAt": 1796102126,
+  "updatedAt": 1796102161,
   "model": "gpt-6.1-sol",
   "reasoning": "medium",
   "promptVersion": "tibo-live-20261127",
@@ -51,5 +51,29 @@
     "parentStatus": "fetched"
   },
   "inputHash": "2a51880baead5ddb97565a353a7847e13cc2c8ed53fabcc596d98f6fa6a23a23",
-  "requestPreparedAt": 1796102154372
+  "requestPreparedAt": 1796102154372,
+  "apiStartedAt": 1796102156156,
+  "actualModel": "gpt-6.1-sol",
+  "responseStatus": "completed",
+  "usage": {
+    "input_tokens": 1233,
+    "output_tokens": 77,
+    "total_tokens": 1310,
+    "cached_tokens": 1082,
+    "reasoning_tokens": 0
+  },
+  "referenceCostUsd": 0.0011802,
+  "result": {
+    "startsResetWatch": false,
+    "allowanceScope": "not_applicable",
+    "category": "unrelated",
+    "rationale": "OpenAIへの入社報告に対する歓迎の返信であり、利用枠・リセット・有料プランに関する情報はありません。",
+    "confidence": 1,
+    "uncertainty": ""
+  },
+  "apiRequests": 1,
+  "apiCompletedAt": 1796102161681,
+  "elapsedMs": 7539,
+  "decidedAt": 1796102161681,
+  "detectedToDecisionMs": 35681
 }
