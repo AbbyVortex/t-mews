@@ -1,9 +1,9 @@
 {
   "version": 1,
   "id": "x:2127647342405054646",
-  "status": "claimed",
+  "status": "decided",
   "createdAt": 1796105731,
-  "updatedAt": 1796105731,
+  "updatedAt": 1796105741,
   "model": "gpt-6.1-sol",
   "reasoning": "medium",
   "promptVersion": "tibo-live-20261127",
@@ -41,5 +41,29 @@
     "parentStatus": "not_applicable"
   },
   "inputHash": "8b8a5b0ed8b52050d5345474d631740f88c67e832f932f9f39af6f00b8c65140",
-  "requestPreparedAt": 1796105737143
+  "requestPreparedAt": 1796105737143,
+  "apiStartedAt": 1796105738132,
+  "actualModel": "gpt-6.1-sol",
+  "responseStatus": "completed",
+  "usage": {
+    "input_tokens": 1165,
+    "output_tokens": 74,
+    "total_tokens": 1239,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0
+  },
+  "referenceCostUsd": 0.00307,
+  "result": {
+    "startsResetWatch": true,
+    "allowanceScope": "not_applicable",
+    "category": "announcement",
+    "rationale": "明日午後4時ごろ（PST）にグローバルリセットを実施すると明確に告知している。",
+    "confidence": 0.99,
+    "uncertainty": ""
+  },
+  "apiRequests": 1,
+  "apiCompletedAt": 1796105741126,
+  "elapsedMs": 3984,
+  "decidedAt": 1796105741126,
+  "detectedToDecisionMs": 10126
 }
