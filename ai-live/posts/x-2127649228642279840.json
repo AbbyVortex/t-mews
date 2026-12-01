@@ -38,5 +38,36 @@
       "display": null
     }
   },
-  "queuedAt": 1796106341
+  "queuedAt": 1796106341,
+  "input": {
+    "author": "thsottiaux",
+    "id": "x:2127649228642279840",
+    "url": "https://x.com/thsottiaux/status/2127649228642279840",
+    "publishedAt": 1796106080,
+    "text": "@MrTacticalX Nice thumb you've got there",
+    "related": [
+      {
+        "relation": "reply",
+        "id": "x:2127647441658990696",
+        "url": "https://x.com/MrTacticalX/status/2127647441658990696",
+        "text": "@thsottiaux",
+        "author": "MrTacticalX",
+        "publishedAt": 1796105654,
+        "source": "fxtwitter-api-v2"
+      }
+    ],
+    "recentContext": [
+      {
+        "id": "x:2127647342405054646",
+        "url": "https://x.com/thsottiaux/status/2127647342405054646",
+        "text": "Global reset tomorrow around 4pm PST. We're so back",
+        "publishedAt": 1796105630,
+        "author": "thsottiaux",
+        "source": "saved-history"
+      }
+    ],
+    "parentStatus": "fetched"
+  },
+  "inputHash": "fb3fe8946e85a93f295f27c7e72801aa08823708738b169e9345f4341dc9f07c",
+  "requestPreparedAt": 1796106347073
 }
