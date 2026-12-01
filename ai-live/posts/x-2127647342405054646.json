@@ -1,9 +1,9 @@
 {
   "version": 1,
   "id": "x:2127647342405054646",
-  "status": "decided",
+  "status": "complete",
   "createdAt": 1796105731,
-  "updatedAt": 1796105741,
+  "updatedAt": 1796105744,
   "model": "gpt-6.1-sol",
   "reasoning": "medium",
   "promptVersion": "tibo-live-20261127",
@@ -65,5 +65,26 @@
   "apiCompletedAt": 1796105741126,
   "elapsedMs": 3984,
   "decidedAt": 1796105741126,
-  "detectedToDecisionMs": 10126
+  "detectedToDecisionMs": 10126,
+  "delivery": {
+    "kind": "normal",
+    "mismatch": true,
+    "priority": 1,
+    "title": "💣 実施予告・配布 [判定不一致]",
+    "message": "🛠機械: 🍄 CANDIDATE\n🤖AI: 💣実施予告・配布 (announcement)\n理由: 明日午後4時ごろ（PST）にグローバルリセットを実施すると明確に告知している。\n\n投稿時刻: 2026/12/01 15:13:50 JST\n検知遅延: 1分41秒\nリセット予定（日本時間）: 2026/12/02 09:00 JST 頃\nリセット予定（原文）: Global reset tomorrow around 4pm PST.\n時区の根拠: 原文の PST\n\n本人: Global reset tomorrow around 4pm PST.\n本文: Global reset tomorrow around 4pm PST. We're so back\nhttps://x.com/thsottiaux/status/2127647342405054646",
+    "id": "post:x:2127647342405054646",
+    "receipts": [
+      {
+        "id": "post:x:2127647342405054646",
+        "post_id": "x:2127647342405054646",
+        "kind": "alert",
+        "created_at": 1796105742,
+        "status": "sent",
+        "sent_at": 1796105743
+      }
+    ],
+    "detectedToFirstSendMs": 12000,
+    "detectedToLastSendMs": 12000,
+    "publishedToFirstSendMs": 113000
+  }
 }
