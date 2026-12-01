@@ -29,5 +29,17 @@
       "display": null
     }
   },
-  "queuedAt": 1796102126
+  "queuedAt": 1796102126,
+  "input": {
+    "author": "thsottiaux",
+    "id": "x:2127632122823549130",
+    "url": "https://x.com/thsottiaux/status/2127632122823549130",
+    "publishedAt": 1796102002,
+    "text": "Should we rebrand Codex to Cursor",
+    "related": [],
+    "recentContext": [],
+    "parentStatus": "not_applicable"
+  },
+  "inputHash": "c24e437daf0755f274a3fe6fda742e1c3318a72a86ba4ac7f57dcab86b2a9ec1",
+  "requestPreparedAt": 1796102138195
 }
