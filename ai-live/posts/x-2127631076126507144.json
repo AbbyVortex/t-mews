@@ -29,5 +29,27 @@
       "display": null
     }
   },
-  "queuedAt": 1796102126
+  "queuedAt": 1796102126,
+  "input": {
+    "author": "thsottiaux",
+    "id": "x:2127631076126507144",
+    "url": "https://x.com/thsottiaux/status/2127631076126507144",
+    "publishedAt": 1796101752,
+    "text": "@laurensdp @mvanbeirendonck @belfortlabs Congrats!",
+    "related": [
+      {
+        "relation": "reply",
+        "id": "x:2127403163921899857",
+        "url": "https://x.com/laurensdp/status/2127403163921899857",
+        "text": "Four years ago today, ChatGPT launched, and AI started reading everything we type.\n\nToday we’re releasing Bel-0, a research preview of the first end-to-end encrypted LLM.\n\nYour prompt and the answer stay encrypted the entire time, even while the model works on them. \n\nNobody but you can read them. Not us, not the cloud.\n\nTry it in your browser: http://bel.belfortlabs.com",
+        "author": "laurensdp",
+        "publishedAt": 1796047414,
+        "source": "fxtwitter-api-v2"
+      }
+    ],
+    "recentContext": [],
+    "parentStatus": "fetched"
+  },
+  "inputHash": "9e858790dc1f2fcc2cd8c4fd025f0c424d36d92ce423e52772bb575a3d2ecdab",
+  "requestPreparedAt": 1796102137436
 }
