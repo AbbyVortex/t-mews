@@ -29,5 +29,27 @@
       "display": null
     }
   },
-  "queuedAt": 1796102126
+  "queuedAt": 1796102126,
+  "input": {
+    "author": "thsottiaux",
+    "id": "x:2127631648766488900",
+    "url": "https://x.com/thsottiaux/status/2127631648766488900",
+    "publishedAt": 1796101889,
+    "text": "@rickyfm Let's go. Welcome!!",
+    "related": [
+      {
+        "relation": "reply",
+        "id": "x:2127454125680103476",
+        "url": "https://x.com/rickyfm/status/2127454125680103476",
+        "text": "Today is my first day at OpenAI ✨",
+        "author": "rickyfm",
+        "publishedAt": 1796059564,
+        "source": "fxtwitter-api-v2"
+      }
+    ],
+    "recentContext": [],
+    "parentStatus": "fetched"
+  },
+  "inputHash": "2a51880baead5ddb97565a353a7847e13cc2c8ed53fabcc596d98f6fa6a23a23",
+  "requestPreparedAt": 1796102154372
 }
