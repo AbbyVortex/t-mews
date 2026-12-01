@@ -1259,17 +1259,34 @@
         "notified": 0,
         "notification_status": "not_relevant",
         "detection_latency_seconds": 124
+      },
+      {
+        "id": "x:2127647342405054646",
+        "x_status_id": "2127647342405054646",
+        "canonical_url": "https://x.com/thsottiaux/status/2127647342405054646",
+        "fingerprint": "3126c6307ac7a2b1b25d9bb4e86773032f50204dd75e3c6ad683d75e5defa727",
+        "published_at": 1796105630,
+        "detected_at": 1796105731,
+        "text": "Global reset tomorrow around 4pm PST. We're so back",
+        "source": "fxtwitter",
+        "kind": "post",
+        "classification": "CANDIDATE",
+        "reason": "author mentions reset; advisory does not confirm a reset or its timing",
+        "baseline": 0,
+        "notified": 0,
+        "notification_status": "pending",
+        "detection_latency_seconds": 101
       }
     ],
     "source_health": [
       {
         "source": "fxtwitter",
-        "state": "offline",
-        "last_success_at": 1796103929,
+        "state": "online",
+        "last_success_at": 1796105731,
         "last_failure_at": 1796105128,
-        "offline_since": 1796104538,
+        "offline_since": null,
         "failure_episodes": 962,
-        "error": "http_404"
+        "error": null
       }
     ],
     "state": [
@@ -1283,7 +1300,7 @@
       },
       {
         "key": "aiLiveQueue",
-        "value": "[]"
+        "value": "[{\"id\":\"x:2127647342405054646\",\"queuedAt\":1796105731,\"radar\":true}]"
       },
       {
         "key": "baselineAt",
@@ -1299,11 +1316,7 @@
       },
       {
         "key": "lastSuccess",
-        "value": "1796103929"
-      },
-      {
-        "key": "outage",
-        "value": "1796104538"
+        "value": "1796105731"
       }
     ],
     "events": [
@@ -1750,6 +1763,12 @@
         "event_type": "post_analysis",
         "created_at": 1796102126,
         "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"Should we rebrand Codex to Cursor\"}}"
+      },
+      {
+        "id": "analysis:x:2127647342405054646",
+        "event_type": "post_analysis",
+        "created_at": 1796105731,
+        "details": "{\"verdict\":{\"classification\":\"CANDIDATE\",\"notify\":true,\"reason\":\"author mentions reset; advisory does not confirm a reset or its timing\",\"display\":\"advisory\",\"evidence\":\"Global reset tomorrow around 4pm PST.\"}}"
       },
       {
         "id": "notification:post:x:2122753991000133943",
@@ -2521,9 +2540,9 @@
   },
   "publicStatus": {
     "version": 1,
-    "lastRssSuccessAt": 1796103929,
-    "lastRssAttemptAt": 1796105128,
-    "sourceState": "offline",
-    "error": "http_404"
+    "lastRssSuccessAt": 1796105731,
+    "lastRssAttemptAt": 1796105731,
+    "sourceState": "online",
+    "error": null
   }
 }
