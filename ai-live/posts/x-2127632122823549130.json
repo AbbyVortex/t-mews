@@ -1,9 +1,9 @@
 {
   "version": 1,
   "id": "x:2127632122823549130",
-  "status": "claimed",
+  "status": "decided",
   "createdAt": 1796102126,
-  "updatedAt": 1796102126,
+  "updatedAt": 1796102143,
   "model": "gpt-6.1-sol",
   "reasoning": "medium",
   "promptVersion": "tibo-live-20261127",
@@ -41,5 +41,29 @@
     "parentStatus": "not_applicable"
   },
   "inputHash": "c24e437daf0755f274a3fe6fda742e1c3318a72a86ba4ac7f57dcab86b2a9ec1",
-  "requestPreparedAt": 1796102138195
+  "requestPreparedAt": 1796102138195,
+  "apiStartedAt": 1796102140981,
+  "actualModel": "gpt-6.1-sol",
+  "responseStatus": "completed",
+  "usage": {
+    "input_tokens": 1161,
+    "output_tokens": 79,
+    "total_tokens": 1240,
+    "cached_tokens": 1082,
+    "reasoning_tokens": 0
+  },
+  "referenceCostUsd": 0.0010562,
+  "result": {
+    "startsResetWatch": false,
+    "allowanceScope": "not_applicable",
+    "category": "unrelated",
+    "rationale": "Codexの名称変更を持ちかける投稿で、リセット付与や利用上限、有料プラン条件に関する情報はありません。",
+    "confidence": 0.99,
+    "uncertainty": ""
+  },
+  "apiRequests": 1,
+  "apiCompletedAt": 1796102143751,
+  "elapsedMs": 5556,
+  "decidedAt": 1796102143751,
+  "detectedToDecisionMs": 17751
 }
