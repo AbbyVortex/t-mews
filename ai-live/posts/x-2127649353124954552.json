@@ -1,9 +1,9 @@
 {
   "version": 1,
   "id": "x:2127649353124954552",
-  "status": "claimed",
+  "status": "decided",
   "createdAt": 1796106341,
-  "updatedAt": 1796106341,
+  "updatedAt": 1796106358,
   "model": "gpt-6.1-sol",
   "reasoning": "medium",
   "promptVersion": "tibo-live-20261127",
@@ -69,5 +69,29 @@
     "parentStatus": "fetched"
   },
   "inputHash": "c21410c5f4c9e3915b0db75e2b3b638b0b80135d00c1d90d004c2e61608e4ce0",
-  "requestPreparedAt": 1796106349811
+  "requestPreparedAt": 1796106349811,
+  "apiStartedAt": 1796106352886,
+  "actualModel": "gpt-6.1-sol",
+  "responseStatus": "completed",
+  "usage": {
+    "input_tokens": 1298,
+    "output_tokens": 163,
+    "total_tokens": 1461,
+    "cached_tokens": 1082,
+    "reasoning_tokens": 45
+  },
+  "referenceCostUsd": 0.0021702,
+  "result": {
+    "startsResetWatch": false,
+    "allowanceScope": "not_applicable",
+    "category": "unrelated",
+    "rationale": "「Plenty of time」と取得済みの返信先だけでは、リセットや利用枠に関する新情報とは判断できない。直前のリセット告知との関連も確認できない。",
+    "confidence": 0.94,
+    "uncertainty": "取得済みの親投稿も曖昧で、何について時間が十分あると言っているのか不明。"
+  },
+  "apiRequests": 1,
+  "apiCompletedAt": 1796106358095,
+  "elapsedMs": 8460,
+  "decidedAt": 1796106358095,
+  "detectedToDecisionMs": 17095
 }
