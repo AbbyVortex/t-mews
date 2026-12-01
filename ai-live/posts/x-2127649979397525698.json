@@ -1,9 +1,9 @@
 {
   "version": 1,
   "id": "x:2127649979397525698",
-  "status": "claimed",
+  "status": "decided",
   "createdAt": 1796106341,
-  "updatedAt": 1796106341,
+  "updatedAt": 1796106355,
   "model": "gpt-6.1-sol",
   "reasoning": "medium",
   "promptVersion": "tibo-live-20261127",
@@ -69,5 +69,29 @@
     "parentStatus": "fetched"
   },
   "inputHash": "9c8368ea4658430d2b600ab610c2be78ae00da795c32f76fe7a34b9f68d4b8de",
-  "requestPreparedAt": 1796106348773
+  "requestPreparedAt": 1796106348773,
+  "apiStartedAt": 1796106351547,
+  "actualModel": "gpt-6.1-sol",
+  "responseStatus": "completed",
+  "usage": {
+    "input_tokens": 1328,
+    "output_tokens": 92,
+    "total_tokens": 1420,
+    "cached_tokens": 1082,
+    "reasoning_tokens": 0
+  },
+  "referenceCostUsd": 0.0015202,
+  "result": {
+    "startsResetWatch": false,
+    "allowanceScope": "not_applicable",
+    "category": "unrelated",
+    "rationale": "TPUの故障をからかう返信で、取得済みの親投稿にも使用枠・リセット・有料プランとの関連はありません。直前のリセット告知とは別件です。",
+    "confidence": 0.99,
+    "uncertainty": ""
+  },
+  "apiRequests": 1,
+  "apiCompletedAt": 1796106355198,
+  "elapsedMs": 6614,
+  "decidedAt": 1796106355198,
+  "detectedToDecisionMs": 14198
 }
