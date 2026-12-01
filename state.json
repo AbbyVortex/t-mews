@@ -3,40 +3,6 @@
   "tables": {
     "posts": [
       {
-        "id": "x:2122206990101536852",
-        "x_status_id": "2122206990101536852",
-        "canonical_url": "https://x.com/thsottiaux/status/2122206990101536852",
-        "fingerprint": "0ed8ee7886d6589b645af1e143902209c99277ec5639488afdbfe3abf0984fda",
-        "published_at": 1794808549,
-        "detected_at": 1794809136,
-        "text": "Codex team might have actually fixed the \"model at capacity\" errors that have been pestering you.",
-        "source": "fxtwitter",
-        "kind": "post",
-        "classification": "IRRELEVANT",
-        "reason": "no usage reset or material allowance signal",
-        "baseline": 0,
-        "notified": 0,
-        "notification_status": "not_relevant",
-        "detection_latency_seconds": 587
-      },
-      {
-        "id": "x:2122534533216268747",
-        "x_status_id": "2122534533216268747",
-        "canonical_url": "https://x.com/thsottiaux/status/2122534533216268747",
-        "fingerprint": "0c6eaf97a16305ef43c1b8db505b6e3af9578e4040ce4b091ae31bd26eaad67e",
-        "published_at": 1794886642,
-        "detected_at": 1794886821,
-        "text": "@AdamHoltererer 6.1 Sol forever",
-        "source": "fxtwitter",
-        "kind": "reply",
-        "classification": "IRRELEVANT",
-        "reason": "no usage reset or material allowance signal",
-        "baseline": 0,
-        "notified": 0,
-        "notification_status": "not_relevant",
-        "detection_latency_seconds": 179
-      },
-      {
         "id": "x:2122753991000133943",
         "x_status_id": "2122753991000133943",
         "canonical_url": "https://x.com/thsottiaux/status/2122753991000133943",
@@ -1208,13 +1174,98 @@
         "notified": 1,
         "notification_status": "sent",
         "detection_latency_seconds": 564
+      },
+      {
+        "id": "x:2127630384460668973",
+        "x_status_id": "2127630384460668973",
+        "canonical_url": "https://x.com/thsottiaux/status/2127630384460668973",
+        "fingerprint": "3bfe51327dcbcdb4c69917d345ef5eca1f1b6fb2323559bf480214c28a253cdb",
+        "published_at": 1796101587,
+        "detected_at": 1796102126,
+        "text": "2027 will be the year of codex cloud. Teams that take the 5 mins to set it up seem to be quite a bit more productive than teams developing locally.",
+        "source": "fxtwitter",
+        "kind": "post",
+        "classification": "IRRELEVANT",
+        "reason": "no usage reset or material allowance signal",
+        "baseline": 0,
+        "notified": 0,
+        "notification_status": "not_relevant",
+        "detection_latency_seconds": 539
+      },
+      {
+        "id": "x:2127631076126507144",
+        "x_status_id": "2127631076126507144",
+        "canonical_url": "https://x.com/thsottiaux/status/2127631076126507144",
+        "fingerprint": "7d08891644651df404fa01211d753bf51ed32ff5709728bf5663fb2375859824",
+        "published_at": 1796101752,
+        "detected_at": 1796102126,
+        "text": "@laurensdp @mvanbeirendonck @belfortlabs Congrats!",
+        "source": "fxtwitter",
+        "kind": "reply",
+        "classification": "IRRELEVANT",
+        "reason": "no usage reset or material allowance signal",
+        "baseline": 0,
+        "notified": 0,
+        "notification_status": "not_relevant",
+        "detection_latency_seconds": 374
+      },
+      {
+        "id": "x:2127631427714113678",
+        "x_status_id": "2127631427714113678",
+        "canonical_url": "https://x.com/thsottiaux/status/2127631427714113678",
+        "fingerprint": "fed9943775ef0a5777650371601fe343d5a7194cb3db74f8cb5eae0bd7233241",
+        "published_at": 1796101836,
+        "detected_at": 1796102126,
+        "text": "@willdepue Strawberry?",
+        "source": "fxtwitter",
+        "kind": "reply",
+        "classification": "IRRELEVANT",
+        "reason": "no usage reset or material allowance signal",
+        "baseline": 0,
+        "notified": 0,
+        "notification_status": "not_relevant",
+        "detection_latency_seconds": 290
+      },
+      {
+        "id": "x:2127631648766488900",
+        "x_status_id": "2127631648766488900",
+        "canonical_url": "https://x.com/thsottiaux/status/2127631648766488900",
+        "fingerprint": "886c5d69b3a8243f8f86f11dd20c7b5f8dfacfc6b4a86fc5c1c2c6fe93006082",
+        "published_at": 1796101889,
+        "detected_at": 1796102126,
+        "text": "@rickyfm Let's go. Welcome!!",
+        "source": "fxtwitter",
+        "kind": "reply",
+        "classification": "IRRELEVANT",
+        "reason": "no usage reset or material allowance signal",
+        "baseline": 0,
+        "notified": 0,
+        "notification_status": "not_relevant",
+        "detection_latency_seconds": 237
+      },
+      {
+        "id": "x:2127632122823549130",
+        "x_status_id": "2127632122823549130",
+        "canonical_url": "https://x.com/thsottiaux/status/2127632122823549130",
+        "fingerprint": "1e7a0a5a12876f709cfc440d02b50e22799c2a7a8922035159b39eec829d5f24",
+        "published_at": 1796102002,
+        "detected_at": 1796102126,
+        "text": "Should we rebrand Codex to Cursor",
+        "source": "fxtwitter",
+        "kind": "post",
+        "classification": "IRRELEVANT",
+        "reason": "no usage reset or material allowance signal",
+        "baseline": 0,
+        "notified": 0,
+        "notification_status": "not_relevant",
+        "detection_latency_seconds": 124
       }
     ],
     "source_health": [
       {
         "source": "fxtwitter",
         "state": "online",
-        "last_success_at": 1796101528,
+        "last_success_at": 1796102126,
         "last_failure_at": 1796093131,
         "offline_since": null,
         "failure_episodes": 960,
@@ -1232,7 +1283,7 @@
       },
       {
         "key": "aiLiveQueue",
-        "value": "[]"
+        "value": "[{\"id\":\"x:2127632122823549130\",\"queuedAt\":1796102126,\"radar\":true},{\"id\":\"x:2127631648766488900\",\"queuedAt\":1796102126,\"radar\":true},{\"id\":\"x:2127631427714113678\",\"queuedAt\":1796102126,\"radar\":true},{\"id\":\"x:2127631076126507144\",\"queuedAt\":1796102126,\"radar\":true},{\"id\":\"x:2127630384460668973\",\"queuedAt\":1796102126,\"radar\":true}]"
       },
       {
         "key": "baselineAt",
@@ -1244,26 +1295,14 @@
       },
       {
         "key": "lastCleanup",
-        "value": "1796015137"
+        "value": "1796102126"
       },
       {
         "key": "lastSuccess",
-        "value": "1796101528"
+        "value": "1796102126"
       }
     ],
     "events": [
-      {
-        "id": "analysis:x:2122206990101536852",
-        "event_type": "post_analysis",
-        "created_at": 1794809136,
-        "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"evidence\":\"Codex team might have actually fixed the \\\"model at capacity\\\" errors that have been pestering you.\"}}"
-      },
-      {
-        "id": "analysis:x:2122534533216268747",
-        "event_type": "post_analysis",
-        "created_at": 1794886821,
-        "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"evidence\":\"@AdamHoltererer 6.1 Sol forever\"}}"
-      },
       {
         "id": "analysis:x:2122753991000133943",
         "event_type": "post_analysis",
@@ -1677,6 +1716,36 @@
         "event_type": "post_analysis",
         "created_at": 1795678540,
         "details": "{\"verdict\":{\"classification\":\"CANDIDATE\",\"notify\":true,\"reason\":\"author mentions reset; advisory does not confirm a reset or its timing\",\"display\":\"advisory\",\"evidence\":\"Banked reset is online\"}}"
+      },
+      {
+        "id": "analysis:x:2127630384460668973",
+        "event_type": "post_analysis",
+        "created_at": 1796102126,
+        "details": "{\"related\":[{\"xStatusId\":\"2127535412822659537\",\"url\":\"https://x.com/OpenAIDevs/status/2127535412822659537\",\"author\":\"OpenAIDevs\",\"relation\":\"quote\",\"text\":\"Codex can now use a browser and desktop in Codex Cloud to build and test features or reproduce bugs. Try the app yourself via a private preview link or connect over SSH. Start in the Default environment without a repo, or create an environment with a @github or @gitlab repo.\",\"provenance\":\"feed\"}],\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"2027 will be the year of codex cloud.\"}}"
+      },
+      {
+        "id": "analysis:x:2127631076126507144",
+        "event_type": "post_analysis",
+        "created_at": 1796102126,
+        "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"@laurensdp @mvanbeirendonck @belfortlabs Congrats!\"}}"
+      },
+      {
+        "id": "analysis:x:2127631427714113678",
+        "event_type": "post_analysis",
+        "created_at": 1796102126,
+        "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"@willdepue Strawberry?\"}}"
+      },
+      {
+        "id": "analysis:x:2127631648766488900",
+        "event_type": "post_analysis",
+        "created_at": 1796102126,
+        "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"@rickyfm Let's go.\"}}"
+      },
+      {
+        "id": "analysis:x:2127632122823549130",
+        "event_type": "post_analysis",
+        "created_at": 1796102126,
+        "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"Should we rebrand Codex to Cursor\"}}"
       },
       {
         "id": "notification:post:x:2122753991000133943",
@@ -2448,8 +2517,8 @@
   },
   "publicStatus": {
     "version": 1,
-    "lastRssSuccessAt": 1796101528,
-    "lastRssAttemptAt": 1796101528,
+    "lastRssSuccessAt": 1796102126,
+    "lastRssAttemptAt": 1796102126,
     "sourceState": "online",
     "error": null
   }
