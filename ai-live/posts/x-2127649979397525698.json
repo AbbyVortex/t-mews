@@ -38,5 +38,36 @@
       "display": null
     }
   },
-  "queuedAt": 1796106341
+  "queuedAt": 1796106341,
+  "input": {
+    "author": "thsottiaux",
+    "id": "x:2127649979397525698",
+    "url": "https://x.com/thsottiaux/status/2127649979397525698",
+    "publishedAt": 1796106259,
+    "text": "@local0ptimist Are you sure one of the TPUs isn't failing you right now. Better check",
+    "related": [
+      {
+        "relation": "reply",
+        "id": "x:2127428739588108438",
+        "url": "https://x.com/local0ptimist/status/2127428739588108438",
+        "text": "sorry to say this but now that i work in a lab i’m realizing this sort of thing is truly just psychosis",
+        "author": "local0ptimist",
+        "publishedAt": 1796053511,
+        "source": "fxtwitter-api-v2"
+      }
+    ],
+    "recentContext": [
+      {
+        "id": "x:2127647342405054646",
+        "url": "https://x.com/thsottiaux/status/2127647342405054646",
+        "text": "Global reset tomorrow around 4pm PST. We're so back",
+        "publishedAt": 1796105630,
+        "author": "thsottiaux",
+        "source": "saved-history"
+      }
+    ],
+    "parentStatus": "fetched"
+  },
+  "inputHash": "9c8368ea4658430d2b600ab610c2be78ae00da795c32f76fe7a34b9f68d4b8de",
+  "requestPreparedAt": 1796106348773
 }
