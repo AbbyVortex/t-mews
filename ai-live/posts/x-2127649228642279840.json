@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "id": "x:2127649228642279840",
+  "status": "claimed",
+  "createdAt": 1796106341,
+  "updatedAt": 1796106341,
+  "model": "gpt-6.1-sol",
+  "reasoning": "medium",
+  "promptVersion": "tibo-live-20261127",
+  "machine": {
+    "classification": "IRRELEVANT",
+    "notify": false,
+    "reason": "no usage reset or material allowance signal",
+    "allowanceScope": "unknown",
+    "evidence": "@MrTacticalX Nice thumb you've got there"
+  },
+  "candidate": {
+    "id": "x:2127649228642279840",
+    "url": "https://x.com/thsottiaux/status/2127649228642279840",
+    "text": "@MrTacticalX Nice thumb you've got there",
+    "related": [],
+    "publishedAt": 1796106080,
+    "kind": "reply",
+    "discoveredAt": 1796106341,
+    "recentContext": [
+      {
+        "id": "x:2127647342405054646",
+        "url": "https://x.com/thsottiaux/status/2127647342405054646",
+        "text": "Global reset tomorrow around 4pm PST. We're so back",
+        "publishedAt": 1796105630,
+        "author": "thsottiaux",
+        "source": "saved-history"
+      }
+    ],
+    "rule": {
+      "classification": "IRRELEVANT",
+      "notify": false,
+      "display": null
+    }
+  },
+  "queuedAt": 1796106341
+}
