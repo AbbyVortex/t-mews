@@ -1,9 +1,9 @@
 {
   "version": 1,
   "id": "x:2128186557094097294",
-  "status": "claimed",
+  "status": "decided",
   "createdAt": 1796235344,
-  "updatedAt": 1796235344,
+  "updatedAt": 1796235363,
   "model": "gpt-6.1-sol",
   "reasoning": "medium",
   "promptVersion": "tibo-live-20261127",
@@ -85,5 +85,29 @@
     "parentStatus": "fetched"
   },
   "inputHash": "44907cee6d74ba6a587dfce8f0826d498d677e4a3981905b3cec878caf617c73",
-  "requestPreparedAt": 1796235350371
+  "requestPreparedAt": 1796235350371,
+  "apiStartedAt": 1796235351480,
+  "actualModel": "gpt-6.1-sol",
+  "responseStatus": "completed",
+  "usage": {
+    "input_tokens": 1399,
+    "output_tokens": 319,
+    "total_tokens": 1718,
+    "cached_tokens": 0,
+    "reasoning_tokens": 197
+  },
+  "referenceCostUsd": 0.005988,
+  "result": {
+    "startsResetWatch": false,
+    "allowanceScope": "not_applicable",
+    "category": "chatter",
+    "rationale": "連続リセットに気づいた投稿への👀返信。前日までに初回の完了と翌日の再リセットを告知済みで、新たな実施段階や追加付与を示す情報はない。",
+    "confidence": 0.87,
+    "uncertainty": "絵文字だけでは、既告知分への反応を超える意図は確認できない。"
+  },
+  "apiRequests": 1,
+  "apiCompletedAt": 1796235363534,
+  "elapsedMs": 13367,
+  "decidedAt": 1796235363534,
+  "detectedToDecisionMs": 19534
 }
