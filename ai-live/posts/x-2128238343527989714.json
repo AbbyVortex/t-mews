@@ -1,9 +1,9 @@
 {
   "version": 1,
   "id": "x:2128238343527989714",
-  "status": "claimed",
+  "status": "decided",
   "createdAt": 1796246742,
-  "updatedAt": 1796246742,
+  "updatedAt": 1796246755,
   "model": "gpt-6.1-sol",
   "reasoning": "medium",
   "promptVersion": "tibo-live-20261127",
@@ -85,5 +85,29 @@
     "parentStatus": "fetched"
   },
   "inputHash": "ae32477305ba96de3434c0149a76e119db6e32aecc53d254f7232bc4b410f18d",
-  "requestPreparedAt": 1796246750451
+  "requestPreparedAt": 1796246750451,
+  "apiStartedAt": 1796246751576,
+  "actualModel": "gpt-6.1-sol",
+  "responseStatus": "completed",
+  "usage": {
+    "input_tokens": 1394,
+    "output_tokens": 81,
+    "total_tokens": 1475,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0
+  },
+  "referenceCostUsd": 0.003598,
+  "result": {
+    "startsResetWatch": false,
+    "allowanceScope": "not_applicable",
+    "category": "chatter",
+    "rationale": "リセットに関する親投稿への冗談めいた返答で、新たなリセット予告・付与や利用枠変更の情報はありません。",
+    "confidence": 0.98,
+    "uncertainty": ""
+  },
+  "apiRequests": 1,
+  "apiCompletedAt": 1796246755379,
+  "elapsedMs": 5263,
+  "decidedAt": 1796246755379,
+  "detectedToDecisionMs": 13379
 }
