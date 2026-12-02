@@ -38,5 +38,36 @@
       "display": null
     }
   },
-  "queuedAt": 1796184933
+  "queuedAt": 1796184933,
+  "input": {
+    "author": "thsottiaux",
+    "id": "x:2127979299307430090",
+    "url": "https://x.com/thsottiaux/status/2127979299307430090",
+    "publishedAt": 1796184775,
+    "text": "@LinusMixson Actually haven't shipped that thing yet. Getting perfected",
+    "related": [
+      {
+        "relation": "reply",
+        "id": "x:2127691071417471228",
+        "url": "https://x.com/LinusMixson/status/2127691071417471228",
+        "text": "This was about Dots lol",
+        "author": "LinusMixson",
+        "publishedAt": 1796116056,
+        "source": "fxtwitter-api-v2"
+      }
+    ],
+    "recentContext": [
+      {
+        "id": "x:2127647342405054646",
+        "url": "https://x.com/thsottiaux/status/2127647342405054646",
+        "text": "Global reset tomorrow around 4pm PST. We're so back",
+        "publishedAt": 1796105630,
+        "author": "thsottiaux",
+        "source": "saved-history"
+      }
+    ],
+    "parentStatus": "fetched"
+  },
+  "inputHash": "7b754dd27dfc07aa74026e8160d78914b27166047c205ce016f78278dfaef877",
+  "requestPreparedAt": 1796184938180
 }
