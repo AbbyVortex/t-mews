@@ -1327,17 +1327,34 @@
         "notified": 0,
         "notification_status": "not_relevant",
         "detection_latency_seconds": 82
+      },
+      {
+        "id": "x:2127979299307430090",
+        "x_status_id": "2127979299307430090",
+        "canonical_url": "https://x.com/thsottiaux/status/2127979299307430090",
+        "fingerprint": "679f2f8ac11b7811cf9f9a73033452b41721cc68c11c1e8ca3f6bd69de2771b4",
+        "published_at": 1796184775,
+        "detected_at": 1796184933,
+        "text": "@LinusMixson Actually haven't shipped that thing yet. Getting perfected",
+        "source": "fxtwitter",
+        "kind": "reply",
+        "classification": "IRRELEVANT",
+        "reason": "no usage reset or material allowance signal",
+        "baseline": 0,
+        "notified": 0,
+        "notification_status": "not_relevant",
+        "detection_latency_seconds": 158
       }
     ],
     "source_health": [
       {
         "source": "fxtwitter",
-        "state": "offline",
-        "last_success_at": 1796183140,
+        "state": "online",
+        "last_success_at": 1796184933,
         "last_failure_at": 1796184331,
-        "offline_since": 1796183731,
+        "offline_since": null,
         "failure_episodes": 991,
-        "error": "http_404"
+        "error": null
       }
     ],
     "state": [
@@ -1351,7 +1368,7 @@
       },
       {
         "key": "aiLiveQueue",
-        "value": "[]"
+        "value": "[{\"id\":\"x:2127979299307430090\",\"queuedAt\":1796184933,\"radar\":true}]"
       },
       {
         "key": "baselineAt",
@@ -1367,11 +1384,7 @@
       },
       {
         "key": "lastSuccess",
-        "value": "1796183140"
-      },
-      {
-        "key": "outage",
-        "value": "1796183731"
+        "value": "1796184933"
       },
       {
         "key": "radarPublishedId",
@@ -1850,6 +1863,12 @@
         "event_type": "post_analysis",
         "created_at": 1796106341,
         "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"@local0ptimist Are you sure one of the TPUs isn't failing you right now.\"}}"
+      },
+      {
+        "id": "analysis:x:2127979299307430090",
+        "event_type": "post_analysis",
+        "created_at": 1796184933,
+        "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"@LinusMixson Actually haven't shipped that thing yet.\"}}"
       },
       {
         "id": "notification:post:x:2122753991000133943",
@@ -2635,9 +2654,9 @@
   },
   "publicStatus": {
     "version": 1,
-    "lastRssSuccessAt": 1796183140,
-    "lastRssAttemptAt": 1796184331,
-    "sourceState": "offline",
-    "error": "http_404"
+    "lastRssSuccessAt": 1796184933,
+    "lastRssAttemptAt": 1796184933,
+    "sourceState": "online",
+    "error": null
   }
 }
