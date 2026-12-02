@@ -46,5 +46,44 @@
       "display": null
     }
   },
-  "queuedAt": 1796246742
+  "queuedAt": 1796246742,
+  "input": {
+    "author": "thsottiaux",
+    "id": "x:2128238343527989714",
+    "url": "https://x.com/thsottiaux/status/2128238343527989714",
+    "publishedAt": 1796246536,
+    "text": "@AdamHoltererer At least we break things less",
+    "related": [
+      {
+        "relation": "reply",
+        "id": "x:2128228334517514488",
+        "url": "https://x.com/AdamHoltererer/status/2128228334517514488",
+        "text": "Why OpenAI resets your limits",
+        "author": "AdamHoltererer",
+        "publishedAt": 1796244150,
+        "source": "fxtwitter-api-v2"
+      }
+    ],
+    "recentContext": [
+      {
+        "id": "x:2127647342405054646",
+        "url": "https://x.com/thsottiaux/status/2127647342405054646",
+        "text": "Global reset tomorrow around 4pm PST. We're so back",
+        "publishedAt": 1796105630,
+        "author": "thsottiaux",
+        "source": "saved-history"
+      },
+      {
+        "id": "x:2127987172976529572",
+        "url": "https://x.com/thsottiaux/status/2127987172976529572",
+        "text": "Took a while longer to propagate, but all done. Tomorrow, we reset again. Will just say that it will by by EOD and not a specific time to give a little more flexibility.",
+        "publishedAt": 1796186652,
+        "author": "thsottiaux",
+        "source": "saved-history"
+      }
+    ],
+    "parentStatus": "fetched"
+  },
+  "inputHash": "ae32477305ba96de3434c0149a76e119db6e32aecc53d254f7232bc4b410f18d",
+  "requestPreparedAt": 1796246750451
 }
