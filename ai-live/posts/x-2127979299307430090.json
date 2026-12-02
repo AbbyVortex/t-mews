@@ -1,9 +1,9 @@
 {
   "version": 1,
   "id": "x:2127979299307430090",
-  "status": "claimed",
+  "status": "decided",
   "createdAt": 1796184933,
-  "updatedAt": 1796184933,
+  "updatedAt": 1796184942,
   "model": "gpt-6.1-sol",
   "reasoning": "medium",
   "promptVersion": "tibo-live-20261127",
@@ -69,5 +69,29 @@
     "parentStatus": "fetched"
   },
   "inputHash": "7b754dd27dfc07aa74026e8160d78914b27166047c205ce016f78278dfaef877",
-  "requestPreparedAt": 1796184938180
+  "requestPreparedAt": 1796184938180,
+  "apiStartedAt": 1796184939158,
+  "actualModel": "gpt-6.1-sol",
+  "responseStatus": "completed",
+  "usage": {
+    "input_tokens": 1303,
+    "output_tokens": 106,
+    "total_tokens": 1409,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0
+  },
+  "referenceCostUsd": 0.003666,
+  "result": {
+    "startsResetWatch": false,
+    "allowanceScope": "not_applicable",
+    "category": "unrelated",
+    "rationale": "取得済みの返信先は「Dots」の話で、未公開・調整中という説明。利用枠やリセットの延期を示す根拠はない。",
+    "confidence": 0.97,
+    "uncertainty": "Dotsの詳細は不明だが、直近のリセット告知との関連は確認できない。"
+  },
+  "apiRequests": 1,
+  "apiCompletedAt": 1796184942903,
+  "elapsedMs": 5043,
+  "decidedAt": 1796184942903,
+  "detectedToDecisionMs": 9903
 }
