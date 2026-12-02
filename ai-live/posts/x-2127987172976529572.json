@@ -1,9 +1,9 @@
 {
   "version": 1,
   "id": "x:2127987172976529572",
-  "status": "decided",
+  "status": "complete",
   "createdAt": 1796186730,
-  "updatedAt": 1796186742,
+  "updatedAt": 1796186746,
   "model": "gpt-6.1-sol",
   "reasoning": "medium",
   "promptVersion": "tibo-live-20261127",
@@ -103,5 +103,26 @@
   "apiCompletedAt": 1796186742845,
   "elapsedMs": 5084,
   "decidedAt": 1796186742845,
-  "detectedToDecisionMs": 12845
+  "detectedToDecisionMs": 12845,
+  "delivery": {
+    "kind": "normal",
+    "mismatch": true,
+    "priority": 1,
+    "title": "💣 実施予告・配布 [判定不一致]",
+    "message": "🛠機械: 🍄 CANDIDATE\n🤖AI: 💣実施予告・配布 (announcement)\n理由: 前回のグローバルリセットの反映完了を報告し、翌日にも再度リセットすると本人が明言。次回は具体的な時刻ではなく当日中（EOD）を目安としており、新たな実施予告に当たる。\n\n投稿時刻: 2026/12/02 13:44:12 JST\n検知遅延: 1分18秒\nリセット予定（日本時間）: 未確定（時刻表現はあるが対応範囲外）\nリセット予定（原文）: …ll just say that it will by by EOD and not a specific time to give a little more flexibility.\n\n本人: Tomorrow, we reset again.\n引用元（@thsottiaux）: Global reset tomorrow around 4pm PST. We're so back\nhttps://x.com/thsottiaux/status/2127647342405054646\n本文: Took a while longer to propagate, but all done. Tomorrow, we reset again. Will just say that it will by by EOD and not a specific time to give a little more flexibility.\nhttps://x.com/thsottiaux/status/2127987172976529572",
+    "id": "post:x:2127987172976529572",
+    "receipts": [
+      {
+        "id": "post:x:2127987172976529572",
+        "post_id": "x:2127987172976529572",
+        "kind": "alert",
+        "created_at": 1796186743,
+        "status": "sent",
+        "sent_at": 1796186745
+      }
+    ],
+    "detectedToFirstSendMs": 15000,
+    "detectedToLastSendMs": 15000,
+    "publishedToFirstSendMs": 93000
+  }
 }
