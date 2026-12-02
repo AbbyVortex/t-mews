@@ -48,5 +48,36 @@
       "display": "advisory"
     }
   },
-  "queuedAt": 1796186730
+  "queuedAt": 1796186730,
+  "input": {
+    "author": "thsottiaux",
+    "id": "x:2127987172976529572",
+    "url": "https://x.com/thsottiaux/status/2127987172976529572",
+    "publishedAt": 1796186652,
+    "text": "Took a while longer to propagate, but all done. Tomorrow, we reset again. Will just say that it will by by EOD and not a specific time to give a little more flexibility.",
+    "related": [
+      {
+        "relation": "quote",
+        "text": "Global reset tomorrow around 4pm PST. We're so back",
+        "author": "thsottiaux",
+        "id": "x:2127647342405054646",
+        "url": "https://x.com/thsottiaux/status/2127647342405054646",
+        "publishedAt": 1796105630,
+        "source": "feed"
+      }
+    ],
+    "recentContext": [
+      {
+        "id": "x:2127647342405054646",
+        "url": "https://x.com/thsottiaux/status/2127647342405054646",
+        "text": "Global reset tomorrow around 4pm PST. We're so back",
+        "publishedAt": 1796105630,
+        "author": "thsottiaux",
+        "source": "saved-history"
+      }
+    ],
+    "parentStatus": "not_applicable;quote:x:2127647342405054646=present"
+  },
+  "inputHash": "0128b013e1bf0ce9f17eb12b6422b89acd4bed2e3498fd78fea4d5d258c39f4a",
+  "requestPreparedAt": 1796186737762
 }
