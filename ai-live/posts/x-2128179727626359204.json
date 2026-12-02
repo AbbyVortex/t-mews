@@ -46,5 +46,44 @@
       "display": null
     }
   },
-  "queuedAt": 1796232932
+  "queuedAt": 1796232932,
+  "input": {
+    "author": "thsottiaux",
+    "id": "x:2128179727626359204",
+    "url": "https://x.com/thsottiaux/status/2128179727626359204",
+    "publishedAt": 1796232561,
+    "text": "@nikitabier @AviSchiffmann Dire mistake to not look at the metrics dear Nikita",
+    "related": [
+      {
+        "relation": "reply",
+        "id": "x:2128149620245082151",
+        "url": "https://x.com/nikitabier/status/2128149620245082151",
+        "text": "It’s not a composer until the input field is active. At that point, keyboard is up and tabs are gone and no longer in the way.\n\nHowever, the key mistake is that the app no longer launches with keyboard up, which is a dire mistake for a utility app where milliseconds of additional friction lead you to use other apps.",
+        "author": "nikitabier",
+        "publishedAt": 1796225383,
+        "source": "fxtwitter-api-v2"
+      }
+    ],
+    "recentContext": [
+      {
+        "id": "x:2127647342405054646",
+        "url": "https://x.com/thsottiaux/status/2127647342405054646",
+        "text": "Global reset tomorrow around 4pm PST. We're so back",
+        "publishedAt": 1796105630,
+        "author": "thsottiaux",
+        "source": "saved-history"
+      },
+      {
+        "id": "x:2127987172976529572",
+        "url": "https://x.com/thsottiaux/status/2127987172976529572",
+        "text": "Took a while longer to propagate, but all done. Tomorrow, we reset again. Will just say that it will by by EOD and not a specific time to give a little more flexibility.",
+        "publishedAt": 1796186652,
+        "author": "thsottiaux",
+        "source": "saved-history"
+      }
+    ],
+    "parentStatus": "fetched"
+  },
+  "inputHash": "c8a20f63b90eec035e347c636250944d5cb0b170f1b4fe472c901dd48fa7666e",
+  "requestPreparedAt": 1796232937848
 }
