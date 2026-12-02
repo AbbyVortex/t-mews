@@ -46,5 +46,44 @@
       "display": null
     }
   },
-  "queuedAt": 1796235344
+  "queuedAt": 1796235344,
+  "input": {
+    "author": "thsottiaux",
+    "id": "x:2128186557094097294",
+    "url": "https://x.com/thsottiaux/status/2128186557094097294",
+    "publishedAt": 1796234189,
+    "text": "@rezoundous 👀",
+    "related": [
+      {
+        "relation": "reply",
+        "id": "x:2128168566075662751",
+        "url": "https://x.com/rezoundous/status/2128168566075662751",
+        "text": "hold on. just noticed Codex getting 2 resets back to back wtf is happening",
+        "author": "rezoundous",
+        "publishedAt": 1796229900,
+        "source": "fxtwitter-api-v2"
+      }
+    ],
+    "recentContext": [
+      {
+        "id": "x:2127647342405054646",
+        "url": "https://x.com/thsottiaux/status/2127647342405054646",
+        "text": "Global reset tomorrow around 4pm PST. We're so back",
+        "publishedAt": 1796105630,
+        "author": "thsottiaux",
+        "source": "saved-history"
+      },
+      {
+        "id": "x:2127987172976529572",
+        "url": "https://x.com/thsottiaux/status/2127987172976529572",
+        "text": "Took a while longer to propagate, but all done. Tomorrow, we reset again. Will just say that it will by by EOD and not a specific time to give a little more flexibility.",
+        "publishedAt": 1796186652,
+        "author": "thsottiaux",
+        "source": "saved-history"
+      }
+    ],
+    "parentStatus": "fetched"
+  },
+  "inputHash": "44907cee6d74ba6a587dfce8f0826d498d677e4a3981905b3cec878caf617c73",
+  "requestPreparedAt": 1796235350371
 }
