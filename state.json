@@ -1378,13 +1378,30 @@
         "notified": 1,
         "notification_status": "sent",
         "detection_latency_seconds": 78
+      },
+      {
+        "id": "x:2127989535388917983",
+        "x_status_id": "2127989535388917983",
+        "canonical_url": "https://x.com/thsottiaux/status/2127989535388917983",
+        "fingerprint": "5959ac1bc4b3b1a92ee56030a064c58def12008c948009f352d02c58cb258c40",
+        "published_at": 1796187216,
+        "detected_at": 1796187339,
+        "text": "@OfficialLoganK Would be funny",
+        "source": "fxtwitter",
+        "kind": "reply",
+        "classification": "IRRELEVANT",
+        "reason": "no usage reset or material allowance signal",
+        "baseline": 0,
+        "notified": 0,
+        "notification_status": "not_relevant",
+        "detection_latency_seconds": 123
       }
     ],
     "source_health": [
       {
         "source": "fxtwitter",
         "state": "online",
-        "last_success_at": 1796186730,
+        "last_success_at": 1796187339,
         "last_failure_at": 1796184331,
         "offline_since": null,
         "failure_episodes": 991,
@@ -1402,7 +1419,7 @@
       },
       {
         "key": "aiLiveQueue",
-        "value": "[]"
+        "value": "[{\"id\":\"x:2127989535388917983\",\"queuedAt\":1796187339,\"radar\":true}]"
       },
       {
         "key": "baselineAt",
@@ -1418,7 +1435,7 @@
       },
       {
         "key": "lastSuccess",
-        "value": "1796186730"
+        "value": "1796187339"
       },
       {
         "key": "radarPublishedId",
@@ -1915,6 +1932,12 @@
         "event_type": "post_analysis",
         "created_at": 1796186730,
         "details": "{\"related\":[{\"xStatusId\":\"2127647342405054646\",\"url\":\"https://x.com/thsottiaux/status/2127647342405054646\",\"author\":\"thsottiaux\",\"relation\":\"quote\",\"text\":\"Global reset tomorrow around 4pm PST. We're so back\",\"provenance\":\"feed\",\"publishedAt\":1796105630}],\"verdict\":{\"classification\":\"CANDIDATE\",\"notify\":true,\"reason\":\"author mentions reset; advisory does not confirm a reset or its timing\",\"display\":\"advisory\",\"evidence\":\"Tomorrow, we reset again.\"}}"
+      },
+      {
+        "id": "analysis:x:2127989535388917983",
+        "event_type": "post_analysis",
+        "created_at": 1796187339,
+        "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"@OfficialLoganK Would be funny\"}}"
       },
       {
         "id": "notification:post:x:2122753991000133943",
@@ -2714,8 +2737,8 @@
   },
   "publicStatus": {
     "version": 1,
-    "lastRssSuccessAt": 1796186730,
-    "lastRssAttemptAt": 1796186730,
+    "lastRssSuccessAt": 1796187339,
+    "lastRssAttemptAt": 1796187339,
     "sourceState": "online",
     "error": null
   }
