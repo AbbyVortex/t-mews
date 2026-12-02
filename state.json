@@ -1361,13 +1361,30 @@
         "notified": 0,
         "notification_status": "not_relevant",
         "detection_latency_seconds": 256
+      },
+      {
+        "id": "x:2127987172976529572",
+        "x_status_id": "2127987172976529572",
+        "canonical_url": "https://x.com/thsottiaux/status/2127987172976529572",
+        "fingerprint": "0749b7f481c61ec94593e9918c0e8535d284a50332e3e45ef6e0c5a55b6d1014",
+        "published_at": 1796186652,
+        "detected_at": 1796186730,
+        "text": "Took a while longer to propagate, but all done. Tomorrow, we reset again. Will just say that it will by by EOD and not a specific time to give a little more flexibility.",
+        "source": "fxtwitter",
+        "kind": "post",
+        "classification": "CANDIDATE",
+        "reason": "author mentions reset; advisory does not confirm a reset or its timing",
+        "baseline": 0,
+        "notified": 0,
+        "notification_status": "pending",
+        "detection_latency_seconds": 78
       }
     ],
     "source_health": [
       {
         "source": "fxtwitter",
         "state": "online",
-        "last_success_at": 1796186137,
+        "last_success_at": 1796186730,
         "last_failure_at": 1796184331,
         "offline_since": null,
         "failure_episodes": 991,
@@ -1385,7 +1402,7 @@
       },
       {
         "key": "aiLiveQueue",
-        "value": "[]"
+        "value": "[{\"id\":\"x:2127987172976529572\",\"queuedAt\":1796186730,\"radar\":true}]"
       },
       {
         "key": "baselineAt",
@@ -1401,7 +1418,7 @@
       },
       {
         "key": "lastSuccess",
-        "value": "1796186137"
+        "value": "1796186730"
       },
       {
         "key": "radarPublishedId",
@@ -1892,6 +1909,12 @@
         "event_type": "post_analysis",
         "created_at": 1796185538,
         "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"@CtrlAltDwayne I did try Neon\"}}"
+      },
+      {
+        "id": "analysis:x:2127987172976529572",
+        "event_type": "post_analysis",
+        "created_at": 1796186730,
+        "details": "{\"related\":[{\"xStatusId\":\"2127647342405054646\",\"url\":\"https://x.com/thsottiaux/status/2127647342405054646\",\"author\":\"thsottiaux\",\"relation\":\"quote\",\"text\":\"Global reset tomorrow around 4pm PST. We're so back\",\"provenance\":\"feed\",\"publishedAt\":1796105630}],\"verdict\":{\"classification\":\"CANDIDATE\",\"notify\":true,\"reason\":\"author mentions reset; advisory does not confirm a reset or its timing\",\"display\":\"advisory\",\"evidence\":\"Tomorrow, we reset again.\"}}"
       },
       {
         "id": "notification:post:x:2122753991000133943",
@@ -2677,8 +2700,8 @@
   },
   "publicStatus": {
     "version": 1,
-    "lastRssSuccessAt": 1796186137,
-    "lastRssAttemptAt": 1796186137,
+    "lastRssSuccessAt": 1796186730,
+    "lastRssAttemptAt": 1796186730,
     "sourceState": "online",
     "error": null
   }
