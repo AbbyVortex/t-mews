@@ -1,9 +1,9 @@
 {
   "version": 1,
   "id": "x:2128179727626359204",
-  "status": "claimed",
+  "status": "decided",
   "createdAt": 1796232932,
-  "updatedAt": 1796232932,
+  "updatedAt": 1796232944,
   "model": "gpt-6.1-sol",
   "reasoning": "medium",
   "promptVersion": "tibo-live-20261127",
@@ -85,5 +85,29 @@
     "parentStatus": "fetched"
   },
   "inputHash": "c8a20f63b90eec035e347c636250944d5cb0b170f1b4fe472c901dd48fa7666e",
-  "requestPreparedAt": 1796232937848
+  "requestPreparedAt": 1796232937848,
+  "apiStartedAt": 1796232939516,
+  "actualModel": "gpt-6.1-sol",
+  "responseStatus": "completed",
+  "usage": {
+    "input_tokens": 1464,
+    "output_tokens": 103,
+    "total_tokens": 1567,
+    "cached_tokens": 1082,
+    "reasoning_tokens": 0
+  },
+  "referenceCostUsd": 0.0019022,
+  "result": {
+    "startsResetWatch": false,
+    "allowanceScope": "not_applicable",
+    "category": "unrelated",
+    "rationale": "取得済みの返信先はアプリの入力欄やキーボード表示に関する議論で、本人の返信も指標の確認を促す内容。利用枠・リセット・有料プランに関する新情報はない。",
+    "confidence": 0.99,
+    "uncertainty": ""
+  },
+  "apiRequests": 1,
+  "apiCompletedAt": 1796232944244,
+  "elapsedMs": 6618,
+  "decidedAt": 1796232944244,
+  "detectedToDecisionMs": 12244
 }
