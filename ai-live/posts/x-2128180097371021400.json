@@ -1,0 +1,60 @@
+{
+  "version": 1,
+  "id": "x:2128180097371021400",
+  "status": "claimed",
+  "createdAt": 1796232932,
+  "updatedAt": 1796232932,
+  "model": "gpt-6.1-sol",
+  "reasoning": "medium",
+  "promptVersion": "tibo-live-20261127",
+  "machine": {
+    "classification": "IRRELEVANT",
+    "notify": false,
+    "reason": "no usage reset or material allowance signal",
+    "allowanceScope": "unknown",
+    "evidence": "Dear EU, you now have dots."
+  },
+  "candidate": {
+    "id": "x:2128180097371021400",
+    "url": "https://x.com/thsottiaux/status/2128180097371021400",
+    "text": "Dear EU, you now have dots. Dear plus users, you now have dots too (and included in the plan!). Give it something hard to do (or not!).",
+    "related": [
+      {
+        "relation": "quote",
+        "text": "Dots are now included in Plus, Pro, Business, and Enterprise plans worldwide. Yes, even for the EU, the UK, Iceland, Norway, Switzerland, and Liechtenstein. Rolling out now in ChatGPT. https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/",
+        "author": "OpenAI",
+        "id": "x:2128136924430991456",
+        "url": "https://x.com/OpenAI/status/2128136924430991456",
+        "publishedAt": null,
+        "source": "feed"
+      }
+    ],
+    "publishedAt": 1796232649,
+    "kind": "post",
+    "discoveredAt": 1796232932,
+    "recentContext": [
+      {
+        "id": "x:2127647342405054646",
+        "url": "https://x.com/thsottiaux/status/2127647342405054646",
+        "text": "Global reset tomorrow around 4pm PST. We're so back",
+        "publishedAt": 1796105630,
+        "author": "thsottiaux",
+        "source": "saved-history"
+      },
+      {
+        "id": "x:2127987172976529572",
+        "url": "https://x.com/thsottiaux/status/2127987172976529572",
+        "text": "Took a while longer to propagate, but all done. Tomorrow, we reset again. Will just say that it will by by EOD and not a specific time to give a little more flexibility.",
+        "publishedAt": 1796186652,
+        "author": "thsottiaux",
+        "source": "saved-history"
+      }
+    ],
+    "rule": {
+      "classification": "IRRELEVANT",
+      "notify": false,
+      "display": null
+    }
+  },
+  "queuedAt": 1796232932
+}
