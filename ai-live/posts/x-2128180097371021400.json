@@ -56,5 +56,44 @@
       "display": null
     }
   },
-  "queuedAt": 1796232932
+  "queuedAt": 1796232932,
+  "input": {
+    "author": "thsottiaux",
+    "id": "x:2128180097371021400",
+    "url": "https://x.com/thsottiaux/status/2128180097371021400",
+    "publishedAt": 1796232649,
+    "text": "Dear EU, you now have dots. Dear plus users, you now have dots too (and included in the plan!). Give it something hard to do (or not!).",
+    "related": [
+      {
+        "relation": "quote",
+        "text": "Dots are now included in Plus, Pro, Business, and Enterprise plans worldwide. Yes, even for the EU, the UK, Iceland, Norway, Switzerland, and Liechtenstein. Rolling out now in ChatGPT. https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/",
+        "author": "OpenAI",
+        "id": "x:2128136924430991456",
+        "url": "https://x.com/OpenAI/status/2128136924430991456",
+        "publishedAt": null,
+        "source": "feed"
+      }
+    ],
+    "recentContext": [
+      {
+        "id": "x:2127647342405054646",
+        "url": "https://x.com/thsottiaux/status/2127647342405054646",
+        "text": "Global reset tomorrow around 4pm PST. We're so back",
+        "publishedAt": 1796105630,
+        "author": "thsottiaux",
+        "source": "saved-history"
+      },
+      {
+        "id": "x:2127987172976529572",
+        "url": "https://x.com/thsottiaux/status/2127987172976529572",
+        "text": "Took a while longer to propagate, but all done. Tomorrow, we reset again. Will just say that it will by by EOD and not a specific time to give a little more flexibility.",
+        "publishedAt": 1796186652,
+        "author": "thsottiaux",
+        "source": "saved-history"
+      }
+    ],
+    "parentStatus": "not_applicable;quote:x:2128136924430991456=present"
+  },
+  "inputHash": "076800793ed67eab332a321ff1533066ac3afded2e90a10d92036634de565ac2",
+  "requestPreparedAt": 1796232936690
 }
