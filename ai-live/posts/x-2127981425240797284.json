@@ -1,9 +1,9 @@
 {
   "version": 1,
   "id": "x:2127981425240797284",
-  "status": "claimed",
+  "status": "decided",
   "createdAt": 1796185538,
-  "updatedAt": 1796185538,
+  "updatedAt": 1796185549,
   "model": "gpt-6.1-sol",
   "reasoning": "medium",
   "promptVersion": "tibo-live-20261127",
@@ -69,5 +69,29 @@
     "parentStatus": "fetched"
   },
   "inputHash": "44e61ec8df9ec17d10168b0f2fa5231c7955432c8a496d37eed84fdd8e21638d",
-  "requestPreparedAt": 1796185544790
+  "requestPreparedAt": 1796185544790,
+  "apiStartedAt": 1796185545813,
+  "actualModel": "gpt-6.1-sol",
+  "responseStatus": "completed",
+  "usage": {
+    "input_tokens": 1324,
+    "output_tokens": 75,
+    "total_tokens": 1399,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0
+  },
+  "referenceCostUsd": 0.003398,
+  "result": {
+    "startsResetWatch": false,
+    "allowanceScope": "not_applicable",
+    "category": "unrelated",
+    "rationale": "Neonを試したという返信であり、使用枠・プラン変更やリセット付与に関する新情報はありません。",
+    "confidence": 0.99,
+    "uncertainty": ""
+  },
+  "apiRequests": 1,
+  "apiCompletedAt": 1796185549303,
+  "elapsedMs": 4730,
+  "decidedAt": 1796185549303,
+  "detectedToDecisionMs": 11303
 }
