@@ -1,9 +1,9 @@
 {
   "version": 1,
   "id": "x:2128180097371021400",
-  "status": "decided",
+  "status": "complete",
   "createdAt": 1796232932,
-  "updatedAt": 1796232942,
+  "updatedAt": 1796232947,
   "model": "gpt-6.1-sol",
   "reasoning": "medium",
   "promptVersion": "tibo-live-20261127",
@@ -119,5 +119,26 @@
   "apiCompletedAt": 1796232942966,
   "elapsedMs": 6277,
   "decidedAt": 1796232942966,
-  "detectedToDecisionMs": 10966
+  "detectedToDecisionMs": 10966,
+  "delivery": {
+    "kind": "normal",
+    "mismatch": true,
+    "priority": 0,
+    "title": "📈 AIが発見！ [判定不一致]",
+    "message": "🛠機械: — IRRELEVANT\n🤖AI: 📈利用枠・プラン変更 (limit_change)\n理由: DotsがPlus料金内で利用可能になり、EUを含む地域への提供も開始。Tibo自身がPlusの利用権拡大を明言しており、リセット告知ではないが有料プランの実質的な変更。\n\n投稿時刻: 2026/12/03 2:30:49 JST\n検知遅延: 4分43秒\n\n本人: Dear EU, you now have dots.\n本文: Dear EU, you now have dots. Dear plus users, you now have dots too (and included in the plan!). Give it something hard to do (or not!).\nhttps://x.com/thsottiaux/status/2128180097371021400",
+    "id": "post:x:2128180097371021400",
+    "receipts": [
+      {
+        "id": "post:x:2128180097371021400",
+        "post_id": "x:2128180097371021400",
+        "kind": "alert",
+        "created_at": 1796232944,
+        "status": "sent",
+        "sent_at": 1796232945
+      }
+    ],
+    "detectedToFirstSendMs": 13000,
+    "detectedToLastSendMs": 13000,
+    "publishedToFirstSendMs": 296000
+  }
 }
