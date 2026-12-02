@@ -1,9 +1,9 @@
 {
   "version": 1,
   "id": "x:2128180097371021400",
-  "status": "claimed",
+  "status": "decided",
   "createdAt": 1796232932,
-  "updatedAt": 1796232932,
+  "updatedAt": 1796232942,
   "model": "gpt-6.1-sol",
   "reasoning": "medium",
   "promptVersion": "tibo-live-20261127",
@@ -95,5 +95,29 @@
     "parentStatus": "not_applicable;quote:x:2128136924430991456=present"
   },
   "inputHash": "076800793ed67eab332a321ff1533066ac3afded2e90a10d92036634de565ac2",
-  "requestPreparedAt": 1796232936690
+  "requestPreparedAt": 1796232936690,
+  "apiStartedAt": 1796232938571,
+  "actualModel": "gpt-6.1-sol",
+  "responseStatus": "completed",
+  "usage": {
+    "input_tokens": 1475,
+    "output_tokens": 101,
+    "total_tokens": 1576,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0
+  },
+  "referenceCostUsd": 0.00396,
+  "result": {
+    "startsResetWatch": false,
+    "allowanceScope": "included",
+    "category": "limit_change",
+    "rationale": "DotsがPlus料金内で利用可能になり、EUを含む地域への提供も開始。Tibo自身がPlusの利用権拡大を明言しており、リセット告知ではないが有料プランの実質的な変更。",
+    "confidence": 0.98,
+    "uncertainty": ""
+  },
+  "apiRequests": 1,
+  "apiCompletedAt": 1796232942966,
+  "elapsedMs": 6277,
+  "decidedAt": 1796232942966,
+  "detectedToDecisionMs": 10966
 }
