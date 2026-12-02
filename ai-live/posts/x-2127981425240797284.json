@@ -38,5 +38,36 @@
       "display": null
     }
   },
-  "queuedAt": 1796185538
+  "queuedAt": 1796185538,
+  "input": {
+    "author": "thsottiaux",
+    "id": "x:2127981425240797284",
+    "url": "https://x.com/thsottiaux/status/2127981425240797284",
+    "publishedAt": 1796185282,
+    "text": "@CtrlAltDwayne I did try Neon",
+    "related": [
+      {
+        "relation": "reply",
+        "id": "x:2127924293548064817",
+        "url": "https://x.com/CtrlAltDwayne/status/2127924293548064817",
+        "text": "Complete lack of self-awareness over at OpenAI hq right now. Tibo should try Neon, even he might realize how behind OpenAI is right now.",
+        "author": "CtrlAltDwayne",
+        "publishedAt": 1796171661,
+        "source": "fxtwitter-api-v2"
+      }
+    ],
+    "recentContext": [
+      {
+        "id": "x:2127647342405054646",
+        "url": "https://x.com/thsottiaux/status/2127647342405054646",
+        "text": "Global reset tomorrow around 4pm PST. We're so back",
+        "publishedAt": 1796105630,
+        "author": "thsottiaux",
+        "source": "saved-history"
+      }
+    ],
+    "parentStatus": "fetched"
+  },
+  "inputHash": "44e61ec8df9ec17d10168b0f2fa5231c7955432c8a496d37eed84fdd8e21638d",
+  "requestPreparedAt": 1796185544790
 }
