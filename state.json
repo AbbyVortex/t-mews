@@ -1344,13 +1344,30 @@
         "notified": 0,
         "notification_status": "not_relevant",
         "detection_latency_seconds": 158
+      },
+      {
+        "id": "x:2127981425240797284",
+        "x_status_id": "2127981425240797284",
+        "canonical_url": "https://x.com/thsottiaux/status/2127981425240797284",
+        "fingerprint": "3a855eb892d254ba56f20a2384c02f3e9b6b47a7d918109fa1da791b48e55de9",
+        "published_at": 1796185282,
+        "detected_at": 1796185538,
+        "text": "@CtrlAltDwayne I did try Neon",
+        "source": "fxtwitter",
+        "kind": "reply",
+        "classification": "IRRELEVANT",
+        "reason": "no usage reset or material allowance signal",
+        "baseline": 0,
+        "notified": 0,
+        "notification_status": "not_relevant",
+        "detection_latency_seconds": 256
       }
     ],
     "source_health": [
       {
         "source": "fxtwitter",
         "state": "online",
-        "last_success_at": 1796184933,
+        "last_success_at": 1796185538,
         "last_failure_at": 1796184331,
         "offline_since": null,
         "failure_episodes": 991,
@@ -1368,7 +1385,7 @@
       },
       {
         "key": "aiLiveQueue",
-        "value": "[]"
+        "value": "[{\"id\":\"x:2127981425240797284\",\"queuedAt\":1796185538,\"radar\":true}]"
       },
       {
         "key": "baselineAt",
@@ -1384,7 +1401,7 @@
       },
       {
         "key": "lastSuccess",
-        "value": "1796184933"
+        "value": "1796185538"
       },
       {
         "key": "radarPublishedId",
@@ -1869,6 +1886,12 @@
         "event_type": "post_analysis",
         "created_at": 1796184933,
         "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"@LinusMixson Actually haven't shipped that thing yet.\"}}"
+      },
+      {
+        "id": "analysis:x:2127981425240797284",
+        "event_type": "post_analysis",
+        "created_at": 1796185538,
+        "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"@CtrlAltDwayne I did try Neon\"}}"
       },
       {
         "id": "notification:post:x:2122753991000133943",
@@ -2654,8 +2677,8 @@
   },
   "publicStatus": {
     "version": 1,
-    "lastRssSuccessAt": 1796184933,
-    "lastRssAttemptAt": 1796184933,
+    "lastRssSuccessAt": 1796185538,
+    "lastRssAttemptAt": 1796185538,
     "sourceState": "online",
     "error": null
   }
