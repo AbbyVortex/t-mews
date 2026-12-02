@@ -1242,17 +1242,34 @@
         "notified": 1,
         "notification_status": "sent",
         "detection_latency_seconds": 283
+      },
+      {
+        "id": "x:2128186557094097294",
+        "x_status_id": "2128186557094097294",
+        "canonical_url": "https://x.com/thsottiaux/status/2128186557094097294",
+        "fingerprint": "96ae32f959dabc5055368be22eef07d36668434da09d300be64e0cb920c41940",
+        "published_at": 1796234189,
+        "detected_at": 1796235344,
+        "text": "@rezoundous 👀",
+        "source": "fxtwitter",
+        "kind": "reply",
+        "classification": "IRRELEVANT",
+        "reason": "no usage reset or material allowance signal",
+        "baseline": 0,
+        "notified": 0,
+        "notification_status": "not_relevant",
+        "detection_latency_seconds": 1155
       }
     ],
     "source_health": [
       {
         "source": "fxtwitter",
-        "state": "offline",
-        "last_success_at": 1796232932,
+        "state": "online",
+        "last_success_at": 1796235344,
         "last_failure_at": 1796234730,
-        "offline_since": 1796233531,
+        "offline_since": null,
         "failure_episodes": 1005,
-        "error": "http_404"
+        "error": null
       }
     ],
     "state": [
@@ -1266,7 +1283,7 @@
       },
       {
         "key": "aiLiveQueue",
-        "value": "[]"
+        "value": "[{\"id\":\"x:2128186557094097294\",\"queuedAt\":1796235344,\"radar\":true}]"
       },
       {
         "key": "baselineAt",
@@ -1282,11 +1299,7 @@
       },
       {
         "key": "lastSuccess",
-        "value": "1796232932"
-      },
-      {
-        "key": "outage",
-        "value": "1796233531"
+        "value": "1796235344"
       },
       {
         "key": "radarPublishedId",
@@ -1735,6 +1748,12 @@
         "event_type": "post_analysis",
         "created_at": 1796232932,
         "details": "{\"related\":[{\"xStatusId\":\"2128136924430991456\",\"url\":\"https://x.com/OpenAI/status/2128136924430991456\",\"author\":\"OpenAI\",\"relation\":\"quote\",\"text\":\"Dots are now included in Plus, Pro, Business, and Enterprise plans worldwide. Yes, even for the EU, the UK, Iceland, Norway, Switzerland, and Liechtenstein. Rolling out now in ChatGPT. https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/\",\"provenance\":\"feed\"}],\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"Dear EU, you now have dots.\"}}"
+      },
+      {
+        "id": "analysis:x:2128186557094097294",
+        "event_type": "post_analysis",
+        "created_at": 1796235344,
+        "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"@rezoundous 👀\"}}"
       },
       {
         "id": "notification:post:x:2122950072623350250",
@@ -2542,9 +2561,9 @@
   },
   "publicStatus": {
     "version": 1,
-    "lastRssSuccessAt": 1796232932,
-    "lastRssAttemptAt": 1796234730,
-    "sourceState": "offline",
-    "error": "http_404"
+    "lastRssSuccessAt": 1796235344,
+    "lastRssAttemptAt": 1796235344,
+    "sourceState": "online",
+    "error": null
   }
 }
