@@ -1,9 +1,9 @@
 {
   "version": 1,
   "id": "x:2127989535388917983",
-  "status": "claimed",
+  "status": "decided",
   "createdAt": 1796187339,
-  "updatedAt": 1796187339,
+  "updatedAt": 1796187351,
   "model": "gpt-6.1-sol",
   "reasoning": "medium",
   "promptVersion": "tibo-live-20261127",
@@ -85,5 +85,29 @@
     "parentStatus": "fetched"
   },
   "inputHash": "109265985414fd818c877309ad7c49c85eecae2f54beb5532e8727fc87c3172b",
-  "requestPreparedAt": 1796187345553
+  "requestPreparedAt": 1796187345553,
+  "apiStartedAt": 1796187346533,
+  "actualModel": "gpt-6.1-sol",
+  "responseStatus": "completed",
+  "usage": {
+    "input_tokens": 1394,
+    "output_tokens": 122,
+    "total_tokens": 1516,
+    "cached_tokens": 1082,
+    "reasoning_tokens": 0
+  },
+  "referenceCostUsd": 0.0019522,
+  "result": {
+    "startsResetWatch": false,
+    "allowanceScope": "not_applicable",
+    "category": "unrelated",
+    "rationale": "取得済みの返信先は「GPT to Neon」という話題で、本人の返答も冗談への反応にとどまる。リセットや利用枠変更の新情報はない。",
+    "confidence": 0.97,
+    "uncertainty": "返信先より前の文脈は不明だが、近接するリセット投稿と結び付ける根拠はない。"
+  },
+  "apiRequests": 1,
+  "apiCompletedAt": 1796187351147,
+  "elapsedMs": 5795,
+  "decidedAt": 1796187351147,
+  "detectedToDecisionMs": 12147
 }
