@@ -1,9 +1,9 @@
 {
   "version": 1,
   "id": "x:2127987172976529572",
-  "status": "claimed",
+  "status": "decided",
   "createdAt": 1796186730,
-  "updatedAt": 1796186730,
+  "updatedAt": 1796186742,
   "model": "gpt-6.1-sol",
   "reasoning": "medium",
   "promptVersion": "tibo-live-20261127",
@@ -79,5 +79,29 @@
     "parentStatus": "not_applicable;quote:x:2127647342405054646=present"
   },
   "inputHash": "0128b013e1bf0ce9f17eb12b6422b89acd4bed2e3498fd78fea4d5d258c39f4a",
-  "requestPreparedAt": 1796186737762
+  "requestPreparedAt": 1796186737762,
+  "apiStartedAt": 1796186738674,
+  "actualModel": "gpt-6.1-sol",
+  "responseStatus": "completed",
+  "usage": {
+    "input_tokens": 1342,
+    "output_tokens": 111,
+    "total_tokens": 1453,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0
+  },
+  "referenceCostUsd": 0.003794,
+  "result": {
+    "startsResetWatch": true,
+    "allowanceScope": "not_applicable",
+    "category": "announcement",
+    "rationale": "前回のグローバルリセットの反映完了を報告し、翌日にも再度リセットすると本人が明言。次回は具体的な時刻ではなく当日中（EOD）を目安としており、新たな実施予告に当たる。",
+    "confidence": 0.99,
+    "uncertainty": ""
+  },
+  "apiRequests": 1,
+  "apiCompletedAt": 1796186742845,
+  "elapsedMs": 5084,
+  "decidedAt": 1796186742845,
+  "detectedToDecisionMs": 12845
 }
