@@ -1,9 +1,9 @@
 {
   "version": 1,
   "id": "x:2128040464645542323",
-  "status": "claimed",
+  "status": "decided",
   "createdAt": 1796199940,
-  "updatedAt": 1796199940,
+  "updatedAt": 1796199955,
   "model": "gpt-6.1-sol",
   "reasoning": "medium",
   "promptVersion": "tibo-live-20261127",
@@ -85,5 +85,29 @@
     "parentStatus": "fetched"
   },
   "inputHash": "27acc63ae9ffe7346e0bba0b7d956c82b8d7cc7b8e16b5ef4f621dec7d4101b2",
-  "requestPreparedAt": 1796199949067
+  "requestPreparedAt": 1796199949067,
+  "apiStartedAt": 1796199950136,
+  "actualModel": "gpt-6.1-sol",
+  "responseStatus": "completed",
+  "usage": {
+    "input_tokens": 1391,
+    "output_tokens": 114,
+    "total_tokens": 1505,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0
+  },
+  "referenceCostUsd": 0.003922,
+  "result": {
+    "startsResetWatch": false,
+    "allowanceScope": "not_applicable",
+    "category": "unrelated",
+    "rationale": "取得済みの返信先は「新たな行き先」をほのめかすだけで、利用枠やリセットとの関連は確認できない。近接するリセット投稿だけでは結び付けられない。",
+    "confidence": 0.97,
+    "uncertainty": "「this one」や「destinations」が何を指すかは不明。"
+  },
+  "apiRequests": 1,
+  "apiCompletedAt": 1796199955152,
+  "elapsedMs": 6268,
+  "decidedAt": 1796199955152,
+  "detectedToDecisionMs": 15152
 }
