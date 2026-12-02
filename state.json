@@ -3,210 +3,6 @@
   "tables": {
     "posts": [
       {
-        "id": "x:2122753991000133943",
-        "x_status_id": "2122753991000133943",
-        "canonical_url": "https://x.com/thsottiaux/status/2122753991000133943",
-        "fingerprint": "d28d099e3b9ccd9b149467909139afd4611705890ee9151b8571c32050051945",
-        "published_at": 1794938964,
-        "detected_at": 1794939329,
-        "text": "GPT-6.2 Sol & Astra are *finally* here. We've also expanded ultrafast to Pro 200 plans for GPT-6.2 Sol, it's my go-to model for most day to day things.",
-        "source": "fxtwitter",
-        "kind": "post",
-        "classification": "IRRELEVANT",
-        "reason": "no usage reset or material allowance signal",
-        "baseline": 0,
-        "notified": 1,
-        "notification_status": "sent",
-        "detection_latency_seconds": 365
-      },
-      {
-        "id": "x:2122754551187132438",
-        "x_status_id": "2122754551187132438",
-        "canonical_url": "https://x.com/thsottiaux/status/2122754551187132438",
-        "fingerprint": "03e0ba0afb2388fee1f6c514b174ead5b95aead014f7555e4c1deac2016586c7",
-        "published_at": 1794939098,
-        "detected_at": 1794939329,
-        "text": "These models are extremely efficient, which you feel in speed to complete tasks, cost and how much further your usage goes",
-        "source": "fxtwitter",
-        "kind": "post",
-        "classification": "IRRELEVANT",
-        "reason": "no usage reset or material allowance signal",
-        "baseline": 0,
-        "notified": 0,
-        "notification_status": "not_relevant",
-        "detection_latency_seconds": 231
-      },
-      {
-        "id": "x:2122815564821434613",
-        "x_status_id": "2122815564821434613",
-        "canonical_url": "https://x.com/thsottiaux/status/2122815564821434613",
-        "fingerprint": "0fb9b16dd4ff7d57f68a59289f3f9a930a4ea161fd87a4e373d8755e0d2fcb64",
-        "published_at": 1794953645,
-        "detected_at": 1794953730,
-        "text": "@AdamHoltererer What is ClutterBench",
-        "source": "fxtwitter",
-        "kind": "reply",
-        "classification": "IRRELEVANT",
-        "reason": "no usage reset or material allowance signal",
-        "baseline": 0,
-        "notified": 0,
-        "notification_status": "not_relevant",
-        "detection_latency_seconds": 85
-      },
-      {
-        "id": "x:2122816053348847795",
-        "x_status_id": "2122816053348847795",
-        "canonical_url": "https://x.com/thsottiaux/status/2122816053348847795",
-        "fingerprint": "9e9bdd3a5bc35d66502d68575c82d00be0e6b4b537d45ea059f6d74f665a3989",
-        "published_at": 1794953761,
-        "detected_at": 1794954333,
-        "text": "@Conor_D_Dart Much faster too",
-        "source": "fxtwitter",
-        "kind": "reply",
-        "classification": "IRRELEVANT",
-        "reason": "no usage reset or material allowance signal",
-        "baseline": 0,
-        "notified": 0,
-        "notification_status": "not_relevant",
-        "detection_latency_seconds": 572
-      },
-      {
-        "id": "x:2122816458711548126",
-        "x_status_id": "2122816458711548126",
-        "canonical_url": "https://x.com/thsottiaux/status/2122816458711548126",
-        "fingerprint": "4d73f27049238c9ba8821067566725c37f81f75b7ad222a368fa637a68ee5ea3",
-        "published_at": 1794953858,
-        "detected_at": 1794954333,
-        "text": "@notjazii Team never stops. We'll get it right on all levels one day, in the meantime it's a pretty good jump on all fronts and cheaper/faster.",
-        "source": "fxtwitter",
-        "kind": "reply",
-        "classification": "IRRELEVANT",
-        "reason": "no usage reset or material allowance signal",
-        "baseline": 0,
-        "notified": 0,
-        "notification_status": "not_relevant",
-        "detection_latency_seconds": 475
-      },
-      {
-        "id": "x:2122850498202271748",
-        "x_status_id": "2122850498202271748",
-        "canonical_url": "https://x.com/thsottiaux/status/2122850498202271748",
-        "fingerprint": "5461038aca2c22647a0ebfd0814b47abd0e6ffeddd46112c968e87293862da5e",
-        "published_at": 1794961974,
-        "detected_at": 1794962141,
-        "text": "@dingchilling Pretty!",
-        "source": "fxtwitter",
-        "kind": "reply",
-        "classification": "IRRELEVANT",
-        "reason": "no usage reset or material allowance signal",
-        "baseline": 0,
-        "notified": 0,
-        "notification_status": "not_relevant",
-        "detection_latency_seconds": 167
-      },
-      {
-        "id": "x:2122851449474605281",
-        "x_status_id": "2122851449474605281",
-        "canonical_url": "https://x.com/thsottiaux/status/2122851449474605281",
-        "fingerprint": "f6af186547d69caf0a2cbdb94afd795b96f4a5d839aef6796f5e203af9942380",
-        "published_at": 1794962200,
-        "detected_at": 1794962729,
-        "text": "@skalskip92 Awkward",
-        "source": "fxtwitter",
-        "kind": "reply",
-        "classification": "IRRELEVANT",
-        "reason": "no usage reset or material allowance signal",
-        "baseline": 0,
-        "notified": 0,
-        "notification_status": "not_relevant",
-        "detection_latency_seconds": 529
-      },
-      {
-        "id": "x:2122880282550481388",
-        "x_status_id": "2122880282550481388",
-        "canonical_url": "https://x.com/thsottiaux/status/2122880282550481388",
-        "fingerprint": "f3f36c1cd26b95f4195592769e372bb86f291ff068f9e47f4853dc3fe5d76272",
-        "published_at": 1794969075,
-        "detected_at": 1794969938,
-        "text": "@pradeepXkapoor Let's go bro",
-        "source": "fxtwitter",
-        "kind": "reply",
-        "classification": "IRRELEVANT",
-        "reason": "no usage reset or material allowance signal",
-        "baseline": 0,
-        "notified": 0,
-        "notification_status": "not_relevant",
-        "detection_latency_seconds": 863
-      },
-      {
-        "id": "x:2122880368600621508",
-        "x_status_id": "2122880368600621508",
-        "canonical_url": "https://x.com/thsottiaux/status/2122880368600621508",
-        "fingerprint": "4f084c270dda9b5b7f899d55aa9c84fc4f8f140457aa9c84a858a537b19164d1",
-        "published_at": 1794969095,
-        "detected_at": 1794969938,
-        "text": "@arcprize @OpenAI !!",
-        "source": "fxtwitter",
-        "kind": "reply",
-        "classification": "IRRELEVANT",
-        "reason": "no usage reset or material allowance signal",
-        "baseline": 0,
-        "notified": 0,
-        "notification_status": "not_relevant",
-        "detection_latency_seconds": 843
-      },
-      {
-        "id": "x:2122891208968294400",
-        "x_status_id": "2122891208968294400",
-        "canonical_url": "https://x.com/thsottiaux/status/2122891208968294400",
-        "fingerprint": "a70b487bdf157bebfc61ac9baa9ca89b644cf51008875032640d2d21f78d86de",
-        "published_at": 1794971680,
-        "detected_at": 1794971743,
-        "text": "@JoshPurtell Beauty is in the eye of the beholder, but clearly the models are polarizing. A bit like we had in the early codex days. These models are clearly extremely capable but have a couple of rough edges that we will sand down over time.",
-        "source": "fxtwitter",
-        "kind": "reply",
-        "classification": "IRRELEVANT",
-        "reason": "no usage reset or material allowance signal",
-        "baseline": 0,
-        "notified": 0,
-        "notification_status": "not_relevant",
-        "detection_latency_seconds": 63
-      },
-      {
-        "id": "x:2122902327443300537",
-        "x_status_id": "2122902327443300537",
-        "canonical_url": "https://x.com/thsottiaux/status/2122902327443300537",
-        "fingerprint": "cd26aa13a3b1e004856470d7af6e07fd1f9fdac75ab0be23d6eda00efea8c1d8",
-        "published_at": 1794974331,
-        "detected_at": 1794974743,
-        "text": "@adonis_singh What are they getting wrong? Curious",
-        "source": "fxtwitter",
-        "kind": "reply",
-        "classification": "IRRELEVANT",
-        "reason": "no usage reset or material allowance signal",
-        "baseline": 0,
-        "notified": 0,
-        "notification_status": "not_relevant",
-        "detection_latency_seconds": 412
-      },
-      {
-        "id": "x:2122903687949688912",
-        "x_status_id": "2122903687949688912",
-        "canonical_url": "https://x.com/thsottiaux/status/2122903687949688912",
-        "fingerprint": "df3677a07335830e3ea850fa3451350097c5b1722aebabe026b0e2fa15e3a00c",
-        "published_at": 1794974655,
-        "detected_at": 1794974743,
-        "text": "@swyx It's that is the only critique of the launch, I'm glad. It is indeed truly all about efficiency and topline capabilities. We'll highlight more interesting things in the next launch video.",
-        "source": "fxtwitter",
-        "kind": "reply",
-        "classification": "IRRELEVANT",
-        "reason": "no usage reset or material allowance signal",
-        "baseline": 0,
-        "notified": 0,
-        "notification_status": "not_relevant",
-        "detection_latency_seconds": 88
-      },
-      {
         "id": "x:2122928699838492690",
         "x_status_id": "2122928699838492690",
         "canonical_url": "https://x.com/thsottiaux/status/2122928699838492690",
@@ -1401,7 +1197,7 @@
       {
         "source": "fxtwitter",
         "state": "online",
-        "last_success_at": 1796187940,
+        "last_success_at": 1796188528,
         "last_failure_at": 1796184331,
         "offline_since": null,
         "failure_episodes": 991,
@@ -1431,11 +1227,11 @@
       },
       {
         "key": "lastCleanup",
-        "value": "1796102126"
+        "value": "1796188528"
       },
       {
         "key": "lastSuccess",
-        "value": "1796187940"
+        "value": "1796188528"
       },
       {
         "key": "radarPublishedId",
@@ -1447,78 +1243,6 @@
       }
     ],
     "events": [
-      {
-        "id": "analysis:x:2122753991000133943",
-        "event_type": "post_analysis",
-        "created_at": 1794939329,
-        "details": "{\"related\":[{\"xStatusId\":\"2122750124543926515\",\"url\":\"https://x.com/OpenAI/status/2122750124543926515\",\"author\":\"OpenAI\",\"relation\":\"quote\",\"text\":\"Some of you have been asking very politely. Some of you have just been asking. GPT-6.2 Astra and Sol are now available. Super efficient and built to perform where it counts—the real world. https://openai.com/index/introducing-gpt-6-2-astra-sol\",\"provenance\":\"feed\"}],\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"evidence\":\"GPT-6.2 Sol & Astra are *finally* here.\"}}"
-      },
-      {
-        "id": "analysis:x:2122754551187132438",
-        "event_type": "post_analysis",
-        "created_at": 1794939329,
-        "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"evidence\":\"These models are extremely efficient, which you feel in speed to complete tasks, cost and how much further your usage goes\"}}"
-      },
-      {
-        "id": "analysis:x:2122815564821434613",
-        "event_type": "post_analysis",
-        "created_at": 1794953730,
-        "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"evidence\":\"@AdamHoltererer What is ClutterBench\"}}"
-      },
-      {
-        "id": "analysis:x:2122816053348847795",
-        "event_type": "post_analysis",
-        "created_at": 1794954333,
-        "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"evidence\":\"@Conor_D_Dart Much faster too\"}}"
-      },
-      {
-        "id": "analysis:x:2122816458711548126",
-        "event_type": "post_analysis",
-        "created_at": 1794954333,
-        "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"evidence\":\"@notjazii Team never stops.\"}}"
-      },
-      {
-        "id": "analysis:x:2122850498202271748",
-        "event_type": "post_analysis",
-        "created_at": 1794962141,
-        "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"evidence\":\"@dingchilling Pretty!\"}}"
-      },
-      {
-        "id": "analysis:x:2122851449474605281",
-        "event_type": "post_analysis",
-        "created_at": 1794962729,
-        "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"evidence\":\"@skalskip92 Awkward\"}}"
-      },
-      {
-        "id": "analysis:x:2122880282550481388",
-        "event_type": "post_analysis",
-        "created_at": 1794969938,
-        "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"evidence\":\"@pradeepXkapoor Let's go bro\"}}"
-      },
-      {
-        "id": "analysis:x:2122880368600621508",
-        "event_type": "post_analysis",
-        "created_at": 1794969938,
-        "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"evidence\":\"@arcprize @OpenAI !!\"}}"
-      },
-      {
-        "id": "analysis:x:2122891208968294400",
-        "event_type": "post_analysis",
-        "created_at": 1794971743,
-        "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"evidence\":\"@JoshPurtell Beauty is in the eye of the beholder, but clearly the models are polarizing.\"}}"
-      },
-      {
-        "id": "analysis:x:2122902327443300537",
-        "event_type": "post_analysis",
-        "created_at": 1794974743,
-        "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"evidence\":\"@adonis_singh What are they getting wrong?\"}}"
-      },
-      {
-        "id": "analysis:x:2122903687949688912",
-        "event_type": "post_analysis",
-        "created_at": 1794974743,
-        "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"evidence\":\"@swyx It's that is the only critique of the launch, I'm glad.\"}}"
-      },
       {
         "id": "analysis:x:2122928699838492690",
         "event_type": "post_analysis",
@@ -1938,12 +1662,6 @@
         "event_type": "post_analysis",
         "created_at": 1796187339,
         "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"@OfficialLoganK Would be funny\"}}"
-      },
-      {
-        "id": "notification:post:x:2122753991000133943",
-        "event_type": "notification_sent",
-        "created_at": 1794939342,
-        "details": "{\"kind\":\"alert\",\"postId\":\"x:2122753991000133943\"}"
       },
       {
         "id": "notification:post:x:2122950072623350250",
@@ -2737,8 +2455,8 @@
   },
   "publicStatus": {
     "version": 1,
-    "lastRssSuccessAt": 1796187940,
-    "lastRssAttemptAt": 1796187940,
+    "lastRssSuccessAt": 1796188528,
+    "lastRssAttemptAt": 1796188528,
     "sourceState": "online",
     "error": null
   }
