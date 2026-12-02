@@ -1191,13 +1191,30 @@
         "notified": 0,
         "notification_status": "not_relevant",
         "detection_latency_seconds": 123
+      },
+      {
+        "id": "x:2128040464645542323",
+        "x_status_id": "2128040464645542323",
+        "canonical_url": "https://x.com/thsottiaux/status/2128040464645542323",
+        "fingerprint": "a9d6d5593ecd5443c1a31edcaddd285bbc0afd88fa2e636fb85264b61c1081cd",
+        "published_at": 1796199358,
+        "detected_at": 1796199940,
+        "text": "@_samirism wonder where this one is going",
+        "source": "fxtwitter",
+        "kind": "reply",
+        "classification": "IRRELEVANT",
+        "reason": "no usage reset or material allowance signal",
+        "baseline": 0,
+        "notified": 0,
+        "notification_status": "not_relevant",
+        "detection_latency_seconds": 582
       }
     ],
     "source_health": [
       {
         "source": "fxtwitter",
         "state": "online",
-        "last_success_at": 1796199341,
+        "last_success_at": 1796199940,
         "last_failure_at": 1796198730,
         "offline_since": null,
         "failure_episodes": 996,
@@ -1215,7 +1232,7 @@
       },
       {
         "key": "aiLiveQueue",
-        "value": "[]"
+        "value": "[{\"id\":\"x:2128040464645542323\",\"queuedAt\":1796199940,\"radar\":true}]"
       },
       {
         "key": "baselineAt",
@@ -1231,7 +1248,7 @@
       },
       {
         "key": "lastSuccess",
-        "value": "1796199341"
+        "value": "1796199940"
       },
       {
         "key": "radarPublishedId",
@@ -1662,6 +1679,12 @@
         "event_type": "post_analysis",
         "created_at": 1796187339,
         "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"@OfficialLoganK Would be funny\"}}"
+      },
+      {
+        "id": "analysis:x:2128040464645542323",
+        "event_type": "post_analysis",
+        "created_at": 1796199940,
+        "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"@_samirism wonder where this one is going\"}}"
       },
       {
         "id": "notification:post:x:2122950072623350250",
@@ -2455,8 +2478,8 @@
   },
   "publicStatus": {
     "version": 1,
-    "lastRssSuccessAt": 1796199341,
-    "lastRssAttemptAt": 1796199341,
+    "lastRssSuccessAt": 1796199940,
+    "lastRssAttemptAt": 1796199940,
     "sourceState": "online",
     "error": null
   }
