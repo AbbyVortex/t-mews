@@ -1038,13 +1038,30 @@
         "notified": 0,
         "notification_status": "not_relevant",
         "detection_latency_seconds": 648
+      },
+      {
+        "id": "x:2128395632465576043",
+        "x_status_id": "2128395632465576043",
+        "canonical_url": "https://x.com/thsottiaux/status/2128395632465576043",
+        "fingerprint": "dcf518257bdbb36a26598c8dad84cf06b894cac7fb06801f4c2b19696abbd964",
+        "published_at": 1796284037,
+        "detected_at": 1796284536,
+        "text": "My dot just confirmed that the reset is done",
+        "source": "fxtwitter",
+        "kind": "post",
+        "classification": "CANDIDATE",
+        "reason": "author mentions reset; advisory does not confirm a reset or its timing",
+        "baseline": 0,
+        "notified": 0,
+        "notification_status": "pending",
+        "detection_latency_seconds": 499
       }
     ],
     "source_health": [
       {
         "source": "fxtwitter",
         "state": "online",
-        "last_success_at": 1796283941,
+        "last_success_at": 1796284536,
         "last_failure_at": 1796282728,
         "offline_since": null,
         "failure_episodes": 1015,
@@ -1062,7 +1079,7 @@
       },
       {
         "key": "aiLiveQueue",
-        "value": "[]"
+        "value": "[{\"id\":\"x:2128395632465576043\",\"queuedAt\":1796284536,\"radar\":true}]"
       },
       {
         "key": "baselineAt",
@@ -1078,7 +1095,7 @@
       },
       {
         "key": "lastSuccess",
-        "value": "1796283941"
+        "value": "1796284536"
       },
       {
         "key": "radarPublishedId",
@@ -1455,6 +1472,12 @@
         "event_type": "post_analysis",
         "created_at": 1796266537,
         "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"@RuhanPonnada @DoorDash Don't forget the icecream\"}}"
+      },
+      {
+        "id": "analysis:x:2128395632465576043",
+        "event_type": "post_analysis",
+        "created_at": 1796284536,
+        "details": "{\"verdict\":{\"classification\":\"CANDIDATE\",\"notify\":true,\"reason\":\"author mentions reset; advisory does not confirm a reset or its timing\",\"display\":\"advisory\",\"evidence\":\"My dot just confirmed that the reset is done\"}}"
       },
       {
         "id": "notification:post:x:2124922313019953319",
@@ -2256,8 +2279,8 @@
   },
   "publicStatus": {
     "version": 1,
-    "lastRssSuccessAt": 1796283941,
-    "lastRssAttemptAt": 1796283941,
+    "lastRssSuccessAt": 1796284536,
+    "lastRssAttemptAt": 1796284536,
     "sourceState": "online",
     "error": null
   }
