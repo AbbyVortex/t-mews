@@ -1293,17 +1293,34 @@
         "notified": 0,
         "notification_status": "not_relevant",
         "detection_latency_seconds": 199
+      },
+      {
+        "id": "x:2128319517700841793",
+        "x_status_id": "2128319517700841793",
+        "canonical_url": "https://x.com/thsottiaux/status/2128319517700841793",
+        "fingerprint": "831a4560f84c1e0dd8b4c5ce5ad9ee7a21c5e7baa2e3814c823d48dcb47f3e43",
+        "published_at": 1796265889,
+        "detected_at": 1796266537,
+        "text": "@RuhanPonnada @DoorDash Don't forget the icecream",
+        "source": "fxtwitter",
+        "kind": "reply",
+        "classification": "IRRELEVANT",
+        "reason": "no usage reset or material allowance signal",
+        "baseline": 0,
+        "notified": 0,
+        "notification_status": "not_relevant",
+        "detection_latency_seconds": 648
       }
     ],
     "source_health": [
       {
         "source": "fxtwitter",
-        "state": "offline",
-        "last_success_at": 1796265331,
+        "state": "online",
+        "last_success_at": 1796266537,
         "last_failure_at": 1796265930,
-        "offline_since": 1796265930,
+        "offline_since": null,
         "failure_episodes": 1012,
-        "error": "http_404"
+        "error": null
       }
     ],
     "state": [
@@ -1317,7 +1334,7 @@
       },
       {
         "key": "aiLiveQueue",
-        "value": "[]"
+        "value": "[{\"id\":\"x:2128319517700841793\",\"queuedAt\":1796266537,\"radar\":true}]"
       },
       {
         "key": "baselineAt",
@@ -1333,11 +1350,7 @@
       },
       {
         "key": "lastSuccess",
-        "value": "1796265331"
-      },
-      {
-        "key": "outage",
-        "value": "1796265930"
+        "value": "1796266537"
       },
       {
         "key": "radarPublishedId",
@@ -1804,6 +1817,12 @@
         "event_type": "post_analysis",
         "created_at": 1796265331,
         "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"@poteto yw @poteto\"}}"
+      },
+      {
+        "id": "analysis:x:2128319517700841793",
+        "event_type": "post_analysis",
+        "created_at": 1796266537,
+        "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"@RuhanPonnada @DoorDash Don't forget the icecream\"}}"
       },
       {
         "id": "notification:post:x:2122950072623350250",
@@ -2611,9 +2630,9 @@
   },
   "publicStatus": {
     "version": 1,
-    "lastRssSuccessAt": 1796265331,
-    "lastRssAttemptAt": 1796265930,
-    "sourceState": "offline",
-    "error": "http_404"
+    "lastRssSuccessAt": 1796266537,
+    "lastRssAttemptAt": 1796266537,
+    "sourceState": "online",
+    "error": null
   }
 }
