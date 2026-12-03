@@ -1276,13 +1276,30 @@
         "notified": 0,
         "notification_status": "not_relevant",
         "detection_latency_seconds": 206
+      },
+      {
+        "id": "x:2128316342713385357",
+        "x_status_id": "2128316342713385357",
+        "canonical_url": "https://x.com/thsottiaux/status/2128316342713385357",
+        "fingerprint": "54e9148b7fbb18b7f3ad23fba4de5307d212efe89b25d12dc8df9a2b54873f21",
+        "published_at": 1796265132,
+        "detected_at": 1796265331,
+        "text": "@poteto yw @poteto",
+        "source": "fxtwitter",
+        "kind": "reply",
+        "classification": "IRRELEVANT",
+        "reason": "no usage reset or material allowance signal",
+        "baseline": 0,
+        "notified": 0,
+        "notification_status": "not_relevant",
+        "detection_latency_seconds": 199
       }
     ],
     "source_health": [
       {
         "source": "fxtwitter",
         "state": "online",
-        "last_success_at": 1796264739,
+        "last_success_at": 1796265331,
         "last_failure_at": 1796256943,
         "offline_since": null,
         "failure_episodes": 1011,
@@ -1300,7 +1317,7 @@
       },
       {
         "key": "aiLiveQueue",
-        "value": "[]"
+        "value": "[{\"id\":\"x:2128316342713385357\",\"queuedAt\":1796265331,\"radar\":true}]"
       },
       {
         "key": "baselineAt",
@@ -1316,7 +1333,7 @@
       },
       {
         "key": "lastSuccess",
-        "value": "1796264739"
+        "value": "1796265331"
       },
       {
         "key": "radarPublishedId",
@@ -1777,6 +1794,12 @@
         "event_type": "post_analysis",
         "created_at": 1796246742,
         "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"@AdamHoltererer At least we break things less\"}}"
+      },
+      {
+        "id": "analysis:x:2128316342713385357",
+        "event_type": "post_analysis",
+        "created_at": 1796265331,
+        "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"@poteto yw @poteto\"}}"
       },
       {
         "id": "notification:post:x:2122950072623350250",
@@ -2584,8 +2607,8 @@
   },
   "publicStatus": {
     "version": 1,
-    "lastRssSuccessAt": 1796264739,
-    "lastRssAttemptAt": 1796264739,
+    "lastRssSuccessAt": 1796265331,
+    "lastRssAttemptAt": 1796265331,
     "sourceState": "online",
     "error": null
   }
