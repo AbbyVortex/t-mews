@@ -1,9 +1,9 @@
 {
   "version": 1,
   "id": "x:2128319517700841793",
-  "status": "claimed",
+  "status": "decided",
   "createdAt": 1796266537,
-  "updatedAt": 1796266537,
+  "updatedAt": 1796266549,
   "model": "gpt-6.1-sol",
   "reasoning": "medium",
   "promptVersion": "tibo-live-20261127",
@@ -85,5 +85,29 @@
     "parentStatus": "fetched"
   },
   "inputHash": "74783e1a85c7f24dcad499bfe05ff69b3c2c5cad4409622e53351ec8d33d1d2b",
-  "requestPreparedAt": 1796266544834
+  "requestPreparedAt": 1796266544834,
+  "apiStartedAt": 1796266545787,
+  "actualModel": "gpt-6.1-sol",
+  "responseStatus": "completed",
+  "usage": {
+    "input_tokens": 1437,
+    "output_tokens": 84,
+    "total_tokens": 1521,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0
+  },
+  "referenceCostUsd": 0.003714,
+  "result": {
+    "startsResetWatch": false,
+    "allowanceScope": "not_applicable",
+    "category": "unrelated",
+    "rationale": "食事の注文に対してアイスクリームを忘れないよう促す返信で、利用枠・リセット・有料プランに関する情報はありません。",
+    "confidence": 0.99,
+    "uncertainty": ""
+  },
+  "apiRequests": 1,
+  "apiCompletedAt": 1796266549289,
+  "elapsedMs": 4718,
+  "decidedAt": 1796266549289,
+  "detectedToDecisionMs": 12289
 }
