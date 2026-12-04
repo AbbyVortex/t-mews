@@ -1038,17 +1038,34 @@
         "notified": 0,
         "notification_status": "not_relevant",
         "detection_latency_seconds": 182
+      },
+      {
+        "id": "x:2128746424276001085",
+        "x_status_id": "2128746424276001085",
+        "canonical_url": "https://x.com/thsottiaux/status/2128746424276001085",
+        "fingerprint": "99b5909ed1795ebded23f08410fb0e4aefaf96de98bbc4caf16adabf546ba6f1",
+        "published_at": 1796367672,
+        "detected_at": 1796367939,
+        "text": "@ajambrosino @pwnies @ajambrosino Could you send this to your dot so that it can send it to you to read",
+        "source": "fxtwitter",
+        "kind": "reply",
+        "classification": "IRRELEVANT",
+        "reason": "no usage reset or material allowance signal",
+        "baseline": 0,
+        "notified": 0,
+        "notification_status": "not_relevant",
+        "detection_latency_seconds": 267
       }
     ],
     "source_health": [
       {
         "source": "fxtwitter",
-        "state": "offline",
-        "last_success_at": 1796365536,
+        "state": "online",
+        "last_success_at": 1796367939,
         "last_failure_at": 1796367334,
-        "offline_since": 1796366143,
+        "offline_since": null,
         "failure_episodes": 1033,
-        "error": "http_404"
+        "error": null
       }
     ],
     "state": [
@@ -1062,7 +1079,7 @@
       },
       {
         "key": "aiLiveQueue",
-        "value": "[]"
+        "value": "[{\"id\":\"x:2128746424276001085\",\"queuedAt\":1796367939,\"radar\":true}]"
       },
       {
         "key": "baselineAt",
@@ -1078,11 +1095,7 @@
       },
       {
         "key": "lastSuccess",
-        "value": "1796365536"
-      },
-      {
-        "key": "outage",
-        "value": "1796366143"
+        "value": "1796367939"
       },
       {
         "key": "radarPublishedId",
@@ -1423,6 +1436,12 @@
         "event_type": "post_analysis",
         "created_at": 1796361341,
         "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"@pwnies @ajambrosino Could you send this to your dot?\"}}"
+      },
+      {
+        "id": "analysis:x:2128746424276001085",
+        "event_type": "post_analysis",
+        "created_at": 1796367939,
+        "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"@ajambrosino @pwnies @ajambrosino Could you send this to your dot so that it can send it to you to read\"}}"
       },
       {
         "id": "notification:post:x:2124922313019953319",
@@ -2238,9 +2257,9 @@
   },
   "publicStatus": {
     "version": 1,
-    "lastRssSuccessAt": 1796365536,
-    "lastRssAttemptAt": 1796367334,
-    "sourceState": "offline",
-    "error": "http_404"
+    "lastRssSuccessAt": 1796367939,
+    "lastRssAttemptAt": 1796367939,
+    "sourceState": "online",
+    "error": null
   }
 }
