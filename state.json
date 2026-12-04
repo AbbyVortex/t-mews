@@ -20,210 +20,6 @@
         "detection_latency_seconds": 1236147
       },
       {
-        "id": "x:2123498899298210201",
-        "x_status_id": "2123498899298210201",
-        "canonical_url": "https://x.com/thsottiaux/status/2123498899298210201",
-        "fingerprint": "80ea91cdb7ba60d1f0bc922e94ef81d3b12ade992d3c4e6f3982a1b5b6e7b206",
-        "published_at": 1795116564,
-        "detected_at": 1795116938,
-        "text": "@_simonsmith Max is for benchmaxxxing",
-        "source": "fxtwitter",
-        "kind": "reply",
-        "classification": "IRRELEVANT",
-        "reason": "no usage reset or material allowance signal",
-        "baseline": 0,
-        "notified": 0,
-        "notification_status": "not_relevant",
-        "detection_latency_seconds": 374
-      },
-      {
-        "id": "x:2123505331531882923",
-        "x_status_id": "2123505331531882923",
-        "canonical_url": "https://x.com/thsottiaux/status/2123505331531882923",
-        "fingerprint": "aa88eb2ae75643849e0cc7ffaa25c290269a091fc81a4f78afbb9f55a96e4b58",
-        "published_at": 1795118098,
-        "detected_at": 1795118129,
-        "text": "Tokens go brrrrrr. Going to need more compute.",
-        "source": "fxtwitter",
-        "kind": "post",
-        "classification": "IRRELEVANT",
-        "reason": "no usage reset or material allowance signal",
-        "baseline": 0,
-        "notified": 0,
-        "notification_status": "not_relevant",
-        "detection_latency_seconds": 31
-      },
-      {
-        "id": "x:2123505661741084830",
-        "x_status_id": "2123505661741084830",
-        "canonical_url": "https://x.com/thsottiaux/status/2123505661741084830",
-        "fingerprint": "41560389cb58d6b8a4c0e50dce2d4297109be2feb580336e4716b126c1f7bfbb",
-        "published_at": 1795118177,
-        "detected_at": 1795119345,
-        "text": "New Sol being particularly popular.",
-        "source": "fxtwitter",
-        "kind": "post",
-        "classification": "IRRELEVANT",
-        "reason": "no usage reset or material allowance signal",
-        "baseline": 0,
-        "notified": 0,
-        "notification_status": "not_relevant",
-        "detection_latency_seconds": 1168
-      },
-      {
-        "id": "x:2123527632700747862",
-        "x_status_id": "2123527632700747862",
-        "canonical_url": "https://x.com/thsottiaux/status/2123527632700747862",
-        "fingerprint": "391f4a4e598b078096020ba789bcf634f4352882e38c2ffc8763c7bafca83fd9",
-        "published_at": 1795123415,
-        "detected_at": 1795123528,
-        "text": "@AdamHoltererer Why did I turn into Dario",
-        "source": "fxtwitter",
-        "kind": "reply",
-        "classification": "IRRELEVANT",
-        "reason": "no usage reset or material allowance signal",
-        "baseline": 0,
-        "notified": 0,
-        "notification_status": "not_relevant",
-        "detection_latency_seconds": 113
-      },
-      {
-        "id": "x:2123527849403674729",
-        "x_status_id": "2123527849403674729",
-        "canonical_url": "https://x.com/thsottiaux/status/2123527849403674729",
-        "fingerprint": "6f07884b6ddaad4372e2a52f9b0c9cd07f49932f4952d5d6058c3f6efc1fbeae",
-        "published_at": 1795123467,
-        "detected_at": 1795123528,
-        "text": "@theo I still count 6 weeks in the year",
-        "source": "fxtwitter",
-        "kind": "reply",
-        "classification": "IRRELEVANT",
-        "reason": "no usage reset or material allowance signal",
-        "baseline": 0,
-        "notified": 0,
-        "notification_status": "not_relevant",
-        "detection_latency_seconds": 61
-      },
-      {
-        "id": "x:2123556256392847657",
-        "x_status_id": "2123556256392847657",
-        "canonical_url": "https://x.com/thsottiaux/status/2123556256392847657",
-        "fingerprint": "83ef7f0245df5027c5bcc4a419929c3cf8e559805a37877865a7d1e5291d3eb4",
-        "published_at": 1795130239,
-        "detected_at": 1795130738,
-        "text": "Heads up, we’re starting to test dots with a small number of ChatGPT Plus users. Looking forward to the continued feedback as we expand and I’m recently seeing a lot more positives around how good the proactivity has been after many improvements. \n\nWe’re also bringing dots to all ChatGPT Business Standard users. Rollout will start today.",
-        "source": "fxtwitter",
-        "kind": "post",
-        "classification": "IRRELEVANT",
-        "reason": "no usage reset or material allowance signal",
-        "baseline": 0,
-        "notified": 0,
-        "notification_status": "not_relevant",
-        "detection_latency_seconds": 499
-      },
-      {
-        "id": "x:2123557171321561133",
-        "x_status_id": "2123557171321561133",
-        "canonical_url": "https://x.com/thsottiaux/status/2123557171321561133",
-        "fingerprint": "7beea54259ec05ff8627fd1187c863061234007c44b0df75a1f96b8dfae7b69f",
-        "published_at": 1795130458,
-        "detected_at": 1795130738,
-        "text": "We’re also working on a new mobile experience for ChatGPT! \n\nIt’s easier to get to your favorite features and discover what you can do in ChatGPT. We’re starting with Pro users who have a dot or are eligible to create one. Your dot gets its own tab, and you can pin Codex, Projects, Images, and more to the tab bar. Some of you will see the new experience by default. \n\nYou can turn it on or off anytime in Settings > New ChatGPT Design. \n\nSuper excited to hear your feedback before we roll it out more widely!\n\nMedia",
-        "source": "fxtwitter",
-        "kind": "post",
-        "classification": "IRRELEVANT",
-        "reason": "no usage reset or material allowance signal",
-        "baseline": 0,
-        "notified": 0,
-        "notification_status": "not_relevant",
-        "detection_latency_seconds": 280
-      },
-      {
-        "id": "x:2123612433923051976",
-        "x_status_id": "2123612433923051976",
-        "canonical_url": "https://x.com/thsottiaux/status/2123612433923051976",
-        "fingerprint": "b6b8a7a29f83c38ed6684c30a0b401a1461d1d6a429116a359f02a6d5a20c406",
-        "published_at": 1795143633,
-        "detected_at": 1795143929,
-        "text": "Le ChatGPT 2.0",
-        "source": "fxtwitter",
-        "kind": "post",
-        "classification": "IRRELEVANT",
-        "reason": "no usage reset or material allowance signal",
-        "baseline": 0,
-        "notified": 0,
-        "notification_status": "not_relevant",
-        "detection_latency_seconds": 296
-      },
-      {
-        "id": "x:2123612889416339762",
-        "x_status_id": "2123612889416339762",
-        "canonical_url": "https://x.com/thsottiaux/status/2123612889416339762",
-        "fingerprint": "e3fc633edb6d28050331dcf1b9d9d8e348ef682d21de91177800b8e5778aea2b",
-        "published_at": 1795143742,
-        "detected_at": 1795143929,
-        "text": "Team is crazy enough to think they can succeed at improving the experience used by 1.2B users in place. Let's see if the strategy plays out.",
-        "source": "fxtwitter",
-        "kind": "post",
-        "classification": "IRRELEVANT",
-        "reason": "no usage reset or material allowance signal",
-        "baseline": 0,
-        "notified": 0,
-        "notification_status": "not_relevant",
-        "detection_latency_seconds": 187
-      },
-      {
-        "id": "x:2123621880636883137",
-        "x_status_id": "2123621880636883137",
-        "canonical_url": "https://x.com/thsottiaux/status/2123621880636883137",
-        "fingerprint": "8dd0f312068af697b1648f3da052148c8c363e0e1391835f776a977709ba74bd",
-        "published_at": 1795145885,
-        "detected_at": 1795146339,
-        "text": "@zedsolar123 @AdamHoltererer Mr. Stark, I don't feel so good",
-        "source": "fxtwitter",
-        "kind": "reply",
-        "classification": "IRRELEVANT",
-        "reason": "no usage reset or material allowance signal",
-        "baseline": 0,
-        "notified": 0,
-        "notification_status": "not_relevant",
-        "detection_latency_seconds": 454
-      },
-      {
-        "id": "x:2123626048185336175",
-        "x_status_id": "2123626048185336175",
-        "canonical_url": "https://x.com/thsottiaux/status/2123626048185336175",
-        "fingerprint": "c6a8f2de031bbc346113ef1e17130413b205989dc2fd2b2451f0fb2ccf6e3c1d",
-        "published_at": 1795146879,
-        "detected_at": 1795146943,
-        "text": "@IsaiahJGonzalez Just press home again",
-        "source": "fxtwitter",
-        "kind": "reply",
-        "classification": "IRRELEVANT",
-        "reason": "no usage reset or material allowance signal",
-        "baseline": 0,
-        "notified": 0,
-        "notification_status": "not_relevant",
-        "detection_latency_seconds": 64
-      },
-      {
-        "id": "x:2123626421138702627",
-        "x_status_id": "2123626421138702627",
-        "canonical_url": "https://x.com/thsottiaux/status/2123626421138702627",
-        "fingerprint": "6ed295aaf6158443d3c6117f89982f1748029089e690fac249705c85897f3ce8",
-        "published_at": 1795146968,
-        "detected_at": 1795147535,
-        "text": "@lawgimenez @ajambrosino We have a little leaderboard for pinned tabs and codex moved to top spot in no time",
-        "source": "fxtwitter",
-        "kind": "reply",
-        "classification": "IRRELEVANT",
-        "reason": "no usage reset or material allowance signal",
-        "baseline": 0,
-        "notified": 0,
-        "notification_status": "not_relevant",
-        "detection_latency_seconds": 567
-      },
-      {
         "id": "x:2123693044465906132",
         "x_status_id": "2123693044465906132",
         "canonical_url": "https://x.com/thsottiaux/status/2123693044465906132",
@@ -1072,13 +868,47 @@
         "notified": 0,
         "notification_status": "not_relevant",
         "detection_latency_seconds": 101
+      },
+      {
+        "id": "x:2128718792188703039",
+        "x_status_id": "2128718792188703039",
+        "canonical_url": "https://x.com/thsottiaux/status/2128718792188703039",
+        "fingerprint": "1e76247256c7bccff3d01467c313f9bbd9aadb4030d0a86a8b80e568ceb9f488",
+        "published_at": 1796361084,
+        "detected_at": 1796361341,
+        "text": "Actually, make it $1M. See you there.",
+        "source": "fxtwitter",
+        "kind": "post",
+        "classification": "IRRELEVANT",
+        "reason": "no usage reset or material allowance signal",
+        "baseline": 0,
+        "notified": 0,
+        "notification_status": "not_relevant",
+        "detection_latency_seconds": 257
+      },
+      {
+        "id": "x:2128719107432559029",
+        "x_status_id": "2128719107432559029",
+        "canonical_url": "https://x.com/thsottiaux/status/2128719107432559029",
+        "fingerprint": "701e48ee69e2a0ee22bc541b71a2cb32edb5bba2c42750de5f91f9b62d77836b",
+        "published_at": 1796361159,
+        "detected_at": 1796361341,
+        "text": "@pwnies @ajambrosino Could you send this to your dot?",
+        "source": "fxtwitter",
+        "kind": "reply",
+        "classification": "IRRELEVANT",
+        "reason": "no usage reset or material allowance signal",
+        "baseline": 0,
+        "notified": 0,
+        "notification_status": "not_relevant",
+        "detection_latency_seconds": 182
       }
     ],
     "source_health": [
       {
         "source": "fxtwitter",
         "state": "online",
-        "last_success_at": 1796360737,
+        "last_success_at": 1796361341,
         "last_failure_at": 1796357732,
         "offline_since": null,
         "failure_episodes": 1031,
@@ -1096,7 +926,7 @@
       },
       {
         "key": "aiLiveQueue",
-        "value": "[]"
+        "value": "[{\"id\":\"x:2128719107432559029\",\"queuedAt\":1796361341,\"radar\":true},{\"id\":\"x:2128718792188703039\",\"queuedAt\":1796361341,\"radar\":true}]"
       },
       {
         "key": "baselineAt",
@@ -1108,11 +938,11 @@
       },
       {
         "key": "lastCleanup",
-        "value": "1796274934"
+        "value": "1796361341"
       },
       {
         "key": "lastSuccess",
-        "value": "1796360737"
+        "value": "1796361341"
       },
       {
         "key": "radarPublishedId",
@@ -1129,78 +959,6 @@
         "event_type": "post_analysis",
         "created_at": 1796275528,
         "details": "{\"related\":[{\"xStatusId\":\"2123100386638877054\",\"url\":\"https://x.com/OpenAI/status/2123100386638877054\",\"author\":\"OpenAI\",\"relation\":\"quote\",\"text\":\"Working with @AMD, our models identified up to 14% PPA improvement on flagship GPU IP in less than five months—building on designs AMD’s engineers had already spent years optimizing. The same approach helped improve Jalapeño, our first custom inference chip, with gains verified …\",\"provenance\":\"feed\"}],\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"GPT-6.2 Astra is pretty good at hard things.\"}}"
-      },
-      {
-        "id": "analysis:x:2123498899298210201",
-        "event_type": "post_analysis",
-        "created_at": 1795116938,
-        "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"evidence\":\"@_simonsmith Max is for benchmaxxxing\"}}"
-      },
-      {
-        "id": "analysis:x:2123505331531882923",
-        "event_type": "post_analysis",
-        "created_at": 1795118129,
-        "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"evidence\":\"Tokens go brrrrrr.\"}}"
-      },
-      {
-        "id": "analysis:x:2123505661741084830",
-        "event_type": "post_analysis",
-        "created_at": 1795119345,
-        "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"evidence\":\"New Sol being particularly popular.\"}}"
-      },
-      {
-        "id": "analysis:x:2123527632700747862",
-        "event_type": "post_analysis",
-        "created_at": 1795123528,
-        "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"evidence\":\"@AdamHoltererer Why did I turn into Dario\"}}"
-      },
-      {
-        "id": "analysis:x:2123527849403674729",
-        "event_type": "post_analysis",
-        "created_at": 1795123528,
-        "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"evidence\":\"@theo I still count 6 weeks in the year\"}}"
-      },
-      {
-        "id": "analysis:x:2123556256392847657",
-        "event_type": "post_analysis",
-        "created_at": 1795130738,
-        "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"evidence\":\"Heads up, we’re starting to test dots with a small number of ChatGPT Plus users.\"}}"
-      },
-      {
-        "id": "analysis:x:2123557171321561133",
-        "event_type": "post_analysis",
-        "created_at": 1795130738,
-        "details": "{\"related\":[{\"xStatusId\":\"2123556256392847657\",\"url\":\"https://x.com/thsottiaux/status/2123556256392847657\",\"author\":\"thsottiaux\",\"relation\":\"quote\",\"text\":\"Heads up, we’re starting to test dots with a small number of ChatGPT Plus users. Looking forward to the continued feedback as we expand and I’m recently seeing a lot more positives around how good the proactivity has been after many improvements. We’re also bringing dots to all …\",\"provenance\":\"feed\",\"publishedAt\":1795130239}],\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"evidence\":\"We’re also working on a new mobile experience for ChatGPT!\"}}"
-      },
-      {
-        "id": "analysis:x:2123612433923051976",
-        "event_type": "post_analysis",
-        "created_at": 1795143929,
-        "details": "{\"related\":[{\"xStatusId\":\"2123557171321561133\",\"url\":\"https://x.com/thsottiaux/status/2123557171321561133\",\"author\":\"thsottiaux\",\"relation\":\"quote\",\"text\":\"We’re also working on a new mobile experience for ChatGPT! It’s easier to get to your favorite features and discover what you can do in ChatGPT. We’re starting with Pro users who have a dot or are eligible to create one. Your dot gets its own tab, and you can pin Codex, Projects…\",\"provenance\":\"feed\",\"publishedAt\":1795130458}],\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"evidence\":\"Le ChatGPT 2.0\"}}"
-      },
-      {
-        "id": "analysis:x:2123612889416339762",
-        "event_type": "post_analysis",
-        "created_at": 1795143929,
-        "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"evidence\":\"Team is crazy enough to think they can succeed at improving the experience used by 1.2B users in place.\"}}"
-      },
-      {
-        "id": "analysis:x:2123621880636883137",
-        "event_type": "post_analysis",
-        "created_at": 1795146339,
-        "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"evidence\":\"@zedsolar123 @AdamHoltererer Mr.\"}}"
-      },
-      {
-        "id": "analysis:x:2123626048185336175",
-        "event_type": "post_analysis",
-        "created_at": 1795146943,
-        "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"evidence\":\"@IsaiahJGonzalez Just press home again\"}}"
-      },
-      {
-        "id": "analysis:x:2123626421138702627",
-        "event_type": "post_analysis",
-        "created_at": 1795147535,
-        "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"evidence\":\"@lawgimenez @ajambrosino We have a little leaderboard for pinned tabs and codex moved to top spot in no time\"}}"
       },
       {
         "id": "analysis:x:2123693044465906132",
@@ -1501,6 +1259,18 @@
         "event_type": "post_analysis",
         "created_at": 1796352942,
         "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"@Techmadara Jarvis\"}}"
+      },
+      {
+        "id": "analysis:x:2128718792188703039",
+        "event_type": "post_analysis",
+        "created_at": 1796361341,
+        "details": "{\"related\":[{\"xStatusId\":\"2128613836022526291\",\"url\":\"https://x.com/OpenAIDevs/status/2128613836022526291\",\"author\":\"OpenAIDevs\",\"relation\":\"quote\",\"text\":\"What would you build for your community inside ChatGPT? Come build a plugin or plugin extension with us on December 10 at the Built for @ChatGPT Hackathon in San Francisco and compete for $100K in OpenAI API credits.\",\"provenance\":\"feed\"}],\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"Actually, make it $1M.\"}}"
+      },
+      {
+        "id": "analysis:x:2128719107432559029",
+        "event_type": "post_analysis",
+        "created_at": 1796361341,
+        "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"@pwnies @ajambrosino Could you send this to your dot?\"}}"
       },
       {
         "id": "notification:post:x:2124922313019953319",
@@ -2316,8 +2086,8 @@
   },
   "publicStatus": {
     "version": 1,
-    "lastRssSuccessAt": 1796360737,
-    "lastRssAttemptAt": 1796360737,
+    "lastRssSuccessAt": 1796361341,
+    "lastRssAttemptAt": 1796361341,
     "sourceState": "online",
     "error": null
   }
