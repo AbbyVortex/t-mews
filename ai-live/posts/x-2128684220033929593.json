@@ -1,9 +1,9 @@
 {
   "version": 1,
   "id": "x:2128684220033929593",
-  "status": "claimed",
+  "status": "decided",
   "createdAt": 1796352942,
-  "updatedAt": 1796352942,
+  "updatedAt": 1796352953,
   "model": "gpt-6.1-sol",
   "reasoning": "medium",
   "promptVersion": "tibo-live-20261127",
@@ -101,5 +101,29 @@
     "parentStatus": "fetched"
   },
   "inputHash": "50298e5f5a1c2da61da7acec7ae11dc56e2f9128830571e9f395fa67bbe05c7e",
-  "requestPreparedAt": 1796352948630
+  "requestPreparedAt": 1796352948630,
+  "apiStartedAt": 1796352949630,
+  "actualModel": "gpt-6.1-sol",
+  "responseStatus": "completed",
+  "usage": {
+    "input_tokens": 1467,
+    "output_tokens": 79,
+    "total_tokens": 1546,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0
+  },
+  "referenceCostUsd": 0.003724,
+  "result": {
+    "startsResetWatch": false,
+    "allowanceScope": "not_applicable",
+    "category": "unrelated",
+    "rationale": "新しいChatGPT UIへの投稿に「Jarvis」と返信したもので、リセットや利用枠・有料プラン変更の情報はありません。",
+    "confidence": 0.99,
+    "uncertainty": ""
+  },
+  "apiRequests": 1,
+  "apiCompletedAt": 1796352953339,
+  "elapsedMs": 4916,
+  "decidedAt": 1796352953339,
+  "detectedToDecisionMs": 11339
 }
