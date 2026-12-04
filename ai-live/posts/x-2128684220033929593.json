@@ -54,5 +54,52 @@
       "display": null
     }
   },
-  "queuedAt": 1796352942
+  "queuedAt": 1796352942,
+  "input": {
+    "author": "thsottiaux",
+    "id": "x:2128684220033929593",
+    "url": "https://x.com/thsottiaux/status/2128684220033929593",
+    "publishedAt": 1796352841,
+    "text": "@Techmadara Jarvis",
+    "related": [
+      {
+        "relation": "reply",
+        "id": "x:2128368364234117315",
+        "url": "https://x.com/Techmadara/status/2128368364234117315",
+        "text": "Just got the new ChatGPT UI!\n\nI really like the new design. What do you guys think?",
+        "author": "Techmadara",
+        "publishedAt": 1796277535,
+        "source": "fxtwitter-api-v2"
+      }
+    ],
+    "recentContext": [
+      {
+        "id": "x:2127647342405054646",
+        "url": "https://x.com/thsottiaux/status/2127647342405054646",
+        "text": "Global reset tomorrow around 4pm PST. We're so back",
+        "publishedAt": 1796105630,
+        "author": "thsottiaux",
+        "source": "saved-history"
+      },
+      {
+        "id": "x:2127987172976529572",
+        "url": "https://x.com/thsottiaux/status/2127987172976529572",
+        "text": "Took a while longer to propagate, but all done. Tomorrow, we reset again. Will just say that it will by by EOD and not a specific time to give a little more flexibility.",
+        "publishedAt": 1796186652,
+        "author": "thsottiaux",
+        "source": "saved-history"
+      },
+      {
+        "id": "x:2128395632465576043",
+        "url": "https://x.com/thsottiaux/status/2128395632465576043",
+        "text": "My dot just confirmed that the reset is done",
+        "publishedAt": 1796284037,
+        "author": "thsottiaux",
+        "source": "saved-history"
+      }
+    ],
+    "parentStatus": "fetched"
+  },
+  "inputHash": "50298e5f5a1c2da61da7acec7ae11dc56e2f9128830571e9f395fa67bbe05c7e",
+  "requestPreparedAt": 1796352948630
 }
