@@ -1,9 +1,9 @@
 {
   "version": 1,
   "id": "x:2128718792188703039",
-  "status": "claimed",
+  "status": "decided",
   "createdAt": 1796361341,
-  "updatedAt": 1796361341,
+  "updatedAt": 1796361357,
   "model": "gpt-6.1-sol",
   "reasoning": "medium",
   "promptVersion": "tibo-live-20261127",
@@ -111,5 +111,29 @@
     "parentStatus": "not_applicable;quote:x:2128613836022526291=present"
   },
   "inputHash": "f554601a5b37ec087a11cb66260af9c05b0d700ae40e83c45a3844252d14c2d0",
-  "requestPreparedAt": 1796361351128
+  "requestPreparedAt": 1796361351128,
+  "apiStartedAt": 1796361353737,
+  "actualModel": "gpt-6.1-sol",
+  "responseStatus": "completed",
+  "usage": {
+    "input_tokens": 1505,
+    "output_tokens": 94,
+    "total_tokens": 1599,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0
+  },
+  "referenceCostUsd": 0.00395,
+  "result": {
+    "startsResetWatch": false,
+    "allowanceScope": "not_applicable",
+    "category": "unrelated",
+    "rationale": "ハッカソン賞品のOpenAI APIクレジットを100万ドルに増額する発言。Codex/ChatGPTの利用枠やReset・Banked Resetの付与とは無関係。",
+    "confidence": 0.99,
+    "uncertainty": ""
+  },
+  "apiRequests": 1,
+  "apiCompletedAt": 1796361357490,
+  "elapsedMs": 6364,
+  "decidedAt": 1796361357490,
+  "detectedToDecisionMs": 16490
 }
