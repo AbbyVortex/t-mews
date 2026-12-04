@@ -1,9 +1,9 @@
 {
   "version": 1,
   "id": "x:2128719107432559029",
-  "status": "claimed",
+  "status": "decided",
   "createdAt": 1796361341,
-  "updatedAt": 1796361341,
+  "updatedAt": 1796361358,
   "model": "gpt-6.1-sol",
   "reasoning": "medium",
   "promptVersion": "tibo-live-20261127",
@@ -101,5 +101,29 @@
     "parentStatus": "fetched"
   },
   "inputHash": "d014f28a88eef6ec658ac25e92867cc280fd185679a6bd6a16f4e14a649d91f6",
-  "requestPreparedAt": 1796361352942
+  "requestPreparedAt": 1796361352942,
+  "apiStartedAt": 1796361354754,
+  "actualModel": "gpt-6.1-sol",
+  "responseStatus": "completed",
+  "usage": {
+    "input_tokens": 1486,
+    "output_tokens": 98,
+    "total_tokens": 1584,
+    "cached_tokens": 1082,
+    "reasoning_tokens": 0
+  },
+  "referenceCostUsd": 0.0018962,
+  "result": {
+    "startsResetWatch": false,
+    "allowanceScope": "not_applicable",
+    "category": "unrelated",
+    "rationale": "取得済みの親投稿はLLMの権限確認や自動ルーティングの設計について。本返信はその内容の共有依頼で、リセットや利用枠・有料プラン変更の新情報はありません。",
+    "confidence": 0.99,
+    "uncertainty": ""
+  },
+  "apiRequests": 1,
+  "apiCompletedAt": 1796361358030,
+  "elapsedMs": 5271,
+  "decidedAt": 1796361358030,
+  "detectedToDecisionMs": 17030
 }
