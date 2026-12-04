@@ -1,0 +1,58 @@
+{
+  "version": 1,
+  "id": "x:2128719107432559029",
+  "status": "claimed",
+  "createdAt": 1796361341,
+  "updatedAt": 1796361341,
+  "model": "gpt-6.1-sol",
+  "reasoning": "medium",
+  "promptVersion": "tibo-live-20261127",
+  "machine": {
+    "classification": "IRRELEVANT",
+    "notify": false,
+    "reason": "no usage reset or material allowance signal",
+    "allowanceScope": "unknown",
+    "evidence": "@pwnies @ajambrosino Could you send this to your dot?"
+  },
+  "candidate": {
+    "id": "x:2128719107432559029",
+    "url": "https://x.com/thsottiaux/status/2128719107432559029",
+    "text": "@pwnies @ajambrosino Could you send this to your dot?",
+    "related": [],
+    "publishedAt": 1796361159,
+    "kind": "reply",
+    "discoveredAt": 1796361341,
+    "recentContext": [
+      {
+        "id": "x:2127647342405054646",
+        "url": "https://x.com/thsottiaux/status/2127647342405054646",
+        "text": "Global reset tomorrow around 4pm PST. We're so back",
+        "publishedAt": 1796105630,
+        "author": "thsottiaux",
+        "source": "saved-history"
+      },
+      {
+        "id": "x:2127987172976529572",
+        "url": "https://x.com/thsottiaux/status/2127987172976529572",
+        "text": "Took a while longer to propagate, but all done. Tomorrow, we reset again. Will just say that it will by by EOD and not a specific time to give a little more flexibility.",
+        "publishedAt": 1796186652,
+        "author": "thsottiaux",
+        "source": "saved-history"
+      },
+      {
+        "id": "x:2128395632465576043",
+        "url": "https://x.com/thsottiaux/status/2128395632465576043",
+        "text": "My dot just confirmed that the reset is done",
+        "publishedAt": 1796284037,
+        "author": "thsottiaux",
+        "source": "saved-history"
+      }
+    ],
+    "rule": {
+      "classification": "IRRELEVANT",
+      "notify": false,
+      "display": null
+    }
+  },
+  "queuedAt": 1796361341
+}
