@@ -1055,13 +1055,30 @@
         "notified": 1,
         "notification_status": "sent",
         "detection_latency_seconds": 499
+      },
+      {
+        "id": "x:2128684220033929593",
+        "x_status_id": "2128684220033929593",
+        "canonical_url": "https://x.com/thsottiaux/status/2128684220033929593",
+        "fingerprint": "7f0a6c210246c037a6c1fa95604ee92a3ba6751f8b93d77e1686183f36e5379c",
+        "published_at": 1796352841,
+        "detected_at": 1796352942,
+        "text": "@Techmadara Jarvis",
+        "source": "fxtwitter",
+        "kind": "reply",
+        "classification": "IRRELEVANT",
+        "reason": "no usage reset or material allowance signal",
+        "baseline": 0,
+        "notified": 0,
+        "notification_status": "not_relevant",
+        "detection_latency_seconds": 101
       }
     ],
     "source_health": [
       {
         "source": "fxtwitter",
         "state": "online",
-        "last_success_at": 1796352331,
+        "last_success_at": 1796352942,
         "last_failure_at": 1796348729,
         "offline_since": null,
         "failure_episodes": 1030,
@@ -1079,7 +1096,7 @@
       },
       {
         "key": "aiLiveQueue",
-        "value": "[]"
+        "value": "[{\"id\":\"x:2128684220033929593\",\"queuedAt\":1796352942,\"radar\":true}]"
       },
       {
         "key": "baselineAt",
@@ -1095,7 +1112,7 @@
       },
       {
         "key": "lastSuccess",
-        "value": "1796352331"
+        "value": "1796352942"
       },
       {
         "key": "radarPublishedId",
@@ -1478,6 +1495,12 @@
         "event_type": "post_analysis",
         "created_at": 1796284536,
         "details": "{\"verdict\":{\"classification\":\"CANDIDATE\",\"notify\":true,\"reason\":\"author mentions reset; advisory does not confirm a reset or its timing\",\"display\":\"advisory\",\"evidence\":\"My dot just confirmed that the reset is done\"}}"
+      },
+      {
+        "id": "analysis:x:2128684220033929593",
+        "event_type": "post_analysis",
+        "created_at": 1796352942,
+        "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"@Techmadara Jarvis\"}}"
       },
       {
         "id": "notification:post:x:2124922313019953319",
@@ -2293,8 +2316,8 @@
   },
   "publicStatus": {
     "version": 1,
-    "lastRssSuccessAt": 1796352331,
-    "lastRssAttemptAt": 1796352331,
+    "lastRssSuccessAt": 1796352942,
+    "lastRssAttemptAt": 1796352942,
     "sourceState": "online",
     "error": null
   }
