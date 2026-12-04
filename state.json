@@ -20,6 +20,108 @@
         "detection_latency_seconds": 1236147
       },
       {
+        "id": "x:2123557171321561133",
+        "x_status_id": "2123557171321561133",
+        "canonical_url": "https://x.com/thsottiaux/status/2123557171321561133",
+        "fingerprint": "7beea54259ec05ff8627fd1187c863061234007c44b0df75a1f96b8dfae7b69f",
+        "published_at": 1795130458,
+        "detected_at": 1796363136,
+        "text": "We’re also working on a new mobile experience for ChatGPT! \n\nIt’s easier to get to your favorite features and discover what you can do in ChatGPT. We’re starting with Pro users who have a dot or are eligible to create one. Your dot gets its own tab, and you can pin Codex, Projects, Images, and more to the tab bar. Some of you will see the new experience by default. \n\nYou can turn it on or off anytime in Settings > New ChatGPT Design. \n\nSuper excited to hear your feedback before we roll it out more widely!\n\nMedia",
+        "source": "fxtwitter",
+        "kind": "post",
+        "classification": "IRRELEVANT",
+        "reason": "no usage reset or material allowance signal",
+        "baseline": 1,
+        "notified": 0,
+        "notification_status": "baseline",
+        "detection_latency_seconds": 1232678
+      },
+      {
+        "id": "x:2123612433923051976",
+        "x_status_id": "2123612433923051976",
+        "canonical_url": "https://x.com/thsottiaux/status/2123612433923051976",
+        "fingerprint": "b6b8a7a29f83c38ed6684c30a0b401a1461d1d6a429116a359f02a6d5a20c406",
+        "published_at": 1795143633,
+        "detected_at": 1796363136,
+        "text": "Le ChatGPT 2.0",
+        "source": "fxtwitter",
+        "kind": "post",
+        "classification": "IRRELEVANT",
+        "reason": "no usage reset or material allowance signal",
+        "baseline": 1,
+        "notified": 0,
+        "notification_status": "baseline",
+        "detection_latency_seconds": 1219503
+      },
+      {
+        "id": "x:2123612889416339762",
+        "x_status_id": "2123612889416339762",
+        "canonical_url": "https://x.com/thsottiaux/status/2123612889416339762",
+        "fingerprint": "e3fc633edb6d28050331dcf1b9d9d8e348ef682d21de91177800b8e5778aea2b",
+        "published_at": 1795143742,
+        "detected_at": 1796363136,
+        "text": "Team is crazy enough to think they can succeed at improving the experience used by 1.2B users in place. Let's see if the strategy plays out.",
+        "source": "fxtwitter",
+        "kind": "post",
+        "classification": "IRRELEVANT",
+        "reason": "no usage reset or material allowance signal",
+        "baseline": 1,
+        "notified": 0,
+        "notification_status": "baseline",
+        "detection_latency_seconds": 1219394
+      },
+      {
+        "id": "x:2123621880636883137",
+        "x_status_id": "2123621880636883137",
+        "canonical_url": "https://x.com/thsottiaux/status/2123621880636883137",
+        "fingerprint": "8dd0f312068af697b1648f3da052148c8c363e0e1391835f776a977709ba74bd",
+        "published_at": 1795145885,
+        "detected_at": 1796363136,
+        "text": "@zedsolar123 @AdamHoltererer Mr. Stark, I don't feel so good",
+        "source": "fxtwitter",
+        "kind": "reply",
+        "classification": "IRRELEVANT",
+        "reason": "no usage reset or material allowance signal",
+        "baseline": 1,
+        "notified": 0,
+        "notification_status": "baseline",
+        "detection_latency_seconds": 1217251
+      },
+      {
+        "id": "x:2123626048185336175",
+        "x_status_id": "2123626048185336175",
+        "canonical_url": "https://x.com/thsottiaux/status/2123626048185336175",
+        "fingerprint": "c6a8f2de031bbc346113ef1e17130413b205989dc2fd2b2451f0fb2ccf6e3c1d",
+        "published_at": 1795146879,
+        "detected_at": 1796363136,
+        "text": "@IsaiahJGonzalez Just press home again",
+        "source": "fxtwitter",
+        "kind": "reply",
+        "classification": "IRRELEVANT",
+        "reason": "no usage reset or material allowance signal",
+        "baseline": 1,
+        "notified": 0,
+        "notification_status": "baseline",
+        "detection_latency_seconds": 1216257
+      },
+      {
+        "id": "x:2123626421138702627",
+        "x_status_id": "2123626421138702627",
+        "canonical_url": "https://x.com/thsottiaux/status/2123626421138702627",
+        "fingerprint": "6ed295aaf6158443d3c6117f89982f1748029089e690fac249705c85897f3ce8",
+        "published_at": 1795146968,
+        "detected_at": 1796363136,
+        "text": "@lawgimenez @ajambrosino We have a little leaderboard for pinned tabs and codex moved to top spot in no time",
+        "source": "fxtwitter",
+        "kind": "reply",
+        "classification": "IRRELEVANT",
+        "reason": "no usage reset or material allowance signal",
+        "baseline": 1,
+        "notified": 0,
+        "notification_status": "baseline",
+        "detection_latency_seconds": 1216168
+      },
+      {
         "id": "x:2123693044465906132",
         "x_status_id": "2123693044465906132",
         "canonical_url": "https://x.com/thsottiaux/status/2123693044465906132",
@@ -908,7 +1010,7 @@
       {
         "source": "fxtwitter",
         "state": "online",
-        "last_success_at": 1796362535,
+        "last_success_at": 1796363136,
         "last_failure_at": 1796361927,
         "offline_since": null,
         "failure_episodes": 1032,
@@ -942,7 +1044,7 @@
       },
       {
         "key": "lastSuccess",
-        "value": "1796362535"
+        "value": "1796363136"
       },
       {
         "key": "radarPublishedId",
@@ -959,6 +1061,18 @@
         "event_type": "post_analysis",
         "created_at": 1796275528,
         "details": "{\"related\":[{\"xStatusId\":\"2123100386638877054\",\"url\":\"https://x.com/OpenAI/status/2123100386638877054\",\"author\":\"OpenAI\",\"relation\":\"quote\",\"text\":\"Working with @AMD, our models identified up to 14% PPA improvement on flagship GPU IP in less than five months—building on designs AMD’s engineers had already spent years optimizing. The same approach helped improve Jalapeño, our first custom inference chip, with gains verified …\",\"provenance\":\"feed\"}],\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"GPT-6.2 Astra is pretty good at hard things.\"}}"
+      },
+      {
+        "id": "analysis:x:2123557171321561133",
+        "event_type": "post_analysis",
+        "created_at": 1796363136,
+        "details": "{\"related\":[{\"xStatusId\":\"2123556256392847657\",\"url\":\"https://x.com/thsottiaux/status/2123556256392847657\",\"author\":\"thsottiaux\",\"relation\":\"quote\",\"text\":\"Heads up, we’re starting to test dots with a small number of ChatGPT Plus users. Looking forward to the continued feedback as we expand and I’m recently seeing a lot more positives around how good the proactivity has been after many improvements. We’re also bringing dots to all …\",\"provenance\":\"feed\"}],\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"We’re also working on a new mobile experience for ChatGPT!\"}}"
+      },
+      {
+        "id": "analysis:x:2123612433923051976",
+        "event_type": "post_analysis",
+        "created_at": 1796363136,
+        "details": "{\"related\":[{\"xStatusId\":\"2123557171321561133\",\"url\":\"https://x.com/thsottiaux/status/2123557171321561133\",\"author\":\"thsottiaux\",\"relation\":\"quote\",\"text\":\"We’re also working on a new mobile experience for ChatGPT! It’s easier to get to your favorite features and discover what you can do in ChatGPT. We’re starting with Pro users who have a dot or are eligible to create one. Your dot gets its own tab, and you can pin Codex, Projects…\",\"provenance\":\"feed\",\"publishedAt\":1795130458}],\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"Le ChatGPT 2.0\"}}"
       },
       {
         "id": "analysis:x:2123693044465906132",
@@ -2086,8 +2200,8 @@
   },
   "publicStatus": {
     "version": 1,
-    "lastRssSuccessAt": 1796362535,
-    "lastRssAttemptAt": 1796362535,
+    "lastRssSuccessAt": 1796363136,
+    "lastRssAttemptAt": 1796363136,
     "sourceState": "online",
     "error": null
   }
