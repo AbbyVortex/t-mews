@@ -1,9 +1,9 @@
 {
   "version": 1,
   "id": "x:2128746424276001085",
-  "status": "claimed",
+  "status": "decided",
   "createdAt": 1796367939,
-  "updatedAt": 1796367939,
+  "updatedAt": 1796367948,
   "model": "gpt-6.1-sol",
   "reasoning": "medium",
   "promptVersion": "tibo-live-20261127",
@@ -85,5 +85,29 @@
     "parentStatus": "fetched"
   },
   "inputHash": "f07edc49219c18d3c8a1df0c9ee016d9393ee7d1b381c1f7121403b9166f85e4",
-  "requestPreparedAt": 1796367943502
+  "requestPreparedAt": 1796367943502,
+  "apiStartedAt": 1796367944628,
+  "actualModel": "gpt-6.1-sol",
+  "responseStatus": "completed",
+  "usage": {
+    "input_tokens": 1425,
+    "output_tokens": 84,
+    "total_tokens": 1509,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0
+  },
+  "referenceCostUsd": 0.00369,
+  "result": {
+    "startsResetWatch": false,
+    "allowanceScope": "not_applicable",
+    "category": "unrelated",
+    "rationale": "取得済みの親投稿と本文は、dotによるXの閲覧・伝言についての軽口。リセットや利用枠に関する新情報はない。",
+    "confidence": 0.98,
+    "uncertainty": ""
+  },
+  "apiRequests": 1,
+  "apiCompletedAt": 1796367948523,
+  "elapsedMs": 5212,
+  "decidedAt": 1796367948523,
+  "detectedToDecisionMs": 9523
 }
