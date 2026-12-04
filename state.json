@@ -20,6 +20,40 @@
         "detection_latency_seconds": 1236147
       },
       {
+        "id": "x:2123527849403674729",
+        "x_status_id": "2123527849403674729",
+        "canonical_url": "https://x.com/thsottiaux/status/2123527849403674729",
+        "fingerprint": "6f07884b6ddaad4372e2a52f9b0c9cd07f49932f4952d5d6058c3f6efc1fbeae",
+        "published_at": 1795123467,
+        "detected_at": 1796364329,
+        "text": "@theo I still count 6 weeks in the year",
+        "source": "fxtwitter",
+        "kind": "reply",
+        "classification": "IRRELEVANT",
+        "reason": "no usage reset or material allowance signal",
+        "baseline": 1,
+        "notified": 0,
+        "notification_status": "baseline",
+        "detection_latency_seconds": 1240862
+      },
+      {
+        "id": "x:2123556256392847657",
+        "x_status_id": "2123556256392847657",
+        "canonical_url": "https://x.com/thsottiaux/status/2123556256392847657",
+        "fingerprint": "83ef7f0245df5027c5bcc4a419929c3cf8e559805a37877865a7d1e5291d3eb4",
+        "published_at": 1795130239,
+        "detected_at": 1796364329,
+        "text": "Heads up, we’re starting to test dots with a small number of ChatGPT Plus users. Looking forward to the continued feedback as we expand and I’m recently seeing a lot more positives around how good the proactivity has been after many improvements. \n\nWe’re also bringing dots to all ChatGPT Business Standard users. Rollout will start today.",
+        "source": "fxtwitter",
+        "kind": "post",
+        "classification": "IRRELEVANT",
+        "reason": "no usage reset or material allowance signal",
+        "baseline": 1,
+        "notified": 0,
+        "notification_status": "baseline",
+        "detection_latency_seconds": 1234090
+      },
+      {
         "id": "x:2123557171321561133",
         "x_status_id": "2123557171321561133",
         "canonical_url": "https://x.com/thsottiaux/status/2123557171321561133",
@@ -1010,7 +1044,7 @@
       {
         "source": "fxtwitter",
         "state": "online",
-        "last_success_at": 1796363734,
+        "last_success_at": 1796364329,
         "last_failure_at": 1796361927,
         "offline_since": null,
         "failure_episodes": 1032,
@@ -1044,7 +1078,7 @@
       },
       {
         "key": "lastSuccess",
-        "value": "1796363734"
+        "value": "1796364329"
       },
       {
         "key": "radarPublishedId",
@@ -2200,8 +2234,8 @@
   },
   "publicStatus": {
     "version": 1,
-    "lastRssSuccessAt": 1796363734,
-    "lastRssAttemptAt": 1796363734,
+    "lastRssSuccessAt": 1796364329,
+    "lastRssAttemptAt": 1796364329,
     "sourceState": "online",
     "error": null
   }
