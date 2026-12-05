@@ -38,5 +38,36 @@
       "display": null
     }
   },
-  "queuedAt": 1796458535
+  "queuedAt": 1796458535,
+  "input": {
+    "author": "thsottiaux",
+    "id": "x:2129126998606024901",
+    "url": "https://x.com/thsottiaux/status/2129126998606024901",
+    "publishedAt": 1796458408,
+    "text": "@_aidan_clark_ Perplexing",
+    "related": [
+      {
+        "relation": "reply",
+        "id": "x:2129076217538367724",
+        "url": "https://x.com/_aidan_clark_/status/2129076217538367724",
+        "text": "PPLs for a bunch more models. I think it's important to re-emphasize that we are sharing these precisely because we do not think you can reverse-engineer this from previously-released information.",
+        "author": "_aidan_clark_",
+        "publishedAt": 1796446301,
+        "source": "fxtwitter-api-v2"
+      }
+    ],
+    "recentContext": [
+      {
+        "id": "x:2128395632465576043",
+        "url": "https://x.com/thsottiaux/status/2128395632465576043",
+        "text": "My dot just confirmed that the reset is done",
+        "publishedAt": 1796284037,
+        "author": "thsottiaux",
+        "source": "saved-history"
+      }
+    ],
+    "parentStatus": "fetched"
+  },
+  "inputHash": "42170af267de14cbbaab31163d5f2f7fe87baa1938f7cf6a64b8949ae7baed8b",
+  "requestPreparedAt": 1796458542080
 }
