@@ -156,142 +156,6 @@
         "detection_latency_seconds": 1216168
       },
       {
-        "id": "x:2123693044465906132",
-        "x_status_id": "2123693044465906132",
-        "canonical_url": "https://x.com/thsottiaux/status/2123693044465906132",
-        "fingerprint": "f1754d6b4c4b30430fabd0af0b607c9efd14960ec65aa7696c6c3d8bc2e7d651",
-        "published_at": 1795162852,
-        "detected_at": 1795163744,
-        "text": "@tszzl @thibaudz @Roon 🫨",
-        "source": "fxtwitter",
-        "kind": "reply",
-        "classification": "IRRELEVANT",
-        "reason": "no usage reset or material allowance signal",
-        "baseline": 0,
-        "notified": 0,
-        "notification_status": "not_relevant",
-        "detection_latency_seconds": 892
-      },
-      {
-        "id": "x:2123859787079426435",
-        "x_status_id": "2123859787079426435",
-        "canonical_url": "https://x.com/thsottiaux/status/2123859787079426435",
-        "fingerprint": "5e1ced1e20eecdd63f8afc8b6e46ffe3c65c1abef9d912cc2e93626e337599c9",
-        "published_at": 1795202607,
-        "detected_at": 1795202738,
-        "text": "@charliermarsh Actual engineering going on here.",
-        "source": "fxtwitter",
-        "kind": "reply",
-        "classification": "IRRELEVANT",
-        "reason": "no usage reset or material allowance signal",
-        "baseline": 0,
-        "notified": 0,
-        "notification_status": "not_relevant",
-        "detection_latency_seconds": 131
-      },
-      {
-        "id": "x:2123861214644347122",
-        "x_status_id": "2123861214644347122",
-        "canonical_url": "https://x.com/thsottiaux/status/2123861214644347122",
-        "fingerprint": "30f0c91bb3adf02000d4148bcdf56a5e2f42b1b5961c2a17f7d9d7272f4f7b4a",
-        "published_at": 1795202947,
-        "detected_at": 1795203338,
-        "text": "Team is locked in, upgrade your desktop app. Faster, simpler and a lot more pleasant to use.",
-        "source": "fxtwitter",
-        "kind": "post",
-        "classification": "IRRELEVANT",
-        "reason": "no usage reset or material allowance signal",
-        "baseline": 0,
-        "notified": 0,
-        "notification_status": "not_relevant",
-        "detection_latency_seconds": 391
-      },
-      {
-        "id": "x:2123864112694509995",
-        "x_status_id": "2123864112694509995",
-        "canonical_url": "https://x.com/thsottiaux/status/2123864112694509995",
-        "fingerprint": "3d2d42f70092a97320528c93c8090c0a29ad913fe6c8314513c32421f281e1be",
-        "published_at": 1795203638,
-        "detected_at": 1795204532,
-        "text": "First tweet from Akshay. Be nice to this one, he’s special.",
-        "source": "fxtwitter",
-        "kind": "post",
-        "classification": "IRRELEVANT",
-        "reason": "no usage reset or material allowance signal",
-        "baseline": 0,
-        "notified": 0,
-        "notification_status": "not_relevant",
-        "detection_latency_seconds": 894
-      },
-      {
-        "id": "x:2123867163345961285",
-        "x_status_id": "2123867163345961285",
-        "canonical_url": "https://x.com/thsottiaux/status/2123867163345961285",
-        "fingerprint": "41a9373240a394e2a387f589f5d08c9e373a714639bdd1703c9ffffd92954d65",
-        "published_at": 1795204365,
-        "detected_at": 1795204532,
-        "text": "@DallenFrutchey IS THIS HOW WE COMMUNICATE NOW?",
-        "source": "fxtwitter",
-        "kind": "reply",
-        "classification": "IRRELEVANT",
-        "reason": "no usage reset or material allowance signal",
-        "baseline": 0,
-        "notified": 0,
-        "notification_status": "not_relevant",
-        "detection_latency_seconds": 167
-      },
-      {
-        "id": "x:2123901067272618336",
-        "x_status_id": "2123901067272618336",
-        "canonical_url": "https://x.com/thsottiaux/status/2123901067272618336",
-        "fingerprint": "25117797ea107fc32145ca64fd1c33c0bbb03fb7b7f3a0ba31684eef7f764e4c",
-        "published_at": 1795212449,
-        "detected_at": 1795212931,
-        "text": "@theo @maria_rcks But is it true",
-        "source": "fxtwitter",
-        "kind": "reply",
-        "classification": "IRRELEVANT",
-        "reason": "no usage reset or material allowance signal",
-        "baseline": 0,
-        "notified": 0,
-        "notification_status": "not_relevant",
-        "detection_latency_seconds": 482
-      },
-      {
-        "id": "x:2123997735326232775",
-        "x_status_id": "2123997735326232775",
-        "canonical_url": "https://x.com/thsottiaux/status/2123997735326232775",
-        "fingerprint": "43ca20419a30858a1675089f8869154c7920ea23e3c6e9c533e777d4aeb0ca4c",
-        "published_at": 1795235496,
-        "detected_at": 1795235739,
-        "text": "We’ve been messing around a bit and inadvertently created an experience that’s a bit too fun internally and now everyone is just having fun instead of working. We might not recover from this.",
-        "source": "fxtwitter",
-        "kind": "post",
-        "classification": "IRRELEVANT",
-        "reason": "no usage reset or material allowance signal",
-        "baseline": 0,
-        "notified": 0,
-        "notification_status": "not_relevant",
-        "detection_latency_seconds": 243
-      },
-      {
-        "id": "x:2123998117561532424",
-        "x_status_id": "2123998117561532424",
-        "canonical_url": "https://x.com/thsottiaux/status/2123998117561532424",
-        "fingerprint": "cc1599bc000e46ba73324bb56994e3fa7612b80f243c4a8ad21dc529a8fceb4f",
-        "published_at": 1795235587,
-        "detected_at": 1795235739,
-        "text": "@DylanMcD8 DYLAN, HI! 👋",
-        "source": "fxtwitter",
-        "kind": "reply",
-        "classification": "IRRELEVANT",
-        "reason": "no usage reset or material allowance signal",
-        "baseline": 0,
-        "notified": 0,
-        "notification_status": "not_relevant",
-        "detection_latency_seconds": 152
-      },
-      {
         "id": "x:2124277855131664869",
         "x_status_id": "2124277855131664869",
         "canonical_url": "https://x.com/thsottiaux/status/2124277855131664869",
@@ -1061,7 +925,7 @@
       {
         "source": "fxtwitter",
         "state": "online",
-        "last_success_at": 1796447736,
+        "last_success_at": 1796448338,
         "last_failure_at": 1796439938,
         "offline_since": null,
         "failure_episodes": 1051,
@@ -1091,11 +955,11 @@
       },
       {
         "key": "lastCleanup",
-        "value": "1796361341"
+        "value": "1796448338"
       },
       {
         "key": "lastSuccess",
-        "value": "1796447736"
+        "value": "1796448338"
       },
       {
         "key": "radarPublishedId",
@@ -1124,54 +988,6 @@
         "event_type": "post_analysis",
         "created_at": 1796363136,
         "details": "{\"related\":[{\"xStatusId\":\"2123557171321561133\",\"url\":\"https://x.com/thsottiaux/status/2123557171321561133\",\"author\":\"thsottiaux\",\"relation\":\"quote\",\"text\":\"We’re also working on a new mobile experience for ChatGPT! It’s easier to get to your favorite features and discover what you can do in ChatGPT. We’re starting with Pro users who have a dot or are eligible to create one. Your dot gets its own tab, and you can pin Codex, Projects…\",\"provenance\":\"feed\",\"publishedAt\":1795130458}],\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"Le ChatGPT 2.0\"}}"
-      },
-      {
-        "id": "analysis:x:2123693044465906132",
-        "event_type": "post_analysis",
-        "created_at": 1795163744,
-        "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"evidence\":\"@tszzl @thibaudz @Roon 🫨\"}}"
-      },
-      {
-        "id": "analysis:x:2123859787079426435",
-        "event_type": "post_analysis",
-        "created_at": 1795202738,
-        "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"evidence\":\"@charliermarsh Actual engineering going on here.\"}}"
-      },
-      {
-        "id": "analysis:x:2123861214644347122",
-        "event_type": "post_analysis",
-        "created_at": 1795203338,
-        "details": "{\"related\":[{\"xStatusId\":\"2123840812534452296\",\"url\":\"https://x.com/ajambrosino/status/2123840812534452296\",\"author\":\"ajambrosino\",\"relation\":\"quote\",\"text\":\"NEW: - ChatGPT Space for Plus! - new, simpler visual design across the app - huge performance improvements everywhere - completely rebuilt threads– better perf and design - redesigned Space home - much faster pages and slides - edit pages on mobile - more reliable Codex Remote m…\",\"provenance\":\"feed\"}],\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"evidence\":\"Team is locked in, upgrade your desktop app.\"}}"
-      },
-      {
-        "id": "analysis:x:2123864112694509995",
-        "event_type": "post_analysis",
-        "created_at": 1795204532,
-        "details": "{\"related\":[{\"xStatusId\":\"2123854751150625144\",\"url\":\"https://x.com/akshaynathan_/status/2123854751150625144\",\"author\":\"akshaynathan_\",\"relation\":\"quote\",\"text\":\"chatgpt app should feel much smoother. let us know where we can improve, lots more to do!\",\"provenance\":\"feed\"}],\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"evidence\":\"First tweet from Akshay.\"}}"
-      },
-      {
-        "id": "analysis:x:2123867163345961285",
-        "event_type": "post_analysis",
-        "created_at": 1795204532,
-        "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"evidence\":\"@DallenFrutchey IS THIS HOW WE COMMUNICATE NOW?\"}}"
-      },
-      {
-        "id": "analysis:x:2123901067272618336",
-        "event_type": "post_analysis",
-        "created_at": 1795212931,
-        "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"evidence\":\"@theo @maria_rcks But is it true\"}}"
-      },
-      {
-        "id": "analysis:x:2123997735326232775",
-        "event_type": "post_analysis",
-        "created_at": 1795235739,
-        "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"evidence\":\"We’ve been messing around a bit and inadvertently created an experience that’s a bit too fun internally and now everyone is just having fun instead of working.\"}}"
-      },
-      {
-        "id": "analysis:x:2123998117561532424",
-        "event_type": "post_analysis",
-        "created_at": 1795235739,
-        "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"evidence\":\"@DylanMcD8 DYLAN, HI!\"}}"
       },
       {
         "id": "analysis:x:2124277855131664869",
@@ -2257,8 +2073,8 @@
   },
   "publicStatus": {
     "version": 1,
-    "lastRssSuccessAt": 1796447736,
-    "lastRssAttemptAt": 1796447736,
+    "lastRssSuccessAt": 1796448338,
+    "lastRssAttemptAt": 1796448338,
     "sourceState": "online",
     "error": null
   }
