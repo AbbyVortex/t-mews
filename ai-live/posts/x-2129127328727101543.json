@@ -1,9 +1,9 @@
 {
   "version": 1,
   "id": "x:2129127328727101543",
-  "status": "claimed",
+  "status": "decided",
   "createdAt": 1796458535,
-  "updatedAt": 1796458535,
+  "updatedAt": 1796458547,
   "model": "gpt-6.1-sol",
   "reasoning": "medium",
   "promptVersion": "tibo-live-20261127",
@@ -69,5 +69,29 @@
     "parentStatus": "fetched"
   },
   "inputHash": "9171792838780849611012a790a0e2357959617272b10e92bd983356b19b8010",
-  "requestPreparedAt": 1796458542982
+  "requestPreparedAt": 1796458542982,
+  "apiStartedAt": 1796458545095,
+  "actualModel": "gpt-6.1-sol",
+  "responseStatus": "completed",
+  "usage": {
+    "input_tokens": 1358,
+    "output_tokens": 87,
+    "total_tokens": 1445,
+    "cached_tokens": 1082,
+    "reasoning_tokens": 0
+  },
+  "referenceCostUsd": 0.0015302,
+  "result": {
+    "startsResetWatch": false,
+    "allowanceScope": "not_applicable",
+    "category": "unrelated",
+    "rationale": "取得済みの返信先は事前学習損失とモデル能力の評価に関する投稿で、利用枠・リセット・有料プランの新情報はありません。",
+    "confidence": 0.99,
+    "uncertainty": ""
+  },
+  "apiRequests": 1,
+  "apiCompletedAt": 1796458547724,
+  "elapsedMs": 4920,
+  "decidedAt": 1796458547724,
+  "detectedToDecisionMs": 12724
 }
