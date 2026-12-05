@@ -1055,13 +1055,47 @@
         "notified": 0,
         "notification_status": "not_relevant",
         "detection_latency_seconds": 267
+      },
+      {
+        "id": "x:2129126998606024901",
+        "x_status_id": "2129126998606024901",
+        "canonical_url": "https://x.com/thsottiaux/status/2129126998606024901",
+        "fingerprint": "471c981690786d6a27fdebed5779ac1d894e5ea5044ba942b0412ec7a8feaff5",
+        "published_at": 1796458408,
+        "detected_at": 1796458535,
+        "text": "@_aidan_clark_ Perplexing",
+        "source": "fxtwitter",
+        "kind": "reply",
+        "classification": "IRRELEVANT",
+        "reason": "no usage reset or material allowance signal",
+        "baseline": 0,
+        "notified": 0,
+        "notification_status": "not_relevant",
+        "detection_latency_seconds": 127
+      },
+      {
+        "id": "x:2129127328727101543",
+        "x_status_id": "2129127328727101543",
+        "canonical_url": "https://x.com/thsottiaux/status/2129127328727101543",
+        "fingerprint": "d943ec8984eaf923fb897e75895d7afb7bca5fd7ee6ebbaaa8f888c440961115",
+        "published_at": 1796458487,
+        "detected_at": 1796458535,
+        "text": "@AnthropicAI @merettm Everyone liked this",
+        "source": "fxtwitter",
+        "kind": "reply",
+        "classification": "IRRELEVANT",
+        "reason": "no usage reset or material allowance signal",
+        "baseline": 0,
+        "notified": 0,
+        "notification_status": "not_relevant",
+        "detection_latency_seconds": 48
       }
     ],
     "source_health": [
       {
         "source": "fxtwitter",
         "state": "online",
-        "last_success_at": 1796457956,
+        "last_success_at": 1796458535,
         "last_failure_at": 1796456128,
         "offline_since": null,
         "failure_episodes": 1054,
@@ -1079,7 +1113,7 @@
       },
       {
         "key": "aiLiveQueue",
-        "value": "[]"
+        "value": "[{\"id\":\"x:2129127328727101543\",\"queuedAt\":1796458535,\"radar\":true},{\"id\":\"x:2129126998606024901\",\"queuedAt\":1796458535,\"radar\":true}]"
       },
       {
         "key": "baselineAt",
@@ -1095,7 +1129,7 @@
       },
       {
         "key": "lastSuccess",
-        "value": "1796457956"
+        "value": "1796458535"
       },
       {
         "key": "radarPublishedId",
@@ -1406,6 +1440,18 @@
         "event_type": "post_analysis",
         "created_at": 1796367939,
         "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"@ajambrosino @pwnies @ajambrosino Could you send this to your dot so that it can send it to you to read\"}}"
+      },
+      {
+        "id": "analysis:x:2129126998606024901",
+        "event_type": "post_analysis",
+        "created_at": 1796458535,
+        "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"@_aidan_clark_ Perplexing\"}}"
+      },
+      {
+        "id": "analysis:x:2129127328727101543",
+        "event_type": "post_analysis",
+        "created_at": 1796458535,
+        "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"@AnthropicAI @merettm Everyone liked this\"}}"
       },
       {
         "id": "notification:post:x:2124922313019953319",
@@ -2221,8 +2267,8 @@
   },
   "publicStatus": {
     "version": 1,
-    "lastRssSuccessAt": 1796457956,
-    "lastRssAttemptAt": 1796457956,
+    "lastRssSuccessAt": 1796458535,
+    "lastRssAttemptAt": 1796458535,
     "sourceState": "online",
     "error": null
   }
