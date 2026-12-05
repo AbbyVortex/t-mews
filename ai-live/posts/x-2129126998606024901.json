@@ -1,9 +1,9 @@
 {
   "version": 1,
   "id": "x:2129126998606024901",
-  "status": "claimed",
+  "status": "decided",
   "createdAt": 1796458535,
-  "updatedAt": 1796458535,
+  "updatedAt": 1796458547,
   "model": "gpt-6.1-sol",
   "reasoning": "medium",
   "promptVersion": "tibo-live-20261127",
@@ -69,5 +69,29 @@
     "parentStatus": "fetched"
   },
   "inputHash": "42170af267de14cbbaab31163d5f2f7fe87baa1938f7cf6a64b8949ae7baed8b",
-  "requestPreparedAt": 1796458542080
+  "requestPreparedAt": 1796458542080,
+  "apiStartedAt": 1796458543975,
+  "actualModel": "gpt-6.1-sol",
+  "responseStatus": "completed",
+  "usage": {
+    "input_tokens": 1334,
+    "output_tokens": 94,
+    "total_tokens": 1428,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0
+  },
+  "referenceCostUsd": 0.003608,
+  "result": {
+    "startsResetWatch": false,
+    "allowanceScope": "not_applicable",
+    "category": "unrelated",
+    "rationale": "取得済みの返信先はモデルのPPL指標と情報公開についての投稿で、「Perplexing」はその反応。利用枠・プラン変更やリセット付与に関する新情報はない。",
+    "confidence": 0.99,
+    "uncertainty": ""
+  },
+  "apiRequests": 1,
+  "apiCompletedAt": 1796458547450,
+  "elapsedMs": 5679,
+  "decidedAt": 1796458547450,
+  "detectedToDecisionMs": 12450
 }
