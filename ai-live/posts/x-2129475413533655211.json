@@ -1,9 +1,9 @@
 {
   "version": 1,
   "id": "x:2129475413533655211",
-  "status": "claimed",
+  "status": "decided",
   "createdAt": 1796542537,
-  "updatedAt": 1796542537,
+  "updatedAt": 1796542548,
   "model": "gpt-6.1-sol",
   "reasoning": "medium",
   "promptVersion": "tibo-live-20261127",
@@ -69,5 +69,29 @@
     "parentStatus": "fetched"
   },
   "inputHash": "c6c526986c7bdf7fa823ec34fbfa3a4813ea12e6d25080f1115d1851f8a743ea",
-  "requestPreparedAt": 1796542543977
+  "requestPreparedAt": 1796542543977,
+  "apiStartedAt": 1796542545290,
+  "actualModel": "gpt-6.1-sol",
+  "responseStatus": "completed",
+  "usage": {
+    "input_tokens": 1352,
+    "output_tokens": 88,
+    "total_tokens": 1440,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0
+  },
+  "referenceCostUsd": 0.003584,
+  "result": {
+    "startsResetWatch": false,
+    "allowanceScope": "not_applicable",
+    "category": "unrelated",
+    "rationale": "取得済みの返信先を含め、Dotのカスタム音声に関する会話であり、リセットや利用枠・有料プランの変更とは無関係。",
+    "confidence": 0.99,
+    "uncertainty": ""
+  },
+  "apiRequests": 1,
+  "apiCompletedAt": 1796542548827,
+  "elapsedMs": 5142,
+  "decidedAt": 1796542548827,
+  "detectedToDecisionMs": 11827
 }
