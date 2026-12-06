@@ -38,5 +38,36 @@
       "display": null
     }
   },
-  "queuedAt": 1796542537
+  "queuedAt": 1796542537,
+  "input": {
+    "author": "thsottiaux",
+    "id": "x:2129475413533655211",
+    "url": "https://x.com/thsottiaux/status/2129475413533655211",
+    "publishedAt": 1796541476,
+    "text": "@aymanemsi What would you like the custom voice to be?",
+    "related": [
+      {
+        "relation": "reply",
+        "id": "x:2129182865891987841",
+        "url": "https://x.com/aymanemsi/status/2129182865891987841",
+        "text": "Talking to my Dot is one of the best voice experiences I've had with an agent. \n\nIt was already amazing in the ChatGPT side. Now it's even better inside my Dot.\n\nTHE ONE THING that would make it better is a custom voice for my dot.",
+        "author": "aymanemsi",
+        "publishedAt": 1796471728,
+        "source": "fxtwitter-api-v2"
+      }
+    ],
+    "recentContext": [
+      {
+        "id": "x:2128395632465576043",
+        "url": "https://x.com/thsottiaux/status/2128395632465576043",
+        "text": "My dot just confirmed that the reset is done",
+        "publishedAt": 1796284037,
+        "author": "thsottiaux",
+        "source": "saved-history"
+      }
+    ],
+    "parentStatus": "fetched"
+  },
+  "inputHash": "c6c526986c7bdf7fa823ec34fbfa3a4813ea12e6d25080f1115d1851f8a743ea",
+  "requestPreparedAt": 1796542543977
 }
