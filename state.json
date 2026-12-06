@@ -1123,17 +1123,34 @@
         "notified": 0,
         "notification_status": "not_relevant",
         "detection_latency_seconds": 84
+      },
+      {
+        "id": "x:2129475413533655211",
+        "x_status_id": "2129475413533655211",
+        "canonical_url": "https://x.com/thsottiaux/status/2129475413533655211",
+        "fingerprint": "453a30bdbe98cba835e150330c84de98493a0c247b88fb974e86bb7e6bef64cc",
+        "published_at": 1796541476,
+        "detected_at": 1796542537,
+        "text": "@aymanemsi What would you like the custom voice to be?",
+        "source": "fxtwitter",
+        "kind": "reply",
+        "classification": "IRRELEVANT",
+        "reason": "no usage reset or material allowance signal",
+        "baseline": 0,
+        "notified": 0,
+        "notification_status": "not_relevant",
+        "detection_latency_seconds": 1061
       }
     ],
     "source_health": [
       {
         "source": "fxtwitter",
-        "state": "offline",
-        "last_success_at": 1796541339,
+        "state": "online",
+        "last_success_at": 1796542537,
         "last_failure_at": 1796541937,
-        "offline_since": 1796541937,
+        "offline_since": null,
         "failure_episodes": 1072,
-        "error": "http_404"
+        "error": null
       }
     ],
     "state": [
@@ -1147,7 +1164,7 @@
       },
       {
         "key": "aiLiveQueue",
-        "value": "[]"
+        "value": "[{\"id\":\"x:2129475413533655211\",\"queuedAt\":1796542537,\"radar\":true}]"
       },
       {
         "key": "baselineAt",
@@ -1163,11 +1180,7 @@
       },
       {
         "key": "lastSuccess",
-        "value": "1796541339"
-      },
-      {
-        "key": "outage",
-        "value": "1796541937"
+        "value": "1796542537"
       },
       {
         "key": "radarPublishedId",
@@ -1496,6 +1509,12 @@
         "event_type": "post_analysis",
         "created_at": 1796540735,
         "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"@athyuttamre Huge!\"}}"
+      },
+      {
+        "id": "analysis:x:2129475413533655211",
+        "event_type": "post_analysis",
+        "created_at": 1796542537,
+        "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"@aymanemsi What would you like the custom voice to be?\"}}"
       },
       {
         "id": "notification:post:x:2124922313019953319",
@@ -2311,9 +2330,9 @@
   },
   "publicStatus": {
     "version": 1,
-    "lastRssSuccessAt": 1796541339,
-    "lastRssAttemptAt": 1796541937,
-    "sourceState": "offline",
-    "error": "http_404"
+    "lastRssSuccessAt": 1796542537,
+    "lastRssAttemptAt": 1796542537,
+    "sourceState": "online",
+    "error": null
   }
 }
