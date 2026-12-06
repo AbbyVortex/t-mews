@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "id": "x:2129475413533655211",
+  "status": "claimed",
+  "createdAt": 1796542537,
+  "updatedAt": 1796542537,
+  "model": "gpt-6.1-sol",
+  "reasoning": "medium",
+  "promptVersion": "tibo-live-20261127",
+  "machine": {
+    "classification": "IRRELEVANT",
+    "notify": false,
+    "reason": "no usage reset or material allowance signal",
+    "allowanceScope": "unknown",
+    "evidence": "@aymanemsi What would you like the custom voice to be?"
+  },
+  "candidate": {
+    "id": "x:2129475413533655211",
+    "url": "https://x.com/thsottiaux/status/2129475413533655211",
+    "text": "@aymanemsi What would you like the custom voice to be?",
+    "related": [],
+    "publishedAt": 1796541476,
+    "kind": "reply",
+    "discoveredAt": 1796542537,
+    "recentContext": [
+      {
+        "id": "x:2128395632465576043",
+        "url": "https://x.com/thsottiaux/status/2128395632465576043",
+        "text": "My dot just confirmed that the reset is done",
+        "publishedAt": 1796284037,
+        "author": "thsottiaux",
+        "source": "saved-history"
+      }
+    ],
+    "rule": {
+      "classification": "IRRELEVANT",
+      "notify": false,
+      "display": null
+    }
+  },
+  "queuedAt": 1796542537
+}
