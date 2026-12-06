@@ -1,9 +1,9 @@
 {
   "version": 1,
   "id": "x:2129471951475544275",
-  "status": "claimed",
+  "status": "decided",
   "createdAt": 1796540735,
-  "updatedAt": 1796540735,
+  "updatedAt": 1796540751,
   "model": "gpt-6.1-sol",
   "reasoning": "medium",
   "promptVersion": "tibo-live-20261127",
@@ -69,5 +69,29 @@
     "parentStatus": "fetched"
   },
   "inputHash": "f2131b90344be7c5b4e05421c257d961a74a0b0c538dd184481ee3e0ae2f8b15",
-  "requestPreparedAt": 1796540746205
+  "requestPreparedAt": 1796540746205,
+  "apiStartedAt": 1796540748257,
+  "actualModel": "gpt-6.1-sol",
+  "responseStatus": "completed",
+  "usage": {
+    "input_tokens": 1301,
+    "output_tokens": 99,
+    "total_tokens": 1400,
+    "cached_tokens": 1082,
+    "reasoning_tokens": 0
+  },
+  "referenceCostUsd": 0.0015362,
+  "result": {
+    "startsResetWatch": false,
+    "allowanceScope": "not_applicable",
+    "category": "unrelated",
+    "rationale": "取得済みの返信先は、アプリ内でDot通話が最前面に表示される機能の告知。「Huge!」はその反応で、使用量・リセット・有料プラン変更とは無関係。",
+    "confidence": 0.99,
+    "uncertainty": ""
+  },
+  "apiRequests": 1,
+  "apiCompletedAt": 1796540751071,
+  "elapsedMs": 5082,
+  "decidedAt": 1796540751071,
+  "detectedToDecisionMs": 16071
 }
