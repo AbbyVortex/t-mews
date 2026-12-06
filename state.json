@@ -1089,13 +1089,47 @@
         "notified": 0,
         "notification_status": "not_relevant",
         "detection_latency_seconds": 48
+      },
+      {
+        "id": "x:2129471889466957865",
+        "x_status_id": "2129471889466957865",
+        "canonical_url": "https://x.com/thsottiaux/status/2129471889466957865",
+        "fingerprint": "84ee105a1eaa1a7191dc72b4af9af4c1d6283b0f54d15dfe632c897b5c7961f2",
+        "published_at": 1796540636,
+        "detected_at": 1796540735,
+        "text": "@N1njaCodex ?",
+        "source": "fxtwitter",
+        "kind": "reply",
+        "classification": "IRRELEVANT",
+        "reason": "no usage reset or material allowance signal",
+        "baseline": 0,
+        "notified": 0,
+        "notification_status": "not_relevant",
+        "detection_latency_seconds": 99
+      },
+      {
+        "id": "x:2129471951475544275",
+        "x_status_id": "2129471951475544275",
+        "canonical_url": "https://x.com/thsottiaux/status/2129471951475544275",
+        "fingerprint": "30e9787329f223a6921972c0ac0bcbfc54b55f220f8325575365226fe9fafa20",
+        "published_at": 1796540651,
+        "detected_at": 1796540735,
+        "text": "@athyuttamre Huge!",
+        "source": "fxtwitter",
+        "kind": "reply",
+        "classification": "IRRELEVANT",
+        "reason": "no usage reset or material allowance signal",
+        "baseline": 0,
+        "notified": 0,
+        "notification_status": "not_relevant",
+        "detection_latency_seconds": 84
       }
     ],
     "source_health": [
       {
         "source": "fxtwitter",
         "state": "online",
-        "last_success_at": 1796540128,
+        "last_success_at": 1796540735,
         "last_failure_at": 1796534138,
         "offline_since": null,
         "failure_episodes": 1071,
@@ -1113,7 +1147,7 @@
       },
       {
         "key": "aiLiveQueue",
-        "value": "[]"
+        "value": "[{\"id\":\"x:2129471951475544275\",\"queuedAt\":1796540735,\"radar\":true},{\"id\":\"x:2129471889466957865\",\"queuedAt\":1796540735,\"radar\":true}]"
       },
       {
         "key": "baselineAt",
@@ -1129,7 +1163,7 @@
       },
       {
         "key": "lastSuccess",
-        "value": "1796540128"
+        "value": "1796540735"
       },
       {
         "key": "radarPublishedId",
@@ -1446,6 +1480,18 @@
         "event_type": "post_analysis",
         "created_at": 1796458535,
         "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"@AnthropicAI @merettm Everyone liked this\"}}"
+      },
+      {
+        "id": "analysis:x:2129471889466957865",
+        "event_type": "post_analysis",
+        "created_at": 1796540735,
+        "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"@N1njaCodex ?\"}}"
+      },
+      {
+        "id": "analysis:x:2129471951475544275",
+        "event_type": "post_analysis",
+        "created_at": 1796540735,
+        "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"@athyuttamre Huge!\"}}"
       },
       {
         "id": "notification:post:x:2124922313019953319",
@@ -2261,8 +2307,8 @@
   },
   "publicStatus": {
     "version": 1,
-    "lastRssSuccessAt": 1796540128,
-    "lastRssAttemptAt": 1796540128,
+    "lastRssSuccessAt": 1796540735,
+    "lastRssAttemptAt": 1796540735,
     "sourceState": "online",
     "error": null
   }
