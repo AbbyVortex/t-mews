@@ -38,5 +38,36 @@
       "display": null
     }
   },
-  "queuedAt": 1796543131
+  "queuedAt": 1796543131,
+  "input": {
+    "author": "thsottiaux",
+    "id": "x:2129481549313970616",
+    "url": "https://x.com/thsottiaux/status/2129481549313970616",
+    "publishedAt": 1796542939,
+    "text": "@mark_k @OpenAI Hi",
+    "related": [
+      {
+        "relation": "reply",
+        "id": "x:2129148216545251702",
+        "url": "https://x.com/mark_k/status/2129148216545251702",
+        "text": "Over 350 members in 24 hours! Our new @OpenAI Dots group chat on 𝕏 is growing like crazy.\n\nI knew people were excited about Dots, but I didn’t expect this many to show up on day one. There’s still so much to discover about what Dots can do, and now we’ve got a place to share tips, compare workflows, and see what everyone’s trying.\n\nLove Dots too? Leave a reply if you want in. 🫶",
+        "author": "mark_k",
+        "publishedAt": 1796463467,
+        "source": "fxtwitter-api-v2"
+      }
+    ],
+    "recentContext": [
+      {
+        "id": "x:2128395632465576043",
+        "url": "https://x.com/thsottiaux/status/2128395632465576043",
+        "text": "My dot just confirmed that the reset is done",
+        "publishedAt": 1796284037,
+        "author": "thsottiaux",
+        "source": "saved-history"
+      }
+    ],
+    "parentStatus": "fetched"
+  },
+  "inputHash": "c2c50238a19d0e1f8e480e6844e90c1d2680c30c638375c11ea1e66cd0b72436",
+  "requestPreparedAt": 1796543136084
 }
