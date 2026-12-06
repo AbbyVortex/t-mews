@@ -292,6 +292,40 @@
         "detection_latency_seconds": 1213351
       },
       {
+        "id": "x:2124277855131664869",
+        "x_status_id": "2124277855131664869",
+        "canonical_url": "https://x.com/thsottiaux/status/2124277855131664869",
+        "fingerprint": "1fd8b08d45b5104d6db0219455d259a4aa0b65cb2baf929993367bfae386270e",
+        "published_at": 1795302282,
+        "detected_at": 1796536533,
+        "text": "Going to check out this threads thing",
+        "source": "fxtwitter",
+        "kind": "post",
+        "classification": "IRRELEVANT",
+        "reason": "no usage reset or material allowance signal",
+        "baseline": 1,
+        "notified": 0,
+        "notification_status": "baseline",
+        "detection_latency_seconds": 1234251
+      },
+      {
+        "id": "x:2124322968499282388",
+        "x_status_id": "2124322968499282388",
+        "canonical_url": "https://x.com/thsottiaux/status/2124322968499282388",
+        "fingerprint": "0ad04cf20cdc58386f0a13c3bfe7183279204fc011c745d1af215453bf099029",
+        "published_at": 1795313038,
+        "detected_at": 1796536533,
+        "text": "Team is already preparing another big update, but how are things since yesterday’s update to the ChatGPT/Codex desktop app? What still requires attention and is not quite there?",
+        "source": "fxtwitter",
+        "kind": "post",
+        "classification": "IRRELEVANT",
+        "reason": "no usage reset or material allowance signal",
+        "baseline": 1,
+        "notified": 0,
+        "notification_status": "baseline",
+        "detection_latency_seconds": 1223495
+      },
+      {
         "id": "x:2124922313019953319",
         "x_status_id": "2124922313019953319",
         "canonical_url": "https://x.com/thsottiaux/status/2124922313019953319",
@@ -1061,7 +1095,7 @@
       {
         "source": "fxtwitter",
         "state": "online",
-        "last_success_at": 1796535931,
+        "last_success_at": 1796536533,
         "last_failure_at": 1796534138,
         "offline_since": null,
         "failure_episodes": 1071,
@@ -1095,7 +1129,7 @@
       },
       {
         "key": "lastSuccess",
-        "value": "1796535931"
+        "value": "1796536533"
       },
       {
         "key": "radarPublishedId",
@@ -1136,6 +1170,12 @@
         "event_type": "post_analysis",
         "created_at": 1796448938,
         "details": "{\"related\":[{\"xStatusId\":\"2123854751150625144\",\"url\":\"https://x.com/akshaynathan_/status/2123854751150625144\",\"author\":\"akshaynathan_\",\"relation\":\"quote\",\"text\":\"chatgpt app should feel much smoother. let us know where we can improve, lots more to do!\",\"provenance\":\"feed\"}],\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"First tweet from Akshay.\"}}"
+      },
+      {
+        "id": "analysis:x:2124322968499282388",
+        "event_type": "post_analysis",
+        "created_at": 1796536533,
+        "details": "{\"related\":[{\"xStatusId\":\"2123840812534452296\",\"url\":\"https://x.com/ajambrosino/status/2123840812534452296\",\"author\":\"ajambrosino\",\"relation\":\"quote\",\"text\":\"NEW: - ChatGPT Space for Plus! - new, simpler visual design across the app - huge performance improvements everywhere - completely rebuilt threads– better perf and design - redesigned Space home - much faster pages and slides - edit pages on mobile - more reliable Codex Remote m…\",\"provenance\":\"feed\"}],\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"Team is already preparing another big update, but how are things since yesterday’s update to the ChatGPT/Codex desktop app?\"}}"
       },
       {
         "id": "analysis:x:2124922313019953319",
@@ -2221,8 +2261,8 @@
   },
   "publicStatus": {
     "version": 1,
-    "lastRssSuccessAt": 1796535931,
-    "lastRssAttemptAt": 1796535931,
+    "lastRssSuccessAt": 1796536533,
+    "lastRssAttemptAt": 1796536533,
     "sourceState": "online",
     "error": null
   }
