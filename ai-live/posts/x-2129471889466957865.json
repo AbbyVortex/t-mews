@@ -38,5 +38,36 @@
       "display": null
     }
   },
-  "queuedAt": 1796540735
+  "queuedAt": 1796540735,
+  "input": {
+    "author": "thsottiaux",
+    "id": "x:2129471889466957865",
+    "url": "https://x.com/thsottiaux/status/2129471889466957865",
+    "publishedAt": 1796540636,
+    "text": "@N1njaCodex ?",
+    "related": [
+      {
+        "relation": "reply",
+        "id": "x:2129369655806713966",
+        "url": "https://x.com/N1njaCodex/status/2129369655806713966",
+        "text": "ChatGPT-6.3 Astra vs Claude Opus 5.6\n\nSame reference, same task\n\nGPT-6.3 Astra, 15 minutes and $5.38\nOpus 5.6, 21 minutes and $7.98\n\nWhose toy soldier looks closer to the reference?",
+        "author": "N1njaCodex",
+        "publishedAt": 1796516262,
+        "source": "fxtwitter-api-v2"
+      }
+    ],
+    "recentContext": [
+      {
+        "id": "x:2128395632465576043",
+        "url": "https://x.com/thsottiaux/status/2128395632465576043",
+        "text": "My dot just confirmed that the reset is done",
+        "publishedAt": 1796284037,
+        "author": "thsottiaux",
+        "source": "saved-history"
+      }
+    ],
+    "parentStatus": "fetched"
+  },
+  "inputHash": "ef4749129850b5a8ca16ca67a13b26d11cca9ba2f35ca8f42f6e1304130273c3",
+  "requestPreparedAt": 1796540745030
 }
