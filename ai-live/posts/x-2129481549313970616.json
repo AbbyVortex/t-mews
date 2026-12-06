@@ -1,9 +1,9 @@
 {
   "version": 1,
   "id": "x:2129481549313970616",
-  "status": "claimed",
+  "status": "decided",
   "createdAt": 1796543131,
-  "updatedAt": 1796543131,
+  "updatedAt": 1796543139,
   "model": "gpt-6.1-sol",
   "reasoning": "medium",
   "promptVersion": "tibo-live-20261127",
@@ -69,5 +69,29 @@
     "parentStatus": "fetched"
   },
   "inputHash": "c2c50238a19d0e1f8e480e6844e90c1d2680c30c638375c11ea1e66cd0b72436",
-  "requestPreparedAt": 1796543136084
+  "requestPreparedAt": 1796543136084,
+  "apiStartedAt": 1796543137282,
+  "actualModel": "gpt-6.1-sol",
+  "responseStatus": "completed",
+  "usage": {
+    "input_tokens": 1390,
+    "output_tokens": 82,
+    "total_tokens": 1472,
+    "cached_tokens": 1082,
+    "reasoning_tokens": 0
+  },
+  "referenceCostUsd": 0.0015442,
+  "result": {
+    "startsResetWatch": false,
+    "allowanceScope": "not_applicable",
+    "category": "unrelated",
+    "rationale": "Dotsのグループチャット紹介への挨拶で、リセット付与や利用枠・有料プラン変更に関する新情報はない。",
+    "confidence": 0.99,
+    "uncertainty": ""
+  },
+  "apiRequests": 1,
+  "apiCompletedAt": 1796543139827,
+  "elapsedMs": 3966,
+  "decidedAt": 1796543139827,
+  "detectedToDecisionMs": 8827
 }
