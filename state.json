@@ -1140,13 +1140,30 @@
         "notified": 0,
         "notification_status": "not_relevant",
         "detection_latency_seconds": 1061
+      },
+      {
+        "id": "x:2129481549313970616",
+        "x_status_id": "2129481549313970616",
+        "canonical_url": "https://x.com/thsottiaux/status/2129481549313970616",
+        "fingerprint": "3f91687e6d386124379fb5eb87b932d28b575cbc6918397e182b70cba0b05a71",
+        "published_at": 1796542939,
+        "detected_at": 1796543131,
+        "text": "@mark_k @OpenAI Hi",
+        "source": "fxtwitter",
+        "kind": "reply",
+        "classification": "IRRELEVANT",
+        "reason": "no usage reset or material allowance signal",
+        "baseline": 0,
+        "notified": 0,
+        "notification_status": "not_relevant",
+        "detection_latency_seconds": 192
       }
     ],
     "source_health": [
       {
         "source": "fxtwitter",
         "state": "online",
-        "last_success_at": 1796542537,
+        "last_success_at": 1796543131,
         "last_failure_at": 1796541937,
         "offline_since": null,
         "failure_episodes": 1072,
@@ -1164,7 +1181,7 @@
       },
       {
         "key": "aiLiveQueue",
-        "value": "[]"
+        "value": "[{\"id\":\"x:2129481549313970616\",\"queuedAt\":1796543131,\"radar\":true}]"
       },
       {
         "key": "baselineAt",
@@ -1180,7 +1197,7 @@
       },
       {
         "key": "lastSuccess",
-        "value": "1796542537"
+        "value": "1796543131"
       },
       {
         "key": "radarPublishedId",
@@ -1515,6 +1532,12 @@
         "event_type": "post_analysis",
         "created_at": 1796542537,
         "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"@aymanemsi What would you like the custom voice to be?\"}}"
+      },
+      {
+        "id": "analysis:x:2129481549313970616",
+        "event_type": "post_analysis",
+        "created_at": 1796543131,
+        "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"@mark_k @OpenAI Hi\"}}"
       },
       {
         "id": "notification:post:x:2124922313019953319",
@@ -2330,8 +2353,8 @@
   },
   "publicStatus": {
     "version": 1,
-    "lastRssSuccessAt": 1796542537,
-    "lastRssAttemptAt": 1796542537,
+    "lastRssSuccessAt": 1796543131,
+    "lastRssAttemptAt": 1796543131,
     "sourceState": "online",
     "error": null
   }
