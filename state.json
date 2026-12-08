@@ -1157,13 +1157,47 @@
         "notified": 0,
         "notification_status": "not_relevant",
         "detection_latency_seconds": 192
+      },
+      {
+        "id": "x:2130208982250008624",
+        "x_status_id": "2130208982250008624",
+        "canonical_url": "https://x.com/thsottiaux/status/2130208982250008624",
+        "fingerprint": "590f4bea6898809c3c61e1bd9ec755f69a46fa8184345f6f4248709254794c65",
+        "published_at": 1796716373,
+        "detected_at": 1796716538,
+        "text": "@rezoundous No comment",
+        "source": "fxtwitter",
+        "kind": "reply",
+        "classification": "IRRELEVANT",
+        "reason": "no usage reset or material allowance signal",
+        "baseline": 0,
+        "notified": 0,
+        "notification_status": "not_relevant",
+        "detection_latency_seconds": 165
+      },
+      {
+        "id": "x:2130209164953841732",
+        "x_status_id": "2130209164953841732",
+        "canonical_url": "https://x.com/thsottiaux/status/2130209164953841732",
+        "fingerprint": "e856606ded9740f3e0c0912bd7df1079c2c4cc4b61cbaabc9815b7318e18230d",
+        "published_at": 1796716416,
+        "detected_at": 1796716538,
+        "text": "Someone said \"big\" on slack, and I agree",
+        "source": "fxtwitter",
+        "kind": "post",
+        "classification": "IRRELEVANT",
+        "reason": "no usage reset or material allowance signal",
+        "baseline": 0,
+        "notified": 0,
+        "notification_status": "not_relevant",
+        "detection_latency_seconds": 122
       }
     ],
     "source_health": [
       {
         "source": "fxtwitter",
         "state": "online",
-        "last_success_at": 1796715929,
+        "last_success_at": 1796716538,
         "last_failure_at": 1796713540,
         "offline_since": null,
         "failure_episodes": 1108,
@@ -1181,7 +1215,7 @@
       },
       {
         "key": "aiLiveQueue",
-        "value": "[]"
+        "value": "[{\"id\":\"x:2130209164953841732\",\"queuedAt\":1796716538,\"radar\":true},{\"id\":\"x:2130208982250008624\",\"queuedAt\":1796716538,\"radar\":true}]"
       },
       {
         "key": "baselineAt",
@@ -1197,7 +1231,7 @@
       },
       {
         "key": "lastSuccess",
-        "value": "1796715929"
+        "value": "1796716538"
       },
       {
         "key": "radarPublishedId",
@@ -1520,6 +1554,18 @@
         "event_type": "post_analysis",
         "created_at": 1796543131,
         "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"@mark_k @OpenAI Hi\"}}"
+      },
+      {
+        "id": "analysis:x:2130208982250008624",
+        "event_type": "post_analysis",
+        "created_at": 1796716538,
+        "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"@rezoundous No comment\"}}"
+      },
+      {
+        "id": "analysis:x:2130209164953841732",
+        "event_type": "post_analysis",
+        "created_at": 1796716538,
+        "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"Someone said \\\"big\\\" on slack, and I agree\"}}"
       },
       {
         "id": "notification:post:x:2125299248782778588",
@@ -2329,8 +2375,8 @@
   },
   "publicStatus": {
     "version": 1,
-    "lastRssSuccessAt": 1796715929,
-    "lastRssAttemptAt": 1796715929,
+    "lastRssSuccessAt": 1796716538,
+    "lastRssAttemptAt": 1796716538,
     "sourceState": "online",
     "error": null
   }
