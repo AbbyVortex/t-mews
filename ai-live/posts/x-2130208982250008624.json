@@ -29,5 +29,27 @@
       "display": null
     }
   },
-  "queuedAt": 1796716538
+  "queuedAt": 1796716538,
+  "input": {
+    "author": "thsottiaux",
+    "id": "x:2130208982250008624",
+    "url": "https://x.com/thsottiaux/status/2130208982250008624",
+    "publishedAt": 1796716373,
+    "text": "@rezoundous No comment",
+    "related": [
+      {
+        "relation": "reply",
+        "id": "x:2130191394883219829",
+        "url": "https://x.com/rezoundous/status/2130191394883219829",
+        "text": "\"I'm currently routed to GPT-6.3 and ITS INSANE\"\n\nTibo: ???",
+        "author": "rezoundous",
+        "publishedAt": 1796712180,
+        "source": "fxtwitter-api-v2"
+      }
+    ],
+    "recentContext": [],
+    "parentStatus": "fetched"
+  },
+  "inputHash": "51c97ac741c508d9e2c08027831adfd47bdf2bc9c81d399c4090e9606b964a73",
+  "requestPreparedAt": 1796716546600
 }
