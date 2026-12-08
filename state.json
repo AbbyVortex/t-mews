@@ -1191,13 +1191,30 @@
         "notified": 0,
         "notification_status": "not_relevant",
         "detection_latency_seconds": 122
+      },
+      {
+        "id": "x:2130434334427644194",
+        "x_status_id": "2130434334427644194",
+        "canonical_url": "https://x.com/thsottiaux/status/2130434334427644194",
+        "fingerprint": "e4b442e7ed2a58685032f92665a366fbe5f16f9962d53213de4e8631c1a10906",
+        "published_at": 1796770101,
+        "detected_at": 1796770529,
+        "text": "You've dotmail",
+        "source": "fxtwitter",
+        "kind": "post",
+        "classification": "IRRELEVANT",
+        "reason": "no usage reset or material allowance signal",
+        "baseline": 0,
+        "notified": 0,
+        "notification_status": "not_relevant",
+        "detection_latency_seconds": 428
       }
     ],
     "source_health": [
       {
         "source": "fxtwitter",
         "state": "online",
-        "last_success_at": 1796769937,
+        "last_success_at": 1796770529,
         "last_failure_at": 1796768731,
         "offline_since": null,
         "failure_episodes": 1117,
@@ -1215,7 +1232,7 @@
       },
       {
         "key": "aiLiveQueue",
-        "value": "[]"
+        "value": "[{\"id\":\"x:2130434334427644194\",\"queuedAt\":1796770529,\"radar\":true}]"
       },
       {
         "key": "baselineAt",
@@ -1231,7 +1248,7 @@
       },
       {
         "key": "lastSuccess",
-        "value": "1796769937"
+        "value": "1796770529"
       },
       {
         "key": "radarPublishedId",
@@ -1566,6 +1583,12 @@
         "event_type": "post_analysis",
         "created_at": 1796716538,
         "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"Someone said \\\"big\\\" on slack, and I agree\"}}"
+      },
+      {
+        "id": "analysis:x:2130434334427644194",
+        "event_type": "post_analysis",
+        "created_at": 1796770529,
+        "details": "{\"related\":[{\"xStatusId\":\"2130424188087533570\",\"url\":\"https://x.com/ChatGPT/status/2130424188087533570\",\"author\":\"ChatGPT\",\"relation\":\"quote\",\"text\":\"You’ve got dotmail! Your dot can now have its own email address. Email it a task, forward it a message, or cc it on a thread, and your dot can do the work and reply from its own email. Rolling out today for Pro and Business users, and in preview for Enterprise. To get started, j…\",\"provenance\":\"feed\"}],\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"You've dotmail\"}}"
       },
       {
         "id": "notification:post:x:2125299248782778588",
@@ -2375,8 +2398,8 @@
   },
   "publicStatus": {
     "version": 1,
-    "lastRssSuccessAt": 1796769937,
-    "lastRssAttemptAt": 1796769937,
+    "lastRssSuccessAt": 1796770529,
+    "lastRssAttemptAt": 1796770529,
     "sourceState": "online",
     "error": null
   }
