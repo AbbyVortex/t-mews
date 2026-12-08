@@ -39,5 +39,27 @@
       "display": null
     }
   },
-  "queuedAt": 1796770529
+  "queuedAt": 1796770529,
+  "input": {
+    "author": "thsottiaux",
+    "id": "x:2130434334427644194",
+    "url": "https://x.com/thsottiaux/status/2130434334427644194",
+    "publishedAt": 1796770101,
+    "text": "You've dotmail",
+    "related": [
+      {
+        "relation": "quote",
+        "text": "You’ve got dotmail! Your dot can now have its own email address. Email it a task, forward it a message, or cc it on a thread, and your dot can do the work and reply from its own email. Rolling out today for Pro and Business users, and in preview for Enterprise. To get started, j…",
+        "author": "ChatGPT",
+        "id": "x:2130424188087533570",
+        "url": "https://x.com/ChatGPT/status/2130424188087533570",
+        "publishedAt": null,
+        "source": "feed"
+      }
+    ],
+    "recentContext": [],
+    "parentStatus": "not_applicable;quote:x:2130424188087533570=present"
+  },
+  "inputHash": "f8f068d9a972bce2566461d9e4e1e3d9f77602e523f7f9af472c34e00e491e03",
+  "requestPreparedAt": 1796770534915
 }
