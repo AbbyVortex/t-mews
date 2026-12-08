@@ -326,108 +326,6 @@
         "detection_latency_seconds": 1223495
       },
       {
-        "id": "x:2124922313019953319",
-        "x_status_id": "2124922313019953319",
-        "canonical_url": "https://x.com/thsottiaux/status/2124922313019953319",
-        "fingerprint": "59bced4a439a5593dd8889a142d6987c4ad7ccdc44bec286b062535fb489c060",
-        "published_at": 1795455933,
-        "detected_at": 1795455938,
-        "text": "New ChatGPT Business workspaces created by Nov 30 get double the included usage for every seat type through Dec 31. \n\nAlready on Business? We will have a gift for you, too. Stay tuned 👀",
-        "source": "fxtwitter",
-        "kind": "post",
-        "classification": "IRRELEVANT",
-        "reason": "no usage reset or material allowance signal",
-        "baseline": 0,
-        "notified": 1,
-        "notification_status": "sent",
-        "detection_latency_seconds": 5
-      },
-      {
-        "id": "x:2124922412219486443",
-        "x_status_id": "2124922412219486443",
-        "canonical_url": "https://x.com/thsottiaux/status/2124922412219486443",
-        "fingerprint": "e592d991dab2ca380ebfbd84a7ad3a1a64753b3245c2616fedb29e24557eb4b5",
-        "published_at": 1795455956,
-        "detected_at": 1795456532,
-        "text": "Sign up for ChatGPT Business: https://chatgpt.com/pricing/?type=team",
-        "source": "fxtwitter",
-        "kind": "post",
-        "classification": "IRRELEVANT",
-        "reason": "no usage reset or material allowance signal",
-        "baseline": 0,
-        "notified": 0,
-        "notification_status": "not_relevant",
-        "detection_latency_seconds": 576
-      },
-      {
-        "id": "x:2124923055072043052",
-        "x_status_id": "2124923055072043052",
-        "canonical_url": "https://x.com/thsottiaux/status/2124923055072043052",
-        "fingerprint": "ba0864a6889111f6145f88749ab143eae4ce3748fedf5816dbc71bd8f4d0825c",
-        "published_at": 1795456110,
-        "detected_at": 1795456532,
-        "text": "Inside OpenAI, dots are quickly becoming the primary way to get things done. We have dots building the dots system.",
-        "source": "fxtwitter",
-        "kind": "post",
-        "classification": "IRRELEVANT",
-        "reason": "no usage reset or material allowance signal",
-        "baseline": 0,
-        "notified": 0,
-        "notification_status": "not_relevant",
-        "detection_latency_seconds": 422
-      },
-      {
-        "id": "x:2124923142762361133",
-        "x_status_id": "2124923142762361133",
-        "canonical_url": "https://x.com/thsottiaux/status/2124923142762361133",
-        "fingerprint": "a0afa01b69c2d886dbd2a7b6aa53a2df46b8bd8caa54292e7f6f6e75bec0e0d0",
-        "published_at": 1795456131,
-        "detected_at": 1795456532,
-        "text": "@charliermarsh Charlie is in the hunt",
-        "source": "fxtwitter",
-        "kind": "reply",
-        "classification": "IRRELEVANT",
-        "reason": "no usage reset or material allowance signal",
-        "baseline": 0,
-        "notified": 0,
-        "notification_status": "not_relevant",
-        "detection_latency_seconds": 401
-      },
-      {
-        "id": "x:2124998553856844186",
-        "x_status_id": "2124998553856844186",
-        "canonical_url": "https://x.com/thsottiaux/status/2124998553856844186",
-        "fingerprint": "38959ce3becd1633514cab1827fef62a47351daad7ba9e63732a45250113d66e",
-        "published_at": 1795474110,
-        "detected_at": 1795474539,
-        "text": "You should feel a significant jump in quality of answers on ChatGPT once rolled out to you.\n\nTogether with all the investments we are making across simplifying the app, making it faster and merging chat & work, it's going to be quite the improvement in day to day experience by the end of the year.",
-        "source": "fxtwitter",
-        "kind": "post",
-        "classification": "IRRELEVANT",
-        "reason": "no usage reset or material allowance signal",
-        "baseline": 0,
-        "notified": 0,
-        "notification_status": "not_relevant",
-        "detection_latency_seconds": 429
-      },
-      {
-        "id": "x:2125027477877887231",
-        "x_status_id": "2125027477877887231",
-        "canonical_url": "https://x.com/thsottiaux/status/2125027477877887231",
-        "fingerprint": "d8631c47c34e9a2f4b295d8eeb916271951ff5c85d99867e251729757f86b540",
-        "published_at": 1795481006,
-        "detected_at": 1795481133,
-        "text": "Worth listening to if you're curious what goes on in the minds of the people at OpenAI who are obsessively trying to patch all the flaws in OSS software and infrastructure we all rely on",
-        "source": "fxtwitter",
-        "kind": "post",
-        "classification": "IRRELEVANT",
-        "reason": "no usage reset or material allowance signal",
-        "baseline": 0,
-        "notified": 0,
-        "notification_status": "not_relevant",
-        "detection_latency_seconds": 127
-      },
-      {
         "id": "x:2125141302501417232",
         "x_status_id": "2125141302501417232",
         "canonical_url": "https://x.com/thsottiaux/status/2125141302501417232",
@@ -1163,7 +1061,7 @@
       {
         "source": "fxtwitter",
         "state": "online",
-        "last_success_at": 1796708129,
+        "last_success_at": 1796708739,
         "last_failure_at": 1796697340,
         "offline_since": null,
         "failure_episodes": 1107,
@@ -1193,11 +1091,11 @@
       },
       {
         "key": "lastCleanup",
-        "value": "1796622337"
+        "value": "1796708739"
       },
       {
         "key": "lastSuccess",
-        "value": "1796708129"
+        "value": "1796708739"
       },
       {
         "key": "radarPublishedId",
@@ -1244,42 +1142,6 @@
         "event_type": "post_analysis",
         "created_at": 1796536533,
         "details": "{\"related\":[{\"xStatusId\":\"2123840812534452296\",\"url\":\"https://x.com/ajambrosino/status/2123840812534452296\",\"author\":\"ajambrosino\",\"relation\":\"quote\",\"text\":\"NEW: - ChatGPT Space for Plus! - new, simpler visual design across the app - huge performance improvements everywhere - completely rebuilt threads– better perf and design - redesigned Space home - much faster pages and slides - edit pages on mobile - more reliable Codex Remote m…\",\"provenance\":\"feed\"}],\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"Team is already preparing another big update, but how are things since yesterday’s update to the ChatGPT/Codex desktop app?\"}}"
-      },
-      {
-        "id": "analysis:x:2124922313019953319",
-        "event_type": "post_analysis",
-        "created_at": 1795455938,
-        "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"evidence\":\"New ChatGPT Business workspaces created by Nov 30 get double the included usage for every seat type through Dec 31.\"}}"
-      },
-      {
-        "id": "analysis:x:2124922412219486443",
-        "event_type": "post_analysis",
-        "created_at": 1795456532,
-        "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"evidence\":\"Sign up for ChatGPT Business: https://chatgpt.com/pricing/?type=team\"}}"
-      },
-      {
-        "id": "analysis:x:2124923055072043052",
-        "event_type": "post_analysis",
-        "created_at": 1795456532,
-        "details": "{\"related\":[{\"xStatusId\":\"2124862749247189124\",\"url\":\"https://x.com/_samirism/status/2124862749247189124\",\"author\":\"_samirism\",\"relation\":\"quote\",\"text\":\"quick recap of dots improvements we rolled out over the past few days, starting with a new home for your dot in the latest ChatGPT app.\",\"provenance\":\"feed\"}],\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"evidence\":\"Inside OpenAI, dots are quickly becoming the primary way to get things done.\"}}"
-      },
-      {
-        "id": "analysis:x:2124923142762361133",
-        "event_type": "post_analysis",
-        "created_at": 1795456532,
-        "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"evidence\":\"@charliermarsh Charlie is in the hunt\"}}"
-      },
-      {
-        "id": "analysis:x:2124998553856844186",
-        "event_type": "post_analysis",
-        "created_at": 1795474539,
-        "details": "{\"related\":[{\"xStatusId\":\"2124942186425069836\",\"url\":\"https://x.com/ChatGPT/status/2124942186425069836\",\"author\":\"ChatGPT\",\"relation\":\"quote\",\"text\":\"We’re rolling out a version of GPT-6.2 Sol in the Chat tab, optimized for everyday conversation. It’s much better at handling complex requests, especially when you give it detailed instructions or ask it to find information online. A few improvements you might notice in everyday…\",\"provenance\":\"feed\"}],\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"evidence\":\"You should feel a significant jump in quality of answers on ChatGPT once rolled out to you.\"}}"
-      },
-      {
-        "id": "analysis:x:2125027477877887231",
-        "event_type": "post_analysis",
-        "created_at": 1795481133,
-        "details": "{\"related\":[{\"xStatusId\":\"2125007927098699827\",\"url\":\"https://x.com/OpenAI/status/2125007927098699827\",\"author\":\"OpenAI\",\"relation\":\"quote\",\"text\":\"In one run, GPT-6 Cyber helped us validate 948 Linux kernel bugs that could grant local root access and generate patches for review. Our researchers @clintgibler and @ky1ebot share their findings and how they worked with maintainers to get fixes upstream. Read the research: http…\",\"provenance\":\"feed\"}],\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"evidence\":\"Worth listening to if you're curious what goes on in the minds of the people at OpenAI who are obsessively trying to patch all the flaws in OSS software and infrastructure we all rely on\"}}"
       },
       {
         "id": "analysis:x:2125141302501417232",
@@ -1538,12 +1400,6 @@
         "event_type": "post_analysis",
         "created_at": 1796543131,
         "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"@mark_k @OpenAI Hi\"}}"
-      },
-      {
-        "id": "notification:post:x:2124922313019953319",
-        "event_type": "notification_sent",
-        "created_at": 1795455957,
-        "details": "{\"kind\":\"alert\",\"postId\":\"x:2124922313019953319\"}"
       },
       {
         "id": "notification:post:x:2125299248782778588",
@@ -2353,8 +2209,8 @@
   },
   "publicStatus": {
     "version": 1,
-    "lastRssSuccessAt": 1796708129,
-    "lastRssAttemptAt": 1796708129,
+    "lastRssSuccessAt": 1796708739,
+    "lastRssAttemptAt": 1796708739,
     "sourceState": "online",
     "error": null
   }
