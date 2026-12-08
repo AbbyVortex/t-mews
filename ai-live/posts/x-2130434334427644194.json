@@ -1,0 +1,43 @@
+{
+  "version": 1,
+  "id": "x:2130434334427644194",
+  "status": "claimed",
+  "createdAt": 1796770529,
+  "updatedAt": 1796770529,
+  "model": "gpt-6.1-sol",
+  "reasoning": "medium",
+  "promptVersion": "tibo-live-20261127",
+  "machine": {
+    "classification": "IRRELEVANT",
+    "notify": false,
+    "reason": "no usage reset or material allowance signal",
+    "allowanceScope": "unknown",
+    "evidence": "You've dotmail"
+  },
+  "candidate": {
+    "id": "x:2130434334427644194",
+    "url": "https://x.com/thsottiaux/status/2130434334427644194",
+    "text": "You've dotmail",
+    "related": [
+      {
+        "relation": "quote",
+        "text": "You’ve got dotmail! Your dot can now have its own email address. Email it a task, forward it a message, or cc it on a thread, and your dot can do the work and reply from its own email. Rolling out today for Pro and Business users, and in preview for Enterprise. To get started, j…",
+        "author": "ChatGPT",
+        "id": "x:2130424188087533570",
+        "url": "https://x.com/ChatGPT/status/2130424188087533570",
+        "publishedAt": null,
+        "source": "feed"
+      }
+    ],
+    "publishedAt": 1796770101,
+    "kind": "post",
+    "discoveredAt": 1796770529,
+    "recentContext": [],
+    "rule": {
+      "classification": "IRRELEVANT",
+      "notify": false,
+      "display": null
+    }
+  },
+  "queuedAt": 1796770529
+}
