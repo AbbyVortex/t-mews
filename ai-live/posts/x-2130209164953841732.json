@@ -29,5 +29,17 @@
       "display": null
     }
   },
-  "queuedAt": 1796716538
+  "queuedAt": 1796716538,
+  "input": {
+    "author": "thsottiaux",
+    "id": "x:2130209164953841732",
+    "url": "https://x.com/thsottiaux/status/2130209164953841732",
+    "publishedAt": 1796716416,
+    "text": "Someone said \"big\" on slack, and I agree",
+    "related": [],
+    "recentContext": [],
+    "parentStatus": "not_applicable"
+  },
+  "inputHash": "27215ff81dd3fd78ac56dd4c06b2ac7e84b8580d0c328b78c02f5adb0fb4828c",
+  "requestPreparedAt": 1796716545114
 }
