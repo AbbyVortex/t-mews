@@ -1214,7 +1214,7 @@
       {
         "source": "fxtwitter",
         "state": "online",
-        "last_success_at": 1796790331,
+        "last_success_at": 1796790931,
         "last_failure_at": 1796788537,
         "offline_since": null,
         "failure_episodes": 1123,
@@ -1248,7 +1248,7 @@
       },
       {
         "key": "lastSuccess",
-        "value": "1796790331"
+        "value": "1796790931"
       },
       {
         "key": "radarPublishedId",
@@ -2398,8 +2398,8 @@
   },
   "publicStatus": {
     "version": 1,
-    "lastRssSuccessAt": 1796790331,
-    "lastRssAttemptAt": 1796790331,
+    "lastRssSuccessAt": 1796790931,
+    "lastRssAttemptAt": 1796790931,
     "sourceState": "online",
     "error": null
   }
