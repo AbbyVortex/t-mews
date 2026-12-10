@@ -1225,17 +1225,51 @@
         "notified": 0,
         "notification_status": "not_relevant",
         "detection_latency_seconds": 267
+      },
+      {
+        "id": "x:2131156698006159392",
+        "x_status_id": "2131156698006159392",
+        "canonical_url": "https://x.com/thsottiaux/status/2131156698006159392",
+        "fingerprint": "1c08a6c03250ecea9b5dc793e433626f3d80ee00423608f1268cc5b50b63f444",
+        "published_at": 1796942326,
+        "detected_at": 1796945130,
+        "text": "Entering an era of leaps and breakthroughs",
+        "source": "fxtwitter",
+        "kind": "post",
+        "classification": "IRRELEVANT",
+        "reason": "no usage reset or material allowance signal",
+        "baseline": 0,
+        "notified": 0,
+        "notification_status": "not_relevant",
+        "detection_latency_seconds": 2804
+      },
+      {
+        "id": "x:2131157105940038072",
+        "x_status_id": "2131157105940038072",
+        "canonical_url": "https://x.com/thsottiaux/status/2131157105940038072",
+        "fingerprint": "7e8dfe1cb8ea8ec188b1b018268f4732b529785c1b6bef9ab950ed0832f34c9b",
+        "published_at": 1796942423,
+        "detected_at": 1796945130,
+        "text": "What else should we improvel?",
+        "source": "fxtwitter",
+        "kind": "post",
+        "classification": "IRRELEVANT",
+        "reason": "no usage reset or material allowance signal",
+        "baseline": 0,
+        "notified": 0,
+        "notification_status": "not_relevant",
+        "detection_latency_seconds": 2707
       }
     ],
     "source_health": [
       {
         "source": "fxtwitter",
-        "state": "offline",
-        "last_success_at": 1796934933,
+        "state": "online",
+        "last_success_at": 1796945130,
         "last_failure_at": 1796944542,
-        "offline_since": 1796935537,
+        "offline_since": null,
         "failure_episodes": 1150,
-        "error": "http_500"
+        "error": null
       }
     ],
     "state": [
@@ -1249,7 +1283,7 @@
       },
       {
         "key": "aiLiveQueue",
-        "value": "[]"
+        "value": "[{\"id\":\"x:2131157105940038072\",\"queuedAt\":1796945130,\"radar\":true},{\"id\":\"x:2131156698006159392\",\"queuedAt\":1796945130,\"radar\":true}]"
       },
       {
         "key": "baselineAt",
@@ -1265,11 +1299,7 @@
       },
       {
         "key": "lastSuccess",
-        "value": "1796934933"
-      },
-      {
-        "key": "outage",
-        "value": "1796935537"
+        "value": "1796945130"
       },
       {
         "key": "radarPublishedId",
@@ -1568,6 +1598,18 @@
         "event_type": "post_analysis",
         "created_at": 1796879142,
         "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"@utsav_sha @OpenAI Welcome!!\"}}"
+      },
+      {
+        "id": "analysis:x:2131156698006159392",
+        "event_type": "post_analysis",
+        "created_at": 1796945130,
+        "details": "{\"related\":[{\"xStatusId\":\"2131129311134650805\",\"url\":\"https://x.com/OpenAI/status/2131129311134650805\",\"author\":\"OpenAI\",\"relation\":\"quote\",\"text\":\"GPT-6.2 Astra wrote its own software to analyze raw cryo-electron microscopy images into a 3D map of a protein in hours—an analysis that usually takes weeks. Its maps capture fine molecular details that can help scientists understand how drugs bind to proteins and guide the desi…\",\"provenance\":\"feed\"}],\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"Entering an era of leaps and breakthroughs\"}}"
+      },
+      {
+        "id": "analysis:x:2131157105940038072",
+        "event_type": "post_analysis",
+        "created_at": 1796945130,
+        "details": "{\"related\":[{\"xStatusId\":\"2131080065643667891\",\"url\":\"https://x.com/edbayes/status/2131080065643667891\",\"author\":\"edbayes\",\"relation\":\"quote\",\"text\":\"🧼 lots of simplifications in today's release across chatgpt/codex web and desktop including: - simplified visual design and IA - recents now includes artifacts like pages and slides - fully customizable left sidebar - lots of convo cleanup - should feel snappier and smoother - …\",\"provenance\":\"feed\"}],\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"What else should we improvel?\"}}"
       },
       {
         "id": "notification:post:x:2125853628250599730",
@@ -2365,9 +2407,9 @@
   },
   "publicStatus": {
     "version": 1,
-    "lastRssSuccessAt": 1796934933,
-    "lastRssAttemptAt": 1796944542,
-    "sourceState": "offline",
-    "error": "http_500"
+    "lastRssSuccessAt": 1796945130,
+    "lastRssAttemptAt": 1796945130,
+    "sourceState": "online",
+    "error": null
   }
 }
