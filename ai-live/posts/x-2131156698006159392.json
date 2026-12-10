@@ -1,0 +1,43 @@
+{
+  "version": 1,
+  "id": "x:2131156698006159392",
+  "status": "claimed",
+  "createdAt": 1796945130,
+  "updatedAt": 1796945130,
+  "model": "gpt-6.1-sol",
+  "reasoning": "medium",
+  "promptVersion": "tibo-live-20261127",
+  "machine": {
+    "classification": "IRRELEVANT",
+    "notify": false,
+    "reason": "no usage reset or material allowance signal",
+    "allowanceScope": "unknown",
+    "evidence": "Entering an era of leaps and breakthroughs"
+  },
+  "candidate": {
+    "id": "x:2131156698006159392",
+    "url": "https://x.com/thsottiaux/status/2131156698006159392",
+    "text": "Entering an era of leaps and breakthroughs",
+    "related": [
+      {
+        "relation": "quote",
+        "text": "GPT-6.2 Astra wrote its own software to analyze raw cryo-electron microscopy images into a 3D map of a protein in hours—an analysis that usually takes weeks. Its maps capture fine molecular details that can help scientists understand how drugs bind to proteins and guide the desi…",
+        "author": "OpenAI",
+        "id": "x:2131129311134650805",
+        "url": "https://x.com/OpenAI/status/2131129311134650805",
+        "publishedAt": null,
+        "source": "feed"
+      }
+    ],
+    "publishedAt": 1796942326,
+    "kind": "post",
+    "discoveredAt": 1796945130,
+    "recentContext": [],
+    "rule": {
+      "classification": "IRRELEVANT",
+      "notify": false,
+      "display": null
+    }
+  },
+  "queuedAt": 1796945130
+}
