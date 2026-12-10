@@ -39,5 +39,27 @@
       "display": null
     }
   },
-  "queuedAt": 1796945130
+  "queuedAt": 1796945130,
+  "input": {
+    "author": "thsottiaux",
+    "id": "x:2131156698006159392",
+    "url": "https://x.com/thsottiaux/status/2131156698006159392",
+    "publishedAt": 1796942326,
+    "text": "Entering an era of leaps and breakthroughs",
+    "related": [
+      {
+        "relation": "quote",
+        "text": "GPT-6.2 Astra wrote its own software to analyze raw cryo-electron microscopy images into a 3D map of a protein in hours—an analysis that usually takes weeks. Its maps capture fine molecular details that can help scientists understand how drugs bind to proteins and guide the desi…",
+        "author": "OpenAI",
+        "id": "x:2131129311134650805",
+        "url": "https://x.com/OpenAI/status/2131129311134650805",
+        "publishedAt": null,
+        "source": "feed"
+      }
+    ],
+    "recentContext": [],
+    "parentStatus": "not_applicable;quote:x:2131129311134650805=present"
+  },
+  "inputHash": "ec50d02877749366e68835fc1ee9ef69ea691419859fcb8b22cf8a241b92d703",
+  "requestPreparedAt": 1796945136875
 }
