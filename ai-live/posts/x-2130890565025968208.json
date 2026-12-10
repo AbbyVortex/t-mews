@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "id": "x:2130890565025968208",
+  "status": "claimed",
+  "createdAt": 1796879142,
+  "updatedAt": 1796879142,
+  "model": "gpt-6.1-sol",
+  "reasoning": "medium",
+  "promptVersion": "tibo-live-20261127",
+  "machine": {
+    "classification": "IRRELEVANT",
+    "notify": false,
+    "reason": "no usage reset or material allowance signal",
+    "allowanceScope": "unknown",
+    "evidence": "@utsav_sha @OpenAI Welcome!!"
+  },
+  "candidate": {
+    "id": "x:2130890565025968208",
+    "url": "https://x.com/thsottiaux/status/2130890565025968208",
+    "text": "@utsav_sha @OpenAI Welcome!!",
+    "related": [],
+    "publishedAt": 1796878875,
+    "kind": "reply",
+    "discoveredAt": 1796879142,
+    "recentContext": [],
+    "rule": {
+      "classification": "IRRELEVANT",
+      "notify": false,
+      "display": null
+    }
+  },
+  "queuedAt": 1796879142
+}
