@@ -39,5 +39,27 @@
       "display": null
     }
   },
-  "queuedAt": 1796945130
+  "queuedAt": 1796945130,
+  "input": {
+    "author": "thsottiaux",
+    "id": "x:2131157105940038072",
+    "url": "https://x.com/thsottiaux/status/2131157105940038072",
+    "publishedAt": 1796942423,
+    "text": "What else should we improvel?",
+    "related": [
+      {
+        "relation": "quote",
+        "text": "🧼 lots of simplifications in today's release across chatgpt/codex web and desktop including: - simplified visual design and IA - recents now includes artifacts like pages and slides - fully customizable left sidebar - lots of convo cleanup - should feel snappier and smoother - …",
+        "author": "edbayes",
+        "id": "x:2131080065643667891",
+        "url": "https://x.com/edbayes/status/2131080065643667891",
+        "publishedAt": null,
+        "source": "feed"
+      }
+    ],
+    "recentContext": [],
+    "parentStatus": "not_applicable;quote:x:2131080065643667891=present"
+  },
+  "inputHash": "99bd453607bac5010a187da3ca87b125a1c24c0daa446117c6d836c22aaf614d",
+  "requestPreparedAt": 1796945138257
 }
