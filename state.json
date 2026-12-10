@@ -1208,13 +1208,30 @@
         "notified": 0,
         "notification_status": "not_relevant",
         "detection_latency_seconds": 428
+      },
+      {
+        "id": "x:2130890565025968208",
+        "x_status_id": "2130890565025968208",
+        "canonical_url": "https://x.com/thsottiaux/status/2130890565025968208",
+        "fingerprint": "14626ff6f901678f91d6bbef26363b110121f089f65c048e361cc3f277be5810",
+        "published_at": 1796878875,
+        "detected_at": 1796879142,
+        "text": "@utsav_sha @OpenAI Welcome!!",
+        "source": "fxtwitter",
+        "kind": "reply",
+        "classification": "IRRELEVANT",
+        "reason": "no usage reset or material allowance signal",
+        "baseline": 0,
+        "notified": 0,
+        "notification_status": "not_relevant",
+        "detection_latency_seconds": 267
       }
     ],
     "source_health": [
       {
         "source": "fxtwitter",
         "state": "online",
-        "last_success_at": 1796878530,
+        "last_success_at": 1796879142,
         "last_failure_at": 1796873735,
         "offline_since": null,
         "failure_episodes": 1141,
@@ -1232,7 +1249,7 @@
       },
       {
         "key": "aiLiveQueue",
-        "value": "[]"
+        "value": "[{\"id\":\"x:2130890565025968208\",\"queuedAt\":1796879142,\"radar\":true}]"
       },
       {
         "key": "baselineAt",
@@ -1248,7 +1265,7 @@
       },
       {
         "key": "lastSuccess",
-        "value": "1796878530"
+        "value": "1796879142"
       },
       {
         "key": "radarPublishedId",
@@ -1559,6 +1576,12 @@
         "event_type": "post_analysis",
         "created_at": 1796770529,
         "details": "{\"related\":[{\"xStatusId\":\"2130424188087533570\",\"url\":\"https://x.com/ChatGPT/status/2130424188087533570\",\"author\":\"ChatGPT\",\"relation\":\"quote\",\"text\":\"You’ve got dotmail! Your dot can now have its own email address. Email it a task, forward it a message, or cc it on a thread, and your dot can do the work and reply from its own email. Rolling out today for Pro and Business users, and in preview for Enterprise. To get started, j…\",\"provenance\":\"feed\"}],\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"You've dotmail\"}}"
+      },
+      {
+        "id": "analysis:x:2130890565025968208",
+        "event_type": "post_analysis",
+        "created_at": 1796879142,
+        "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"@utsav_sha @OpenAI Welcome!!\"}}"
       },
       {
         "id": "notification:post:x:2125784147889393806",
@@ -2362,8 +2385,8 @@
   },
   "publicStatus": {
     "version": 1,
-    "lastRssSuccessAt": 1796878530,
-    "lastRssAttemptAt": 1796878530,
+    "lastRssSuccessAt": 1796879142,
+    "lastRssAttemptAt": 1796879142,
     "sourceState": "online",
     "error": null
   }
