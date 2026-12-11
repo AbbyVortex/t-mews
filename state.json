@@ -1344,13 +1344,64 @@
         "notified": 0,
         "notification_status": "not_relevant",
         "detection_latency_seconds": 281
+      },
+      {
+        "id": "x:2131491465356619941",
+        "x_status_id": "2131491465356619941",
+        "canonical_url": "https://x.com/thsottiaux/status/2131491465356619941",
+        "fingerprint": "1b3675beb5dfaa805578f2695913b2b00fb106326af4f014923cbe22d4e8ef3f",
+        "published_at": 1797022141,
+        "detected_at": 1797022532,
+        "text": "@trq212 Le GPT 6.3",
+        "source": "fxtwitter",
+        "kind": "reply",
+        "classification": "IRRELEVANT",
+        "reason": "no usage reset or material allowance signal",
+        "baseline": 0,
+        "notified": 0,
+        "notification_status": "not_relevant",
+        "detection_latency_seconds": 391
+      },
+      {
+        "id": "x:2131491903376175315",
+        "x_status_id": "2131491903376175315",
+        "canonical_url": "https://x.com/thsottiaux/status/2131491903376175315",
+        "fingerprint": "6ba326b207cce6290246e9f3668626b6371dabdf3fc52ae12920bfe2a42649c1",
+        "published_at": 1797022245,
+        "detected_at": 1797022532,
+        "text": "When we gave Ben access, I couldn't quite believe what he was able to do with the model in just 24 hours. This was one of the most fun launches to work on in a while.\n\nEveryone internally also got quite distracted making games.",
+        "source": "fxtwitter",
+        "kind": "post",
+        "classification": "IRRELEVANT",
+        "reason": "no usage reset or material allowance signal",
+        "baseline": 0,
+        "notified": 0,
+        "notification_status": "not_relevant",
+        "detection_latency_seconds": 287
+      },
+      {
+        "id": "x:2131492392696250471",
+        "x_status_id": "2131492392696250471",
+        "canonical_url": "https://x.com/thsottiaux/status/2131492392696250471",
+        "fingerprint": "e7db05aa0e3fe88a429a2057a5b494319881b3c9883b581bc44e48be5687c36a",
+        "published_at": 1797022362,
+        "detected_at": 1797022532,
+        "text": "@AcerFur The emperor has spoken",
+        "source": "fxtwitter",
+        "kind": "reply",
+        "classification": "IRRELEVANT",
+        "reason": "no usage reset or material allowance signal",
+        "baseline": 0,
+        "notified": 0,
+        "notification_status": "not_relevant",
+        "detection_latency_seconds": 170
       }
     ],
     "source_health": [
       {
         "source": "fxtwitter",
         "state": "online",
-        "last_success_at": 1797021933,
+        "last_success_at": 1797022532,
         "last_failure_at": 1797015942,
         "offline_since": null,
         "failure_episodes": 1183,
@@ -1368,7 +1419,7 @@
       },
       {
         "key": "aiLiveQueue",
-        "value": "[]"
+        "value": "[{\"id\":\"x:2131492392696250471\",\"queuedAt\":1797022532,\"radar\":true},{\"id\":\"x:2131491903376175315\",\"queuedAt\":1797022532,\"radar\":true},{\"id\":\"x:2131491465356619941\",\"queuedAt\":1797022532,\"radar\":true}]"
       },
       {
         "key": "baselineAt",
@@ -1384,7 +1435,7 @@
       },
       {
         "key": "lastSuccess",
-        "value": "1797021933"
+        "value": "1797022532"
       },
       {
         "key": "radarPublishedId",
@@ -1725,6 +1776,24 @@
         "event_type": "post_analysis",
         "created_at": 1797018928,
         "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"@richiemcilroy Let's go\"}}"
+      },
+      {
+        "id": "analysis:x:2131491465356619941",
+        "event_type": "post_analysis",
+        "created_at": 1797022532,
+        "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"@trq212 Le GPT 6.3\"}}"
+      },
+      {
+        "id": "analysis:x:2131491903376175315",
+        "event_type": "post_analysis",
+        "created_at": 1797022532,
+        "details": "{\"related\":[{\"xStatusId\":\"2131482130106773628\",\"url\":\"https://x.com/davis7/status/2131482130106773628\",\"author\":\"davis7\",\"relation\":\"quote\",\"text\":\"Thread of some of the many things I've been doing with GPT-6.3 Astra You can do pretty much anything with this model, I have been having way too much fun with it First, this is a very early concept for something much bigger I'm working on 1/7\",\"provenance\":\"feed\"}],\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"When we gave Ben access, I couldn't quite believe what he was able to do with the model in just 24 hours.\"}}"
+      },
+      {
+        "id": "analysis:x:2131492392696250471",
+        "event_type": "post_analysis",
+        "created_at": 1797022532,
+        "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"@AcerFur The emperor has spoken\"}}"
       },
       {
         "id": "notification:post:x:2127647342405054646",
@@ -2516,8 +2585,8 @@
   },
   "publicStatus": {
     "version": 1,
-    "lastRssSuccessAt": 1797021933,
-    "lastRssAttemptAt": 1797021933,
+    "lastRssSuccessAt": 1797022532,
+    "lastRssAttemptAt": 1797022532,
     "sourceState": "online",
     "error": null
   }
