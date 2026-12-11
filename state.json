@@ -1395,17 +1395,85 @@
         "notified": 0,
         "notification_status": "not_relevant",
         "detection_latency_seconds": 170
+      },
+      {
+        "id": "x:2131494304573215049",
+        "x_status_id": "2131494304573215049",
+        "canonical_url": "https://x.com/thsottiaux/status/2131494304573215049",
+        "fingerprint": "2c79489087521c4f345cfc5c43fe43600c82543096fb15c0fbf76ee22ca448dd",
+        "published_at": 1797022818,
+        "detected_at": 1797023976,
+        "text": "Fun fact, 3X usage for GPT-6.3 Astra means that the resets hit 3X harder 👀 \n\nAnother fun fact, today is OpenAI's 11th birthday. It's December 11. Tweet went out at 11:11.\n\nTwo reasons to celebrate. Reset lands by 8pm PST. Enjoy.\n\nMedia",
+        "source": "fxtwitter",
+        "kind": "post",
+        "classification": "RESET_HINT",
+        "reason": "author mentions reset; advisory does not confirm a reset or its timing",
+        "baseline": 0,
+        "notified": 0,
+        "notification_status": "pending",
+        "detection_latency_seconds": 1158
+      },
+      {
+        "id": "x:2131497046062571568",
+        "x_status_id": "2131497046062571568",
+        "canonical_url": "https://x.com/thsottiaux/status/2131497046062571568",
+        "fingerprint": "a23ce693b824d3f1770be0f44f7f1f273c39d48c092ec123839a803119dd9575",
+        "published_at": 1797023471,
+        "detected_at": 1797023976,
+        "text": "@Tuteth_ Model did pretty much everything for this release",
+        "source": "fxtwitter",
+        "kind": "reply",
+        "classification": "IRRELEVANT",
+        "reason": "no usage reset or material allowance signal",
+        "baseline": 0,
+        "notified": 0,
+        "notification_status": "not_relevant",
+        "detection_latency_seconds": 505
+      },
+      {
+        "id": "x:2131497679494726013",
+        "x_status_id": "2131497679494726013",
+        "canonical_url": "https://x.com/thsottiaux/status/2131497679494726013",
+        "fingerprint": "5897dc9799539481a926a4430ded134d2b85ebc584f20a4fa97953486d174b3e",
+        "published_at": 1797023622,
+        "detected_at": 1797023976,
+        "text": "@vu0tran Deja Vu",
+        "source": "fxtwitter",
+        "kind": "reply",
+        "classification": "IRRELEVANT",
+        "reason": "no usage reset or material allowance signal",
+        "baseline": 0,
+        "notified": 0,
+        "notification_status": "not_relevant",
+        "detection_latency_seconds": 354
+      },
+      {
+        "id": "x:2131498097675243777",
+        "x_status_id": "2131498097675243777",
+        "canonical_url": "https://x.com/thsottiaux/status/2131498097675243777",
+        "fingerprint": "effa330e1ab3a6b42f459846651cb8a1f8af098f8631ceaf53681c5fd44df2a3",
+        "published_at": 1797023722,
+        "detected_at": 1797023976,
+        "text": "@shownotover Silly goose. Try it first. We also have 3X usage in the plans!",
+        "source": "fxtwitter",
+        "kind": "reply",
+        "classification": "IRRELEVANT",
+        "reason": "no usage reset or material allowance signal",
+        "baseline": 0,
+        "notified": 0,
+        "notification_status": "not_relevant",
+        "detection_latency_seconds": 254
       }
     ],
     "source_health": [
       {
         "source": "fxtwitter",
-        "state": "offline",
-        "last_success_at": 1797022532,
+        "state": "online",
+        "last_success_at": 1797023976,
         "last_failure_at": 1797023739,
-        "offline_since": 1797023133,
+        "offline_since": null,
         "failure_episodes": 1184,
-        "error": "http_404"
+        "error": null
       }
     ],
     "state": [
@@ -1419,7 +1487,7 @@
       },
       {
         "key": "aiLiveQueue",
-        "value": "[]"
+        "value": "[{\"id\":\"x:2131498097675243777\",\"queuedAt\":1797023976,\"radar\":true},{\"id\":\"x:2131497679494726013\",\"queuedAt\":1797023976,\"radar\":true},{\"id\":\"x:2131494304573215049\",\"queuedAt\":1797023976,\"radar\":true},{\"id\":\"x:2131497046062571568\",\"queuedAt\":1797023976,\"radar\":true}]"
       },
       {
         "key": "baselineAt",
@@ -1435,11 +1503,7 @@
       },
       {
         "key": "lastSuccess",
-        "value": "1797022532"
-      },
-      {
-        "key": "outage",
-        "value": "1797023133"
+        "value": "1797023976"
       },
       {
         "key": "radarPublishedId",
@@ -1798,6 +1862,30 @@
         "event_type": "post_analysis",
         "created_at": 1797022532,
         "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"@AcerFur The emperor has spoken\"}}"
+      },
+      {
+        "id": "analysis:x:2131494304573215049",
+        "event_type": "post_analysis",
+        "created_at": 1797023976,
+        "details": "{\"verdict\":{\"classification\":\"RESET_HINT\",\"notify\":true,\"reason\":\"author mentions reset; advisory does not confirm a reset or its timing\",\"display\":\"advisory\",\"evidence\":\"Fun fact, 3X usage for GPT-6.3 Astra means that the resets hit 3X harder 👀\"}}"
+      },
+      {
+        "id": "analysis:x:2131497046062571568",
+        "event_type": "post_analysis",
+        "created_at": 1797023976,
+        "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"@Tuteth_ Model did pretty much everything for this release\"}}"
+      },
+      {
+        "id": "analysis:x:2131497679494726013",
+        "event_type": "post_analysis",
+        "created_at": 1797023976,
+        "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"@vu0tran Deja Vu\"}}"
+      },
+      {
+        "id": "analysis:x:2131498097675243777",
+        "event_type": "post_analysis",
+        "created_at": 1797023976,
+        "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"@shownotover Silly goose.\"}}"
       },
       {
         "id": "notification:post:x:2127647342405054646",
@@ -2589,9 +2677,9 @@
   },
   "publicStatus": {
     "version": 1,
-    "lastRssSuccessAt": 1797022532,
-    "lastRssAttemptAt": 1797023739,
-    "sourceState": "offline",
-    "error": "http_404"
+    "lastRssSuccessAt": 1797023976,
+    "lastRssAttemptAt": 1797023976,
+    "sourceState": "online",
+    "error": null
   }
 }
