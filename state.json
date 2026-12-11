@@ -1327,13 +1327,30 @@
         "notified": 0,
         "notification_status": "not_relevant",
         "detection_latency_seconds": 350
+      },
+      {
+        "id": "x:2131476812819837302",
+        "x_status_id": "2131476812819837302",
+        "canonical_url": "https://x.com/thsottiaux/status/2131476812819837302",
+        "fingerprint": "a5257e1b2eac6d0b06386028936f36ba04039b48e561459cdb65a4af987d8042",
+        "published_at": 1797018647,
+        "detected_at": 1797018928,
+        "text": "@richiemcilroy Let's go",
+        "source": "fxtwitter",
+        "kind": "reply",
+        "classification": "IRRELEVANT",
+        "reason": "no usage reset or material allowance signal",
+        "baseline": 0,
+        "notified": 0,
+        "notification_status": "not_relevant",
+        "detection_latency_seconds": 281
       }
     ],
     "source_health": [
       {
         "source": "fxtwitter",
         "state": "online",
-        "last_success_at": 1797018336,
+        "last_success_at": 1797018928,
         "last_failure_at": 1797015942,
         "offline_since": null,
         "failure_episodes": 1183,
@@ -1351,7 +1368,7 @@
       },
       {
         "key": "aiLiveQueue",
-        "value": "[]"
+        "value": "[{\"id\":\"x:2131476812819837302\",\"queuedAt\":1797018928,\"radar\":true}]"
       },
       {
         "key": "baselineAt",
@@ -1367,7 +1384,7 @@
       },
       {
         "key": "lastSuccess",
-        "value": "1797018336"
+        "value": "1797018928"
       },
       {
         "key": "radarPublishedId",
@@ -1702,6 +1719,12 @@
         "event_type": "post_analysis",
         "created_at": 1797018336,
         "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"@theo Sorry for GPT-6.2 Astra and thank you for all the feedback.\"}}"
+      },
+      {
+        "id": "analysis:x:2131476812819837302",
+        "event_type": "post_analysis",
+        "created_at": 1797018928,
+        "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"@richiemcilroy Let's go\"}}"
       },
       {
         "id": "notification:post:x:2127647342405054646",
@@ -2493,8 +2516,8 @@
   },
   "publicStatus": {
     "version": 1,
-    "lastRssSuccessAt": 1797018336,
-    "lastRssAttemptAt": 1797018336,
+    "lastRssSuccessAt": 1797018928,
+    "lastRssAttemptAt": 1797018928,
     "sourceState": "online",
     "error": null
   }
