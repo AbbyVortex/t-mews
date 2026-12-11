@@ -46,5 +46,44 @@
       "display": null
     }
   },
-  "queuedAt": 1797018336
+  "queuedAt": 1797018336,
+  "input": {
+    "author": "thsottiaux",
+    "id": "x:2131474038921089027",
+    "url": "https://x.com/thsottiaux/status/2131474038921089027",
+    "publishedAt": 1797017986,
+    "text": "@theo Sorry for GPT-6.2 Astra and thank you for all the feedback. Also sorry for your brain.",
+    "related": [
+      {
+        "relation": "reply",
+        "id": "x:2131469258349818179",
+        "url": "https://x.com/theo/status/2131469258349818179",
+        "text": "GPT-6.3 Astra is the best model ever made. It fixed my complaints and also broke my brain.",
+        "author": "theo",
+        "publishedAt": 1797016846,
+        "source": "fxtwitter-api-v2"
+      }
+    ],
+    "recentContext": [
+      {
+        "id": "x:2131467464085262744",
+        "url": "https://x.com/thsottiaux/status/2131467464085262744",
+        "text": "GPT-6.3 Astra\n\nThis one is a banger. First model where it all clicks, smart, efficient, usable. Comes with native video and audio understanding. Is best in class, but somehow also incredibly affordable on task / cost basis. I cannot wait for you all to try it.\n\nAnd with 3X usage in the paid plans compared to previous Astra models so that you can use this all day.\n\nhttps://openai.com/index/introducing-gpt-6-3-astra/",
+        "publishedAt": 1797016418,
+        "author": "thsottiaux",
+        "source": "saved-history"
+      },
+      {
+        "id": "x:2131473806346813510",
+        "url": "https://x.com/thsottiaux/status/2131473806346813510",
+        "text": "We are launching GPT-6.3 Astra with 3X the usage on paid plans compared to prior Astra models.\n\nUpdate the desktop app or CLI to get access. Also comes with new persistent mode, where GPT-6.3 Astra will go further, explore more and potentially work for days on your hardest tasks.",
+        "publishedAt": 1797017930,
+        "author": "thsottiaux",
+        "source": "saved-history"
+      }
+    ],
+    "parentStatus": "fetched"
+  },
+  "inputHash": "6ab2ea99e499ee67a5e5a89ccafe924a0d245717ccab26ab2b6354e52b1f877f",
+  "requestPreparedAt": 1797018346696
 }
