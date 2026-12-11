@@ -29,5 +29,17 @@
       "display": null
     }
   },
-  "queuedAt": 1797016529
+  "queuedAt": 1797016529,
+  "input": {
+    "author": "thsottiaux",
+    "id": "x:2131467464085262744",
+    "url": "https://x.com/thsottiaux/status/2131467464085262744",
+    "publishedAt": 1797016418,
+    "text": "GPT-6.3 Astra\n\nThis one is a banger. First model where it all clicks, smart, efficient, usable. Comes with native video and audio understanding. Is best in class, but somehow also incredibly affordable on task / cost basis. I cannot wait for you all to try it.\n\nAnd with 3X usage in the paid plans compared to previous Astra models so that you can use this all day.\n\nhttps://openai.com/index/introducing-gpt-6-3-astra/",
+    "related": [],
+    "recentContext": [],
+    "parentStatus": "not_applicable"
+  },
+  "inputHash": "41f2337cb13395ae00328c708ca03c2e7fbfb076d2d5069765079a9d1ad3f6b7",
+  "requestPreparedAt": 1797016537108
 }
