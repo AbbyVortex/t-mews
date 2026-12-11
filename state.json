@@ -615,6 +615,23 @@
         "detection_latency_seconds": 1222521
       },
       {
+        "id": "x:2125853628250599730",
+        "x_status_id": "2125853628250599730",
+        "canonical_url": "https://x.com/thsottiaux/status/2125853628250599730",
+        "fingerprint": "bfc90ac1d309f25f370693b004b26595d23fd3562ef78186fb3904db217332bf",
+        "published_at": 1795677976,
+        "detected_at": 1796969134,
+        "text": "Banked reset is online",
+        "source": "fxtwitter",
+        "kind": "post",
+        "classification": "CANDIDATE",
+        "reason": "author mentions reset; advisory does not confirm a reset or its timing",
+        "baseline": 1,
+        "notified": 0,
+        "notification_status": "baseline",
+        "detection_latency_seconds": 1291158
+      },
+      {
         "id": "x:2127630384460668973",
         "x_status_id": "2127630384460668973",
         "canonical_url": "https://x.com/thsottiaux/status/2127630384460668973",
@@ -1248,7 +1265,7 @@
       {
         "source": "fxtwitter",
         "state": "online",
-        "last_success_at": 1796968531,
+        "last_success_at": 1796969134,
         "last_failure_at": 1796965533,
         "offline_since": null,
         "failure_episodes": 1162,
@@ -1282,7 +1299,7 @@
       },
       {
         "key": "lastSuccess",
-        "value": "1796968531"
+        "value": "1796969134"
       },
       {
         "key": "radarPublishedId",
@@ -1365,6 +1382,12 @@
         "event_type": "post_analysis",
         "created_at": 1796883931,
         "details": "{\"verdict\":{\"classification\":\"CANDIDATE\",\"notify\":true,\"reason\":\"author mentions reset; advisory does not confirm a reset or its timing\",\"display\":\"advisory\",\"evidence\":\"As a small token to apologize for the mistake, we’ll be adding one banked reset for everyone on Go, Plus, Pro, and Business.\"}}"
+      },
+      {
+        "id": "analysis:x:2125853628250599730",
+        "event_type": "post_analysis",
+        "created_at": 1796969134,
+        "details": "{\"verdict\":{\"classification\":\"CANDIDATE\",\"notify\":true,\"reason\":\"author mentions reset; advisory does not confirm a reset or its timing\",\"display\":\"advisory\",\"evidence\":\"Banked reset is online\"}}"
       },
       {
         "id": "analysis:x:2127630384460668973",
@@ -2378,8 +2401,8 @@
   },
   "publicStatus": {
     "version": 1,
-    "lastRssSuccessAt": 1796968531,
-    "lastRssAttemptAt": 1796968531,
+    "lastRssSuccessAt": 1796969134,
+    "lastRssAttemptAt": 1796969134,
     "sourceState": "online",
     "error": null
   }
