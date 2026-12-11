@@ -1487,7 +1487,7 @@
       },
       {
         "key": "aiLiveQueue",
-        "value": "[{\"id\":\"x:2131497679494726013\",\"queuedAt\":1797023976,\"radar\":true}]"
+        "value": "[]"
       },
       {
         "key": "baselineAt",
