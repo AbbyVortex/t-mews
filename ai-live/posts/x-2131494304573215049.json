@@ -1,9 +1,9 @@
 {
   "version": 1,
   "id": "x:2131494304573215049",
-  "status": "decided",
+  "status": "complete",
   "createdAt": 1797023976,
-  "updatedAt": 1797023986,
+  "updatedAt": 1797023994,
   "model": "gpt-6.1-sol",
   "reasoning": "medium",
   "promptVersion": "tibo-live-20261127",
@@ -82,5 +82,26 @@
   "apiCompletedAt": 1797023986301,
   "elapsedMs": 4711,
   "decidedAt": 1797023986301,
-  "detectedToDecisionMs": 10301
+  "detectedToDecisionMs": 10301,
+  "delivery": {
+    "kind": "fallback",
+    "mismatch": false,
+    "priority": 0,
+    "title": "🍄注意報 [AI unavailable]",
+    "message": "🛠機械: 🍄 RESET_HINT\n🤖AI: 未判定 (AI unavailable: quota_or_rate_limit)\nAI未判定のため機械式で通知。\n\n投稿時刻: 2026/12/12 6:00:18 JST\n検知遅延: 19分18秒\nリセット期限（日本時間）: 未確定（日付を確定できない）\nリセット期限（原文）: Reset lands by 8pm PST.\n\n本人: Fun fact, 3X usage for GPT-6.3 Astra means that the resets hit 3X harder 👀\n本文: Fun fact, 3X usage for GPT-6.3 Astra means that the resets hit 3X harder 👀 \n\nAnother fun fact, today is OpenAI's 11th birthday. It's December 11. Tweet went out at 11:11.\n\nTwo reasons to celebrate. Reset lands by 8pm PST. Enjoy.\n\nMedia\nhttps://x.com/thsottiaux/status/2131494304573215049",
+    "id": "post:x:2131494304573215049",
+    "receipts": [
+      {
+        "id": "post:x:2131494304573215049",
+        "post_id": "x:2131494304573215049",
+        "kind": "alert",
+        "created_at": 1797023988,
+        "status": "sent",
+        "sent_at": 1797023992
+      }
+    ],
+    "detectedToFirstSendMs": 16000,
+    "detectedToLastSendMs": 16000,
+    "publishedToFirstSendMs": 1174000
+  }
 }
