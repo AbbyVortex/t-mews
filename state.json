@@ -1293,13 +1293,47 @@
         "notified": 0,
         "notification_status": "not_relevant",
         "detection_latency_seconds": 111
+      },
+      {
+        "id": "x:2131473806346813510",
+        "x_status_id": "2131473806346813510",
+        "canonical_url": "https://x.com/thsottiaux/status/2131473806346813510",
+        "fingerprint": "82fc11377d81bc4f0f75a40c035c5b3c159aabfbe4b7470b67ba0da111aa54ae",
+        "published_at": 1797017930,
+        "detected_at": 1797018336,
+        "text": "We are launching GPT-6.3 Astra with 3X the usage on paid plans compared to prior Astra models.\n\nUpdate the desktop app or CLI to get access. Also comes with new persistent mode, where GPT-6.3 Astra will go further, explore more and potentially work for days on your hardest tasks.",
+        "source": "fxtwitter",
+        "kind": "post",
+        "classification": "IRRELEVANT",
+        "reason": "no usage reset or material allowance signal",
+        "baseline": 0,
+        "notified": 0,
+        "notification_status": "not_relevant",
+        "detection_latency_seconds": 406
+      },
+      {
+        "id": "x:2131474038921089027",
+        "x_status_id": "2131474038921089027",
+        "canonical_url": "https://x.com/thsottiaux/status/2131474038921089027",
+        "fingerprint": "f654ba443310ada635f06f8954214fd5ae1abdce70d48bbc4566e9eea7d0d417",
+        "published_at": 1797017986,
+        "detected_at": 1797018336,
+        "text": "@theo Sorry for GPT-6.2 Astra and thank you for all the feedback. Also sorry for your brain.",
+        "source": "fxtwitter",
+        "kind": "reply",
+        "classification": "IRRELEVANT",
+        "reason": "no usage reset or material allowance signal",
+        "baseline": 0,
+        "notified": 0,
+        "notification_status": "not_relevant",
+        "detection_latency_seconds": 350
       }
     ],
     "source_health": [
       {
         "source": "fxtwitter",
         "state": "online",
-        "last_success_at": 1797017738,
+        "last_success_at": 1797018336,
         "last_failure_at": 1797015942,
         "offline_since": null,
         "failure_episodes": 1183,
@@ -1317,7 +1351,7 @@
       },
       {
         "key": "aiLiveQueue",
-        "value": "[]"
+        "value": "[{\"id\":\"x:2131474038921089027\",\"queuedAt\":1797018336,\"radar\":true},{\"id\":\"x:2131473806346813510\",\"queuedAt\":1797018336,\"radar\":true}]"
       },
       {
         "key": "baselineAt",
@@ -1333,7 +1367,7 @@
       },
       {
         "key": "lastSuccess",
-        "value": "1797017738"
+        "value": "1797018336"
       },
       {
         "key": "radarPublishedId",
@@ -1656,6 +1690,18 @@
         "event_type": "post_analysis",
         "created_at": 1797016529,
         "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"GPT-6.3 Astra\"}}"
+      },
+      {
+        "id": "analysis:x:2131473806346813510",
+        "event_type": "post_analysis",
+        "created_at": 1797018336,
+        "details": "{\"related\":[{\"xStatusId\":\"2131467777986945381\",\"url\":\"https://x.com/OpenAIDevs/status/2131467777986945381\",\"author\":\"OpenAIDevs\",\"relation\":\"quote\",\"text\":\"GPT-6.3 Astra is our new flagship model for coding, professional work, and design. It’s better at understanding what you want, following your instructions, and explaining its work. It also natively understands audio and video. GPT-6.3 Astra is our fastest frontier model to date,…\",\"provenance\":\"feed\"}],\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"We are launching GPT-6.3 Astra with 3X the usage on paid plans compared to prior Astra models.\"}}"
+      },
+      {
+        "id": "analysis:x:2131474038921089027",
+        "event_type": "post_analysis",
+        "created_at": 1797018336,
+        "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"@theo Sorry for GPT-6.2 Astra and thank you for all the feedback.\"}}"
       },
       {
         "id": "notification:post:x:2127647342405054646",
@@ -2447,8 +2493,8 @@
   },
   "publicStatus": {
     "version": 1,
-    "lastRssSuccessAt": 1797017738,
-    "lastRssAttemptAt": 1797017738,
+    "lastRssSuccessAt": 1797018336,
+    "lastRssAttemptAt": 1797018336,
     "sourceState": "online",
     "error": null
   }
