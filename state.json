@@ -1259,17 +1259,51 @@
         "notified": 0,
         "notification_status": "not_relevant",
         "detection_latency_seconds": 2707
+      },
+      {
+        "id": "x:2131466277340475622",
+        "x_status_id": "2131466277340475622",
+        "canonical_url": "https://x.com/thsottiaux/status/2131466277340475622",
+        "fingerprint": "82a87a9d2d446799b440b5ad05cf584d4c26c1f300dfb7616d84a5c4f54e2c50",
+        "published_at": 1797016135,
+        "detected_at": 1797016529,
+        "text": "@AdamHoltererer $",
+        "source": "fxtwitter",
+        "kind": "reply",
+        "classification": "IRRELEVANT",
+        "reason": "no usage reset or material allowance signal",
+        "baseline": 0,
+        "notified": 0,
+        "notification_status": "not_relevant",
+        "detection_latency_seconds": 394
+      },
+      {
+        "id": "x:2131467464085262744",
+        "x_status_id": "2131467464085262744",
+        "canonical_url": "https://x.com/thsottiaux/status/2131467464085262744",
+        "fingerprint": "c725c4a9fb45af2d3ea127887939cd36da64bae56eee1d44818040bd671bce1e",
+        "published_at": 1797016418,
+        "detected_at": 1797016529,
+        "text": "GPT-6.3 Astra\n\nThis one is a banger. First model where it all clicks, smart, efficient, usable. Comes with native video and audio understanding. Is best in class, but somehow also incredibly affordable on task / cost basis. I cannot wait for you all to try it.\n\nAnd with 3X usage in the paid plans compared to previous Astra models so that you can use this all day.\n\nhttps://openai.com/index/introducing-gpt-6-3-astra/",
+        "source": "fxtwitter",
+        "kind": "post",
+        "classification": "IRRELEVANT",
+        "reason": "no usage reset or material allowance signal",
+        "baseline": 0,
+        "notified": 0,
+        "notification_status": "not_relevant",
+        "detection_latency_seconds": 111
       }
     ],
     "source_health": [
       {
         "source": "fxtwitter",
-        "state": "offline",
-        "last_success_at": 1797015341,
+        "state": "online",
+        "last_success_at": 1797016529,
         "last_failure_at": 1797015942,
-        "offline_since": 1797015942,
+        "offline_since": null,
         "failure_episodes": 1183,
-        "error": "http_404"
+        "error": null
       }
     ],
     "state": [
@@ -1283,7 +1317,7 @@
       },
       {
         "key": "aiLiveQueue",
-        "value": "[]"
+        "value": "[{\"id\":\"x:2131467464085262744\",\"queuedAt\":1797016529,\"radar\":true},{\"id\":\"x:2131466277340475622\",\"queuedAt\":1797016529,\"radar\":true}]"
       },
       {
         "key": "baselineAt",
@@ -1299,11 +1333,7 @@
       },
       {
         "key": "lastSuccess",
-        "value": "1797015341"
-      },
-      {
-        "key": "outage",
-        "value": "1797015942"
+        "value": "1797016529"
       },
       {
         "key": "radarPublishedId",
@@ -1614,6 +1644,18 @@
         "event_type": "post_analysis",
         "created_at": 1796945130,
         "details": "{\"related\":[{\"xStatusId\":\"2131080065643667891\",\"url\":\"https://x.com/edbayes/status/2131080065643667891\",\"author\":\"edbayes\",\"relation\":\"quote\",\"text\":\"🧼 lots of simplifications in today's release across chatgpt/codex web and desktop including: - simplified visual design and IA - recents now includes artifacts like pages and slides - fully customizable left sidebar - lots of convo cleanup - should feel snappier and smoother - …\",\"provenance\":\"feed\"}],\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"What else should we improvel?\"}}"
+      },
+      {
+        "id": "analysis:x:2131466277340475622",
+        "event_type": "post_analysis",
+        "created_at": 1797016529,
+        "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"@AdamHoltererer $\"}}"
+      },
+      {
+        "id": "analysis:x:2131467464085262744",
+        "event_type": "post_analysis",
+        "created_at": 1797016529,
+        "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"GPT-6.3 Astra\"}}"
       },
       {
         "id": "notification:post:x:2127647342405054646",
@@ -2405,9 +2447,9 @@
   },
   "publicStatus": {
     "version": 1,
-    "lastRssSuccessAt": 1797015341,
-    "lastRssAttemptAt": 1797015942,
-    "sourceState": "offline",
-    "error": "http_404"
+    "lastRssSuccessAt": 1797016529,
+    "lastRssAttemptAt": 1797016529,
+    "sourceState": "online",
+    "error": null
   }
 }
