@@ -615,23 +615,6 @@
         "detection_latency_seconds": 1222521
       },
       {
-        "id": "x:2125853628250599730",
-        "x_status_id": "2125853628250599730",
-        "canonical_url": "https://x.com/thsottiaux/status/2125853628250599730",
-        "fingerprint": "bfc90ac1d309f25f370693b004b26595d23fd3562ef78186fb3904db217332bf",
-        "published_at": 1795677976,
-        "detected_at": 1795678540,
-        "text": "Banked reset is online",
-        "source": "fxtwitter",
-        "kind": "post",
-        "classification": "CANDIDATE",
-        "reason": "author mentions reset; advisory does not confirm a reset or its timing",
-        "baseline": 0,
-        "notified": 1,
-        "notification_status": "sent",
-        "detection_latency_seconds": 564
-      },
-      {
         "id": "x:2127630384460668973",
         "x_status_id": "2127630384460668973",
         "canonical_url": "https://x.com/thsottiaux/status/2127630384460668973",
@@ -1265,7 +1248,7 @@
       {
         "source": "fxtwitter",
         "state": "online",
-        "last_success_at": 1796967937,
+        "last_success_at": 1796968531,
         "last_failure_at": 1796965533,
         "offline_since": null,
         "failure_episodes": 1162,
@@ -1295,11 +1278,11 @@
       },
       {
         "key": "lastCleanup",
-        "value": "1796882130"
+        "value": "1796968531"
       },
       {
         "key": "lastSuccess",
-        "value": "1796967937"
+        "value": "1796968531"
       },
       {
         "key": "radarPublishedId",
@@ -1382,12 +1365,6 @@
         "event_type": "post_analysis",
         "created_at": 1796883931,
         "details": "{\"verdict\":{\"classification\":\"CANDIDATE\",\"notify\":true,\"reason\":\"author mentions reset; advisory does not confirm a reset or its timing\",\"display\":\"advisory\",\"evidence\":\"As a small token to apologize for the mistake, we’ll be adding one banked reset for everyone on Go, Plus, Pro, and Business.\"}}"
-      },
-      {
-        "id": "analysis:x:2125853628250599730",
-        "event_type": "post_analysis",
-        "created_at": 1795678540,
-        "details": "{\"verdict\":{\"classification\":\"CANDIDATE\",\"notify\":true,\"reason\":\"author mentions reset; advisory does not confirm a reset or its timing\",\"display\":\"advisory\",\"evidence\":\"Banked reset is online\"}}"
       },
       {
         "id": "analysis:x:2127630384460668973",
@@ -1610,12 +1587,6 @@
         "event_type": "post_analysis",
         "created_at": 1796945130,
         "details": "{\"related\":[{\"xStatusId\":\"2131080065643667891\",\"url\":\"https://x.com/edbayes/status/2131080065643667891\",\"author\":\"edbayes\",\"relation\":\"quote\",\"text\":\"🧼 lots of simplifications in today's release across chatgpt/codex web and desktop including: - simplified visual design and IA - recents now includes artifacts like pages and slides - fully customizable left sidebar - lots of convo cleanup - should feel snappier and smoother - …\",\"provenance\":\"feed\"}],\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"What else should we improvel?\"}}"
-      },
-      {
-        "id": "notification:post:x:2125853628250599730",
-        "event_type": "notification_sent",
-        "created_at": 1795678555,
-        "details": "{\"kind\":\"alert\",\"postId\":\"x:2125853628250599730\"}"
       },
       {
         "id": "notification:post:x:2127647342405054646",
@@ -2407,8 +2378,8 @@
   },
   "publicStatus": {
     "version": 1,
-    "lastRssSuccessAt": 1796967937,
-    "lastRssAttemptAt": 1796967937,
+    "lastRssSuccessAt": 1796968531,
+    "lastRssAttemptAt": 1796968531,
     "sourceState": "online",
     "error": null
   }
