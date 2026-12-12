@@ -1684,13 +1684,30 @@
         "notified": 0,
         "notification_status": "not_relevant",
         "detection_latency_seconds": 171
+      },
+      {
+        "id": "x:2131820210252587052",
+        "x_status_id": "2131820210252587052",
+        "canonical_url": "https://x.com/thsottiaux/status/2131820210252587052",
+        "fingerprint": "8c119a86af307361655d077f4cacdf06583f099955e3ae3bf50077116991faba",
+        "published_at": 1797100520,
+        "detected_at": 1797100528,
+        "text": "@ritu_twts Which reasoning effort are you using? Really recommend low or medium regardless.",
+        "source": "fxtwitter",
+        "kind": "reply",
+        "classification": "IRRELEVANT",
+        "reason": "no usage reset or material allowance signal",
+        "baseline": 0,
+        "notified": 0,
+        "notification_status": "not_relevant",
+        "detection_latency_seconds": 8
       }
     ],
     "source_health": [
       {
         "source": "fxtwitter",
         "state": "online",
-        "last_success_at": 1797099935,
+        "last_success_at": 1797100528,
         "last_failure_at": 1797093931,
         "offline_since": null,
         "failure_episodes": 1202,
@@ -1708,7 +1725,7 @@
       },
       {
         "key": "aiLiveQueue",
-        "value": "[]"
+        "value": "[{\"id\":\"x:2131820210252587052\",\"queuedAt\":1797100528,\"radar\":true}]"
       },
       {
         "key": "baselineAt",
@@ -1724,7 +1741,7 @@
       },
       {
         "key": "lastSuccess",
-        "value": "1797099935"
+        "value": "1797100528"
       },
       {
         "key": "radarPublishedId",
@@ -2185,6 +2202,12 @@
         "event_type": "post_analysis",
         "created_at": 1797099332,
         "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"We have legit never seen adoption of a model grow this fast and where traffic normally peaks it just keeps growing.\"}}"
+      },
+      {
+        "id": "analysis:x:2131820210252587052",
+        "event_type": "post_analysis",
+        "created_at": 1797100528,
+        "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"@ritu_twts Which reasoning effort are you using?\"}}"
       },
       {
         "id": "notification:post:x:2127647342405054646",
@@ -3004,8 +3027,8 @@
   },
   "publicStatus": {
     "version": 1,
-    "lastRssSuccessAt": 1797099935,
-    "lastRssAttemptAt": 1797099935,
+    "lastRssSuccessAt": 1797100528,
+    "lastRssAttemptAt": 1797100528,
     "sourceState": "online",
     "error": null
   }
