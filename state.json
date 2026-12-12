@@ -1616,13 +1616,30 @@
         "notified": 0,
         "notification_status": "not_relevant",
         "detection_latency_seconds": 24
+      },
+      {
+        "id": "x:2131633993280053410",
+        "x_status_id": "2131633993280053410",
+        "canonical_url": "https://x.com/thsottiaux/status/2131633993280053410",
+        "fingerprint": "2284ed7a5e9dbb384f42d8adb7fbaacfafb94a8055b7ebf84c27f25f4504bda1",
+        "published_at": 1797056122,
+        "detected_at": 1797056139,
+        "text": "@SimonHoiberg Gentlemen, run your benchmarks.",
+        "source": "fxtwitter",
+        "kind": "reply",
+        "classification": "IRRELEVANT",
+        "reason": "no usage reset or material allowance signal",
+        "baseline": 0,
+        "notified": 0,
+        "notification_status": "not_relevant",
+        "detection_latency_seconds": 17
       }
     ],
     "source_health": [
       {
         "source": "fxtwitter",
         "state": "online",
-        "last_success_at": 1797055536,
+        "last_success_at": 1797056139,
         "last_failure_at": 1797054329,
         "offline_since": null,
         "failure_episodes": 1194,
@@ -1640,7 +1657,7 @@
       },
       {
         "key": "aiLiveQueue",
-        "value": "[]"
+        "value": "[{\"id\":\"x:2131633993280053410\",\"queuedAt\":1797056139,\"radar\":true}]"
       },
       {
         "key": "baselineAt",
@@ -1656,7 +1673,7 @@
       },
       {
         "key": "lastSuccess",
-        "value": "1797055536"
+        "value": "1797056139"
       },
       {
         "key": "radarPublishedId",
@@ -2093,6 +2110,12 @@
         "event_type": "post_analysis",
         "created_at": 1797055536,
         "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"@alexmichael What's XQC\"}}"
+      },
+      {
+        "id": "analysis:x:2131633993280053410",
+        "event_type": "post_analysis",
+        "created_at": 1797056139,
+        "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"@SimonHoiberg Gentlemen, run your benchmarks.\"}}"
       },
       {
         "id": "notification:post:x:2127647342405054646",
@@ -2912,8 +2935,8 @@
   },
   "publicStatus": {
     "version": 1,
-    "lastRssSuccessAt": 1797055536,
-    "lastRssAttemptAt": 1797055536,
+    "lastRssSuccessAt": 1797056139,
+    "lastRssAttemptAt": 1797056139,
     "sourceState": "online",
     "error": null
   }
