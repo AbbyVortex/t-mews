@@ -1672,12 +1672,12 @@
     "source_health": [
       {
         "source": "fxtwitter",
-        "state": "offline",
-        "last_success_at": 1797069933,
+        "state": "online",
+        "last_success_at": 1797071131,
         "last_failure_at": 1797070529,
-        "offline_since": 1797070529,
+        "offline_since": null,
         "failure_episodes": 1196,
-        "error": "http_404"
+        "error": null
       }
     ],
     "state": [
@@ -1707,11 +1707,7 @@
       },
       {
         "key": "lastSuccess",
-        "value": "1797069933"
-      },
-      {
-        "key": "outage",
-        "value": "1797070529"
+        "value": "1797071131"
       },
       {
         "key": "radarPublishedId",
@@ -2985,9 +2981,9 @@
   },
   "publicStatus": {
     "version": 1,
-    "lastRssSuccessAt": 1797069933,
-    "lastRssAttemptAt": 1797070529,
-    "sourceState": "offline",
-    "error": "http_404"
+    "lastRssSuccessAt": 1797071131,
+    "lastRssAttemptAt": 1797071131,
+    "sourceState": "online",
+    "error": null
   }
 }
