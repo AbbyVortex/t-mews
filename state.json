@@ -1973,13 +1973,30 @@
         "notified": 0,
         "notification_status": "not_relevant",
         "detection_latency_seconds": 544
+      },
+      {
+        "id": "x:2131869234397696476",
+        "x_status_id": "2131869234397696476",
+        "canonical_url": "https://x.com/thsottiaux/status/2131869234397696476",
+        "fingerprint": "8f2747f29d16342f36e96cc2e227023bb30c5e4863dde3ca6909c4300e2af558",
+        "published_at": 1797112208,
+        "detected_at": 1797112531,
+        "text": "Speeds are back within target. Go wild.",
+        "source": "fxtwitter",
+        "kind": "post",
+        "classification": "IRRELEVANT",
+        "reason": "no usage reset or material allowance signal",
+        "baseline": 0,
+        "notified": 0,
+        "notification_status": "not_relevant",
+        "detection_latency_seconds": 323
       }
     ],
     "source_health": [
       {
         "source": "fxtwitter",
         "state": "online",
-        "last_success_at": 1797111930,
+        "last_success_at": 1797112531,
         "last_failure_at": 1797108331,
         "offline_since": null,
         "failure_episodes": 1203,
@@ -1997,7 +2014,7 @@
       },
       {
         "key": "aiLiveQueue",
-        "value": "[]"
+        "value": "[{\"id\":\"x:2131869234397696476\",\"queuedAt\":1797112531,\"radar\":true}]"
       },
       {
         "key": "baselineAt",
@@ -2013,7 +2030,7 @@
       },
       {
         "key": "lastSuccess",
-        "value": "1797111930"
+        "value": "1797112531"
       },
       {
         "key": "radarPublishedId",
@@ -2576,6 +2593,12 @@
         "event_type": "post_analysis",
         "created_at": 1797110134,
         "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"@cbot_build 1h?\"}}"
+      },
+      {
+        "id": "analysis:x:2131869234397696476",
+        "event_type": "post_analysis",
+        "created_at": 1797112531,
+        "details": "{\"related\":[{\"xStatusId\":\"2131814510151516209\",\"url\":\"https://x.com/thsottiaux/status/2131814510151516209\",\"author\":\"thsottiaux\",\"relation\":\"quote\",\"text\":\"We have legit never seen adoption of a model grow this fast and where traffic normally peaks it just keeps growing. Speeds of GPT-6.3 Astra are slightly degraded on both default and fast speed on the plans, and we are shuffling a lot of compute quickly to fix. No issues on the A…\",\"provenance\":\"feed\",\"publishedAt\":1797099161}],\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"Speeds are back within target.\"}}"
       },
       {
         "id": "notification:post:x:2127647342405054646",
@@ -3395,8 +3418,8 @@
   },
   "publicStatus": {
     "version": 1,
-    "lastRssSuccessAt": 1797111930,
-    "lastRssAttemptAt": 1797111930,
+    "lastRssSuccessAt": 1797112531,
+    "lastRssAttemptAt": 1797112531,
     "sourceState": "online",
     "error": null
   }
