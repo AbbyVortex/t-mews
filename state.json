@@ -1667,13 +1667,30 @@
         "notified": 0,
         "notification_status": "not_relevant",
         "detection_latency_seconds": 520
+      },
+      {
+        "id": "x:2131814510151516209",
+        "x_status_id": "2131814510151516209",
+        "canonical_url": "https://x.com/thsottiaux/status/2131814510151516209",
+        "fingerprint": "4b014b4474da525f63a34b613856a5630d260a131c6739343ebed774a0839331",
+        "published_at": 1797099161,
+        "detected_at": 1797099332,
+        "text": "We have legit never seen adoption of a model grow this fast and where traffic normally peaks it just keeps growing. \n\nSpeeds of GPT-6.3 Astra are slightly degraded on both default and fast speed on the plans, and we are shuffling a lot of compute quickly to fix. No issues on the API.",
+        "source": "fxtwitter",
+        "kind": "post",
+        "classification": "IRRELEVANT",
+        "reason": "no usage reset or material allowance signal",
+        "baseline": 0,
+        "notified": 0,
+        "notification_status": "not_relevant",
+        "detection_latency_seconds": 171
       }
     ],
     "source_health": [
       {
         "source": "fxtwitter",
         "state": "online",
-        "last_success_at": 1797098740,
+        "last_success_at": 1797099332,
         "last_failure_at": 1797093931,
         "offline_since": null,
         "failure_episodes": 1202,
@@ -1691,7 +1708,7 @@
       },
       {
         "key": "aiLiveQueue",
-        "value": "[]"
+        "value": "[{\"id\":\"x:2131814510151516209\",\"queuedAt\":1797099332,\"radar\":true}]"
       },
       {
         "key": "baselineAt",
@@ -1707,7 +1724,7 @@
       },
       {
         "key": "lastSuccess",
-        "value": "1797098740"
+        "value": "1797099332"
       },
       {
         "key": "radarPublishedId",
@@ -2162,6 +2179,12 @@
         "event_type": "post_analysis",
         "created_at": 1797065129,
         "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"@synthwavedd Agree.\"}}"
+      },
+      {
+        "id": "analysis:x:2131814510151516209",
+        "event_type": "post_analysis",
+        "created_at": 1797099332,
+        "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"We have legit never seen adoption of a model grow this fast and where traffic normally peaks it just keeps growing.\"}}"
       },
       {
         "id": "notification:post:x:2127647342405054646",
@@ -2981,8 +3004,8 @@
   },
   "publicStatus": {
     "version": 1,
-    "lastRssSuccessAt": 1797098740,
-    "lastRssAttemptAt": 1797098740,
+    "lastRssSuccessAt": 1797099332,
+    "lastRssAttemptAt": 1797099332,
     "sourceState": "online",
     "error": null
   }
