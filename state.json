@@ -1956,13 +1956,30 @@
         "notified": 0,
         "notification_status": "not_relevant",
         "detection_latency_seconds": 236
+      },
+      {
+        "id": "x:2131858253449744552",
+        "x_status_id": "2131858253449744552",
+        "canonical_url": "https://x.com/thsottiaux/status/2131858253449744552",
+        "fingerprint": "99897639720536c133d65a3e787f1b71fd3a859d550ea41a4e513fb59edc3caa",
+        "published_at": 1797109590,
+        "detected_at": 1797110134,
+        "text": "@cbot_build 1h?",
+        "source": "fxtwitter",
+        "kind": "reply",
+        "classification": "IRRELEVANT",
+        "reason": "no usage reset or material allowance signal",
+        "baseline": 0,
+        "notified": 0,
+        "notification_status": "not_relevant",
+        "detection_latency_seconds": 544
       }
     ],
     "source_health": [
       {
         "source": "fxtwitter",
         "state": "online",
-        "last_success_at": 1797109538,
+        "last_success_at": 1797110134,
         "last_failure_at": 1797108331,
         "offline_since": null,
         "failure_episodes": 1203,
@@ -1980,7 +1997,7 @@
       },
       {
         "key": "aiLiveQueue",
-        "value": "[]"
+        "value": "[{\"id\":\"x:2131858253449744552\",\"queuedAt\":1797110134,\"radar\":true}]"
       },
       {
         "key": "baselineAt",
@@ -1996,7 +2013,7 @@
       },
       {
         "key": "lastSuccess",
-        "value": "1797109538"
+        "value": "1797110134"
       },
       {
         "key": "radarPublishedId",
@@ -2553,6 +2570,12 @@
         "event_type": "post_analysis",
         "created_at": 1797109538,
         "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"Share some non-visual novel results you've achieved with GPT-6.3 Astra.\"}}"
+      },
+      {
+        "id": "analysis:x:2131858253449744552",
+        "event_type": "post_analysis",
+        "created_at": 1797110134,
+        "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"@cbot_build 1h?\"}}"
       },
       {
         "id": "notification:post:x:2127647342405054646",
@@ -3372,8 +3395,8 @@
   },
   "publicStatus": {
     "version": 1,
-    "lastRssSuccessAt": 1797109538,
-    "lastRssAttemptAt": 1797109538,
+    "lastRssSuccessAt": 1797110134,
+    "lastRssAttemptAt": 1797110134,
     "sourceState": "online",
     "error": null
   }
