@@ -1820,17 +1820,119 @@
         "notified": 0,
         "notification_status": "not_relevant",
         "detection_latency_seconds": 48
+      },
+      {
+        "id": "x:2131850404975788448",
+        "x_status_id": "2131850404975788448",
+        "canonical_url": "https://x.com/thsottiaux/status/2131850404975788448",
+        "fingerprint": "d9e48f8f305d0dd45b76e5446d442dcb3e7ab7a26c0eb6d165e75fecef83feab",
+        "published_at": 1797107719,
+        "detected_at": 1797108931,
+        "text": "@zoedotai Talking about 5h limit on Plus 20 plan?",
+        "source": "fxtwitter",
+        "kind": "reply",
+        "classification": "CANDIDATE",
+        "reason": "possible usage signal without a confirmed change or strong hint",
+        "baseline": 0,
+        "notified": 0,
+        "notification_status": "not_relevant",
+        "detection_latency_seconds": 1212
+      },
+      {
+        "id": "x:2131850980224553013",
+        "x_status_id": "2131850980224553013",
+        "canonical_url": "https://x.com/thsottiaux/status/2131850980224553013",
+        "fingerprint": "f4c9526b81018255a4aea476927e87cb76f9ea4731500aa443e06d6f38a98fd3",
+        "published_at": 1797107856,
+        "detected_at": 1797108931,
+        "text": "@markvalorian It can run for weeks",
+        "source": "fxtwitter",
+        "kind": "reply",
+        "classification": "IRRELEVANT",
+        "reason": "no usage reset or material allowance signal",
+        "baseline": 0,
+        "notified": 0,
+        "notification_status": "not_relevant",
+        "detection_latency_seconds": 1075
+      },
+      {
+        "id": "x:2131853249791828287",
+        "x_status_id": "2131853249791828287",
+        "canonical_url": "https://x.com/thsottiaux/status/2131853249791828287",
+        "fingerprint": "7e9ff5ab0fb51c447edc278f0e8f4d72ffccff34c36ade494199bdec95b1b466",
+        "published_at": 1797108397,
+        "detected_at": 1797108931,
+        "text": "This was not real, but now it's real with GPT-6.3 Astra",
+        "source": "fxtwitter",
+        "kind": "post",
+        "classification": "IRRELEVANT",
+        "reason": "no usage reset or material allowance signal",
+        "baseline": 0,
+        "notified": 0,
+        "notification_status": "not_relevant",
+        "detection_latency_seconds": 534
+      },
+      {
+        "id": "x:2131853394289799317",
+        "x_status_id": "2131853394289799317",
+        "canonical_url": "https://x.com/thsottiaux/status/2131853394289799317",
+        "fingerprint": "9f07c24fe3bfc26bb29c096f5553320bb07f2b4c93355b69201672155a9c3a9c",
+        "published_at": 1797108431,
+        "detected_at": 1797108931,
+        "text": "@SamuelAlbanie London!",
+        "source": "fxtwitter",
+        "kind": "reply",
+        "classification": "IRRELEVANT",
+        "reason": "no usage reset or material allowance signal",
+        "baseline": 0,
+        "notified": 0,
+        "notification_status": "not_relevant",
+        "detection_latency_seconds": 500
+      },
+      {
+        "id": "x:2131853803913961561",
+        "x_status_id": "2131853803913961561",
+        "canonical_url": "https://x.com/thsottiaux/status/2131853803913961561",
+        "fingerprint": "8a891d2875b373c037c1e9ffa341604c5f927373dc1628b06dc0e159d5090f95",
+        "published_at": 1797108529,
+        "detected_at": 1797108931,
+        "text": "@chooi_jeq Did you run it on fast on API?",
+        "source": "fxtwitter",
+        "kind": "reply",
+        "classification": "IRRELEVANT",
+        "reason": "no usage reset or material allowance signal",
+        "baseline": 0,
+        "notified": 0,
+        "notification_status": "not_relevant",
+        "detection_latency_seconds": 402
+      },
+      {
+        "id": "x:2131854610096943282",
+        "x_status_id": "2131854610096943282",
+        "canonical_url": "https://x.com/thsottiaux/status/2131854610096943282",
+        "fingerprint": "59bd3773abeb1391ced951b6d15c5e586e5f1374d5ac35acac1350c4ff59ecad",
+        "published_at": 1797108721,
+        "detected_at": 1797108931,
+        "text": "@PawelHuryn Get Daybreak access",
+        "source": "fxtwitter",
+        "kind": "reply",
+        "classification": "IRRELEVANT",
+        "reason": "no usage reset or material allowance signal",
+        "baseline": 0,
+        "notified": 0,
+        "notification_status": "not_relevant",
+        "detection_latency_seconds": 210
       }
     ],
     "source_health": [
       {
         "source": "fxtwitter",
-        "state": "offline",
-        "last_success_at": 1797107129,
+        "state": "online",
+        "last_success_at": 1797108931,
         "last_failure_at": 1797108331,
-        "offline_since": 1797107727,
+        "offline_since": null,
         "failure_episodes": 1203,
-        "error": "http_404"
+        "error": null
       }
     ],
     "state": [
@@ -1844,7 +1946,7 @@
       },
       {
         "key": "aiLiveQueue",
-        "value": "[]"
+        "value": "[{\"id\":\"x:2131854610096943282\",\"queuedAt\":1797108931,\"radar\":true},{\"id\":\"x:2131853803913961561\",\"queuedAt\":1797108931,\"radar\":true},{\"id\":\"x:2131853394289799317\",\"queuedAt\":1797108931,\"radar\":true},{\"id\":\"x:2131853249791828287\",\"queuedAt\":1797108931,\"radar\":true},{\"id\":\"x:2131850980224553013\",\"queuedAt\":1797108931,\"radar\":true},{\"id\":\"x:2131850404975788448\",\"queuedAt\":1797108931,\"radar\":true}]"
       },
       {
         "key": "baselineAt",
@@ -1860,11 +1962,7 @@
       },
       {
         "key": "lastSuccess",
-        "value": "1797107129"
-      },
-      {
-        "key": "outage",
-        "value": "1797107727"
+        "value": "1797108931"
       },
       {
         "key": "radarPublishedId",
@@ -2373,6 +2471,42 @@
         "event_type": "post_analysis",
         "created_at": 1797107129,
         "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"@LexnLin ?\"}}"
+      },
+      {
+        "id": "analysis:x:2131850404975788448",
+        "event_type": "post_analysis",
+        "created_at": 1797108931,
+        "details": "{\"verdict\":{\"classification\":\"CANDIDATE\",\"notify\":false,\"reason\":\"possible usage signal without a confirmed change or strong hint\",\"allowanceScope\":\"unknown\",\"evidence\":\"@zoedotai Talking about 5h limit on Plus 20 plan?\"}}"
+      },
+      {
+        "id": "analysis:x:2131850980224553013",
+        "event_type": "post_analysis",
+        "created_at": 1797108931,
+        "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"@markvalorian It can run for weeks\"}}"
+      },
+      {
+        "id": "analysis:x:2131853249791828287",
+        "event_type": "post_analysis",
+        "created_at": 1797108931,
+        "details": "{\"related\":[{\"xStatusId\":\"2122910168098730290\",\"url\":\"https://x.com/JamesMalsawm/status/2122910168098730290\",\"author\":\"JamesMalsawm\",\"relation\":\"quote\",\"text\":\"GPT-6.2 Astra is an INSANE leap over GPT-6 Astra. It's scary how much it has improved. OpenAI is officially back! by the way - $10/$50 vs $8/$40 is this upgrade worth it?\",\"provenance\":\"feed\"}],\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"This was not real, but now it's real with GPT-6.3 Astra\"}}"
+      },
+      {
+        "id": "analysis:x:2131853394289799317",
+        "event_type": "post_analysis",
+        "created_at": 1797108931,
+        "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"@SamuelAlbanie London!\"}}"
+      },
+      {
+        "id": "analysis:x:2131853803913961561",
+        "event_type": "post_analysis",
+        "created_at": 1797108931,
+        "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"@chooi_jeq Did you run it on fast on API?\"}}"
+      },
+      {
+        "id": "analysis:x:2131854610096943282",
+        "event_type": "post_analysis",
+        "created_at": 1797108931,
+        "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"@PawelHuryn Get Daybreak access\"}}"
       },
       {
         "id": "notification:post:x:2127647342405054646",
@@ -3192,9 +3326,9 @@
   },
   "publicStatus": {
     "version": 1,
-    "lastRssSuccessAt": 1797107129,
-    "lastRssAttemptAt": 1797108331,
-    "sourceState": "offline",
-    "error": "http_404"
+    "lastRssSuccessAt": 1797108931,
+    "lastRssAttemptAt": 1797108931,
+    "sourceState": "online",
+    "error": null
   }
 }
