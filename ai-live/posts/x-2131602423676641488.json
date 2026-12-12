@@ -1,9 +1,9 @@
 {
   "version": 1,
   "id": "x:2131602423676641488",
-  "status": "decided",
+  "status": "complete",
   "createdAt": 1797048931,
-  "updatedAt": 1797048938,
+  "updatedAt": 1797048942,
   "model": "gpt-6.1-sol",
   "reasoning": "medium",
   "promptVersion": "tibo-live-20261127",
@@ -134,5 +134,26 @@
   "apiCompletedAt": 1797048938037,
   "elapsedMs": 2216,
   "decidedAt": 1797048938037,
-  "detectedToDecisionMs": 7037
+  "detectedToDecisionMs": 7037,
+  "delivery": {
+    "kind": "fallback",
+    "mismatch": false,
+    "priority": 0,
+    "title": "🍄注意報 [AI unavailable]",
+    "message": "🛠機械: 🍄 CANDIDATE\n🤖AI: 未判定 (AI unavailable: quota_or_rate_limit)\nAI未判定のため機械式で通知。\n\n投稿時刻: 2026/12/12 13:09:55 JST\n検知遅延: 5分36秒\n\n本人: Reset landed.\n引用元（@thsottiaux）: Fun fact, 3X usage for GPT-6.3 Astra means that the resets hit 3X harder 👀 Another fun fact, today is OpenAI's 11th bir…\nhttps://x.com/thsottiaux/status/2131494304573215049\n本文: Happy GPT-6.3 Astra day. Reset landed.\n\nMedia\nhttps://x.com/thsottiaux/status/2131602423676641488",
+    "id": "post:x:2131602423676641488",
+    "receipts": [
+      {
+        "id": "post:x:2131602423676641488",
+        "post_id": "x:2131602423676641488",
+        "kind": "alert",
+        "created_at": 1797048939,
+        "status": "sent",
+        "sent_at": 1797048941
+      }
+    ],
+    "detectedToFirstSendMs": 10000,
+    "detectedToLastSendMs": 10000,
+    "publishedToFirstSendMs": 346000
+  }
 }
