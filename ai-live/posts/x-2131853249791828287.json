@@ -1,9 +1,9 @@
 {
   "version": 1,
   "id": "x:2131853249791828287",
-  "status": "claimed",
+  "status": "decided",
   "createdAt": 1797108931,
-  "updatedAt": 1797108931,
+  "updatedAt": 1797108940,
   "model": "gpt-6.1-sol",
   "reasoning": "medium",
   "promptVersion": "tibo-live-20261127",
@@ -127,5 +127,12 @@
     "parentStatus": "not_applicable;quote:x:2122910168098730290=present"
   },
   "inputHash": "c8651e161780391222e5ad88598e2e4ff7bbd8752306286bd423538ebf52bbf3",
-  "requestPreparedAt": 1797108936657
+  "requestPreparedAt": 1797108936657,
+  "apiStartedAt": 1797108940402,
+  "error": "quota_or_rate_limit",
+  "apiRequests": 1,
+  "apiCompletedAt": 1797108940792,
+  "elapsedMs": 4135,
+  "decidedAt": 1797108940792,
+  "detectedToDecisionMs": 9792
 }
