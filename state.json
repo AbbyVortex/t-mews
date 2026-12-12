@@ -1565,13 +1565,47 @@
         "notified": 1,
         "notification_status": "sent",
         "detection_latency_seconds": 336
+      },
+      {
+        "id": "x:2131604665330745766",
+        "x_status_id": "2131604665330745766",
+        "canonical_url": "https://x.com/thsottiaux/status/2131604665330745766",
+        "fingerprint": "7aeb8533ff25f0960251a7038ac747525835cdc98545913e190b37c15db9904a",
+        "published_at": 1797049130,
+        "detected_at": 1797049540,
+        "text": "@DanDr1s Indeed it is SoTA, but do you notice anything else?",
+        "source": "fxtwitter",
+        "kind": "reply",
+        "classification": "IRRELEVANT",
+        "reason": "no usage reset or material allowance signal",
+        "baseline": 0,
+        "notified": 0,
+        "notification_status": "not_relevant",
+        "detection_latency_seconds": 410
+      },
+      {
+        "id": "x:2131605063332397160",
+        "x_status_id": "2131605063332397160",
+        "canonical_url": "https://x.com/thsottiaux/status/2131605063332397160",
+        "fingerprint": "14e2f1f84659e0321cef69b8d5ad833cba3e1ad53f5360f3237c419224bf11f8",
+        "published_at": 1797049225,
+        "detected_at": 1797049540,
+        "text": "@agresorbtw yw",
+        "source": "fxtwitter",
+        "kind": "reply",
+        "classification": "IRRELEVANT",
+        "reason": "no usage reset or material allowance signal",
+        "baseline": 0,
+        "notified": 0,
+        "notification_status": "not_relevant",
+        "detection_latency_seconds": 315
       }
     ],
     "source_health": [
       {
         "source": "fxtwitter",
         "state": "online",
-        "last_success_at": 1797048931,
+        "last_success_at": 1797049540,
         "last_failure_at": 1797042928,
         "offline_since": null,
         "failure_episodes": 1192,
@@ -1589,7 +1623,7 @@
       },
       {
         "key": "aiLiveQueue",
-        "value": "[]"
+        "value": "[{\"id\":\"x:2131605063332397160\",\"queuedAt\":1797049540,\"radar\":true},{\"id\":\"x:2131604665330745766\",\"queuedAt\":1797049540,\"radar\":true}]"
       },
       {
         "key": "baselineAt",
@@ -1605,7 +1639,7 @@
       },
       {
         "key": "lastSuccess",
-        "value": "1797048931"
+        "value": "1797049540"
       },
       {
         "key": "radarPublishedId",
@@ -2024,6 +2058,18 @@
         "event_type": "post_analysis",
         "created_at": 1797048931,
         "details": "{\"related\":[{\"xStatusId\":\"2131494304573215049\",\"url\":\"https://x.com/thsottiaux/status/2131494304573215049\",\"author\":\"thsottiaux\",\"relation\":\"quote\",\"text\":\"Fun fact, 3X usage for GPT-6.3 Astra means that the resets hit 3X harder 👀 Another fun fact, today is OpenAI's 11th birthday. It's December 11. Tweet went out at 11:11. Two reasons to celebrate. Reset lands by 8pm PST. Enjoy.\",\"provenance\":\"feed\",\"publishedAt\":1797022818}],\"verdict\":{\"classification\":\"CANDIDATE\",\"notify\":true,\"reason\":\"author mentions reset; advisory does not confirm a reset or its timing\",\"display\":\"advisory\",\"evidence\":\"Reset landed.\"}}"
+      },
+      {
+        "id": "analysis:x:2131604665330745766",
+        "event_type": "post_analysis",
+        "created_at": 1797049540,
+        "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"@DanDr1s Indeed it is SoTA, but do you notice anything else?\"}}"
+      },
+      {
+        "id": "analysis:x:2131605063332397160",
+        "event_type": "post_analysis",
+        "created_at": 1797049540,
+        "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"@agresorbtw yw\"}}"
       },
       {
         "id": "notification:post:x:2127647342405054646",
@@ -2843,8 +2889,8 @@
   },
   "publicStatus": {
     "version": 1,
-    "lastRssSuccessAt": 1797048931,
-    "lastRssAttemptAt": 1797048931,
+    "lastRssSuccessAt": 1797049540,
+    "lastRssAttemptAt": 1797049540,
     "sourceState": "online",
     "error": null
   }
