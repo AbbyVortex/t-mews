@@ -1701,13 +1701,30 @@
         "notified": 0,
         "notification_status": "not_relevant",
         "detection_latency_seconds": 8
+      },
+      {
+        "id": "x:2131841555300585796",
+        "x_status_id": "2131841555300585796",
+        "canonical_url": "https://x.com/thsottiaux/status/2131841555300585796",
+        "fingerprint": "5de21daec6fbb177138670b11d9d5972fcf7359055edfb2ea6d0fbb2aefe55a4",
+        "published_at": 1797105609,
+        "detected_at": 1797105940,
+        "text": "@xQc This was meant to be. DM",
+        "source": "fxtwitter",
+        "kind": "reply",
+        "classification": "IRRELEVANT",
+        "reason": "no usage reset or material allowance signal",
+        "baseline": 0,
+        "notified": 0,
+        "notification_status": "not_relevant",
+        "detection_latency_seconds": 331
       }
     ],
     "source_health": [
       {
         "source": "fxtwitter",
         "state": "online",
-        "last_success_at": 1797105329,
+        "last_success_at": 1797105940,
         "last_failure_at": 1797093931,
         "offline_since": null,
         "failure_episodes": 1202,
@@ -1725,7 +1742,7 @@
       },
       {
         "key": "aiLiveQueue",
-        "value": "[]"
+        "value": "[{\"id\":\"x:2131841555300585796\",\"queuedAt\":1797105940,\"radar\":true}]"
       },
       {
         "key": "baselineAt",
@@ -1741,7 +1758,7 @@
       },
       {
         "key": "lastSuccess",
-        "value": "1797105329"
+        "value": "1797105940"
       },
       {
         "key": "radarPublishedId",
@@ -2208,6 +2225,12 @@
         "event_type": "post_analysis",
         "created_at": 1797100528,
         "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"@ritu_twts Which reasoning effort are you using?\"}}"
+      },
+      {
+        "id": "analysis:x:2131841555300585796",
+        "event_type": "post_analysis",
+        "created_at": 1797105940,
+        "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"@xQc This was meant to be.\"}}"
       },
       {
         "id": "notification:post:x:2127647342405054646",
@@ -3027,8 +3050,8 @@
   },
   "publicStatus": {
     "version": 1,
-    "lastRssSuccessAt": 1797105329,
-    "lastRssAttemptAt": 1797105329,
+    "lastRssSuccessAt": 1797105940,
+    "lastRssAttemptAt": 1797105940,
     "sourceState": "online",
     "error": null
   }
