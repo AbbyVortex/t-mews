@@ -1480,13 +1480,47 @@
         "notified": 0,
         "notification_status": "not_relevant",
         "detection_latency_seconds": 174
+      },
+      {
+        "id": "x:2131549316649214340",
+        "x_status_id": "2131549316649214340",
+        "canonical_url": "https://x.com/thsottiaux/status/2131549316649214340",
+        "fingerprint": "01c2b6f0627c0e901747e622615471ab51bf25d1ac80273011d3bf0fa0d18070",
+        "published_at": 1797035934,
+        "detected_at": 1797036329,
+        "text": "@martyamark Only one way to find out",
+        "source": "fxtwitter",
+        "kind": "reply",
+        "classification": "IRRELEVANT",
+        "reason": "no usage reset or material allowance signal",
+        "baseline": 0,
+        "notified": 0,
+        "notification_status": "not_relevant",
+        "detection_latency_seconds": 395
+      },
+      {
+        "id": "x:2131549443787001867",
+        "x_status_id": "2131549443787001867",
+        "canonical_url": "https://x.com/thsottiaux/status/2131549443787001867",
+        "fingerprint": "ab059aa4c61937dd9e0591dfe375bd03630012d999499519fba2cbc7c9eecd66",
+        "published_at": 1797035964,
+        "detected_at": 1797036329,
+        "text": "@Elshayib Efficient, smart, usable. Pick three.",
+        "source": "fxtwitter",
+        "kind": "reply",
+        "classification": "IRRELEVANT",
+        "reason": "no usage reset or material allowance signal",
+        "baseline": 0,
+        "notified": 0,
+        "notification_status": "not_relevant",
+        "detection_latency_seconds": 365
       }
     ],
     "source_health": [
       {
         "source": "fxtwitter",
         "state": "online",
-        "last_success_at": 1797035729,
+        "last_success_at": 1797036329,
         "last_failure_at": 1797033929,
         "offline_since": null,
         "failure_episodes": 1190,
@@ -1504,7 +1538,7 @@
       },
       {
         "key": "aiLiveQueue",
-        "value": "[]"
+        "value": "[{\"id\":\"x:2131549443787001867\",\"queuedAt\":1797036329,\"radar\":true},{\"id\":\"x:2131549316649214340\",\"queuedAt\":1797036329,\"radar\":true}]"
       },
       {
         "key": "baselineAt",
@@ -1520,7 +1554,7 @@
       },
       {
         "key": "lastSuccess",
-        "value": "1797035729"
+        "value": "1797036329"
       },
       {
         "key": "radarPublishedId",
@@ -1909,6 +1943,18 @@
         "event_type": "post_analysis",
         "created_at": 1797035128,
         "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"@clavicular Not the tweet we expected, but the tweet we deserved\"}}"
+      },
+      {
+        "id": "analysis:x:2131549316649214340",
+        "event_type": "post_analysis",
+        "created_at": 1797036329,
+        "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"@martyamark Only one way to find out\"}}"
+      },
+      {
+        "id": "analysis:x:2131549443787001867",
+        "event_type": "post_analysis",
+        "created_at": 1797036329,
+        "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"@Elshayib Efficient, smart, usable.\"}}"
       },
       {
         "id": "notification:post:x:2127647342405054646",
@@ -2714,8 +2760,8 @@
   },
   "publicStatus": {
     "version": 1,
-    "lastRssSuccessAt": 1797035729,
-    "lastRssAttemptAt": 1797035729,
+    "lastRssSuccessAt": 1797036329,
+    "lastRssAttemptAt": 1797036329,
     "sourceState": "online",
     "error": null
   }
