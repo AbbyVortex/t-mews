@@ -17,6 +17,23 @@ function evaluate(text: string, ai?: LiveResult, extra: Partial<Item> = {}, at =
 }
 const attention: LiveResult = {category:'attention', startsResetWatch:true, allowanceScope:'not_applicable', rationale:'fixture', uncertainty:'', confidence:1};
 
+test('an author reporting a fresh landing starts the machine watch even when AI is unavailable', () => {
+  const actual = 'Happy GPT-6.3 Astra day. Reset landed.\n\nMedia';
+  const source: NonNullable<Item['related']> = [{relation:'quote', xStatusId:'122', url:'https://x.com/example/status/122',
+    text:'Reset lands by 8pm PST. Enjoy.', provenance:'feed'}];
+  const verdict = classify(actual, source);
+  assert.equal(verdict.classification, 'RESET_ANNOUNCED');
+  assert.equal(verdict.evidence, 'Reset landed.');
+  assert.equal(evaluate(actual, undefined, {related:source})?.kind, 'announcement');
+  assert.equal(evaluate('@someone The reset just landed!', undefined, {kind:'reply'})?.kind, 'announcement');
+  for (const text of ['Reset landed?', 'If true, reset landed.', 'No, the reset did not land.',
+    'I do not think the reset landed.', 'Unlike the last time the reset landed, usage is steady.',
+    'Someone wrote:\nReset landed.', 'The password reset landed.', 'Thanks!']) {
+    assert.equal(evaluate(text, undefined, {kind:'reply', related:[{...source[0],text:'Reset landed.'}]}), null, text);
+  }
+  assert.equal(evaluate(actual, undefined, {}, now + 3600), null);
+});
+
 test('radar: semantic hints can start a watch; chatter, plan attention, cancellations and diagnostics cannot', () => {
   const related = [{relation:'reply', xStatusId:'122', url:'https://x.com/example/status/122', text:'Are we getting a banked reset?', provenance:'feed'}] as const;
   assert.equal(evaluate('👀', attention, {kind:'reply',related:[...related]})?.kind,'hint');

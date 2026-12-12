@@ -11,6 +11,7 @@ const FORWARD = /\b(?:soon|tomorrow|tonight|today|later|around|in a while|next|t
 const DENIAL = /\b(?:not|never|no|won't|will not|can't|cannot|don't|doesn't|didn't|haven't|hasn't|isn't|aren't|wasn't|weren't)\b/;
 const UNCERTAIN = /\b(?:if|might|maybe|could|perhaps|may|would|should|please|hoping|hope|can you)\b/;
 const GENERAL_DISCUSSION = /\b(?:occasionally|often|sometimes|usually|normally|discuss(?:ing)?|enjoy(?:ing)?|like|love|explain(?:s|ed|ing)?|documentation|can|able to|how to|(?:button|feature|option|function|tool) (?:for|to))\b/;
+const DIRECT_RESET_ARRIVAL = /^(?:@[\w]+\s+)*(?:the )?(?:(?:full|global|usage) )?reset (?:just )?(?:landed|arrived)[.!]*$/;
 
 // Match the assertion itself. Qualifiers after it (e.g. grant eligibility) do not veto it.
 const EXPLICIT_RESET = /\b(?:reset(?:ting)? (?:the |your |my |all |everyone's )?(?:codex (?:and chatgpt work )?)?(?:usage(?: limits?)?|limits?|quotas?|allowances?)|(?:full|global) reset (?:of )?(?:the )?(?:usage|limits?|quota|allowance)|(?:limits?|usage|quota|allowance) (?:will (?:be )?|(?:has|have) (?:now )?been |(?:is|are) being |(?:is|are|was|were) (?:now )?)reset|all reset for everyone)\b/;
@@ -190,6 +191,12 @@ export function classify(text: string, related: RelatedPost[] = []): Verdict {
   if (ownReset) {
     const change = changeIn(text, false);
     if (change) return {classification: 'CANDIDATE', notify: true, display: 'advisory', ...change, reason: 'author reset update; timing or availability is not a confirmed new grant'};
+    // Keep an attribution or qualifier before a comma, colon or newline attached to the words it introduces.
+    const arrival = text.trim().split(/(?<=[.!?])\s+/).find(sentence => DIRECT_RESET_ARRIVAL.test(normalize(sentence)));
+    if (arrival && body.classification !== 'BANKED_RESET') {
+      return {classification:'RESET_ANNOUNCED', notify:true, display:'announcement', evidence:arrival,
+        reason:'author directly reports a completed reset'};
+    }
     let display: NonNullable<Verdict['display']> = 'advisory';
     if (body.classification === 'RESET_ANNOUNCED') display = 'announcement';
     if (body.classification === 'BANKED_RESET') {
