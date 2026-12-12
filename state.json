@@ -1548,13 +1548,30 @@
         "notified": 0,
         "notification_status": "not_relevant",
         "detection_latency_seconds": 766
+      },
+      {
+        "id": "x:2131602423676641488",
+        "x_status_id": "2131602423676641488",
+        "canonical_url": "https://x.com/thsottiaux/status/2131602423676641488",
+        "fingerprint": "528b06d7561759d614730df0b54be2a296848ae87fd855e4aae2cee1cff8cc23",
+        "published_at": 1797048595,
+        "detected_at": 1797048931,
+        "text": "Happy GPT-6.3 Astra day. Reset landed.\n\nMedia",
+        "source": "fxtwitter",
+        "kind": "post",
+        "classification": "CANDIDATE",
+        "reason": "author mentions reset; advisory does not confirm a reset or its timing",
+        "baseline": 0,
+        "notified": 0,
+        "notification_status": "pending",
+        "detection_latency_seconds": 336
       }
     ],
     "source_health": [
       {
         "source": "fxtwitter",
         "state": "online",
-        "last_success_at": 1797048341,
+        "last_success_at": 1797048931,
         "last_failure_at": 1797042928,
         "offline_since": null,
         "failure_episodes": 1192,
@@ -1572,7 +1589,7 @@
       },
       {
         "key": "aiLiveQueue",
-        "value": "[]"
+        "value": "[{\"id\":\"x:2131602423676641488\",\"queuedAt\":1797048931,\"radar\":true}]"
       },
       {
         "key": "baselineAt",
@@ -1588,7 +1605,7 @@
       },
       {
         "key": "lastSuccess",
-        "value": "1797048341"
+        "value": "1797048931"
       },
       {
         "key": "radarPublishedId",
@@ -2001,6 +2018,12 @@
         "event_type": "post_analysis",
         "created_at": 1797043536,
         "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"@keegabit !!\"}}"
+      },
+      {
+        "id": "analysis:x:2131602423676641488",
+        "event_type": "post_analysis",
+        "created_at": 1797048931,
+        "details": "{\"related\":[{\"xStatusId\":\"2131494304573215049\",\"url\":\"https://x.com/thsottiaux/status/2131494304573215049\",\"author\":\"thsottiaux\",\"relation\":\"quote\",\"text\":\"Fun fact, 3X usage for GPT-6.3 Astra means that the resets hit 3X harder 👀 Another fun fact, today is OpenAI's 11th birthday. It's December 11. Tweet went out at 11:11. Two reasons to celebrate. Reset lands by 8pm PST. Enjoy.\",\"provenance\":\"feed\",\"publishedAt\":1797022818}],\"verdict\":{\"classification\":\"CANDIDATE\",\"notify\":true,\"reason\":\"author mentions reset; advisory does not confirm a reset or its timing\",\"display\":\"advisory\",\"evidence\":\"Reset landed.\"}}"
       },
       {
         "id": "notification:post:x:2127647342405054646",
@@ -2806,8 +2829,8 @@
   },
   "publicStatus": {
     "version": 1,
-    "lastRssSuccessAt": 1797048341,
-    "lastRssAttemptAt": 1797048341,
+    "lastRssSuccessAt": 1797048931,
+    "lastRssAttemptAt": 1797048931,
     "sourceState": "online",
     "error": null
   }
