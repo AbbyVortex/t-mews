@@ -1633,13 +1633,30 @@
         "notified": 0,
         "notification_status": "not_relevant",
         "detection_latency_seconds": 17
+      },
+      {
+        "id": "x:2131634402371518654",
+        "x_status_id": "2131634402371518654",
+        "canonical_url": "https://x.com/thsottiaux/status/2131634402371518654",
+        "fingerprint": "8c04378aa2f688bf449e256c16a95f0e1004bac3484fc7639ec42e6a9bbfe013",
+        "published_at": 1797056220,
+        "detected_at": 1797056742,
+        "text": "GPT-6.3 Astra answers well to time-based constraints. \n\nTry telling it \"Quick, I need this in 2 mins\" or \"You can take 20 mins on this, no problem it's not urgent and I prefer it to be very polished\".",
+        "source": "fxtwitter",
+        "kind": "post",
+        "classification": "IRRELEVANT",
+        "reason": "no usage reset or material allowance signal",
+        "baseline": 0,
+        "notified": 0,
+        "notification_status": "not_relevant",
+        "detection_latency_seconds": 522
       }
     ],
     "source_health": [
       {
         "source": "fxtwitter",
         "state": "online",
-        "last_success_at": 1797056139,
+        "last_success_at": 1797056742,
         "last_failure_at": 1797054329,
         "offline_since": null,
         "failure_episodes": 1194,
@@ -1657,7 +1674,7 @@
       },
       {
         "key": "aiLiveQueue",
-        "value": "[]"
+        "value": "[{\"id\":\"x:2131634402371518654\",\"queuedAt\":1797056742,\"radar\":true}]"
       },
       {
         "key": "baselineAt",
@@ -1673,7 +1690,7 @@
       },
       {
         "key": "lastSuccess",
-        "value": "1797056139"
+        "value": "1797056742"
       },
       {
         "key": "radarPublishedId",
@@ -2116,6 +2133,12 @@
         "event_type": "post_analysis",
         "created_at": 1797056139,
         "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"@SimonHoiberg Gentlemen, run your benchmarks.\"}}"
+      },
+      {
+        "id": "analysis:x:2131634402371518654",
+        "event_type": "post_analysis",
+        "created_at": 1797056742,
+        "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"GPT-6.3 Astra answers well to time-based constraints.\"}}"
       },
       {
         "id": "notification:post:x:2127647342405054646",
@@ -2935,8 +2958,8 @@
   },
   "publicStatus": {
     "version": 1,
-    "lastRssSuccessAt": 1797056139,
-    "lastRssAttemptAt": 1797056139,
+    "lastRssSuccessAt": 1797056742,
+    "lastRssAttemptAt": 1797056742,
     "sourceState": "online",
     "error": null
   }
