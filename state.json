@@ -1990,13 +1990,30 @@
         "notified": 0,
         "notification_status": "not_relevant",
         "detection_latency_seconds": 323
+      },
+      {
+        "id": "x:2131894742476890201",
+        "x_status_id": "2131894742476890201",
+        "canonical_url": "https://x.com/thsottiaux/status/2131894742476890201",
+        "fingerprint": "965f59829289d50bb9c00e5e7df05ddd29c5e5ad46306011bba53cc69254eb66",
+        "published_at": 1797118289,
+        "detected_at": 1797118530,
+        "text": "@ajambrosino Oh no",
+        "source": "fxtwitter",
+        "kind": "reply",
+        "classification": "IRRELEVANT",
+        "reason": "no usage reset or material allowance signal",
+        "baseline": 0,
+        "notified": 0,
+        "notification_status": "not_relevant",
+        "detection_latency_seconds": 241
       }
     ],
     "source_health": [
       {
         "source": "fxtwitter",
         "state": "online",
-        "last_success_at": 1797117928,
+        "last_success_at": 1797118530,
         "last_failure_at": 1797114927,
         "offline_since": null,
         "failure_episodes": 1204,
@@ -2014,7 +2031,7 @@
       },
       {
         "key": "aiLiveQueue",
-        "value": "[]"
+        "value": "[{\"id\":\"x:2131894742476890201\",\"queuedAt\":1797118530,\"radar\":true}]"
       },
       {
         "key": "baselineAt",
@@ -2030,7 +2047,7 @@
       },
       {
         "key": "lastSuccess",
-        "value": "1797117928"
+        "value": "1797118530"
       },
       {
         "key": "radarPublishedId",
@@ -2599,6 +2616,12 @@
         "event_type": "post_analysis",
         "created_at": 1797112531,
         "details": "{\"related\":[{\"xStatusId\":\"2131814510151516209\",\"url\":\"https://x.com/thsottiaux/status/2131814510151516209\",\"author\":\"thsottiaux\",\"relation\":\"quote\",\"text\":\"We have legit never seen adoption of a model grow this fast and where traffic normally peaks it just keeps growing. Speeds of GPT-6.3 Astra are slightly degraded on both default and fast speed on the plans, and we are shuffling a lot of compute quickly to fix. No issues on the A…\",\"provenance\":\"feed\",\"publishedAt\":1797099161}],\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"Speeds are back within target.\"}}"
+      },
+      {
+        "id": "analysis:x:2131894742476890201",
+        "event_type": "post_analysis",
+        "created_at": 1797118530,
+        "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"@ajambrosino Oh no\"}}"
       },
       {
         "id": "notification:post:x:2127647342405054646",
@@ -3418,8 +3441,8 @@
   },
   "publicStatus": {
     "version": 1,
-    "lastRssSuccessAt": 1797117928,
-    "lastRssAttemptAt": 1797117928,
+    "lastRssSuccessAt": 1797118530,
+    "lastRssAttemptAt": 1797118530,
     "sourceState": "online",
     "error": null
   }
