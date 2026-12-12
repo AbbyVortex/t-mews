@@ -1599,13 +1599,30 @@
         "notified": 0,
         "notification_status": "not_relevant",
         "detection_latency_seconds": 315
+      },
+      {
+        "id": "x:2131631435949961222",
+        "x_status_id": "2131631435949961222",
+        "canonical_url": "https://x.com/thsottiaux/status/2131631435949961222",
+        "fingerprint": "d31e7153d7acff574c0e7ed5ccc92ab7a331d003f053314c7c31243c620df882",
+        "published_at": 1797055512,
+        "detected_at": 1797055536,
+        "text": "@alexmichael What's XQC",
+        "source": "fxtwitter",
+        "kind": "reply",
+        "classification": "IRRELEVANT",
+        "reason": "no usage reset or material allowance signal",
+        "baseline": 0,
+        "notified": 0,
+        "notification_status": "not_relevant",
+        "detection_latency_seconds": 24
       }
     ],
     "source_health": [
       {
         "source": "fxtwitter",
         "state": "online",
-        "last_success_at": 1797054937,
+        "last_success_at": 1797055536,
         "last_failure_at": 1797054329,
         "offline_since": null,
         "failure_episodes": 1194,
@@ -1623,7 +1640,7 @@
       },
       {
         "key": "aiLiveQueue",
-        "value": "[]"
+        "value": "[{\"id\":\"x:2131631435949961222\",\"queuedAt\":1797055536,\"radar\":true}]"
       },
       {
         "key": "baselineAt",
@@ -1639,7 +1656,7 @@
       },
       {
         "key": "lastSuccess",
-        "value": "1797054937"
+        "value": "1797055536"
       },
       {
         "key": "radarPublishedId",
@@ -2070,6 +2087,12 @@
         "event_type": "post_analysis",
         "created_at": 1797049540,
         "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"@agresorbtw yw\"}}"
+      },
+      {
+        "id": "analysis:x:2131631435949961222",
+        "event_type": "post_analysis",
+        "created_at": 1797055536,
+        "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"@alexmichael What's XQC\"}}"
       },
       {
         "id": "notification:post:x:2127647342405054646",
@@ -2889,8 +2912,8 @@
   },
   "publicStatus": {
     "version": 1,
-    "lastRssSuccessAt": 1797054937,
-    "lastRssAttemptAt": 1797054937,
+    "lastRssSuccessAt": 1797055536,
+    "lastRssAttemptAt": 1797055536,
     "sourceState": "online",
     "error": null
   }
