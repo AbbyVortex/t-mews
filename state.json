@@ -1718,13 +1718,47 @@
         "notified": 0,
         "notification_status": "not_relevant",
         "detection_latency_seconds": 331
+      },
+      {
+        "id": "x:2131843302077170155",
+        "x_status_id": "2131843302077170155",
+        "canonical_url": "https://x.com/thsottiaux/status/2131843302077170155",
+        "fingerprint": "f0b1f86c2db8b1fce57de405819aa58d1d8fea50bedb655b6bf08cb60d970434",
+        "published_at": 1797106025,
+        "detected_at": 1797106529,
+        "text": "@synthwavedd We were not really trying before in this category",
+        "source": "fxtwitter",
+        "kind": "reply",
+        "classification": "IRRELEVANT",
+        "reason": "no usage reset or material allowance signal",
+        "baseline": 0,
+        "notified": 0,
+        "notification_status": "not_relevant",
+        "detection_latency_seconds": 504
+      },
+      {
+        "id": "x:2131844686365315486",
+        "x_status_id": "2131844686365315486",
+        "canonical_url": "https://x.com/thsottiaux/status/2131844686365315486",
+        "fingerprint": "e8ad53d8088168f82c8f2b6c617ea7cdde224794578f4d799b1315d4e0295633",
+        "published_at": 1797106355,
+        "detected_at": 1797106529,
+        "text": "@The_Alex Lore accurate hair",
+        "source": "fxtwitter",
+        "kind": "reply",
+        "classification": "IRRELEVANT",
+        "reason": "no usage reset or material allowance signal",
+        "baseline": 0,
+        "notified": 0,
+        "notification_status": "not_relevant",
+        "detection_latency_seconds": 174
       }
     ],
     "source_health": [
       {
         "source": "fxtwitter",
         "state": "online",
-        "last_success_at": 1797105940,
+        "last_success_at": 1797106529,
         "last_failure_at": 1797093931,
         "offline_since": null,
         "failure_episodes": 1202,
@@ -1742,7 +1776,7 @@
       },
       {
         "key": "aiLiveQueue",
-        "value": "[]"
+        "value": "[{\"id\":\"x:2131844686365315486\",\"queuedAt\":1797106529,\"radar\":true},{\"id\":\"x:2131843302077170155\",\"queuedAt\":1797106529,\"radar\":true}]"
       },
       {
         "key": "baselineAt",
@@ -1758,7 +1792,7 @@
       },
       {
         "key": "lastSuccess",
-        "value": "1797105940"
+        "value": "1797106529"
       },
       {
         "key": "radarPublishedId",
@@ -2231,6 +2265,18 @@
         "event_type": "post_analysis",
         "created_at": 1797105940,
         "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"@xQc This was meant to be.\"}}"
+      },
+      {
+        "id": "analysis:x:2131843302077170155",
+        "event_type": "post_analysis",
+        "created_at": 1797106529,
+        "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"@synthwavedd We were not really trying before in this category\"}}"
+      },
+      {
+        "id": "analysis:x:2131844686365315486",
+        "event_type": "post_analysis",
+        "created_at": 1797106529,
+        "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"@The_Alex Lore accurate hair\"}}"
       },
       {
         "id": "notification:post:x:2127647342405054646",
@@ -3050,8 +3096,8 @@
   },
   "publicStatus": {
     "version": 1,
-    "lastRssSuccessAt": 1797105940,
-    "lastRssAttemptAt": 1797105940,
+    "lastRssSuccessAt": 1797106529,
+    "lastRssAttemptAt": 1797106529,
     "sourceState": "online",
     "error": null
   }
