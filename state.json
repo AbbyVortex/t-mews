@@ -1463,13 +1463,30 @@
         "notified": 0,
         "notification_status": "not_relevant",
         "detection_latency_seconds": 254
+      },
+      {
+        "id": "x:2131545206873030812",
+        "x_status_id": "2131545206873030812",
+        "canonical_url": "https://x.com/thsottiaux/status/2131545206873030812",
+        "fingerprint": "f162f85b548f84baddbccb67b90f3914c4cb9aa9a2a7c288ad0a565cb056a1d7",
+        "published_at": 1797034954,
+        "detected_at": 1797035128,
+        "text": "@clavicular Not the tweet we expected, but the tweet we deserved",
+        "source": "fxtwitter",
+        "kind": "reply",
+        "classification": "IRRELEVANT",
+        "reason": "no usage reset or material allowance signal",
+        "baseline": 0,
+        "notified": 0,
+        "notification_status": "not_relevant",
+        "detection_latency_seconds": 174
       }
     ],
     "source_health": [
       {
         "source": "fxtwitter",
         "state": "online",
-        "last_success_at": 1797034530,
+        "last_success_at": 1797035128,
         "last_failure_at": 1797033929,
         "offline_since": null,
         "failure_episodes": 1190,
@@ -1487,7 +1504,7 @@
       },
       {
         "key": "aiLiveQueue",
-        "value": "[]"
+        "value": "[{\"id\":\"x:2131545206873030812\",\"queuedAt\":1797035128,\"radar\":true}]"
       },
       {
         "key": "baselineAt",
@@ -1503,7 +1520,7 @@
       },
       {
         "key": "lastSuccess",
-        "value": "1797034530"
+        "value": "1797035128"
       },
       {
         "key": "radarPublishedId",
@@ -1886,6 +1903,12 @@
         "event_type": "post_analysis",
         "created_at": 1797023976,
         "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"@shownotover Silly goose.\"}}"
+      },
+      {
+        "id": "analysis:x:2131545206873030812",
+        "event_type": "post_analysis",
+        "created_at": 1797035128,
+        "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"@clavicular Not the tweet we expected, but the tweet we deserved\"}}"
       },
       {
         "id": "notification:post:x:2127647342405054646",
@@ -2691,8 +2714,8 @@
   },
   "publicStatus": {
     "version": 1,
-    "lastRssSuccessAt": 1797034530,
-    "lastRssAttemptAt": 1797034530,
+    "lastRssSuccessAt": 1797035128,
+    "lastRssAttemptAt": 1797035128,
     "sourceState": "online",
     "error": null
   }
