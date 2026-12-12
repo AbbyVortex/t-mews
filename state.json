@@ -1514,13 +1514,30 @@
         "notified": 0,
         "notification_status": "not_relevant",
         "detection_latency_seconds": 365
+      },
+      {
+        "id": "x:2131575519003165157",
+        "x_status_id": "2131575519003165157",
+        "canonical_url": "https://x.com/thsottiaux/status/2131575519003165157",
+        "fingerprint": "6080368739a971821064be858cf3937d0a6b301d0dfeaf2f247838e0cda78313",
+        "published_at": 1797042181,
+        "detected_at": 1797042332,
+        "text": "@BenjaminDEKR Any tool you give it. You can ask it to write everything in assembly, write its own engine in C++, use threejs or do everything using Blender or other animation tools. I was most impressed when asking it to work purely in C++ and write everything from scratch personally.",
+        "source": "fxtwitter",
+        "kind": "reply",
+        "classification": "IRRELEVANT",
+        "reason": "no usage reset or material allowance signal",
+        "baseline": 0,
+        "notified": 0,
+        "notification_status": "not_relevant",
+        "detection_latency_seconds": 151
       }
     ],
     "source_health": [
       {
         "source": "fxtwitter",
         "state": "online",
-        "last_success_at": 1797041739,
+        "last_success_at": 1797042332,
         "last_failure_at": 1797039341,
         "offline_since": null,
         "failure_episodes": 1191,
@@ -1538,7 +1555,7 @@
       },
       {
         "key": "aiLiveQueue",
-        "value": "[]"
+        "value": "[{\"id\":\"x:2131575519003165157\",\"queuedAt\":1797042332,\"radar\":true}]"
       },
       {
         "key": "baselineAt",
@@ -1554,7 +1571,7 @@
       },
       {
         "key": "lastSuccess",
-        "value": "1797041739"
+        "value": "1797042332"
       },
       {
         "key": "radarPublishedId",
@@ -1955,6 +1972,12 @@
         "event_type": "post_analysis",
         "created_at": 1797036329,
         "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"@Elshayib Efficient, smart, usable.\"}}"
+      },
+      {
+        "id": "analysis:x:2131575519003165157",
+        "event_type": "post_analysis",
+        "created_at": 1797042332,
+        "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"@BenjaminDEKR Any tool you give it.\"}}"
       },
       {
         "id": "notification:post:x:2127647342405054646",
@@ -2760,8 +2783,8 @@
   },
   "publicStatus": {
     "version": 1,
-    "lastRssSuccessAt": 1797041739,
-    "lastRssAttemptAt": 1797041739,
+    "lastRssSuccessAt": 1797042332,
+    "lastRssAttemptAt": 1797042332,
     "sourceState": "online",
     "error": null
   }
