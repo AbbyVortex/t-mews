@@ -1980,7 +1980,7 @@
       },
       {
         "key": "aiLiveQueue",
-        "value": "[{\"id\":\"x:2131857045674680493\",\"queuedAt\":1797109538,\"radar\":true},{\"id\":\"x:2131855528116842838\",\"queuedAt\":1797109538,\"radar\":true}]"
+        "value": "[{\"id\":\"x:2131855528116842838\",\"queuedAt\":1797109538,\"radar\":true}]"
       },
       {
         "key": "baselineAt",
