@@ -1752,13 +1752,81 @@
         "notified": 0,
         "notification_status": "not_relevant",
         "detection_latency_seconds": 174
+      },
+      {
+        "id": "x:2131845506997629286",
+        "x_status_id": "2131845506997629286",
+        "canonical_url": "https://x.com/thsottiaux/status/2131845506997629286",
+        "fingerprint": "a6cefc60b2b549a4aac5bdf7801502c442f717a5dcd83c9d9b2c84294ebb2275",
+        "published_at": 1797106551,
+        "detected_at": 1797107129,
+        "text": "Math is everwhere",
+        "source": "fxtwitter",
+        "kind": "post",
+        "classification": "IRRELEVANT",
+        "reason": "no usage reset or material allowance signal",
+        "baseline": 0,
+        "notified": 0,
+        "notification_status": "not_relevant",
+        "detection_latency_seconds": 578
+      },
+      {
+        "id": "x:2131846320109609383",
+        "x_status_id": "2131846320109609383",
+        "canonical_url": "https://x.com/thsottiaux/status/2131846320109609383",
+        "fingerprint": "3e54f1790fd16ecd6dc599e61098770e4c9351f8fc89ad6badf9ae8d0d198563",
+        "published_at": 1797106745,
+        "detected_at": 1797107129,
+        "text": "@ishuagra02 First we had GPT-6.3 Astra, then it helped with the rest",
+        "source": "fxtwitter",
+        "kind": "reply",
+        "classification": "IRRELEVANT",
+        "reason": "no usage reset or material allowance signal",
+        "baseline": 0,
+        "notified": 0,
+        "notification_status": "not_relevant",
+        "detection_latency_seconds": 384
+      },
+      {
+        "id": "x:2131847312146338241",
+        "x_status_id": "2131847312146338241",
+        "canonical_url": "https://x.com/thsottiaux/status/2131847312146338241",
+        "fingerprint": "4f1c44a83df72f9f89b9dbbe983cd797893964399290ed46e38de4331f7e5f00",
+        "published_at": 1797106981,
+        "detected_at": 1797107129,
+        "text": "@WesRoth Godspeed",
+        "source": "fxtwitter",
+        "kind": "reply",
+        "classification": "IRRELEVANT",
+        "reason": "no usage reset or material allowance signal",
+        "baseline": 0,
+        "notified": 0,
+        "notification_status": "not_relevant",
+        "detection_latency_seconds": 148
+      },
+      {
+        "id": "x:2131847730192650319",
+        "x_status_id": "2131847730192650319",
+        "canonical_url": "https://x.com/thsottiaux/status/2131847730192650319",
+        "fingerprint": "09db859859ccea85e6ec98c2502a318da2fdc2f4607f1f02afdbd85480d3201e",
+        "published_at": 1797107081,
+        "detected_at": 1797107129,
+        "text": "@LexnLin ?",
+        "source": "fxtwitter",
+        "kind": "reply",
+        "classification": "IRRELEVANT",
+        "reason": "no usage reset or material allowance signal",
+        "baseline": 0,
+        "notified": 0,
+        "notification_status": "not_relevant",
+        "detection_latency_seconds": 48
       }
     ],
     "source_health": [
       {
         "source": "fxtwitter",
         "state": "online",
-        "last_success_at": 1797106529,
+        "last_success_at": 1797107129,
         "last_failure_at": 1797093931,
         "offline_since": null,
         "failure_episodes": 1202,
@@ -1776,7 +1844,7 @@
       },
       {
         "key": "aiLiveQueue",
-        "value": "[]"
+        "value": "[{\"id\":\"x:2131847730192650319\",\"queuedAt\":1797107129,\"radar\":true},{\"id\":\"x:2131847312146338241\",\"queuedAt\":1797107129,\"radar\":true},{\"id\":\"x:2131846320109609383\",\"queuedAt\":1797107129,\"radar\":true},{\"id\":\"x:2131845506997629286\",\"queuedAt\":1797107129,\"radar\":true}]"
       },
       {
         "key": "baselineAt",
@@ -1792,7 +1860,7 @@
       },
       {
         "key": "lastSuccess",
-        "value": "1797106529"
+        "value": "1797107129"
       },
       {
         "key": "radarPublishedId",
@@ -2277,6 +2345,30 @@
         "event_type": "post_analysis",
         "created_at": 1797106529,
         "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"@The_Alex Lore accurate hair\"}}"
+      },
+      {
+        "id": "analysis:x:2131845506997629286",
+        "event_type": "post_analysis",
+        "created_at": 1797107129,
+        "details": "{\"related\":[{\"xStatusId\":\"2131713423331443025\",\"url\":\"https://x.com/j_dekoninck/status/2131713423331443025\",\"author\":\"j_dekoninck\",\"relation\":\"quote\",\"text\":\"GPT-6.3 Astra crushes MathArena. Its expected performance is 97.7%, more than 10% higher than the second place (GPT-6.2 Astra at 86.4%). On ArXivLean 11/26, it doubles the scores of Gemini 4 Neon at lower cost...\",\"provenance\":\"feed\"}],\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"Math is everwhere\"}}"
+      },
+      {
+        "id": "analysis:x:2131846320109609383",
+        "event_type": "post_analysis",
+        "created_at": 1797107129,
+        "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"@ishuagra02 First we had GPT-6.3 Astra, then it helped with the rest\"}}"
+      },
+      {
+        "id": "analysis:x:2131847312146338241",
+        "event_type": "post_analysis",
+        "created_at": 1797107129,
+        "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"@WesRoth Godspeed\"}}"
+      },
+      {
+        "id": "analysis:x:2131847730192650319",
+        "event_type": "post_analysis",
+        "created_at": 1797107129,
+        "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"@LexnLin ?\"}}"
       },
       {
         "id": "notification:post:x:2127647342405054646",
@@ -3096,8 +3188,8 @@
   },
   "publicStatus": {
     "version": 1,
-    "lastRssSuccessAt": 1797106529,
-    "lastRssAttemptAt": 1797106529,
+    "lastRssSuccessAt": 1797107129,
+    "lastRssAttemptAt": 1797107129,
     "sourceState": "online",
     "error": null
   }
