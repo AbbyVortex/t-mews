@@ -1650,13 +1650,30 @@
         "notified": 0,
         "notification_status": "not_relevant",
         "detection_latency_seconds": 522
+      },
+      {
+        "id": "x:2131669589620891663",
+        "x_status_id": "2131669589620891663",
+        "canonical_url": "https://x.com/thsottiaux/status/2131669589620891663",
+        "fingerprint": "d061d8e309911cf372b5dc497b6fa505544014a8b375f2a8237a23234c2213b4",
+        "published_at": 1797064609,
+        "detected_at": 1797065129,
+        "text": "@synthwavedd Agree. But also GPT-6.3 Astra",
+        "source": "fxtwitter",
+        "kind": "reply",
+        "classification": "IRRELEVANT",
+        "reason": "no usage reset or material allowance signal",
+        "baseline": 0,
+        "notified": 0,
+        "notification_status": "not_relevant",
+        "detection_latency_seconds": 520
       }
     ],
     "source_health": [
       {
         "source": "fxtwitter",
         "state": "online",
-        "last_success_at": 1797064540,
+        "last_success_at": 1797065129,
         "last_failure_at": 1797054329,
         "offline_since": null,
         "failure_episodes": 1194,
@@ -1674,7 +1691,7 @@
       },
       {
         "key": "aiLiveQueue",
-        "value": "[]"
+        "value": "[{\"id\":\"x:2131669589620891663\",\"queuedAt\":1797065129,\"radar\":true}]"
       },
       {
         "key": "baselineAt",
@@ -1690,7 +1707,7 @@
       },
       {
         "key": "lastSuccess",
-        "value": "1797064540"
+        "value": "1797065129"
       },
       {
         "key": "radarPublishedId",
@@ -2139,6 +2156,12 @@
         "event_type": "post_analysis",
         "created_at": 1797056742,
         "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"GPT-6.3 Astra answers well to time-based constraints.\"}}"
+      },
+      {
+        "id": "analysis:x:2131669589620891663",
+        "event_type": "post_analysis",
+        "created_at": 1797065129,
+        "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"@synthwavedd Agree.\"}}"
       },
       {
         "id": "notification:post:x:2127647342405054646",
@@ -2958,8 +2981,8 @@
   },
   "publicStatus": {
     "version": 1,
-    "lastRssSuccessAt": 1797064540,
-    "lastRssAttemptAt": 1797064540,
+    "lastRssSuccessAt": 1797065129,
+    "lastRssAttemptAt": 1797065129,
     "sourceState": "online",
     "error": null
   }
