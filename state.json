@@ -1922,13 +1922,47 @@
         "notified": 0,
         "notification_status": "not_relevant",
         "detection_latency_seconds": 210
+      },
+      {
+        "id": "x:2131855528116842838",
+        "x_status_id": "2131855528116842838",
+        "canonical_url": "https://x.com/thsottiaux/status/2131855528116842838",
+        "fingerprint": "70a164b369c5bb41fa2d04f5981fcda50988b638495df51c6767fc6053d16018",
+        "published_at": 1797108940,
+        "detected_at": 1797109538,
+        "text": "@arena @OpenAI @AnthropicAI",
+        "source": "fxtwitter",
+        "kind": "reply",
+        "classification": "IRRELEVANT",
+        "reason": "no usage reset or material allowance signal",
+        "baseline": 0,
+        "notified": 0,
+        "notification_status": "not_relevant",
+        "detection_latency_seconds": 598
+      },
+      {
+        "id": "x:2131857045674680493",
+        "x_status_id": "2131857045674680493",
+        "canonical_url": "https://x.com/thsottiaux/status/2131857045674680493",
+        "fingerprint": "04efc58feba12f7ccd5b60add59d1a07a61c2359d5c52d5d05b99b303dee8816",
+        "published_at": 1797109302,
+        "detected_at": 1797109538,
+        "text": "Share some non-visual novel results you've achieved with GPT-6.3 Astra. Physics, math, optimization, hard engineering problems, ...",
+        "source": "fxtwitter",
+        "kind": "post",
+        "classification": "IRRELEVANT",
+        "reason": "no usage reset or material allowance signal",
+        "baseline": 0,
+        "notified": 0,
+        "notification_status": "not_relevant",
+        "detection_latency_seconds": 236
       }
     ],
     "source_health": [
       {
         "source": "fxtwitter",
         "state": "online",
-        "last_success_at": 1797108931,
+        "last_success_at": 1797109538,
         "last_failure_at": 1797108331,
         "offline_since": null,
         "failure_episodes": 1203,
@@ -1946,7 +1980,7 @@
       },
       {
         "key": "aiLiveQueue",
-        "value": "[]"
+        "value": "[{\"id\":\"x:2131857045674680493\",\"queuedAt\":1797109538,\"radar\":true},{\"id\":\"x:2131855528116842838\",\"queuedAt\":1797109538,\"radar\":true}]"
       },
       {
         "key": "baselineAt",
@@ -1962,7 +1996,7 @@
       },
       {
         "key": "lastSuccess",
-        "value": "1797108931"
+        "value": "1797109538"
       },
       {
         "key": "radarPublishedId",
@@ -2507,6 +2541,18 @@
         "event_type": "post_analysis",
         "created_at": 1797108931,
         "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"@PawelHuryn Get Daybreak access\"}}"
+      },
+      {
+        "id": "analysis:x:2131855528116842838",
+        "event_type": "post_analysis",
+        "created_at": 1797109538,
+        "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"@arena @OpenAI @AnthropicAI\"}}"
+      },
+      {
+        "id": "analysis:x:2131857045674680493",
+        "event_type": "post_analysis",
+        "created_at": 1797109538,
+        "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"Share some non-visual novel results you've achieved with GPT-6.3 Astra.\"}}"
       },
       {
         "id": "notification:post:x:2127647342405054646",
@@ -3326,8 +3372,8 @@
   },
   "publicStatus": {
     "version": 1,
-    "lastRssSuccessAt": 1797108931,
-    "lastRssAttemptAt": 1797108931,
+    "lastRssSuccessAt": 1797109538,
+    "lastRssAttemptAt": 1797109538,
     "sourceState": "online",
     "error": null
   }
