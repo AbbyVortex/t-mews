@@ -62,5 +62,60 @@
       "display": null
     }
   },
-  "queuedAt": 1797200730
+  "queuedAt": 1797200730,
+  "input": {
+    "author": "thsottiaux",
+    "id": "x:2132239810144477510",
+    "url": "https://x.com/thsottiaux/status/2132239810144477510",
+    "publishedAt": 1797200560,
+    "text": "@bentlegen But did you win",
+    "related": [
+      {
+        "relation": "reply",
+        "id": "x:2131929257387663599",
+        "url": "https://x.com/bentlegen/status/2131929257387663599",
+        "text": "Me shit talking in Counterstrike after losing 10 matches in a row",
+        "author": "bentlegen",
+        "publishedAt": 1797126518,
+        "source": "fxtwitter-api-v2"
+      }
+    ],
+    "recentContext": [
+      {
+        "id": "x:2131473806346813510",
+        "url": "https://x.com/thsottiaux/status/2131473806346813510",
+        "text": "We are launching GPT-6.3 Astra with 3X the usage on paid plans compared to prior Astra models.\n\nUpdate the desktop app or CLI to get access. Also comes with new persistent mode, where GPT-6.3 Astra will go further, explore more and potentially work for days on your hardest tasks.",
+        "publishedAt": 1797017930,
+        "author": "thsottiaux",
+        "source": "saved-history"
+      },
+      {
+        "id": "x:2131494304573215049",
+        "url": "https://x.com/thsottiaux/status/2131494304573215049",
+        "text": "Fun fact, 3X usage for GPT-6.3 Astra means that the resets hit 3X harder 👀 \n\nAnother fun fact, today is OpenAI's 11th birthday. It's December 11. Tweet went out at 11:11.\n\nTwo reasons to celebrate. Reset lands by 8pm PST. Enjoy.\n\nMedia",
+        "publishedAt": 1797022818,
+        "author": "thsottiaux",
+        "source": "saved-history"
+      },
+      {
+        "id": "x:2131602423676641488",
+        "url": "https://x.com/thsottiaux/status/2131602423676641488",
+        "text": "Happy GPT-6.3 Astra day. Reset landed.\n\nMedia",
+        "publishedAt": 1797048595,
+        "author": "thsottiaux",
+        "source": "saved-history"
+      },
+      {
+        "id": "x:2131982894872789205",
+        "url": "https://x.com/thsottiaux/status/2131982894872789205",
+        "text": "If you have FOMO and feel that you are on the wrong subscription, then DM me and will gift you a free month of Pro 100 to try out GPT-6.3 Astra.\n\nI have 500 codes to hand out.",
+        "publishedAt": 1797139307,
+        "author": "thsottiaux",
+        "source": "saved-history"
+      }
+    ],
+    "parentStatus": "fetched"
+  },
+  "inputHash": "fe17af3bd15234e6715eb5813d5a790cd6363c0a55538aad7c9ebf23be7a648b",
+  "requestPreparedAt": 1797200735966
 }
