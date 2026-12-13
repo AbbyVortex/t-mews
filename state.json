@@ -2177,13 +2177,47 @@
         "notified": 0,
         "notification_status": "not_relevant",
         "detection_latency_seconds": 166
+      },
+      {
+        "id": "x:2132238759802675613",
+        "x_status_id": "2132238759802675613",
+        "canonical_url": "https://x.com/thsottiaux/status/2132238759802675613",
+        "fingerprint": "9278c8a4f1d03e188d24946c9fdd07e8ee4bb6542e1af7b12169949c5302a90a",
+        "published_at": 1797200310,
+        "detected_at": 1797200730,
+        "text": "Ended up handing out 600 codes. Here is a small recap of what happened.",
+        "source": "fxtwitter",
+        "kind": "post",
+        "classification": "IRRELEVANT",
+        "reason": "no usage reset or material allowance signal",
+        "baseline": 0,
+        "notified": 0,
+        "notification_status": "not_relevant",
+        "detection_latency_seconds": 420
+      },
+      {
+        "id": "x:2132239810144477510",
+        "x_status_id": "2132239810144477510",
+        "canonical_url": "https://x.com/thsottiaux/status/2132239810144477510",
+        "fingerprint": "92aec113afb4f90c3df260b20914c46c1a445e1ee8f3e0be68c8b2c733e6cade",
+        "published_at": 1797200560,
+        "detected_at": 1797200730,
+        "text": "@bentlegen But did you win",
+        "source": "fxtwitter",
+        "kind": "reply",
+        "classification": "IRRELEVANT",
+        "reason": "no usage reset or material allowance signal",
+        "baseline": 0,
+        "notified": 0,
+        "notification_status": "not_relevant",
+        "detection_latency_seconds": 170
       }
     ],
     "source_health": [
       {
         "source": "fxtwitter",
         "state": "online",
-        "last_success_at": 1797200130,
+        "last_success_at": 1797200730,
         "last_failure_at": 1797192933,
         "offline_since": null,
         "failure_episodes": 1229,
@@ -2201,7 +2235,7 @@
       },
       {
         "key": "aiLiveQueue",
-        "value": "[]"
+        "value": "[{\"id\":\"x:2132239810144477510\",\"queuedAt\":1797200730,\"radar\":true},{\"id\":\"x:2132238759802675613\",\"queuedAt\":1797200730,\"radar\":true}]"
       },
       {
         "key": "baselineAt",
@@ -2217,7 +2251,7 @@
       },
       {
         "key": "lastSuccess",
-        "value": "1797200130"
+        "value": "1797200730"
       },
       {
         "key": "radarPublishedId",
@@ -2852,6 +2886,18 @@
         "event_type": "post_analysis",
         "created_at": 1797200130,
         "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"@thomasahle @AdamHoltererer Do your magic.\"}}"
+      },
+      {
+        "id": "analysis:x:2132238759802675613",
+        "event_type": "post_analysis",
+        "created_at": 1797200730,
+        "details": "{\"related\":[{\"xStatusId\":\"2131982894872789205\",\"url\":\"https://x.com/thsottiaux/status/2131982894872789205\",\"author\":\"thsottiaux\",\"relation\":\"quote\",\"text\":\"If you have FOMO and feel that you are on the wrong subscription, then DM me and will gift you a free month of Pro 100 to try out GPT-6.3 Astra. I have 500 codes to hand out.\",\"provenance\":\"feed\",\"publishedAt\":1797139307}],\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"Ended up handing out 600 codes.\"}}"
+      },
+      {
+        "id": "analysis:x:2132239810144477510",
+        "event_type": "post_analysis",
+        "created_at": 1797200730,
+        "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"@bentlegen But did you win\"}}"
       },
       {
         "id": "notification:post:x:2127647342405054646",
@@ -3671,8 +3717,8 @@
   },
   "publicStatus": {
     "version": 1,
-    "lastRssSuccessAt": 1797200130,
-    "lastRssAttemptAt": 1797200130,
+    "lastRssSuccessAt": 1797200730,
+    "lastRssAttemptAt": 1797200730,
     "sourceState": "online",
     "error": null
   }
