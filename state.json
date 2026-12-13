@@ -2075,13 +2075,30 @@
         "notified": 0,
         "notification_status": "not_relevant",
         "detection_latency_seconds": 229
+      },
+      {
+        "id": "x:2132177882277662828",
+        "x_status_id": "2132177882277662828",
+        "canonical_url": "https://x.com/thsottiaux/status/2132177882277662828",
+        "fingerprint": "5db231efb90e2d2d48e1de0f5431877cfe594af8e70c10800fc14093679e7d29",
+        "published_at": 1797185795,
+        "detected_at": 1797186336,
+        "text": "@StefanoGPT Hey Stefano. The 3X applies to the weekly limit, while the 5h limit remains unchanged on Plus. On Pro plans, there is no 5h limit.",
+        "source": "fxtwitter",
+        "kind": "reply",
+        "classification": "CANDIDATE",
+        "reason": "possible usage signal without a confirmed change or strong hint",
+        "baseline": 0,
+        "notified": 0,
+        "notification_status": "not_relevant",
+        "detection_latency_seconds": 541
       }
     ],
     "source_health": [
       {
         "source": "fxtwitter",
         "state": "online",
-        "last_success_at": 1797185735,
+        "last_success_at": 1797186336,
         "last_failure_at": 1797183932,
         "offline_since": null,
         "failure_episodes": 1226,
@@ -2099,7 +2116,7 @@
       },
       {
         "key": "aiLiveQueue",
-        "value": "[]"
+        "value": "[{\"id\":\"x:2132177882277662828\",\"queuedAt\":1797186336,\"radar\":true}]"
       },
       {
         "key": "baselineAt",
@@ -2115,7 +2132,7 @@
       },
       {
         "key": "lastSuccess",
-        "value": "1797185735"
+        "value": "1797186336"
       },
       {
         "key": "radarPublishedId",
@@ -2714,6 +2731,12 @@
         "event_type": "post_analysis",
         "created_at": 1797139536,
         "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"If you have FOMO and feel that you are on the wrong subscription, then DM me and will gift you a free month of Pro 100 to try out GPT-6.3 Astra.\"}}"
+      },
+      {
+        "id": "analysis:x:2132177882277662828",
+        "event_type": "post_analysis",
+        "created_at": 1797186336,
+        "details": "{\"verdict\":{\"classification\":\"CANDIDATE\",\"notify\":false,\"reason\":\"possible usage signal without a confirmed change or strong hint\",\"allowanceScope\":\"unknown\",\"evidence\":\"@StefanoGPT Hey Stefano.\"}}"
       },
       {
         "id": "notification:post:x:2127647342405054646",
@@ -3533,8 +3556,8 @@
   },
   "publicStatus": {
     "version": 1,
-    "lastRssSuccessAt": 1797185735,
-    "lastRssAttemptAt": 1797185735,
+    "lastRssSuccessAt": 1797186336,
+    "lastRssAttemptAt": 1797186336,
     "sourceState": "online",
     "error": null
   }
