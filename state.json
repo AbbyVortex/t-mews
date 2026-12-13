@@ -2160,13 +2160,30 @@
         "notified": 0,
         "notification_status": "not_relevant",
         "detection_latency_seconds": 358
+      },
+      {
+        "id": "x:2132237310758633485",
+        "x_status_id": "2132237310758633485",
+        "canonical_url": "https://x.com/thsottiaux/status/2132237310758633485",
+        "fingerprint": "795837d66b075414c1109b0aedb5c74c15f5b28f41139c28118bc3244dd32de5",
+        "published_at": 1797199964,
+        "detected_at": 1797200130,
+        "text": "@thomasahle @AdamHoltererer Do your magic.",
+        "source": "fxtwitter",
+        "kind": "reply",
+        "classification": "IRRELEVANT",
+        "reason": "no usage reset or material allowance signal",
+        "baseline": 0,
+        "notified": 0,
+        "notification_status": "not_relevant",
+        "detection_latency_seconds": 166
       }
     ],
     "source_health": [
       {
         "source": "fxtwitter",
         "state": "online",
-        "last_success_at": 1797199530,
+        "last_success_at": 1797200130,
         "last_failure_at": 1797192933,
         "offline_since": null,
         "failure_episodes": 1229,
@@ -2184,7 +2201,7 @@
       },
       {
         "key": "aiLiveQueue",
-        "value": "[]"
+        "value": "[{\"id\":\"x:2132237310758633485\",\"queuedAt\":1797200130,\"radar\":true}]"
       },
       {
         "key": "baselineAt",
@@ -2200,7 +2217,7 @@
       },
       {
         "key": "lastSuccess",
-        "value": "1797199530"
+        "value": "1797200130"
       },
       {
         "key": "radarPublishedId",
@@ -2829,6 +2846,12 @@
         "event_type": "post_analysis",
         "created_at": 1797198337,
         "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"@mark_k Actually it's a 1-parameter model running on a single raspberry pi for everyone.\"}}"
+      },
+      {
+        "id": "analysis:x:2132237310758633485",
+        "event_type": "post_analysis",
+        "created_at": 1797200130,
+        "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"@thomasahle @AdamHoltererer Do your magic.\"}}"
       },
       {
         "id": "notification:post:x:2127647342405054646",
@@ -3648,8 +3671,8 @@
   },
   "publicStatus": {
     "version": 1,
-    "lastRssSuccessAt": 1797199530,
-    "lastRssAttemptAt": 1797199530,
+    "lastRssSuccessAt": 1797200130,
+    "lastRssAttemptAt": 1797200130,
     "sourceState": "online",
     "error": null
   }
