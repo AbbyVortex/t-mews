@@ -2007,17 +2007,34 @@
         "notified": 0,
         "notification_status": "not_relevant",
         "detection_latency_seconds": 241
+      },
+      {
+        "id": "x:2131944016975696273",
+        "x_status_id": "2131944016975696273",
+        "canonical_url": "https://x.com/thsottiaux/status/2131944016975696273",
+        "fingerprint": "a7530deca58cdf91fdd41bc74c4040396eeba6689d1a67706891917be5ba2060",
+        "published_at": 1797130037,
+        "detected_at": 1797130529,
+        "text": "Asked Astra to pick 10 things from the thread and make an edit.\n\n\"Look through https://x.com/thsottiaux/status/2131857045674680493 and find 10 impressive and diverse examples and make a video with music to post back on x. Visual, but don't make the underlying examples about games or animation, people have seen a lot of it and understand it's super good at it already.\"\n\nMedia",
+        "source": "fxtwitter",
+        "kind": "post",
+        "classification": "IRRELEVANT",
+        "reason": "no usage reset or material allowance signal",
+        "baseline": 0,
+        "notified": 0,
+        "notification_status": "not_relevant",
+        "detection_latency_seconds": 492
       }
     ],
     "source_health": [
       {
         "source": "fxtwitter",
-        "state": "offline",
-        "last_success_at": 1797129336,
+        "state": "online",
+        "last_success_at": 1797130529,
         "last_failure_at": 1797129934,
-        "offline_since": 1797129934,
+        "offline_since": null,
         "failure_episodes": 1210,
-        "error": "http_404"
+        "error": null
       }
     ],
     "state": [
@@ -2031,7 +2048,7 @@
       },
       {
         "key": "aiLiveQueue",
-        "value": "[]"
+        "value": "[{\"id\":\"x:2131944016975696273\",\"queuedAt\":1797130529,\"radar\":true}]"
       },
       {
         "key": "baselineAt",
@@ -2047,11 +2064,7 @@
       },
       {
         "key": "lastSuccess",
-        "value": "1797129336"
-      },
-      {
-        "key": "outage",
-        "value": "1797129934"
+        "value": "1797130529"
       },
       {
         "key": "radarPublishedId",
@@ -2626,6 +2639,12 @@
         "event_type": "post_analysis",
         "created_at": 1797118530,
         "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"@ajambrosino Oh no\"}}"
+      },
+      {
+        "id": "analysis:x:2131944016975696273",
+        "event_type": "post_analysis",
+        "created_at": 1797130529,
+        "details": "{\"related\":[{\"xStatusId\":\"2131857045674680493\",\"url\":\"https://x.com/thsottiaux/status/2131857045674680493\",\"author\":\"thsottiaux\",\"relation\":\"quote\",\"text\":\"Share some non-visual novel results you've achieved with GPT-6.3 Astra. Physics, math, optimization, hard engineering problems, ...\",\"provenance\":\"feed\",\"publishedAt\":1797109302}],\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"Asked Astra to pick 10 things from the thread and make an edit.\"}}"
       },
       {
         "id": "notification:post:x:2127647342405054646",
@@ -3445,9 +3464,9 @@
   },
   "publicStatus": {
     "version": 1,
-    "lastRssSuccessAt": 1797129336,
-    "lastRssAttemptAt": 1797129934,
-    "sourceState": "offline",
-    "error": "http_404"
+    "lastRssSuccessAt": 1797130529,
+    "lastRssAttemptAt": 1797130529,
+    "sourceState": "online",
+    "error": null
   }
 }
