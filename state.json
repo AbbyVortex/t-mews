@@ -2211,13 +2211,30 @@
         "notified": 0,
         "notification_status": "not_relevant",
         "detection_latency_seconds": 170
+      },
+      {
+        "id": "x:2132242249937494486",
+        "x_status_id": "2132242249937494486",
+        "canonical_url": "https://x.com/thsottiaux/status/2132242249937494486",
+        "fingerprint": "886d33e044a061d5e2f6f4fb007aada8e9b76ff1f3f0642799fe025ad3d13d50",
+        "published_at": 1797201142,
+        "detected_at": 1797201335,
+        "text": "@vxbe_dev Thanks!",
+        "source": "fxtwitter",
+        "kind": "reply",
+        "classification": "IRRELEVANT",
+        "reason": "no usage reset or material allowance signal",
+        "baseline": 0,
+        "notified": 0,
+        "notification_status": "not_relevant",
+        "detection_latency_seconds": 193
       }
     ],
     "source_health": [
       {
         "source": "fxtwitter",
         "state": "online",
-        "last_success_at": 1797200730,
+        "last_success_at": 1797201335,
         "last_failure_at": 1797192933,
         "offline_since": null,
         "failure_episodes": 1229,
@@ -2235,7 +2252,7 @@
       },
       {
         "key": "aiLiveQueue",
-        "value": "[]"
+        "value": "[{\"id\":\"x:2132242249937494486\",\"queuedAt\":1797201335,\"radar\":true}]"
       },
       {
         "key": "baselineAt",
@@ -2251,7 +2268,7 @@
       },
       {
         "key": "lastSuccess",
-        "value": "1797200730"
+        "value": "1797201335"
       },
       {
         "key": "radarPublishedId",
@@ -2898,6 +2915,12 @@
         "event_type": "post_analysis",
         "created_at": 1797200730,
         "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"@bentlegen But did you win\"}}"
+      },
+      {
+        "id": "analysis:x:2132242249937494486",
+        "event_type": "post_analysis",
+        "created_at": 1797201335,
+        "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"@vxbe_dev Thanks!\"}}"
       },
       {
         "id": "notification:post:x:2127647342405054646",
@@ -3717,8 +3740,8 @@
   },
   "publicStatus": {
     "version": 1,
-    "lastRssSuccessAt": 1797200730,
-    "lastRssAttemptAt": 1797200730,
+    "lastRssSuccessAt": 1797201335,
+    "lastRssAttemptAt": 1797201335,
     "sourceState": "online",
     "error": null
   }
