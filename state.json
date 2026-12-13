@@ -2024,13 +2024,30 @@
         "notified": 0,
         "notification_status": "not_relevant",
         "detection_latency_seconds": 492
+      },
+      {
+        "id": "x:2131976928626381096",
+        "x_status_id": "2131976928626381096",
+        "canonical_url": "https://x.com/thsottiaux/status/2131976928626381096",
+        "fingerprint": "6805fbdb250ad9cd92d487baffc1207eaad167199f6af058a49024ec2aaea681",
+        "published_at": 1797137884,
+        "detected_at": 1797138328,
+        "text": "@nevrekaraishwa2 $",
+        "source": "fxtwitter",
+        "kind": "reply",
+        "classification": "IRRELEVANT",
+        "reason": "no usage reset or material allowance signal",
+        "baseline": 0,
+        "notified": 0,
+        "notification_status": "not_relevant",
+        "detection_latency_seconds": 444
       }
     ],
     "source_health": [
       {
         "source": "fxtwitter",
         "state": "online",
-        "last_success_at": 1797137730,
+        "last_success_at": 1797138328,
         "last_failure_at": 1797132935,
         "offline_since": null,
         "failure_episodes": 1211,
@@ -2048,7 +2065,7 @@
       },
       {
         "key": "aiLiveQueue",
-        "value": "[]"
+        "value": "[{\"id\":\"x:2131976928626381096\",\"queuedAt\":1797138328,\"radar\":true}]"
       },
       {
         "key": "baselineAt",
@@ -2064,7 +2081,7 @@
       },
       {
         "key": "lastSuccess",
-        "value": "1797137730"
+        "value": "1797138328"
       },
       {
         "key": "radarPublishedId",
@@ -2645,6 +2662,12 @@
         "event_type": "post_analysis",
         "created_at": 1797130529,
         "details": "{\"related\":[{\"xStatusId\":\"2131857045674680493\",\"url\":\"https://x.com/thsottiaux/status/2131857045674680493\",\"author\":\"thsottiaux\",\"relation\":\"quote\",\"text\":\"Share some non-visual novel results you've achieved with GPT-6.3 Astra. Physics, math, optimization, hard engineering problems, ...\",\"provenance\":\"feed\",\"publishedAt\":1797109302}],\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"Asked Astra to pick 10 things from the thread and make an edit.\"}}"
+      },
+      {
+        "id": "analysis:x:2131976928626381096",
+        "event_type": "post_analysis",
+        "created_at": 1797138328,
+        "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"@nevrekaraishwa2 $\"}}"
       },
       {
         "id": "notification:post:x:2127647342405054646",
@@ -3464,8 +3487,8 @@
   },
   "publicStatus": {
     "version": 1,
-    "lastRssSuccessAt": 1797137730,
-    "lastRssAttemptAt": 1797137730,
+    "lastRssSuccessAt": 1797138328,
+    "lastRssAttemptAt": 1797138328,
     "sourceState": "online",
     "error": null
   }
