@@ -2092,13 +2092,81 @@
         "notified": 0,
         "notification_status": "not_relevant",
         "detection_latency_seconds": 541
+      },
+      {
+        "id": "x:2132228353155649680",
+        "x_status_id": "2132228353155649680",
+        "canonical_url": "https://x.com/thsottiaux/status/2132228353155649680",
+        "fingerprint": "187fb8ef2fae1eea0358c3a10d06fce84499f88c8e1e5c5b236481f97bcc243e",
+        "published_at": 1797197828,
+        "detected_at": 1797198337,
+        "text": "@aryanshipsstuff yw",
+        "source": "fxtwitter",
+        "kind": "reply",
+        "classification": "IRRELEVANT",
+        "reason": "no usage reset or material allowance signal",
+        "baseline": 0,
+        "notified": 0,
+        "notification_status": "not_relevant",
+        "detection_latency_seconds": 509
+      },
+      {
+        "id": "x:2132228425872199909",
+        "x_status_id": "2132228425872199909",
+        "canonical_url": "https://x.com/thsottiaux/status/2132228425872199909",
+        "fingerprint": "d82cfd7e224614858d6116d54bf7c56b8c8d4bd8309056c7c362f08f9c06620f",
+        "published_at": 1797197846,
+        "detected_at": 1797198337,
+        "text": "@vulnix0x4 Enjoy",
+        "source": "fxtwitter",
+        "kind": "reply",
+        "classification": "IRRELEVANT",
+        "reason": "no usage reset or material allowance signal",
+        "baseline": 0,
+        "notified": 0,
+        "notification_status": "not_relevant",
+        "detection_latency_seconds": 491
+      },
+      {
+        "id": "x:2132228712339001574",
+        "x_status_id": "2132228712339001574",
+        "canonical_url": "https://x.com/thsottiaux/status/2132228712339001574",
+        "fingerprint": "b1263df5627e542689d051dc210e59a758dab183a69f99d09c45b8869d4a2bad",
+        "published_at": 1797197914,
+        "detected_at": 1797198337,
+        "text": "@aibuilderclub_ Not the case, you're just making stuff up! It's 3X across all usage of GPT-6.3 Astra.",
+        "source": "fxtwitter",
+        "kind": "reply",
+        "classification": "IRRELEVANT",
+        "reason": "no usage reset or material allowance signal",
+        "baseline": 0,
+        "notified": 0,
+        "notification_status": "not_relevant",
+        "detection_latency_seconds": 423
+      },
+      {
+        "id": "x:2132228983186162023",
+        "x_status_id": "2132228983186162023",
+        "canonical_url": "https://x.com/thsottiaux/status/2132228983186162023",
+        "fingerprint": "655d4979fe0833cc95d8b83dddb96e405f0cce76e88bbdd0b6de003d54209ef7",
+        "published_at": 1797197979,
+        "detected_at": 1797198337,
+        "text": "@mark_k Actually it's a 1-parameter model running on a single raspberry pi for everyone.",
+        "source": "fxtwitter",
+        "kind": "reply",
+        "classification": "IRRELEVANT",
+        "reason": "no usage reset or material allowance signal",
+        "baseline": 0,
+        "notified": 0,
+        "notification_status": "not_relevant",
+        "detection_latency_seconds": 358
       }
     ],
     "source_health": [
       {
         "source": "fxtwitter",
         "state": "online",
-        "last_success_at": 1797197738,
+        "last_success_at": 1797198337,
         "last_failure_at": 1797192933,
         "offline_since": null,
         "failure_episodes": 1229,
@@ -2116,7 +2184,7 @@
       },
       {
         "key": "aiLiveQueue",
-        "value": "[]"
+        "value": "[{\"id\":\"x:2132228983186162023\",\"queuedAt\":1797198337,\"radar\":true},{\"id\":\"x:2132228712339001574\",\"queuedAt\":1797198337,\"radar\":true},{\"id\":\"x:2132228425872199909\",\"queuedAt\":1797198337,\"radar\":true},{\"id\":\"x:2132228353155649680\",\"queuedAt\":1797198337,\"radar\":true}]"
       },
       {
         "key": "baselineAt",
@@ -2132,7 +2200,7 @@
       },
       {
         "key": "lastSuccess",
-        "value": "1797197738"
+        "value": "1797198337"
       },
       {
         "key": "radarPublishedId",
@@ -2737,6 +2805,30 @@
         "event_type": "post_analysis",
         "created_at": 1797186336,
         "details": "{\"verdict\":{\"classification\":\"CANDIDATE\",\"notify\":false,\"reason\":\"possible usage signal without a confirmed change or strong hint\",\"allowanceScope\":\"unknown\",\"evidence\":\"@StefanoGPT Hey Stefano.\"}}"
+      },
+      {
+        "id": "analysis:x:2132228353155649680",
+        "event_type": "post_analysis",
+        "created_at": 1797198337,
+        "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"@aryanshipsstuff yw\"}}"
+      },
+      {
+        "id": "analysis:x:2132228425872199909",
+        "event_type": "post_analysis",
+        "created_at": 1797198337,
+        "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"@vulnix0x4 Enjoy\"}}"
+      },
+      {
+        "id": "analysis:x:2132228712339001574",
+        "event_type": "post_analysis",
+        "created_at": 1797198337,
+        "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"@aibuilderclub_ Not the case, you're just making stuff up!\"}}"
+      },
+      {
+        "id": "analysis:x:2132228983186162023",
+        "event_type": "post_analysis",
+        "created_at": 1797198337,
+        "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"@mark_k Actually it's a 1-parameter model running on a single raspberry pi for everyone.\"}}"
       },
       {
         "id": "notification:post:x:2127647342405054646",
@@ -3556,8 +3648,8 @@
   },
   "publicStatus": {
     "version": 1,
-    "lastRssSuccessAt": 1797197738,
-    "lastRssAttemptAt": 1797197738,
+    "lastRssSuccessAt": 1797198337,
+    "lastRssAttemptAt": 1797198337,
     "sourceState": "online",
     "error": null
   }
