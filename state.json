@@ -2551,17 +2551,51 @@
         "notified": 0,
         "notification_status": "not_relevant",
         "detection_latency_seconds": 138
+      },
+      {
+        "id": "x:2132557741764010469",
+        "x_status_id": "2132557741764010469",
+        "canonical_url": "https://x.com/thsottiaux/status/2132557741764010469",
+        "fingerprint": "bf7198c7210e688a8ae9182aa7e82b976f7e62c1a54ecc3ac369117408742d9a",
+        "published_at": 1797276361,
+        "detected_at": 1797277530,
+        "text": "https://openai.com/index/meet-skydive/",
+        "source": "fxtwitter",
+        "kind": "post",
+        "classification": "IRRELEVANT",
+        "reason": "no usage reset or material allowance signal",
+        "baseline": 0,
+        "notified": 0,
+        "notification_status": "not_relevant",
+        "detection_latency_seconds": 1169
+      },
+      {
+        "id": "x:2132558049995010532",
+        "x_status_id": "2132558049995010532",
+        "canonical_url": "https://x.com/thsottiaux/status/2132558049995010532",
+        "fingerprint": "d89620ae99c20123bd1bf11a8276e12d6d9b887f8f0124ca57ff92c89aeaf8d7",
+        "published_at": 1797276434,
+        "detected_at": 1797277530,
+        "text": "Available on all Pro & Business 100 plans. Will give some access to plus plans over holidays. It's quite compute intensive!\n\nStarting on MacOS, with Windows to follow.",
+        "source": "fxtwitter",
+        "kind": "post",
+        "classification": "IRRELEVANT",
+        "reason": "no usage reset or material allowance signal",
+        "baseline": 0,
+        "notified": 0,
+        "notification_status": "not_relevant",
+        "detection_latency_seconds": 1096
       }
     ],
     "source_health": [
       {
         "source": "fxtwitter",
-        "state": "offline",
-        "last_success_at": 1797276330,
+        "state": "online",
+        "last_success_at": 1797277530,
         "last_failure_at": 1797276929,
-        "offline_since": 1797276929,
+        "offline_since": null,
         "failure_episodes": 1243,
-        "error": "http_404"
+        "error": null
       }
     ],
     "state": [
@@ -2575,7 +2609,7 @@
       },
       {
         "key": "aiLiveQueue",
-        "value": "[]"
+        "value": "[{\"id\":\"x:2132558049995010532\",\"queuedAt\":1797277530,\"radar\":true},{\"id\":\"x:2132557741764010469\",\"queuedAt\":1797277530,\"radar\":true}]"
       },
       {
         "key": "baselineAt",
@@ -2591,11 +2625,7 @@
       },
       {
         "key": "lastSuccess",
-        "value": "1797276330"
-      },
-      {
-        "key": "outage",
-        "value": "1797276929"
+        "value": "1797277530"
       },
       {
         "key": "radarPublishedId",
@@ -3362,6 +3392,18 @@
         "event_type": "post_analysis",
         "created_at": 1797276330,
         "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"Skydive\"}}"
+      },
+      {
+        "id": "analysis:x:2132557741764010469",
+        "event_type": "post_analysis",
+        "created_at": 1797277530,
+        "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"https://openai.com/index/meet-skydive/\"}}"
+      },
+      {
+        "id": "analysis:x:2132558049995010532",
+        "event_type": "post_analysis",
+        "created_at": 1797277530,
+        "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"Available on all Pro & Business 100 plans.\"}}"
       },
       {
         "id": "notification:post:x:2127647342405054646",
@@ -4181,9 +4223,9 @@
   },
   "publicStatus": {
     "version": 1,
-    "lastRssSuccessAt": 1797276330,
-    "lastRssAttemptAt": 1797276929,
-    "sourceState": "offline",
-    "error": "http_404"
+    "lastRssSuccessAt": 1797277530,
+    "lastRssAttemptAt": 1797277530,
+    "sourceState": "online",
+    "error": null
   }
 }
