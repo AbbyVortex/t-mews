@@ -72,5 +72,60 @@
       "display": null
     }
   },
-  "queuedAt": 1797224735
+  "queuedAt": 1797224735,
+  "input": {
+    "author": "thsottiaux",
+    "id": "x:2132339476580172101",
+    "url": "https://x.com/thsottiaux/status/2132339476580172101",
+    "publishedAt": 1797224322,
+    "text": "Doing this again, now with DMs fully open as that wasn't fair otherwise. I have another 500 codes to hand out.",
+    "related": [
+      {
+        "relation": "quote",
+        "text": "If you have FOMO and feel that you are on the wrong subscription, then DM me and will gift you a free month of Pro 100 to try out GPT-6.3 Astra. I have 500 codes to hand out.",
+        "author": "thsottiaux",
+        "id": "x:2131982894872789205",
+        "url": "https://x.com/thsottiaux/status/2131982894872789205",
+        "publishedAt": 1797139307,
+        "source": "feed"
+      }
+    ],
+    "recentContext": [
+      {
+        "id": "x:2131473806346813510",
+        "url": "https://x.com/thsottiaux/status/2131473806346813510",
+        "text": "We are launching GPT-6.3 Astra with 3X the usage on paid plans compared to prior Astra models.\n\nUpdate the desktop app or CLI to get access. Also comes with new persistent mode, where GPT-6.3 Astra will go further, explore more and potentially work for days on your hardest tasks.",
+        "publishedAt": 1797017930,
+        "author": "thsottiaux",
+        "source": "saved-history"
+      },
+      {
+        "id": "x:2131494304573215049",
+        "url": "https://x.com/thsottiaux/status/2131494304573215049",
+        "text": "Fun fact, 3X usage for GPT-6.3 Astra means that the resets hit 3X harder 👀 \n\nAnother fun fact, today is OpenAI's 11th birthday. It's December 11. Tweet went out at 11:11.\n\nTwo reasons to celebrate. Reset lands by 8pm PST. Enjoy.\n\nMedia",
+        "publishedAt": 1797022818,
+        "author": "thsottiaux",
+        "source": "saved-history"
+      },
+      {
+        "id": "x:2131602423676641488",
+        "url": "https://x.com/thsottiaux/status/2131602423676641488",
+        "text": "Happy GPT-6.3 Astra day. Reset landed.\n\nMedia",
+        "publishedAt": 1797048595,
+        "author": "thsottiaux",
+        "source": "saved-history"
+      },
+      {
+        "id": "x:2131982894872789205",
+        "url": "https://x.com/thsottiaux/status/2131982894872789205",
+        "text": "If you have FOMO and feel that you are on the wrong subscription, then DM me and will gift you a free month of Pro 100 to try out GPT-6.3 Astra.\n\nI have 500 codes to hand out.",
+        "publishedAt": 1797139307,
+        "author": "thsottiaux",
+        "source": "saved-history"
+      }
+    ],
+    "parentStatus": "not_applicable;quote:x:2131982894872789205=present"
+  },
+  "inputHash": "f40491138e77e1d2567e03923d279da6f5394a604c08eb1f47856574dcf8bcff",
+  "requestPreparedAt": 1797224739822
 }
