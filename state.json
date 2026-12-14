@@ -2296,13 +2296,30 @@
         "notified": 0,
         "notification_status": "not_relevant",
         "detection_latency_seconds": 720
+      },
+      {
+        "id": "x:2132338270067716576",
+        "x_status_id": "2132338270067716576",
+        "canonical_url": "https://x.com/thsottiaux/status/2132338270067716576",
+        "fingerprint": "5a893c8f36375c29c8af9cc4dab70ca80a581f33ee5275fc1eadd037fcc3d9d8",
+        "published_at": 1797224035,
+        "detected_at": 1797224138,
+        "text": "@thecsguy @willdepue That's literally the prompt",
+        "source": "fxtwitter",
+        "kind": "reply",
+        "classification": "IRRELEVANT",
+        "reason": "no usage reset or material allowance signal",
+        "baseline": 0,
+        "notified": 0,
+        "notification_status": "not_relevant",
+        "detection_latency_seconds": 103
       }
     ],
     "source_health": [
       {
         "source": "fxtwitter",
         "state": "online",
-        "last_success_at": 1797223527,
+        "last_success_at": 1797224138,
         "last_failure_at": 1797219328,
         "offline_since": null,
         "failure_episodes": 1237,
@@ -2320,7 +2337,7 @@
       },
       {
         "key": "aiLiveQueue",
-        "value": "[]"
+        "value": "[{\"id\":\"x:2132338270067716576\",\"queuedAt\":1797224138,\"radar\":true}]"
       },
       {
         "key": "baselineAt",
@@ -2336,7 +2353,7 @@
       },
       {
         "key": "lastSuccess",
-        "value": "1797223527"
+        "value": "1797224138"
       },
       {
         "key": "radarPublishedId",
@@ -3013,6 +3030,12 @@
         "event_type": "post_analysis",
         "created_at": 1797222330,
         "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"@xQc Warning.\"}}"
+      },
+      {
+        "id": "analysis:x:2132338270067716576",
+        "event_type": "post_analysis",
+        "created_at": 1797224138,
+        "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"@thecsguy @willdepue That's literally the prompt\"}}"
       },
       {
         "id": "notification:post:x:2127647342405054646",
@@ -3832,8 +3855,8 @@
   },
   "publicStatus": {
     "version": 1,
-    "lastRssSuccessAt": 1797223527,
-    "lastRssAttemptAt": 1797223527,
+    "lastRssSuccessAt": 1797224138,
+    "lastRssAttemptAt": 1797224138,
     "sourceState": "online",
     "error": null
   }
