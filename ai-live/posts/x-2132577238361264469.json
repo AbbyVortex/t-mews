@@ -62,5 +62,60 @@
       "display": null
     }
   },
-  "queuedAt": 1797281129
+  "queuedAt": 1797281129,
+  "input": {
+    "author": "thsottiaux",
+    "id": "x:2132577238361264469",
+    "url": "https://x.com/thsottiaux/status/2132577238361264469",
+    "publishedAt": 1797281009,
+    "text": "@romainhuet Iconic moment",
+    "related": [
+      {
+        "relation": "reply",
+        "id": "x:2132559348417302700",
+        "url": "https://x.com/romainhuet/status/2132559348417302700",
+        "text": "The first time I tried Skydive, my jaw was on the floor. 🤯\n\nI can’t wait for you all to try it!\n\nAlso, I had no idea the team was going to sneak a little DevDay cameo into their live demo! 😎",
+        "author": "romainhuet",
+        "publishedAt": 1797276744,
+        "source": "fxtwitter-api-v2"
+      }
+    ],
+    "recentContext": [
+      {
+        "id": "x:2131494304573215049",
+        "url": "https://x.com/thsottiaux/status/2131494304573215049",
+        "text": "Fun fact, 3X usage for GPT-6.3 Astra means that the resets hit 3X harder 👀 \n\nAnother fun fact, today is OpenAI's 11th birthday. It's December 11. Tweet went out at 11:11.\n\nTwo reasons to celebrate. Reset lands by 8pm PST. Enjoy.\n\nMedia",
+        "publishedAt": 1797022818,
+        "author": "thsottiaux",
+        "source": "saved-history"
+      },
+      {
+        "id": "x:2131602423676641488",
+        "url": "https://x.com/thsottiaux/status/2131602423676641488",
+        "text": "Happy GPT-6.3 Astra day. Reset landed.\n\nMedia",
+        "publishedAt": 1797048595,
+        "author": "thsottiaux",
+        "source": "saved-history"
+      },
+      {
+        "id": "x:2131982894872789205",
+        "url": "https://x.com/thsottiaux/status/2131982894872789205",
+        "text": "If you have FOMO and feel that you are on the wrong subscription, then DM me and will gift you a free month of Pro 100 to try out GPT-6.3 Astra.\n\nI have 500 codes to hand out.",
+        "publishedAt": 1797139307,
+        "author": "thsottiaux",
+        "source": "saved-history"
+      },
+      {
+        "id": "x:2132558049995010532",
+        "url": "https://x.com/thsottiaux/status/2132558049995010532",
+        "text": "Available on all Pro & Business 100 plans. Will give some access to plus plans over holidays. It's quite compute intensive!\n\nStarting on MacOS, with Windows to follow.",
+        "publishedAt": 1797276434,
+        "author": "thsottiaux",
+        "source": "saved-history"
+      }
+    ],
+    "parentStatus": "fetched"
+  },
+  "inputHash": "a27b1ccd989acb00464b6406c25d801569a8d7165862e32f5201b2b042b904e7",
+  "requestPreparedAt": 1797281136563
 }
