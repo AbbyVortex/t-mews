@@ -1,9 +1,9 @@
 {
   "version": 1,
   "id": "x:2132299722757165320",
-  "status": "decided",
+  "status": "complete",
   "createdAt": 1797215137,
-  "updatedAt": 1797215144,
+  "updatedAt": 1797215145,
   "model": "gpt-6.1-sol",
   "reasoning": "medium",
   "promptVersion": "tibo-live-20261127",
@@ -124,5 +124,10 @@
   "apiCompletedAt": 1797215144371,
   "elapsedMs": 2350,
   "decidedAt": 1797215144371,
-  "detectedToDecisionMs": 7371
+  "detectedToDecisionMs": 7371,
+  "delivery": {
+    "kind": "none",
+    "mismatch": false,
+    "receipts": []
+  }
 }
