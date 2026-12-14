@@ -2364,13 +2364,30 @@
         "notified": 0,
         "notification_status": "not_relevant",
         "detection_latency_seconds": 289
+      },
+      {
+        "id": "x:2132383076655477167",
+        "x_status_id": "2132383076655477167",
+        "canonical_url": "https://x.com/thsottiaux/status/2132383076655477167",
+        "fingerprint": "6e92a31d5237b61ac707f65438b4956de736780d5b95eb5b12731bf5bc9e98ba",
+        "published_at": 1797234717,
+        "detected_at": 1797234939,
+        "text": "@follistatindev @xQc @AnthropicAI @claudeai That was Thariq lol",
+        "source": "fxtwitter",
+        "kind": "reply",
+        "classification": "IRRELEVANT",
+        "reason": "no usage reset or material allowance signal",
+        "baseline": 0,
+        "notified": 0,
+        "notification_status": "not_relevant",
+        "detection_latency_seconds": 222
       }
     ],
     "source_health": [
       {
         "source": "fxtwitter",
         "state": "online",
-        "last_success_at": 1797234330,
+        "last_success_at": 1797234939,
         "last_failure_at": 1797219328,
         "offline_since": null,
         "failure_episodes": 1237,
@@ -2388,7 +2405,7 @@
       },
       {
         "key": "aiLiveQueue",
-        "value": "[]"
+        "value": "[{\"id\":\"x:2132383076655477167\",\"queuedAt\":1797234939,\"radar\":true}]"
       },
       {
         "key": "baselineAt",
@@ -2404,7 +2421,7 @@
       },
       {
         "key": "lastSuccess",
-        "value": "1797234330"
+        "value": "1797234939"
       },
       {
         "key": "radarPublishedId",
@@ -3105,6 +3122,12 @@
         "event_type": "post_analysis",
         "created_at": 1797233140,
         "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"In a perfect balance of purpose and play, people are doing a lot more science & math, and a lot more creation of animations and video games with GPT-6.3 Astra than with previous models.\"}}"
+      },
+      {
+        "id": "analysis:x:2132383076655477167",
+        "event_type": "post_analysis",
+        "created_at": 1797234939,
+        "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"@follistatindev @xQc @AnthropicAI @claudeai That was Thariq lol\"}}"
       },
       {
         "id": "notification:post:x:2127647342405054646",
@@ -3924,8 +3947,8 @@
   },
   "publicStatus": {
     "version": 1,
-    "lastRssSuccessAt": 1797234330,
-    "lastRssAttemptAt": 1797234330,
+    "lastRssSuccessAt": 1797234939,
+    "lastRssAttemptAt": 1797234939,
     "sourceState": "online",
     "error": null
   }
