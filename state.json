@@ -2653,13 +2653,30 @@
         "notified": 0,
         "notification_status": "not_relevant",
         "detection_latency_seconds": 63
+      },
+      {
+        "id": "x:2132592848302477620",
+        "x_status_id": "2132592848302477620",
+        "canonical_url": "https://x.com/thsottiaux/status/2132592848302477620",
+        "fingerprint": "1bcd56543a1e94a8ecc1171ef67063dad2099dd56d140a6b38ac9b293352d9ce",
+        "published_at": 1797284731,
+        "detected_at": 1797285339,
+        "text": "@zemnmez Internal codename was superduperfastmagic",
+        "source": "fxtwitter",
+        "kind": "reply",
+        "classification": "IRRELEVANT",
+        "reason": "no usage reset or material allowance signal",
+        "baseline": 0,
+        "notified": 0,
+        "notification_status": "not_relevant",
+        "detection_latency_seconds": 608
       }
     ],
     "source_health": [
       {
         "source": "fxtwitter",
         "state": "online",
-        "last_success_at": 1797284731,
+        "last_success_at": 1797285339,
         "last_failure_at": 1797276929,
         "offline_since": null,
         "failure_episodes": 1243,
@@ -2677,7 +2694,7 @@
       },
       {
         "key": "aiLiveQueue",
-        "value": "[]"
+        "value": "[{\"id\":\"x:2132592848302477620\",\"queuedAt\":1797285339,\"radar\":true}]"
       },
       {
         "key": "baselineAt",
@@ -2693,7 +2710,7 @@
       },
       {
         "key": "lastSuccess",
-        "value": "1797284731"
+        "value": "1797285339"
       },
       {
         "key": "radarPublishedId",
@@ -3496,6 +3513,12 @@
         "event_type": "post_analysis",
         "created_at": 1797281735,
         "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"@LukeTsiaras @simonw @emollick @bcherny Thanks for saying it\"}}"
+      },
+      {
+        "id": "analysis:x:2132592848302477620",
+        "event_type": "post_analysis",
+        "created_at": 1797285339,
+        "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"@zemnmez Internal codename was superduperfastmagic\"}}"
       },
       {
         "id": "notification:post:x:2127647342405054646",
@@ -4315,8 +4338,8 @@
   },
   "publicStatus": {
     "version": 1,
-    "lastRssSuccessAt": 1797284731,
-    "lastRssAttemptAt": 1797284731,
+    "lastRssSuccessAt": 1797285339,
+    "lastRssAttemptAt": 1797285339,
     "sourceState": "online",
     "error": null
   }
