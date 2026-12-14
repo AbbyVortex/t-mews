@@ -2228,13 +2228,30 @@
         "notified": 0,
         "notification_status": "not_relevant",
         "detection_latency_seconds": 193
+      },
+      {
+        "id": "x:2132270030339580035",
+        "x_status_id": "2132270030339580035",
+        "canonical_url": "https://x.com/thsottiaux/status/2132270030339580035",
+        "fingerprint": "35bdb2913b7c23b2e3cafa7956856194dabd8b491f59598430cf21e18748e31e",
+        "published_at": 1797207765,
+        "detected_at": 1797207926,
+        "text": "Some fun things people said or tried",
+        "source": "fxtwitter",
+        "kind": "post",
+        "classification": "IRRELEVANT",
+        "reason": "no usage reset or material allowance signal",
+        "baseline": 0,
+        "notified": 0,
+        "notification_status": "not_relevant",
+        "detection_latency_seconds": 161
       }
     ],
     "source_health": [
       {
         "source": "fxtwitter",
         "state": "online",
-        "last_success_at": 1797207340,
+        "last_success_at": 1797207926,
         "last_failure_at": 1797206729,
         "offline_since": null,
         "failure_episodes": 1232,
@@ -2252,7 +2269,7 @@
       },
       {
         "key": "aiLiveQueue",
-        "value": "[]"
+        "value": "[{\"id\":\"x:2132270030339580035\",\"queuedAt\":1797207926,\"radar\":true}]"
       },
       {
         "key": "baselineAt",
@@ -2268,7 +2285,7 @@
       },
       {
         "key": "lastSuccess",
-        "value": "1797207340"
+        "value": "1797207926"
       },
       {
         "key": "radarPublishedId",
@@ -2921,6 +2938,12 @@
         "event_type": "post_analysis",
         "created_at": 1797201335,
         "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"@vxbe_dev Thanks!\"}}"
+      },
+      {
+        "id": "analysis:x:2132270030339580035",
+        "event_type": "post_analysis",
+        "created_at": 1797207926,
+        "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"Some fun things people said or tried\"}}"
       },
       {
         "id": "notification:post:x:2127647342405054646",
@@ -3740,8 +3763,8 @@
   },
   "publicStatus": {
     "version": 1,
-    "lastRssSuccessAt": 1797207340,
-    "lastRssAttemptAt": 1797207340,
+    "lastRssSuccessAt": 1797207926,
+    "lastRssAttemptAt": 1797207926,
     "sourceState": "online",
     "error": null
   }
