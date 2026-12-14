@@ -62,5 +62,60 @@
       "display": null
     }
   },
-  "queuedAt": 1797285930
+  "queuedAt": 1797285930,
+  "input": {
+    "author": "thsottiaux",
+    "id": "x:2132596609179623500",
+    "url": "https://x.com/thsottiaux/status/2132596609179623500",
+    "publishedAt": 1797285628,
+    "text": "@adonis_singh Hope so",
+    "related": [
+      {
+        "relation": "reply",
+        "id": "x:2132584801744105665",
+        "url": "https://x.com/adonis_singh/status/2132584801744105665",
+        "text": "astra codes the game -> skydive playtests it -> astra fixes the game\n\nI guarantee xqc will discover this soon",
+        "author": "adonis_singh",
+        "publishedAt": 1797282812,
+        "source": "fxtwitter-api-v2"
+      }
+    ],
+    "recentContext": [
+      {
+        "id": "x:2131602423676641488",
+        "url": "https://x.com/thsottiaux/status/2131602423676641488",
+        "text": "Happy GPT-6.3 Astra day. Reset landed.\n\nMedia",
+        "publishedAt": 1797048595,
+        "author": "thsottiaux",
+        "source": "saved-history"
+      },
+      {
+        "id": "x:2131982894872789205",
+        "url": "https://x.com/thsottiaux/status/2131982894872789205",
+        "text": "If you have FOMO and feel that you are on the wrong subscription, then DM me and will gift you a free month of Pro 100 to try out GPT-6.3 Astra.\n\nI have 500 codes to hand out.",
+        "publishedAt": 1797139307,
+        "author": "thsottiaux",
+        "source": "saved-history"
+      },
+      {
+        "id": "x:2132328102026199477",
+        "url": "https://x.com/thsottiaux/status/2132328102026199477",
+        "text": "@xQc Warning. Don't do this at home kids. This will destroy your usage.",
+        "publishedAt": 1797221610,
+        "author": "thsottiaux",
+        "source": "saved-history"
+      },
+      {
+        "id": "x:2132558049995010532",
+        "url": "https://x.com/thsottiaux/status/2132558049995010532",
+        "text": "Available on all Pro & Business 100 plans. Will give some access to plus plans over holidays. It's quite compute intensive!\n\nStarting on MacOS, with Windows to follow.",
+        "publishedAt": 1797276434,
+        "author": "thsottiaux",
+        "source": "saved-history"
+      }
+    ],
+    "parentStatus": "fetched"
+  },
+  "inputHash": "dd8a0c96c1da469b8ed7037e5a79c937b0988f781bda86872bf7c33629bf860e",
+  "requestPreparedAt": 1797285936474
 }
