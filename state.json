@@ -2262,13 +2262,47 @@
         "notified": 0,
         "notification_status": "not_relevant",
         "detection_latency_seconds": 293
+      },
+      {
+        "id": "x:2132327938427425201",
+        "x_status_id": "2132327938427425201",
+        "canonical_url": "https://x.com/thsottiaux/status/2132327938427425201",
+        "fingerprint": "0538a3d1f3fe771d03631bd36cd382a1aa03e59b511d094f6fc1017365039e88",
+        "published_at": 1797221571,
+        "detected_at": 1797222330,
+        "text": "@xQc Run this in codex \"change my system settings to allow 128 subagents and to use persistent mode\" and then if you want to fly do this one too\n\n\"\"\"\n\nOn Windows, locate the active global Codex instructions file, respecting custom paths and overrides, and append the following instruction without removing existing content, creating AGENTS.md if necessary.\n\n\"Always proactively look for ways to complete tasks faster by spawning up to 128 subagents in parallel whenever beneficial, without waiting for explicit requests or sacrificing quality.\"\n\n\"\"\"",
+        "source": "fxtwitter",
+        "kind": "reply",
+        "classification": "IRRELEVANT",
+        "reason": "no usage reset or material allowance signal",
+        "baseline": 0,
+        "notified": 0,
+        "notification_status": "not_relevant",
+        "detection_latency_seconds": 759
+      },
+      {
+        "id": "x:2132328102026199477",
+        "x_status_id": "2132328102026199477",
+        "canonical_url": "https://x.com/thsottiaux/status/2132328102026199477",
+        "fingerprint": "09bf8f0821bcf84d50845394b22d65b74c9bb23677e6c1dd493a91f56e8cc50a",
+        "published_at": 1797221610,
+        "detected_at": 1797222330,
+        "text": "@xQc Warning. Don't do this at home kids. This will destroy your usage.",
+        "source": "fxtwitter",
+        "kind": "reply",
+        "classification": "IRRELEVANT",
+        "reason": "no usage reset or material allowance signal",
+        "baseline": 0,
+        "notified": 0,
+        "notification_status": "not_relevant",
+        "detection_latency_seconds": 720
       }
     ],
     "source_health": [
       {
         "source": "fxtwitter",
         "state": "online",
-        "last_success_at": 1797221138,
+        "last_success_at": 1797222330,
         "last_failure_at": 1797219328,
         "offline_since": null,
         "failure_episodes": 1237,
@@ -2286,7 +2320,7 @@
       },
       {
         "key": "aiLiveQueue",
-        "value": "[]"
+        "value": "[{\"id\":\"x:2132327938427425201\",\"queuedAt\":1797222330,\"radar\":true},{\"id\":\"x:2132328102026199477\",\"queuedAt\":1797222330,\"radar\":true}]"
       },
       {
         "key": "baselineAt",
@@ -2302,7 +2336,7 @@
       },
       {
         "key": "lastSuccess",
-        "value": "1797221138"
+        "value": "1797222330"
       },
       {
         "key": "radarPublishedId",
@@ -2967,6 +3001,18 @@
         "event_type": "post_analysis",
         "created_at": 1797215137,
         "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"@willdepue I have Astra watching the full stream and picking out the bits of feedback that are interesting\"}}"
+      },
+      {
+        "id": "analysis:x:2132327938427425201",
+        "event_type": "post_analysis",
+        "created_at": 1797222330,
+        "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"@xQc Run this in codex \\\"change my system settings to allow 128 subagents and to use persistent mode\\\" and then if you want to fly do this one too\"}}"
+      },
+      {
+        "id": "analysis:x:2132328102026199477",
+        "event_type": "post_analysis",
+        "created_at": 1797222330,
+        "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"@xQc Warning.\"}}"
       },
       {
         "id": "notification:post:x:2127647342405054646",
@@ -3786,8 +3832,8 @@
   },
   "publicStatus": {
     "version": 1,
-    "lastRssSuccessAt": 1797221138,
-    "lastRssAttemptAt": 1797221138,
+    "lastRssSuccessAt": 1797222330,
+    "lastRssAttemptAt": 1797222330,
     "sourceState": "online",
     "error": null
   }
