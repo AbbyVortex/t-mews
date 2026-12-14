@@ -1,0 +1,76 @@
+{
+  "version": 1,
+  "id": "x:2132540349994438860",
+  "status": "claimed",
+  "createdAt": 1797272741,
+  "updatedAt": 1797272741,
+  "model": "gpt-6.1-sol",
+  "reasoning": "medium",
+  "promptVersion": "tibo-live-20261127",
+  "machine": {
+    "classification": "IRRELEVANT",
+    "notify": false,
+    "reason": "no usage reset or material allowance signal",
+    "allowanceScope": "unknown",
+    "evidence": "This week, Chat and Work are coming together."
+  },
+  "candidate": {
+    "id": "x:2132540349994438860",
+    "url": "https://x.com/thsottiaux/status/2132540349994438860",
+    "text": "This week, Chat and Work are coming together. Thank you to everyone who tried this early and sent us feedback. What should we simplify next?\n\nThis also means that GPT-6.3 Astra is coming to chat!",
+    "related": [
+      {
+        "relation": "quote",
+        "text": "It’s time: Chat and Work are now one simplified experience. You can now go from a quick question to building a site, creating slides, or getting things done on the web, all in the same conversation. On Instant, ChatGPT can use higher reasoning automatically for more complex task…",
+        "author": "ChatGPT",
+        "id": "x:2132537083780825269",
+        "url": "https://x.com/ChatGPT/status/2132537083780825269",
+        "publishedAt": null,
+        "source": "feed"
+      }
+    ],
+    "publishedAt": 1797272214,
+    "kind": "post",
+    "discoveredAt": 1797272741,
+    "recentContext": [
+      {
+        "id": "x:2131473806346813510",
+        "url": "https://x.com/thsottiaux/status/2131473806346813510",
+        "text": "We are launching GPT-6.3 Astra with 3X the usage on paid plans compared to prior Astra models.\n\nUpdate the desktop app or CLI to get access. Also comes with new persistent mode, where GPT-6.3 Astra will go further, explore more and potentially work for days on your hardest tasks.",
+        "publishedAt": 1797017930,
+        "author": "thsottiaux",
+        "source": "saved-history"
+      },
+      {
+        "id": "x:2131494304573215049",
+        "url": "https://x.com/thsottiaux/status/2131494304573215049",
+        "text": "Fun fact, 3X usage for GPT-6.3 Astra means that the resets hit 3X harder 👀 \n\nAnother fun fact, today is OpenAI's 11th birthday. It's December 11. Tweet went out at 11:11.\n\nTwo reasons to celebrate. Reset lands by 8pm PST. Enjoy.\n\nMedia",
+        "publishedAt": 1797022818,
+        "author": "thsottiaux",
+        "source": "saved-history"
+      },
+      {
+        "id": "x:2131602423676641488",
+        "url": "https://x.com/thsottiaux/status/2131602423676641488",
+        "text": "Happy GPT-6.3 Astra day. Reset landed.\n\nMedia",
+        "publishedAt": 1797048595,
+        "author": "thsottiaux",
+        "source": "saved-history"
+      },
+      {
+        "id": "x:2131982894872789205",
+        "url": "https://x.com/thsottiaux/status/2131982894872789205",
+        "text": "If you have FOMO and feel that you are on the wrong subscription, then DM me and will gift you a free month of Pro 100 to try out GPT-6.3 Astra.\n\nI have 500 codes to hand out.",
+        "publishedAt": 1797139307,
+        "author": "thsottiaux",
+        "source": "saved-history"
+      }
+    ],
+    "rule": {
+      "classification": "IRRELEVANT",
+      "notify": false,
+      "display": null
+    }
+  },
+  "queuedAt": 1797272741
+}
