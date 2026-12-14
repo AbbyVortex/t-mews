@@ -2245,17 +2245,34 @@
         "notified": 0,
         "notification_status": "not_relevant",
         "detection_latency_seconds": 161
+      },
+      {
+        "id": "x:2132299722757165320",
+        "x_status_id": "2132299722757165320",
+        "canonical_url": "https://x.com/thsottiaux/status/2132299722757165320",
+        "fingerprint": "e95b1cf5484a339e4ac818b45c87044ce315c0e6ed238dc0d1c9395a0f37b0a7",
+        "published_at": 1797214844,
+        "detected_at": 1797215137,
+        "text": "@willdepue I have Astra watching the full stream and picking out the bits of feedback that are interesting",
+        "source": "fxtwitter",
+        "kind": "reply",
+        "classification": "IRRELEVANT",
+        "reason": "no usage reset or material allowance signal",
+        "baseline": 0,
+        "notified": 0,
+        "notification_status": "not_relevant",
+        "detection_latency_seconds": 293
       }
     ],
     "source_health": [
       {
         "source": "fxtwitter",
-        "state": "offline",
-        "last_success_at": 1797213938,
+        "state": "online",
+        "last_success_at": 1797215137,
         "last_failure_at": 1797214530,
-        "offline_since": 1797214530,
+        "offline_since": null,
         "failure_episodes": 1235,
-        "error": "http_404"
+        "error": null
       }
     ],
     "state": [
@@ -2269,7 +2286,7 @@
       },
       {
         "key": "aiLiveQueue",
-        "value": "[]"
+        "value": "[{\"id\":\"x:2132299722757165320\",\"queuedAt\":1797215137,\"radar\":true}]"
       },
       {
         "key": "baselineAt",
@@ -2285,11 +2302,7 @@
       },
       {
         "key": "lastSuccess",
-        "value": "1797213938"
-      },
-      {
-        "key": "outage",
-        "value": "1797214530"
+        "value": "1797215137"
       },
       {
         "key": "radarPublishedId",
@@ -2948,6 +2961,12 @@
         "event_type": "post_analysis",
         "created_at": 1797207926,
         "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"Some fun things people said or tried\"}}"
+      },
+      {
+        "id": "analysis:x:2132299722757165320",
+        "event_type": "post_analysis",
+        "created_at": 1797215137,
+        "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"@willdepue I have Astra watching the full stream and picking out the bits of feedback that are interesting\"}}"
       },
       {
         "id": "notification:post:x:2127647342405054646",
@@ -3767,9 +3786,9 @@
   },
   "publicStatus": {
     "version": 1,
-    "lastRssSuccessAt": 1797213938,
-    "lastRssAttemptAt": 1797214530,
-    "sourceState": "offline",
-    "error": "http_404"
+    "lastRssSuccessAt": 1797215137,
+    "lastRssAttemptAt": 1797215137,
+    "sourceState": "online",
+    "error": null
   }
 }
