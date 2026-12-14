@@ -2500,17 +2500,51 @@
         "notified": 0,
         "notification_status": "not_relevant",
         "detection_latency_seconds": 520
+      },
+      {
+        "id": "x:2132548351048712385",
+        "x_status_id": "2132548351048712385",
+        "canonical_url": "https://x.com/thsottiaux/status/2132548351048712385",
+        "fingerprint": "c1886421fc3397d6984bdfb27218dd382b5044d69b4ce56bad0d3d23b1e03d53",
+        "published_at": 1797274122,
+        "detected_at": 1797274538,
+        "text": "@iyejinhand",
+        "source": "fxtwitter",
+        "kind": "reply",
+        "classification": "IRRELEVANT",
+        "reason": "no usage reset or material allowance signal",
+        "baseline": 0,
+        "notified": 0,
+        "notification_status": "not_relevant",
+        "detection_latency_seconds": 416
+      },
+      {
+        "id": "x:2132548537225527550",
+        "x_status_id": "2132548537225527550",
+        "canonical_url": "https://x.com/thsottiaux/status/2132548537225527550",
+        "fingerprint": "d419a03ede44f05bf93c5bde5dcde6434558a9399a372939c7163bb6f5a9cc0e",
+        "published_at": 1797274166,
+        "detected_at": 1797274538,
+        "text": "@Bluethenics Instant is unlimited",
+        "source": "fxtwitter",
+        "kind": "reply",
+        "classification": "IRRELEVANT",
+        "reason": "no usage reset or material allowance signal",
+        "baseline": 0,
+        "notified": 0,
+        "notification_status": "not_relevant",
+        "detection_latency_seconds": 372
       }
     ],
     "source_health": [
       {
         "source": "fxtwitter",
-        "state": "offline",
-        "last_success_at": 1797273328,
+        "state": "online",
+        "last_success_at": 1797274538,
         "last_failure_at": 1797273942,
-        "offline_since": 1797273942,
+        "offline_since": null,
         "failure_episodes": 1242,
-        "error": "http_404"
+        "error": null
       }
     ],
     "state": [
@@ -2524,7 +2558,7 @@
       },
       {
         "key": "aiLiveQueue",
-        "value": "[]"
+        "value": "[{\"id\":\"x:2132548537225527550\",\"queuedAt\":1797274538,\"radar\":true},{\"id\":\"x:2132548351048712385\",\"queuedAt\":1797274538,\"radar\":true}]"
       },
       {
         "key": "baselineAt",
@@ -2540,11 +2574,7 @@
       },
       {
         "key": "lastSuccess",
-        "value": "1797273328"
-      },
-      {
-        "key": "outage",
-        "value": "1797273942"
+        "value": "1797274538"
       },
       {
         "key": "radarPublishedId",
@@ -3293,6 +3323,18 @@
         "event_type": "post_analysis",
         "created_at": 1797273328,
         "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"Livestream at 11am PST.\"}}"
+      },
+      {
+        "id": "analysis:x:2132548351048712385",
+        "event_type": "post_analysis",
+        "created_at": 1797274538,
+        "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"@iyejinhand\"}}"
+      },
+      {
+        "id": "analysis:x:2132548537225527550",
+        "event_type": "post_analysis",
+        "created_at": 1797274538,
+        "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"@Bluethenics Instant is unlimited\"}}"
       },
       {
         "id": "notification:post:x:2127647342405054646",
@@ -4112,9 +4154,9 @@
   },
   "publicStatus": {
     "version": 1,
-    "lastRssSuccessAt": 1797273328,
-    "lastRssAttemptAt": 1797273942,
-    "sourceState": "offline",
-    "error": "http_404"
+    "lastRssSuccessAt": 1797274538,
+    "lastRssAttemptAt": 1797274538,
+    "sourceState": "online",
+    "error": null
   }
 }
