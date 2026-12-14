@@ -2313,13 +2313,47 @@
         "notified": 0,
         "notification_status": "not_relevant",
         "detection_latency_seconds": 103
+      },
+      {
+        "id": "x:2132339476580172101",
+        "x_status_id": "2132339476580172101",
+        "canonical_url": "https://x.com/thsottiaux/status/2132339476580172101",
+        "fingerprint": "2d95b94572511ce67458ba1ed04001fe1fa3e9ff47902de62930f24ecd9e7883",
+        "published_at": 1797224322,
+        "detected_at": 1797224735,
+        "text": "Doing this again, now with DMs fully open as that wasn't fair otherwise. I have another 500 codes to hand out.",
+        "source": "fxtwitter",
+        "kind": "post",
+        "classification": "IRRELEVANT",
+        "reason": "no usage reset or material allowance signal",
+        "baseline": 0,
+        "notified": 0,
+        "notification_status": "not_relevant",
+        "detection_latency_seconds": 413
+      },
+      {
+        "id": "x:2132339597275463889",
+        "x_status_id": "2132339597275463889",
+        "canonical_url": "https://x.com/thsottiaux/status/2132339597275463889",
+        "fingerprint": "5f3f52681da79fa002da7db41aa110c4c7299c9619f3d75e1fa5632ab7021f1e",
+        "published_at": 1797224351,
+        "detected_at": 1797224735,
+        "text": "Will select randomly from DMs over next hour.",
+        "source": "fxtwitter",
+        "kind": "post",
+        "classification": "IRRELEVANT",
+        "reason": "no usage reset or material allowance signal",
+        "baseline": 0,
+        "notified": 0,
+        "notification_status": "not_relevant",
+        "detection_latency_seconds": 384
       }
     ],
     "source_health": [
       {
         "source": "fxtwitter",
         "state": "online",
-        "last_success_at": 1797224138,
+        "last_success_at": 1797224735,
         "last_failure_at": 1797219328,
         "offline_since": null,
         "failure_episodes": 1237,
@@ -2337,7 +2371,7 @@
       },
       {
         "key": "aiLiveQueue",
-        "value": "[]"
+        "value": "[{\"id\":\"x:2132339476580172101\",\"queuedAt\":1797224735,\"radar\":true},{\"id\":\"x:2132339597275463889\",\"queuedAt\":1797224735,\"radar\":true}]"
       },
       {
         "key": "baselineAt",
@@ -2353,7 +2387,7 @@
       },
       {
         "key": "lastSuccess",
-        "value": "1797224138"
+        "value": "1797224735"
       },
       {
         "key": "radarPublishedId",
@@ -3036,6 +3070,18 @@
         "event_type": "post_analysis",
         "created_at": 1797224138,
         "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"@thecsguy @willdepue That's literally the prompt\"}}"
+      },
+      {
+        "id": "analysis:x:2132339476580172101",
+        "event_type": "post_analysis",
+        "created_at": 1797224735,
+        "details": "{\"related\":[{\"xStatusId\":\"2131982894872789205\",\"url\":\"https://x.com/thsottiaux/status/2131982894872789205\",\"author\":\"thsottiaux\",\"relation\":\"quote\",\"text\":\"If you have FOMO and feel that you are on the wrong subscription, then DM me and will gift you a free month of Pro 100 to try out GPT-6.3 Astra. I have 500 codes to hand out.\",\"provenance\":\"feed\",\"publishedAt\":1797139307}],\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"Doing this again, now with DMs fully open as that wasn't fair otherwise.\"}}"
+      },
+      {
+        "id": "analysis:x:2132339597275463889",
+        "event_type": "post_analysis",
+        "created_at": 1797224735,
+        "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"Will select randomly from DMs over next hour.\"}}"
       },
       {
         "id": "notification:post:x:2127647342405054646",
@@ -3855,8 +3901,8 @@
   },
   "publicStatus": {
     "version": 1,
-    "lastRssSuccessAt": 1797224138,
-    "lastRssAttemptAt": 1797224138,
+    "lastRssSuccessAt": 1797224735,
+    "lastRssAttemptAt": 1797224735,
     "sourceState": "online",
     "error": null
   }
