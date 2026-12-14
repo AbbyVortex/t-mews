@@ -2534,13 +2534,30 @@
         "notified": 0,
         "notification_status": "not_relevant",
         "detection_latency_seconds": 372
+      },
+      {
+        "id": "x:2132557034906361913",
+        "x_status_id": "2132557034906361913",
+        "canonical_url": "https://x.com/thsottiaux/status/2132557034906361913",
+        "fingerprint": "a18bd728c81816404e9519df94b49398e80a0d91b6841ced1d9322d88f1c352b",
+        "published_at": 1797276192,
+        "detected_at": 1797276330,
+        "text": "Skydive",
+        "source": "fxtwitter",
+        "kind": "post",
+        "classification": "IRRELEVANT",
+        "reason": "no usage reset or material allowance signal",
+        "baseline": 0,
+        "notified": 0,
+        "notification_status": "not_relevant",
+        "detection_latency_seconds": 138
       }
     ],
     "source_health": [
       {
         "source": "fxtwitter",
         "state": "online",
-        "last_success_at": 1797275732,
+        "last_success_at": 1797276330,
         "last_failure_at": 1797273942,
         "offline_since": null,
         "failure_episodes": 1242,
@@ -2558,7 +2575,7 @@
       },
       {
         "key": "aiLiveQueue",
-        "value": "[]"
+        "value": "[{\"id\":\"x:2132557034906361913\",\"queuedAt\":1797276330,\"radar\":true}]"
       },
       {
         "key": "baselineAt",
@@ -2574,7 +2591,7 @@
       },
       {
         "key": "lastSuccess",
-        "value": "1797275732"
+        "value": "1797276330"
       },
       {
         "key": "radarPublishedId",
@@ -3335,6 +3352,12 @@
         "event_type": "post_analysis",
         "created_at": 1797274538,
         "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"@Bluethenics Instant is unlimited\"}}"
+      },
+      {
+        "id": "analysis:x:2132557034906361913",
+        "event_type": "post_analysis",
+        "created_at": 1797276330,
+        "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"Skydive\"}}"
       },
       {
         "id": "notification:post:x:2127647342405054646",
@@ -4154,8 +4177,8 @@
   },
   "publicStatus": {
     "version": 1,
-    "lastRssSuccessAt": 1797275732,
-    "lastRssAttemptAt": 1797275732,
+    "lastRssSuccessAt": 1797276330,
+    "lastRssAttemptAt": 1797276330,
     "sourceState": "online",
     "error": null
   }
