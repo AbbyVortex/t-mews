@@ -2381,13 +2381,98 @@
         "notified": 0,
         "notification_status": "not_relevant",
         "detection_latency_seconds": 222
+      },
+      {
+        "id": "x:2132540349994438860",
+        "x_status_id": "2132540349994438860",
+        "canonical_url": "https://x.com/thsottiaux/status/2132540349994438860",
+        "fingerprint": "3065308a1342fff2a025dbce384f3bd486785018c0d6d15e4e2e2dd41c1f51f0",
+        "published_at": 1797272214,
+        "detected_at": 1797272741,
+        "text": "This week, Chat and Work are coming together. Thank you to everyone who tried this early and sent us feedback. What should we simplify next?\n\nThis also means that GPT-6.3 Astra is coming to chat!",
+        "source": "fxtwitter",
+        "kind": "post",
+        "classification": "IRRELEVANT",
+        "reason": "no usage reset or material allowance signal",
+        "baseline": 0,
+        "notified": 0,
+        "notification_status": "not_relevant",
+        "detection_latency_seconds": 527
+      },
+      {
+        "id": "x:2132540379354513494",
+        "x_status_id": "2132540379354513494",
+        "canonical_url": "https://x.com/thsottiaux/status/2132540379354513494",
+        "fingerprint": "6f58853880ca98f16936f0fd04033e763b6f11351b57312d784ddec78e93458a",
+        "published_at": 1797272221,
+        "detected_at": 1797272741,
+        "text": "Rolling out to Pro today, and Plus and Business over the next few days.",
+        "source": "fxtwitter",
+        "kind": "post",
+        "classification": "IRRELEVANT",
+        "reason": "no usage reset or material allowance signal",
+        "baseline": 0,
+        "notified": 0,
+        "notification_status": "not_relevant",
+        "detection_latency_seconds": 520
+      },
+      {
+        "id": "x:2132541833914044430",
+        "x_status_id": "2132541833914044430",
+        "canonical_url": "https://x.com/thsottiaux/status/2132541833914044430",
+        "fingerprint": "536bebc05c25359cd2037579c5e3477019468201c4d53e15d96b318b3a72ddbe",
+        "published_at": 1797272568,
+        "detected_at": 1797272741,
+        "text": "@MinaGawargious Congrats, that's the merged experience",
+        "source": "fxtwitter",
+        "kind": "reply",
+        "classification": "IRRELEVANT",
+        "reason": "no usage reset or material allowance signal",
+        "baseline": 0,
+        "notified": 0,
+        "notification_status": "not_relevant",
+        "detection_latency_seconds": 173
+      },
+      {
+        "id": "x:2132541970656772548",
+        "x_status_id": "2132541970656772548",
+        "canonical_url": "https://x.com/thsottiaux/status/2132541970656772548",
+        "fingerprint": "92f6036c1fca5104a1dc92ba5a54bf7107fb22ee5e36dbda8881e3f2754e2fbf",
+        "published_at": 1797272601,
+        "detected_at": 1797272741,
+        "text": "The team wants another round of feedback on Daybreak. Do you use the plugin or the models? What could be better?",
+        "source": "fxtwitter",
+        "kind": "post",
+        "classification": "IRRELEVANT",
+        "reason": "no usage reset or material allowance signal",
+        "baseline": 0,
+        "notified": 0,
+        "notification_status": "not_relevant",
+        "detection_latency_seconds": 140
+      },
+      {
+        "id": "x:2132542087426179517",
+        "x_status_id": "2132542087426179517",
+        "canonical_url": "https://x.com/thsottiaux/status/2132542087426179517",
+        "fingerprint": "0a8033958d421200fbd60714b642eeaaecb9dd019c561d332274f462a75a37a9",
+        "published_at": 1797272629,
+        "detected_at": 1797272741,
+        "text": "@Kappaemmedev yw",
+        "source": "fxtwitter",
+        "kind": "reply",
+        "classification": "IRRELEVANT",
+        "reason": "no usage reset or material allowance signal",
+        "baseline": 0,
+        "notified": 0,
+        "notification_status": "not_relevant",
+        "detection_latency_seconds": 112
       }
     ],
     "source_health": [
       {
         "source": "fxtwitter",
         "state": "online",
-        "last_success_at": 1797272131,
+        "last_success_at": 1797272741,
         "last_failure_at": 1797267933,
         "offline_since": null,
         "failure_episodes": 1241,
@@ -2405,7 +2490,7 @@
       },
       {
         "key": "aiLiveQueue",
-        "value": "[]"
+        "value": "[{\"id\":\"x:2132542087426179517\",\"queuedAt\":1797272741,\"radar\":true},{\"id\":\"x:2132541970656772548\",\"queuedAt\":1797272741,\"radar\":true},{\"id\":\"x:2132540349994438860\",\"queuedAt\":1797272741,\"radar\":true},{\"id\":\"x:2132541833914044430\",\"queuedAt\":1797272741,\"radar\":true},{\"id\":\"x:2132540379354513494\",\"queuedAt\":1797272741,\"radar\":true}]"
       },
       {
         "key": "baselineAt",
@@ -2421,7 +2506,7 @@
       },
       {
         "key": "lastSuccess",
-        "value": "1797272131"
+        "value": "1797272741"
       },
       {
         "key": "radarPublishedId",
@@ -3128,6 +3213,36 @@
         "event_type": "post_analysis",
         "created_at": 1797234939,
         "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"@follistatindev @xQc @AnthropicAI @claudeai That was Thariq lol\"}}"
+      },
+      {
+        "id": "analysis:x:2132540349994438860",
+        "event_type": "post_analysis",
+        "created_at": 1797272741,
+        "details": "{\"related\":[{\"xStatusId\":\"2132537083780825269\",\"url\":\"https://x.com/ChatGPT/status/2132537083780825269\",\"author\":\"ChatGPT\",\"relation\":\"quote\",\"text\":\"It’s time: Chat and Work are now one simplified experience. You can now go from a quick question to building a site, creating slides, or getting things done on the web, all in the same conversation. On Instant, ChatGPT can use higher reasoning automatically for more complex task…\",\"provenance\":\"feed\"}],\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"This week, Chat and Work are coming together.\"}}"
+      },
+      {
+        "id": "analysis:x:2132540379354513494",
+        "event_type": "post_analysis",
+        "created_at": 1797272741,
+        "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"Rolling out to Pro today, and Plus and Business over the next few days.\"}}"
+      },
+      {
+        "id": "analysis:x:2132541833914044430",
+        "event_type": "post_analysis",
+        "created_at": 1797272741,
+        "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"@MinaGawargious Congrats, that's the merged experience\"}}"
+      },
+      {
+        "id": "analysis:x:2132541970656772548",
+        "event_type": "post_analysis",
+        "created_at": 1797272741,
+        "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"The team wants another round of feedback on Daybreak.\"}}"
+      },
+      {
+        "id": "analysis:x:2132542087426179517",
+        "event_type": "post_analysis",
+        "created_at": 1797272741,
+        "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"@Kappaemmedev yw\"}}"
       },
       {
         "id": "notification:post:x:2127647342405054646",
@@ -3947,8 +4062,8 @@
   },
   "publicStatus": {
     "version": 1,
-    "lastRssSuccessAt": 1797272131,
-    "lastRssAttemptAt": 1797272131,
+    "lastRssSuccessAt": 1797272741,
+    "lastRssAttemptAt": 1797272741,
     "sourceState": "online",
     "error": null
   }
