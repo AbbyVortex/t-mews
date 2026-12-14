@@ -62,5 +62,60 @@
       "display": null
     }
   },
-  "queuedAt": 1797285339
+  "queuedAt": 1797285339,
+  "input": {
+    "author": "thsottiaux",
+    "id": "x:2132592848302477620",
+    "url": "https://x.com/thsottiaux/status/2132592848302477620",
+    "publishedAt": 1797284731,
+    "text": "@zemnmez Internal codename was superduperfastmagic",
+    "related": [
+      {
+        "relation": "reply",
+        "id": "x:2132571798445371505",
+        "url": "https://x.com/zemnmez/status/2132571798445371505",
+        "text": "skydive is the first time afaik that openai has used released a product where the internal codename and the public product name are the same",
+        "author": "zemnmez",
+        "publishedAt": 1797279712,
+        "source": "fxtwitter-api-v2"
+      }
+    ],
+    "recentContext": [
+      {
+        "id": "x:2131602423676641488",
+        "url": "https://x.com/thsottiaux/status/2131602423676641488",
+        "text": "Happy GPT-6.3 Astra day. Reset landed.\n\nMedia",
+        "publishedAt": 1797048595,
+        "author": "thsottiaux",
+        "source": "saved-history"
+      },
+      {
+        "id": "x:2131982894872789205",
+        "url": "https://x.com/thsottiaux/status/2131982894872789205",
+        "text": "If you have FOMO and feel that you are on the wrong subscription, then DM me and will gift you a free month of Pro 100 to try out GPT-6.3 Astra.\n\nI have 500 codes to hand out.",
+        "publishedAt": 1797139307,
+        "author": "thsottiaux",
+        "source": "saved-history"
+      },
+      {
+        "id": "x:2132328102026199477",
+        "url": "https://x.com/thsottiaux/status/2132328102026199477",
+        "text": "@xQc Warning. Don't do this at home kids. This will destroy your usage.",
+        "publishedAt": 1797221610,
+        "author": "thsottiaux",
+        "source": "saved-history"
+      },
+      {
+        "id": "x:2132558049995010532",
+        "url": "https://x.com/thsottiaux/status/2132558049995010532",
+        "text": "Available on all Pro & Business 100 plans. Will give some access to plus plans over holidays. It's quite compute intensive!\n\nStarting on MacOS, with Windows to follow.",
+        "publishedAt": 1797276434,
+        "author": "thsottiaux",
+        "source": "saved-history"
+      }
+    ],
+    "parentStatus": "fetched"
+  },
+  "inputHash": "c1e49007fade93f4b01a82c3bde864c77941b1976124e0cfbef09c3725e37fba",
+  "requestPreparedAt": 1797285347032
 }
