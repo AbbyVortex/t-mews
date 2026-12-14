@@ -2670,13 +2670,64 @@
         "notified": 0,
         "notification_status": "not_relevant",
         "detection_latency_seconds": 608
+      },
+      {
+        "id": "x:2132596609179623500",
+        "x_status_id": "2132596609179623500",
+        "canonical_url": "https://x.com/thsottiaux/status/2132596609179623500",
+        "fingerprint": "d59e211854620bc47e2022782daf5d18ba323e1cda2a143408a33f4538b8a4ef",
+        "published_at": 1797285628,
+        "detected_at": 1797285930,
+        "text": "@adonis_singh Hope so",
+        "source": "fxtwitter",
+        "kind": "reply",
+        "classification": "IRRELEVANT",
+        "reason": "no usage reset or material allowance signal",
+        "baseline": 0,
+        "notified": 0,
+        "notification_status": "not_relevant",
+        "detection_latency_seconds": 302
+      },
+      {
+        "id": "x:2132596687625691515",
+        "x_status_id": "2132596687625691515",
+        "canonical_url": "https://x.com/thsottiaux/status/2132596687625691515",
+        "fingerprint": "0b755edcde933285220b876fe0d2900f560152a0416bdd4e4b62487f7ff26ab9",
+        "published_at": 1797285646,
+        "detected_at": 1797285930,
+        "text": "@adonis_singh No tricks",
+        "source": "fxtwitter",
+        "kind": "reply",
+        "classification": "IRRELEVANT",
+        "reason": "no usage reset or material allowance signal",
+        "baseline": 0,
+        "notified": 0,
+        "notification_status": "not_relevant",
+        "detection_latency_seconds": 284
+      },
+      {
+        "id": "x:2132596901283504283",
+        "x_status_id": "2132596901283504283",
+        "canonical_url": "https://x.com/thsottiaux/status/2132596901283504283",
+        "fingerprint": "975d0127267a76e93dc21c8d08923c74058724f9d01b2992e0b41114d1be60bb",
+        "published_at": 1797285697,
+        "detected_at": 1797285930,
+        "text": "@signulll Fixed today with chat & work merging",
+        "source": "fxtwitter",
+        "kind": "reply",
+        "classification": "IRRELEVANT",
+        "reason": "no usage reset or material allowance signal",
+        "baseline": 0,
+        "notified": 0,
+        "notification_status": "not_relevant",
+        "detection_latency_seconds": 233
       }
     ],
     "source_health": [
       {
         "source": "fxtwitter",
         "state": "online",
-        "last_success_at": 1797285339,
+        "last_success_at": 1797285930,
         "last_failure_at": 1797276929,
         "offline_since": null,
         "failure_episodes": 1243,
@@ -2694,7 +2745,7 @@
       },
       {
         "key": "aiLiveQueue",
-        "value": "[]"
+        "value": "[{\"id\":\"x:2132596901283504283\",\"queuedAt\":1797285930,\"radar\":true},{\"id\":\"x:2132596687625691515\",\"queuedAt\":1797285930,\"radar\":true},{\"id\":\"x:2132596609179623500\",\"queuedAt\":1797285930,\"radar\":true}]"
       },
       {
         "key": "baselineAt",
@@ -2710,7 +2761,7 @@
       },
       {
         "key": "lastSuccess",
-        "value": "1797285339"
+        "value": "1797285930"
       },
       {
         "key": "radarPublishedId",
@@ -3519,6 +3570,24 @@
         "event_type": "post_analysis",
         "created_at": 1797285339,
         "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"@zemnmez Internal codename was superduperfastmagic\"}}"
+      },
+      {
+        "id": "analysis:x:2132596609179623500",
+        "event_type": "post_analysis",
+        "created_at": 1797285930,
+        "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"@adonis_singh Hope so\"}}"
+      },
+      {
+        "id": "analysis:x:2132596687625691515",
+        "event_type": "post_analysis",
+        "created_at": 1797285930,
+        "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"@adonis_singh No tricks\"}}"
+      },
+      {
+        "id": "analysis:x:2132596901283504283",
+        "event_type": "post_analysis",
+        "created_at": 1797285930,
+        "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"@signulll Fixed today with chat & work merging\"}}"
       },
       {
         "id": "notification:post:x:2127647342405054646",
@@ -4338,8 +4407,8 @@
   },
   "publicStatus": {
     "version": 1,
-    "lastRssSuccessAt": 1797285339,
-    "lastRssAttemptAt": 1797285339,
+    "lastRssSuccessAt": 1797285930,
+    "lastRssAttemptAt": 1797285930,
     "sourceState": "online",
     "error": null
   }
