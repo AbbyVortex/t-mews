@@ -2602,13 +2602,64 @@
         "notified": 0,
         "notification_status": "not_relevant",
         "detection_latency_seconds": 120
+      },
+      {
+        "id": "x:2132578560808534415",
+        "x_status_id": "2132578560808534415",
+        "canonical_url": "https://x.com/thsottiaux/status/2132578560808534415",
+        "fingerprint": "d8c5216e3b67566227d5b1c3e9e794a147743231d163874ebce2a88c9d96dff7",
+        "published_at": 1797281324,
+        "detected_at": 1797281735,
+        "text": "@imjustnewatai Don't worry, you'll do it again. But we'll keep going",
+        "source": "fxtwitter",
+        "kind": "reply",
+        "classification": "IRRELEVANT",
+        "reason": "no usage reset or material allowance signal",
+        "baseline": 0,
+        "notified": 0,
+        "notification_status": "not_relevant",
+        "detection_latency_seconds": 411
+      },
+      {
+        "id": "x:2132579380165849579",
+        "x_status_id": "2132579380165849579",
+        "canonical_url": "https://x.com/thsottiaux/status/2132579380165849579",
+        "fingerprint": "df1ee2d1fc9f2b095b3a9aa57736ed0861c888d45e6004c2c2e28f2708bc95c3",
+        "published_at": 1797281520,
+        "detected_at": 1797281735,
+        "text": "48 days later\n\nNarrator: It turns out, they indeed had locked in.",
+        "source": "fxtwitter",
+        "kind": "post",
+        "classification": "IRRELEVANT",
+        "reason": "no usage reset or material allowance signal",
+        "baseline": 0,
+        "notified": 0,
+        "notification_status": "not_relevant",
+        "detection_latency_seconds": 215
+      },
+      {
+        "id": "x:2132580017188319690",
+        "x_status_id": "2132580017188319690",
+        "canonical_url": "https://x.com/thsottiaux/status/2132580017188319690",
+        "fingerprint": "1fadaf747ef84180fc0623efff91504c0500b4bf61bd41b2ffe3df70a7777b1c",
+        "published_at": 1797281672,
+        "detected_at": 1797281735,
+        "text": "@LukeTsiaras @simonw @emollick @bcherny Thanks for saying it",
+        "source": "fxtwitter",
+        "kind": "reply",
+        "classification": "IRRELEVANT",
+        "reason": "no usage reset or material allowance signal",
+        "baseline": 0,
+        "notified": 0,
+        "notification_status": "not_relevant",
+        "detection_latency_seconds": 63
       }
     ],
     "source_health": [
       {
         "source": "fxtwitter",
         "state": "online",
-        "last_success_at": 1797281129,
+        "last_success_at": 1797281735,
         "last_failure_at": 1797276929,
         "offline_since": null,
         "failure_episodes": 1243,
@@ -2626,7 +2677,7 @@
       },
       {
         "key": "aiLiveQueue",
-        "value": "[]"
+        "value": "[{\"id\":\"x:2132580017188319690\",\"queuedAt\":1797281735,\"radar\":true},{\"id\":\"x:2132579380165849579\",\"queuedAt\":1797281735,\"radar\":true},{\"id\":\"x:2132578560808534415\",\"queuedAt\":1797281735,\"radar\":true}]"
       },
       {
         "key": "baselineAt",
@@ -2642,7 +2693,7 @@
       },
       {
         "key": "lastSuccess",
-        "value": "1797281129"
+        "value": "1797281735"
       },
       {
         "key": "radarPublishedId",
@@ -3427,6 +3478,24 @@
         "event_type": "post_analysis",
         "created_at": 1797281129,
         "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"@romainhuet Iconic moment\"}}"
+      },
+      {
+        "id": "analysis:x:2132578560808534415",
+        "event_type": "post_analysis",
+        "created_at": 1797281735,
+        "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"@imjustnewatai Don't worry, you'll do it again.\"}}"
+      },
+      {
+        "id": "analysis:x:2132579380165849579",
+        "event_type": "post_analysis",
+        "created_at": 1797281735,
+        "details": "{\"related\":[{\"xStatusId\":\"2106610099720720811\",\"url\":\"https://x.com/thsottiaux/status/2106610099720720811\",\"author\":\"thsottiaux\",\"relation\":\"quote\",\"text\":\"All right, we’re locking in. Only things being worked on are simplifications, more efficiency for more usage, groundbreaking features or new models. Sometimes you have to invest ahead of the curve, but feedback is clear that you all want things to get simpler. On it.\",\"provenance\":\"feed\"}],\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"48 days later\"}}"
+      },
+      {
+        "id": "analysis:x:2132580017188319690",
+        "event_type": "post_analysis",
+        "created_at": 1797281735,
+        "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"@LukeTsiaras @simonw @emollick @bcherny Thanks for saying it\"}}"
       },
       {
         "id": "notification:post:x:2127647342405054646",
@@ -4246,8 +4315,8 @@
   },
   "publicStatus": {
     "version": 1,
-    "lastRssSuccessAt": 1797281129,
-    "lastRssAttemptAt": 1797281129,
+    "lastRssSuccessAt": 1797281735,
+    "lastRssAttemptAt": 1797281735,
     "sourceState": "online",
     "error": null
   }
