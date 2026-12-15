@@ -2660,7 +2660,7 @@
       },
       {
         "key": "aiLiveQueue",
-        "value": "[{\"id\":\"x:2132860519732462030\",\"queuedAt\":1797348928,\"radar\":true}]"
+        "value": "[{\"id\":\"x:2132860519732462030\",\"queuedAt\":1797348928,\"radar\":true,\"fallback\":{\"code\":\"ledger_unavailable\",\"at\":1797348932}}]"
       },
       {
         "key": "baselineAt",
