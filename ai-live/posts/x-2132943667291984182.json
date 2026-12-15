@@ -62,5 +62,60 @@
       "display": null
     }
   },
-  "queuedAt": 1797368735
+  "queuedAt": 1797368735,
+  "input": {
+    "author": "thsottiaux",
+    "id": "x:2132943667291984182",
+    "url": "https://x.com/thsottiaux/status/2132943667291984182",
+    "publishedAt": 1797368373,
+    "text": "@mert_gulsun Cool setup",
+    "related": [
+      {
+        "relation": "reply",
+        "id": "x:2132930294047195472",
+        "url": "https://x.com/mert_gulsun/status/2132930294047195472",
+        "text": "skydive is a great harness, but it’s hobbled by terra\n\ni made it play age of empires ii against 7 extreme ais. it died in the dark age\n\nthen i had astra in codex analyze its replays and coach it live in a 1v1\n\nit reached imperial age, queued 65 knights and lost on relics",
+        "author": "mert_gulsun",
+        "publishedAt": 1797365184,
+        "source": "fxtwitter-api-v2"
+      }
+    ],
+    "recentContext": [
+      {
+        "id": "x:2131982894872789205",
+        "url": "https://x.com/thsottiaux/status/2131982894872789205",
+        "text": "If you have FOMO and feel that you are on the wrong subscription, then DM me and will gift you a free month of Pro 100 to try out GPT-6.3 Astra.\n\nI have 500 codes to hand out.",
+        "publishedAt": 1797139307,
+        "author": "thsottiaux",
+        "source": "saved-history"
+      },
+      {
+        "id": "x:2132228712339001574",
+        "url": "https://x.com/thsottiaux/status/2132228712339001574",
+        "text": "@aibuilderclub_ Not the case, you're just making stuff up! It's 3X across all usage of GPT-6.3 Astra.",
+        "publishedAt": 1797197914,
+        "author": "thsottiaux",
+        "source": "saved-history"
+      },
+      {
+        "id": "x:2132328102026199477",
+        "url": "https://x.com/thsottiaux/status/2132328102026199477",
+        "text": "@xQc Warning. Don't do this at home kids. This will destroy your usage.",
+        "publishedAt": 1797221610,
+        "author": "thsottiaux",
+        "source": "saved-history"
+      },
+      {
+        "id": "x:2132558049995010532",
+        "url": "https://x.com/thsottiaux/status/2132558049995010532",
+        "text": "Available on all Pro & Business 100 plans. Will give some access to plus plans over holidays. It's quite compute intensive!\n\nStarting on MacOS, with Windows to follow.",
+        "publishedAt": 1797276434,
+        "author": "thsottiaux",
+        "source": "saved-history"
+      }
+    ],
+    "parentStatus": "fetched"
+  },
+  "inputHash": "d5981d8b07548255758b5b755b0ab3948eca353df14636716fd693d0cdb0fc8f",
+  "requestPreparedAt": 1797368746127
 }
