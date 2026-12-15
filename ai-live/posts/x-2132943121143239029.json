@@ -62,5 +62,50 @@
       "display": null
     }
   },
-  "queuedAt": 1797368735
+  "queuedAt": 1797368735,
+  "input": {
+    "author": "thsottiaux",
+    "id": "x:2132943121143239029",
+    "url": "https://x.com/thsottiaux/status/2132943121143239029",
+    "publishedAt": 1797368242,
+    "text": "Skydive + GPT-6.3 Astra in persistent mode",
+    "related": [],
+    "recentContext": [
+      {
+        "id": "x:2131982894872789205",
+        "url": "https://x.com/thsottiaux/status/2131982894872789205",
+        "text": "If you have FOMO and feel that you are on the wrong subscription, then DM me and will gift you a free month of Pro 100 to try out GPT-6.3 Astra.\n\nI have 500 codes to hand out.",
+        "publishedAt": 1797139307,
+        "author": "thsottiaux",
+        "source": "saved-history"
+      },
+      {
+        "id": "x:2132228712339001574",
+        "url": "https://x.com/thsottiaux/status/2132228712339001574",
+        "text": "@aibuilderclub_ Not the case, you're just making stuff up! It's 3X across all usage of GPT-6.3 Astra.",
+        "publishedAt": 1797197914,
+        "author": "thsottiaux",
+        "source": "saved-history"
+      },
+      {
+        "id": "x:2132328102026199477",
+        "url": "https://x.com/thsottiaux/status/2132328102026199477",
+        "text": "@xQc Warning. Don't do this at home kids. This will destroy your usage.",
+        "publishedAt": 1797221610,
+        "author": "thsottiaux",
+        "source": "saved-history"
+      },
+      {
+        "id": "x:2132558049995010532",
+        "url": "https://x.com/thsottiaux/status/2132558049995010532",
+        "text": "Available on all Pro & Business 100 plans. Will give some access to plus plans over holidays. It's quite compute intensive!\n\nStarting on MacOS, with Windows to follow.",
+        "publishedAt": 1797276434,
+        "author": "thsottiaux",
+        "source": "saved-history"
+      }
+    ],
+    "parentStatus": "not_applicable"
+  },
+  "inputHash": "caedc2ecbe9820e800598bb53563e3cf502e500773839482bed694f02d781dcc",
+  "requestPreparedAt": 1797368743547
 }
