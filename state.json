@@ -2636,13 +2636,47 @@
         "notified": 0,
         "notification_status": "not_relevant",
         "detection_latency_seconds": 379
+      },
+      {
+        "id": "x:2132943121143239029",
+        "x_status_id": "2132943121143239029",
+        "canonical_url": "https://x.com/thsottiaux/status/2132943121143239029",
+        "fingerprint": "8db4778ebd2e2dd4ad8132ef6ac706222bcfe6597acf19de648c362a597b2c5f",
+        "published_at": 1797368242,
+        "detected_at": 1797368735,
+        "text": "Skydive + GPT-6.3 Astra in persistent mode",
+        "source": "fxtwitter",
+        "kind": "post",
+        "classification": "IRRELEVANT",
+        "reason": "no usage reset or material allowance signal",
+        "baseline": 0,
+        "notified": 0,
+        "notification_status": "not_relevant",
+        "detection_latency_seconds": 493
+      },
+      {
+        "id": "x:2132943667291984182",
+        "x_status_id": "2132943667291984182",
+        "canonical_url": "https://x.com/thsottiaux/status/2132943667291984182",
+        "fingerprint": "ded877c5e510fe4069d391226a435a34287314a7abfd4e9b74c6c3ccaa15e36b",
+        "published_at": 1797368373,
+        "detected_at": 1797368735,
+        "text": "@mert_gulsun Cool setup",
+        "source": "fxtwitter",
+        "kind": "reply",
+        "classification": "IRRELEVANT",
+        "reason": "no usage reset or material allowance signal",
+        "baseline": 0,
+        "notified": 0,
+        "notification_status": "not_relevant",
+        "detection_latency_seconds": 362
       }
     ],
     "source_health": [
       {
         "source": "fxtwitter",
         "state": "online",
-        "last_success_at": 1797368128,
+        "last_success_at": 1797368735,
         "last_failure_at": 1797367539,
         "offline_since": null,
         "failure_episodes": 1260,
@@ -2660,7 +2694,7 @@
       },
       {
         "key": "aiLiveQueue",
-        "value": "[]"
+        "value": "[{\"id\":\"x:2132943667291984182\",\"queuedAt\":1797368735,\"radar\":true},{\"id\":\"x:2132943121143239029\",\"queuedAt\":1797368735,\"radar\":true}]"
       },
       {
         "key": "baselineAt",
@@ -2676,7 +2710,7 @@
       },
       {
         "key": "lastSuccess",
-        "value": "1797368128"
+        "value": "1797368735"
       },
       {
         "key": "radarPublishedId",
@@ -3473,6 +3507,18 @@
         "event_type": "post_analysis",
         "created_at": 1797348928,
         "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"@johnennis No, we did not.\"}}"
+      },
+      {
+        "id": "analysis:x:2132943121143239029",
+        "event_type": "post_analysis",
+        "created_at": 1797368735,
+        "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"Skydive + GPT-6.3 Astra in persistent mode\"}}"
+      },
+      {
+        "id": "analysis:x:2132943667291984182",
+        "event_type": "post_analysis",
+        "created_at": 1797368735,
+        "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"@mert_gulsun Cool setup\"}}"
       },
       {
         "id": "notification:post:x:2127647342405054646",
@@ -4292,8 +4338,8 @@
   },
   "publicStatus": {
     "version": 1,
-    "lastRssSuccessAt": 1797368128,
-    "lastRssAttemptAt": 1797368128,
+    "lastRssSuccessAt": 1797368735,
+    "lastRssAttemptAt": 1797368735,
     "sourceState": "online",
     "error": null
   }
