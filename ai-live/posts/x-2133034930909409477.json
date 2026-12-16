@@ -62,5 +62,60 @@
       "display": null
     }
   },
-  "queuedAt": 1797390330
+  "queuedAt": 1797390330,
+  "input": {
+    "author": "thsottiaux",
+    "id": "x:2133034930909409477",
+    "url": "https://x.com/thsottiaux/status/2133034930909409477",
+    "publishedAt": 1797390132,
+    "text": "@Nonsolay Plot twist would be that top left is also a model",
+    "related": [
+      {
+        "relation": "reply",
+        "id": "x:2132848817775182187",
+        "url": "https://x.com/Nonsolay/status/2132848817775182187",
+        "text": "I gave ChatGPT, Gemini and Claude the same photo and the exact same prompt to recreate me in Blender, all on high effort.\n\nHere’s what they came back with.\n\nAstra 6.3 is miles clear.",
+        "author": "Nonsolay",
+        "publishedAt": 1797345759,
+        "source": "fxtwitter-api-v2"
+      }
+    ],
+    "recentContext": [
+      {
+        "id": "x:2131982894872789205",
+        "url": "https://x.com/thsottiaux/status/2131982894872789205",
+        "text": "If you have FOMO and feel that you are on the wrong subscription, then DM me and will gift you a free month of Pro 100 to try out GPT-6.3 Astra.\n\nI have 500 codes to hand out.",
+        "publishedAt": 1797139307,
+        "author": "thsottiaux",
+        "source": "saved-history"
+      },
+      {
+        "id": "x:2132228712339001574",
+        "url": "https://x.com/thsottiaux/status/2132228712339001574",
+        "text": "@aibuilderclub_ Not the case, you're just making stuff up! It's 3X across all usage of GPT-6.3 Astra.",
+        "publishedAt": 1797197914,
+        "author": "thsottiaux",
+        "source": "saved-history"
+      },
+      {
+        "id": "x:2132328102026199477",
+        "url": "https://x.com/thsottiaux/status/2132328102026199477",
+        "text": "@xQc Warning. Don't do this at home kids. This will destroy your usage.",
+        "publishedAt": 1797221610,
+        "author": "thsottiaux",
+        "source": "saved-history"
+      },
+      {
+        "id": "x:2132558049995010532",
+        "url": "https://x.com/thsottiaux/status/2132558049995010532",
+        "text": "Available on all Pro & Business 100 plans. Will give some access to plus plans over holidays. It's quite compute intensive!\n\nStarting on MacOS, with Windows to follow.",
+        "publishedAt": 1797276434,
+        "author": "thsottiaux",
+        "source": "saved-history"
+      }
+    ],
+    "parentStatus": "fetched"
+  },
+  "inputHash": "66b5429824983e4aea6ace54b5e0ff575bb8e7eaa16eb0bc0bf9201f9a14ddb5",
+  "requestPreparedAt": 1797390333865
 }
