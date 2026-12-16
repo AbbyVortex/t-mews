@@ -2670,13 +2670,30 @@
         "notified": 0,
         "notification_status": "not_relevant",
         "detection_latency_seconds": 362
+      },
+      {
+        "id": "x:2133034930909409477",
+        "x_status_id": "2133034930909409477",
+        "canonical_url": "https://x.com/thsottiaux/status/2133034930909409477",
+        "fingerprint": "03d552e49ddcf19fb8a5404f6df05d95c9d550d16bfce2894678a02b421512f3",
+        "published_at": 1797390132,
+        "detected_at": 1797390330,
+        "text": "@Nonsolay Plot twist would be that top left is also a model",
+        "source": "fxtwitter",
+        "kind": "reply",
+        "classification": "IRRELEVANT",
+        "reason": "no usage reset or material allowance signal",
+        "baseline": 0,
+        "notified": 0,
+        "notification_status": "not_relevant",
+        "detection_latency_seconds": 198
       }
     ],
     "source_health": [
       {
         "source": "fxtwitter",
         "state": "online",
-        "last_success_at": 1797389731,
+        "last_success_at": 1797390330,
         "last_failure_at": 1797388533,
         "offline_since": null,
         "failure_episodes": 1269,
@@ -2694,7 +2711,7 @@
       },
       {
         "key": "aiLiveQueue",
-        "value": "[]"
+        "value": "[{\"id\":\"x:2133034930909409477\",\"queuedAt\":1797390330,\"radar\":true}]"
       },
       {
         "key": "baselineAt",
@@ -2710,7 +2727,7 @@
       },
       {
         "key": "lastSuccess",
-        "value": "1797389731"
+        "value": "1797390330"
       },
       {
         "key": "radarPublishedId",
@@ -3519,6 +3536,12 @@
         "event_type": "post_analysis",
         "created_at": 1797368735,
         "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"@mert_gulsun Cool setup\"}}"
+      },
+      {
+        "id": "analysis:x:2133034930909409477",
+        "event_type": "post_analysis",
+        "created_at": 1797390330,
+        "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"@Nonsolay Plot twist would be that top left is also a model\"}}"
       },
       {
         "id": "notification:post:x:2127647342405054646",
@@ -4338,8 +4361,8 @@
   },
   "publicStatus": {
     "version": 1,
-    "lastRssSuccessAt": 1797389731,
-    "lastRssAttemptAt": 1797389731,
+    "lastRssSuccessAt": 1797390330,
+    "lastRssAttemptAt": 1797390330,
     "sourceState": "online",
     "error": null
   }
