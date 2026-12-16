@@ -632,125 +632,6 @@
         "detection_latency_seconds": 1291158
       },
       {
-        "id": "x:2127649228642279840",
-        "x_status_id": "2127649228642279840",
-        "canonical_url": "https://x.com/thsottiaux/status/2127649228642279840",
-        "fingerprint": "ef3a7290c1022854360ea1da0782da332afa89b2ee3a60d10ceffddcb7cfd281",
-        "published_at": 1796106080,
-        "detected_at": 1796106341,
-        "text": "@MrTacticalX Nice thumb you've got there",
-        "source": "fxtwitter",
-        "kind": "reply",
-        "classification": "IRRELEVANT",
-        "reason": "no usage reset or material allowance signal",
-        "baseline": 0,
-        "notified": 0,
-        "notification_status": "not_relevant",
-        "detection_latency_seconds": 261
-      },
-      {
-        "id": "x:2127649353124954552",
-        "x_status_id": "2127649353124954552",
-        "canonical_url": "https://x.com/thsottiaux/status/2127649353124954552",
-        "fingerprint": "2bb6053f96ff56ad3d7cb583876f83cb6423d1b37a0bb0d7ae07cf3ba97eb7bb",
-        "published_at": 1796106110,
-        "detected_at": 1796106341,
-        "text": "@Voelori Plenty of time",
-        "source": "fxtwitter",
-        "kind": "reply",
-        "classification": "IRRELEVANT",
-        "reason": "no usage reset or material allowance signal",
-        "baseline": 0,
-        "notified": 0,
-        "notification_status": "not_relevant",
-        "detection_latency_seconds": 231
-      },
-      {
-        "id": "x:2127649979397525698",
-        "x_status_id": "2127649979397525698",
-        "canonical_url": "https://x.com/thsottiaux/status/2127649979397525698",
-        "fingerprint": "555fa25ea0098d2135a98bab3a222958a8165f323ac3b92197a4c70f2e894778",
-        "published_at": 1796106259,
-        "detected_at": 1796106341,
-        "text": "@local0ptimist Are you sure one of the TPUs isn't failing you right now. Better check",
-        "source": "fxtwitter",
-        "kind": "reply",
-        "classification": "IRRELEVANT",
-        "reason": "no usage reset or material allowance signal",
-        "baseline": 0,
-        "notified": 0,
-        "notification_status": "not_relevant",
-        "detection_latency_seconds": 82
-      },
-      {
-        "id": "x:2127979299307430090",
-        "x_status_id": "2127979299307430090",
-        "canonical_url": "https://x.com/thsottiaux/status/2127979299307430090",
-        "fingerprint": "679f2f8ac11b7811cf9f9a73033452b41721cc68c11c1e8ca3f6bd69de2771b4",
-        "published_at": 1796184775,
-        "detected_at": 1796184933,
-        "text": "@LinusMixson Actually haven't shipped that thing yet. Getting perfected",
-        "source": "fxtwitter",
-        "kind": "reply",
-        "classification": "IRRELEVANT",
-        "reason": "no usage reset or material allowance signal",
-        "baseline": 0,
-        "notified": 0,
-        "notification_status": "not_relevant",
-        "detection_latency_seconds": 158
-      },
-      {
-        "id": "x:2127981425240797284",
-        "x_status_id": "2127981425240797284",
-        "canonical_url": "https://x.com/thsottiaux/status/2127981425240797284",
-        "fingerprint": "3a855eb892d254ba56f20a2384c02f3e9b6b47a7d918109fa1da791b48e55de9",
-        "published_at": 1796185282,
-        "detected_at": 1796185538,
-        "text": "@CtrlAltDwayne I did try Neon",
-        "source": "fxtwitter",
-        "kind": "reply",
-        "classification": "IRRELEVANT",
-        "reason": "no usage reset or material allowance signal",
-        "baseline": 0,
-        "notified": 0,
-        "notification_status": "not_relevant",
-        "detection_latency_seconds": 256
-      },
-      {
-        "id": "x:2127987172976529572",
-        "x_status_id": "2127987172976529572",
-        "canonical_url": "https://x.com/thsottiaux/status/2127987172976529572",
-        "fingerprint": "0749b7f481c61ec94593e9918c0e8535d284a50332e3e45ef6e0c5a55b6d1014",
-        "published_at": 1796186652,
-        "detected_at": 1796186730,
-        "text": "Took a while longer to propagate, but all done. Tomorrow, we reset again. Will just say that it will by by EOD and not a specific time to give a little more flexibility.",
-        "source": "fxtwitter",
-        "kind": "post",
-        "classification": "CANDIDATE",
-        "reason": "author mentions reset; advisory does not confirm a reset or its timing",
-        "baseline": 0,
-        "notified": 1,
-        "notification_status": "sent",
-        "detection_latency_seconds": 78
-      },
-      {
-        "id": "x:2127989535388917983",
-        "x_status_id": "2127989535388917983",
-        "canonical_url": "https://x.com/thsottiaux/status/2127989535388917983",
-        "fingerprint": "5959ac1bc4b3b1a92ee56030a064c58def12008c948009f352d02c58cb258c40",
-        "published_at": 1796187216,
-        "detected_at": 1796187339,
-        "text": "@OfficialLoganK Would be funny",
-        "source": "fxtwitter",
-        "kind": "reply",
-        "classification": "IRRELEVANT",
-        "reason": "no usage reset or material allowance signal",
-        "baseline": 0,
-        "notified": 0,
-        "notification_status": "not_relevant",
-        "detection_latency_seconds": 123
-      },
-      {
         "id": "x:2128040464645542323",
         "x_status_id": "2128040464645542323",
         "canonical_url": "https://x.com/thsottiaux/status/2128040464645542323",
@@ -2693,7 +2574,7 @@
       {
         "source": "fxtwitter",
         "state": "online",
-        "last_success_at": 1797401738,
+        "last_success_at": 1797402333,
         "last_failure_at": 1797398138,
         "offline_since": null,
         "failure_episodes": 1272,
@@ -2723,11 +2604,11 @@
       },
       {
         "key": "lastCleanup",
-        "value": "1797315340"
+        "value": "1797402333"
       },
       {
         "key": "lastSuccess",
-        "value": "1797401738"
+        "value": "1797402333"
       },
       {
         "key": "radarPublishedId",
@@ -2816,48 +2697,6 @@
         "event_type": "post_analysis",
         "created_at": 1796969134,
         "details": "{\"verdict\":{\"classification\":\"CANDIDATE\",\"notify\":true,\"reason\":\"author mentions reset; advisory does not confirm a reset or its timing\",\"display\":\"advisory\",\"evidence\":\"Banked reset is online\"}}"
-      },
-      {
-        "id": "analysis:x:2127649228642279840",
-        "event_type": "post_analysis",
-        "created_at": 1796106341,
-        "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"@MrTacticalX Nice thumb you've got there\"}}"
-      },
-      {
-        "id": "analysis:x:2127649353124954552",
-        "event_type": "post_analysis",
-        "created_at": 1796106341,
-        "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"@Voelori Plenty of time\"}}"
-      },
-      {
-        "id": "analysis:x:2127649979397525698",
-        "event_type": "post_analysis",
-        "created_at": 1796106341,
-        "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"@local0ptimist Are you sure one of the TPUs isn't failing you right now.\"}}"
-      },
-      {
-        "id": "analysis:x:2127979299307430090",
-        "event_type": "post_analysis",
-        "created_at": 1796184933,
-        "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"@LinusMixson Actually haven't shipped that thing yet.\"}}"
-      },
-      {
-        "id": "analysis:x:2127981425240797284",
-        "event_type": "post_analysis",
-        "created_at": 1796185538,
-        "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"@CtrlAltDwayne I did try Neon\"}}"
-      },
-      {
-        "id": "analysis:x:2127987172976529572",
-        "event_type": "post_analysis",
-        "created_at": 1796186730,
-        "details": "{\"related\":[{\"xStatusId\":\"2127647342405054646\",\"url\":\"https://x.com/thsottiaux/status/2127647342405054646\",\"author\":\"thsottiaux\",\"relation\":\"quote\",\"text\":\"Global reset tomorrow around 4pm PST. We're so back\",\"provenance\":\"feed\",\"publishedAt\":1796105630}],\"verdict\":{\"classification\":\"CANDIDATE\",\"notify\":true,\"reason\":\"author mentions reset; advisory does not confirm a reset or its timing\",\"display\":\"advisory\",\"evidence\":\"Tomorrow, we reset again.\"}}"
-      },
-      {
-        "id": "analysis:x:2127989535388917983",
-        "event_type": "post_analysis",
-        "created_at": 1796187339,
-        "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"@OfficialLoganK Would be funny\"}}"
       },
       {
         "id": "analysis:x:2128040464645542323",
@@ -3542,18 +3381,6 @@
         "event_type": "post_analysis",
         "created_at": 1797390330,
         "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"@Nonsolay Plot twist would be that top left is also a model\"}}"
-      },
-      {
-        "id": "notification:post:x:2127647342405054646",
-        "event_type": "notification_sent",
-        "created_at": 1796105743,
-        "details": "{\"kind\":\"alert\",\"postId\":\"x:2127647342405054646\"}"
-      },
-      {
-        "id": "notification:post:x:2127987172976529572",
-        "event_type": "notification_sent",
-        "created_at": 1796186745,
-        "details": "{\"kind\":\"alert\",\"postId\":\"x:2127987172976529572\"}"
       },
       {
         "id": "notification:post:x:2128180097371021400",
@@ -4361,8 +4188,8 @@
   },
   "publicStatus": {
     "version": 1,
-    "lastRssSuccessAt": 1797401738,
-    "lastRssAttemptAt": 1797401738,
+    "lastRssSuccessAt": 1797402333,
+    "lastRssAttemptAt": 1797402333,
     "sourceState": "online",
     "error": null
   }
