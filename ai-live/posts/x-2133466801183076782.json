@@ -38,5 +38,36 @@
       "display": null
     }
   },
-  "queuedAt": 1797493536
+  "queuedAt": 1797493536,
+  "input": {
+    "author": "thsottiaux",
+    "id": "x:2133466801183076782",
+    "url": "https://x.com/thsottiaux/status/2133466801183076782",
+    "publishedAt": 1797493097,
+    "text": "@jsnnsa Our compute is also shocked",
+    "related": [
+      {
+        "relation": "reply",
+        "id": "x:2133235007288144331",
+        "url": "https://x.com/jsnnsa/status/2133235007288144331",
+        "text": "i can't believe how hard openai cooked\n\nim shocked",
+        "author": "jsnnsa",
+        "publishedAt": 1797437833,
+        "source": "fxtwitter-api-v2"
+      }
+    ],
+    "recentContext": [
+      {
+        "id": "x:2132558049995010532",
+        "url": "https://x.com/thsottiaux/status/2132558049995010532",
+        "text": "Available on all Pro & Business 100 plans. Will give some access to plus plans over holidays. It's quite compute intensive!\n\nStarting on MacOS, with Windows to follow.",
+        "publishedAt": 1797276434,
+        "author": "thsottiaux",
+        "source": "saved-history"
+      }
+    ],
+    "parentStatus": "fetched"
+  },
+  "inputHash": "f269044cf27b26837bbc5fe9fa8c784fe280bdcf5635d19fca6cce408d62ae5e",
+  "requestPreparedAt": 1797493547270
 }
