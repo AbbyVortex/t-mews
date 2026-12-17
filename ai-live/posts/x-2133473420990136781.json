@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "id": "x:2133473420990136781",
+  "status": "claimed",
+  "createdAt": 1797494727,
+  "updatedAt": 1797494727,
+  "model": "gpt-6.1-sol",
+  "reasoning": "medium",
+  "promptVersion": "tibo-live-20261127",
+  "machine": {
+    "classification": "IRRELEVANT",
+    "notify": false,
+    "reason": "no usage reset or material allowance signal",
+    "allowanceScope": "unknown",
+    "evidence": "@bcherny Maybe we should all take 2 months off"
+  },
+  "candidate": {
+    "id": "x:2133473420990136781",
+    "url": "https://x.com/thsottiaux/status/2133473420990136781",
+    "text": "@bcherny Maybe we should all take 2 months off",
+    "related": [],
+    "publishedAt": 1797494676,
+    "kind": "reply",
+    "discoveredAt": 1797494727,
+    "recentContext": [
+      {
+        "id": "x:2132558049995010532",
+        "url": "https://x.com/thsottiaux/status/2132558049995010532",
+        "text": "Available on all Pro & Business 100 plans. Will give some access to plus plans over holidays. It's quite compute intensive!\n\nStarting on MacOS, with Windows to follow.",
+        "publishedAt": 1797276434,
+        "author": "thsottiaux",
+        "source": "saved-history"
+      }
+    ],
+    "rule": {
+      "classification": "IRRELEVANT",
+      "notify": false,
+      "display": null
+    }
+  },
+  "queuedAt": 1797494727
+}
