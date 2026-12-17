@@ -38,5 +38,36 @@
       "display": null
     }
   },
-  "queuedAt": 1797486937
+  "queuedAt": 1797486937,
+  "input": {
+    "author": "thsottiaux",
+    "id": "x:2133437198343274887",
+    "url": "https://x.com/thsottiaux/status/2133437198343274887",
+    "publishedAt": 1797486040,
+    "text": "@simonbs How about we merge all the input boxes in the universe together",
+    "related": [
+      {
+        "relation": "reply",
+        "id": "x:2133113219283607875",
+        "url": "https://x.com/simonbs/status/2133113219283607875",
+        "text": "I'm glad OpenAI has merged Chat and Work. Now merge ChatGPT and Codex. We only need one input field for our prompts.",
+        "author": "simonbs",
+        "publishedAt": 1797408797,
+        "source": "fxtwitter-api-v2"
+      }
+    ],
+    "recentContext": [
+      {
+        "id": "x:2132558049995010532",
+        "url": "https://x.com/thsottiaux/status/2132558049995010532",
+        "text": "Available on all Pro & Business 100 plans. Will give some access to plus plans over holidays. It's quite compute intensive!\n\nStarting on MacOS, with Windows to follow.",
+        "publishedAt": 1797276434,
+        "author": "thsottiaux",
+        "source": "saved-history"
+      }
+    ],
+    "parentStatus": "fetched"
+  },
+  "inputHash": "0b9ff47860a7ad4f9d57bbea2ee82c846badaa986bce2aba07a690283eb4f2e5",
+  "requestPreparedAt": 1797486942716
 }
