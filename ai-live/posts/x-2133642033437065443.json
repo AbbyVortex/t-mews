@@ -48,5 +48,36 @@
       "display": null
     }
   },
-  "queuedAt": 1797534927
+  "queuedAt": 1797534927,
+  "input": {
+    "author": "thsottiaux",
+    "id": "x:2133642033437065443",
+    "url": "https://x.com/thsottiaux/status/2133642033437065443",
+    "publishedAt": 1797534876,
+    "text": "Send this to your admin",
+    "related": [
+      {
+        "relation": "quote",
+        "text": "We’re launching managed authorization for supported plugins in ChatGPT, dots, and Codex. Admins can now auto-connect their teams to 20+ plugins, including @SlackHQ, @NotionHQ, and @figma, with @OpenAI-issued identity, @okta Cross App Access, and soon for @Microsoft Entra Agent I…",
+        "author": "DaniyalMohaa",
+        "id": "x:2133637258947235851",
+        "url": "https://x.com/DaniyalMohaa/status/2133637258947235851",
+        "publishedAt": null,
+        "source": "feed"
+      }
+    ],
+    "recentContext": [
+      {
+        "id": "x:2132558049995010532",
+        "url": "https://x.com/thsottiaux/status/2132558049995010532",
+        "text": "Available on all Pro & Business 100 plans. Will give some access to plus plans over holidays. It's quite compute intensive!\n\nStarting on MacOS, with Windows to follow.",
+        "publishedAt": 1797276434,
+        "author": "thsottiaux",
+        "source": "saved-history"
+      }
+    ],
+    "parentStatus": "not_applicable;quote:x:2133637258947235851=present"
+  },
+  "inputHash": "fe6c646ac0a4850698df0f6e4f982c9f520a9480657761a604c5ce9129e18252",
+  "requestPreparedAt": 1797534936574
 }
