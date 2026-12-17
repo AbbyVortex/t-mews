@@ -2585,17 +2585,34 @@
         "notified": 0,
         "notification_status": "not_relevant",
         "detection_latency_seconds": 1768
+      },
+      {
+        "id": "x:2133437198343274887",
+        "x_status_id": "2133437198343274887",
+        "canonical_url": "https://x.com/thsottiaux/status/2133437198343274887",
+        "fingerprint": "00a5a8712a0972276b2cbcac38ffc073550ddb52fd59ebf0351944b11cda3bc5",
+        "published_at": 1797486040,
+        "detected_at": 1797486937,
+        "text": "@simonbs How about we merge all the input boxes in the universe together",
+        "source": "fxtwitter",
+        "kind": "reply",
+        "classification": "IRRELEVANT",
+        "reason": "no usage reset or material allowance signal",
+        "baseline": 0,
+        "notified": 0,
+        "notification_status": "not_relevant",
+        "detection_latency_seconds": 897
       }
     ],
     "source_health": [
       {
         "source": "fxtwitter",
-        "state": "offline",
-        "last_success_at": 1797485738,
+        "state": "online",
+        "last_success_at": 1797486937,
         "last_failure_at": 1797486335,
-        "offline_since": 1797486335,
+        "offline_since": null,
         "failure_episodes": 1298,
-        "error": "http_500"
+        "error": null
       }
     ],
     "state": [
@@ -2609,7 +2626,7 @@
       },
       {
         "key": "aiLiveQueue",
-        "value": "[]"
+        "value": "[{\"id\":\"x:2133437198343274887\",\"queuedAt\":1797486937,\"radar\":true}]"
       },
       {
         "key": "baselineAt",
@@ -2625,11 +2642,7 @@
       },
       {
         "key": "lastSuccess",
-        "value": "1797485738"
-      },
-      {
-        "key": "outage",
-        "value": "1797486335"
+        "value": "1797486937"
       },
       {
         "key": "radarPublishedId",
@@ -3408,6 +3421,12 @@
         "event_type": "post_analysis",
         "created_at": 1797465930,
         "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"@amorriscode Welcome back\"}}"
+      },
+      {
+        "id": "analysis:x:2133437198343274887",
+        "event_type": "post_analysis",
+        "created_at": 1797486937,
+        "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"@simonbs How about we merge all the input boxes in the universe together\"}}"
       },
       {
         "id": "notification:post:x:2128180097371021400",
@@ -4215,9 +4234,9 @@
   },
   "publicStatus": {
     "version": 1,
-    "lastRssSuccessAt": 1797485738,
-    "lastRssAttemptAt": 1797486335,
-    "sourceState": "offline",
-    "error": "http_500"
+    "lastRssSuccessAt": 1797486937,
+    "lastRssAttemptAt": 1797486937,
+    "sourceState": "online",
+    "error": null
   }
 }
