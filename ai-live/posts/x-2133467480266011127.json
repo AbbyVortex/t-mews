@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "id": "x:2133467480266011127",
+  "status": "claimed",
+  "createdAt": 1797493536,
+  "updatedAt": 1797493536,
+  "model": "gpt-6.1-sol",
+  "reasoning": "medium",
+  "promptVersion": "tibo-live-20261127",
+  "machine": {
+    "classification": "IRRELEVANT",
+    "notify": false,
+    "reason": "no usage reset or material allowance signal",
+    "allowanceScope": "unknown",
+    "evidence": "@Jason It's already super fast, but there is a significantly faster version on the Pro 500 if you want."
+  },
+  "candidate": {
+    "id": "x:2133467480266011127",
+    "url": "https://x.com/thsottiaux/status/2133467480266011127",
+    "text": "@Jason It's already super fast, but there is a significantly faster version on the Pro 500 if you want.",
+    "related": [],
+    "publishedAt": 1797493259,
+    "kind": "reply",
+    "discoveredAt": 1797493536,
+    "recentContext": [
+      {
+        "id": "x:2132558049995010532",
+        "url": "https://x.com/thsottiaux/status/2132558049995010532",
+        "text": "Available on all Pro & Business 100 plans. Will give some access to plus plans over holidays. It's quite compute intensive!\n\nStarting on MacOS, with Windows to follow.",
+        "publishedAt": 1797276434,
+        "author": "thsottiaux",
+        "source": "saved-history"
+      }
+    ],
+    "rule": {
+      "classification": "IRRELEVANT",
+      "notify": false,
+      "display": null
+    }
+  },
+  "queuedAt": 1797493536
+}
