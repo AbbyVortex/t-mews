@@ -2466,13 +2466,81 @@
         "notified": 0,
         "notification_status": "not_relevant",
         "detection_latency_seconds": 897
+      },
+      {
+        "id": "x:2133466801183076782",
+        "x_status_id": "2133466801183076782",
+        "canonical_url": "https://x.com/thsottiaux/status/2133466801183076782",
+        "fingerprint": "87643ac4f8f714aca29cae686989b55c852d355aab85fa4e73668f414d630a2a",
+        "published_at": 1797493097,
+        "detected_at": 1797493536,
+        "text": "@jsnnsa Our compute is also shocked",
+        "source": "fxtwitter",
+        "kind": "reply",
+        "classification": "IRRELEVANT",
+        "reason": "no usage reset or material allowance signal",
+        "baseline": 0,
+        "notified": 0,
+        "notification_status": "not_relevant",
+        "detection_latency_seconds": 439
+      },
+      {
+        "id": "x:2133467480266011127",
+        "x_status_id": "2133467480266011127",
+        "canonical_url": "https://x.com/thsottiaux/status/2133467480266011127",
+        "fingerprint": "abd65b003c9c8569e30c3c6bb929d21e611be50c37ca90072ef8fb0ba21c8f38",
+        "published_at": 1797493259,
+        "detected_at": 1797493536,
+        "text": "@Jason It's already super fast, but there is a significantly faster version on the Pro 500 if you want.",
+        "source": "fxtwitter",
+        "kind": "reply",
+        "classification": "IRRELEVANT",
+        "reason": "no usage reset or material allowance signal",
+        "baseline": 0,
+        "notified": 0,
+        "notification_status": "not_relevant",
+        "detection_latency_seconds": 277
+      },
+      {
+        "id": "x:2133468075425227139",
+        "x_status_id": "2133468075425227139",
+        "canonical_url": "https://x.com/thsottiaux/status/2133468075425227139",
+        "fingerprint": "bdcd62433ddf1ce148bd2575009455e9dfccce254b4b0fa327414de14621957f",
+        "published_at": 1797493401,
+        "detected_at": 1797493536,
+        "text": "@simonw Game is on",
+        "source": "fxtwitter",
+        "kind": "reply",
+        "classification": "IRRELEVANT",
+        "reason": "no usage reset or material allowance signal",
+        "baseline": 0,
+        "notified": 0,
+        "notification_status": "not_relevant",
+        "detection_latency_seconds": 135
+      },
+      {
+        "id": "x:2133468245072163001",
+        "x_status_id": "2133468245072163001",
+        "canonical_url": "https://x.com/thsottiaux/status/2133468245072163001",
+        "fingerprint": "24463c1b7cdfb3f81aafd55a6afa116140a82adbdfa98960619f7071cfb52f28",
+        "published_at": 1797493442,
+        "detected_at": 1797493536,
+        "text": "@ajambrosino @brianchew @simonbs Ship it",
+        "source": "fxtwitter",
+        "kind": "reply",
+        "classification": "IRRELEVANT",
+        "reason": "no usage reset or material allowance signal",
+        "baseline": 0,
+        "notified": 0,
+        "notification_status": "not_relevant",
+        "detection_latency_seconds": 94
       }
     ],
     "source_health": [
       {
         "source": "fxtwitter",
         "state": "online",
-        "last_success_at": 1797492937,
+        "last_success_at": 1797493536,
         "last_failure_at": 1797489935,
         "offline_since": null,
         "failure_episodes": 1299,
@@ -2490,7 +2558,7 @@
       },
       {
         "key": "aiLiveQueue",
-        "value": "[]"
+        "value": "[{\"id\":\"x:2133468245072163001\",\"queuedAt\":1797493536,\"radar\":true},{\"id\":\"x:2133468075425227139\",\"queuedAt\":1797493536,\"radar\":true},{\"id\":\"x:2133467480266011127\",\"queuedAt\":1797493536,\"radar\":true},{\"id\":\"x:2133466801183076782\",\"queuedAt\":1797493536,\"radar\":true}]"
       },
       {
         "key": "baselineAt",
@@ -2506,7 +2574,7 @@
       },
       {
         "key": "lastSuccess",
-        "value": "1797492937"
+        "value": "1797493536"
       },
       {
         "key": "radarPublishedId",
@@ -3243,6 +3311,30 @@
         "event_type": "post_analysis",
         "created_at": 1797486937,
         "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"@simonbs How about we merge all the input boxes in the universe together\"}}"
+      },
+      {
+        "id": "analysis:x:2133466801183076782",
+        "event_type": "post_analysis",
+        "created_at": 1797493536,
+        "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"@jsnnsa Our compute is also shocked\"}}"
+      },
+      {
+        "id": "analysis:x:2133467480266011127",
+        "event_type": "post_analysis",
+        "created_at": 1797493536,
+        "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"@Jason It's already super fast, but there is a significantly faster version on the Pro 500 if you want.\"}}"
+      },
+      {
+        "id": "analysis:x:2133468075425227139",
+        "event_type": "post_analysis",
+        "created_at": 1797493536,
+        "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"@simonw Game is on\"}}"
+      },
+      {
+        "id": "analysis:x:2133468245072163001",
+        "event_type": "post_analysis",
+        "created_at": 1797493536,
+        "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"@ajambrosino @brianchew @simonbs Ship it\"}}"
       },
       {
         "id": "notification:post:x:2128395632465576043",
@@ -4044,8 +4136,8 @@
   },
   "publicStatus": {
     "version": 1,
-    "lastRssSuccessAt": 1797492937,
-    "lastRssAttemptAt": 1797492937,
+    "lastRssSuccessAt": 1797493536,
+    "lastRssAttemptAt": 1797493536,
     "sourceState": "online",
     "error": null
   }
