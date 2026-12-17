@@ -38,5 +38,36 @@
       "display": null
     }
   },
-  "queuedAt": 1797494727
+  "queuedAt": 1797494727,
+  "input": {
+    "author": "thsottiaux",
+    "id": "x:2133473420990136781",
+    "url": "https://x.com/thsottiaux/status/2133473420990136781",
+    "publishedAt": 1797494676,
+    "text": "@bcherny Maybe we should all take 2 months off",
+    "related": [
+      {
+        "relation": "reply",
+        "id": "x:2133385146942529738",
+        "url": "https://x.com/bcherny/status/2133385146942529738",
+        "text": "As models have gotten smarter, a new thing I have noticed is people on the team deferring work to the future, when newer models will be able to do the work more easily. Instead of building a feature today, they might punt it to a month or two from now when a more capable model will be able to build the feature better and faster.\n\nThis is a side effect of accelerating progress, and of the growing opportunity cost of human time as our tools become more capable. Because product overhang is large, a",
+        "author": "bcherny",
+        "publishedAt": 1797473630,
+        "source": "fxtwitter-api-v2"
+      }
+    ],
+    "recentContext": [
+      {
+        "id": "x:2132558049995010532",
+        "url": "https://x.com/thsottiaux/status/2132558049995010532",
+        "text": "Available on all Pro & Business 100 plans. Will give some access to plus plans over holidays. It's quite compute intensive!\n\nStarting on MacOS, with Windows to follow.",
+        "publishedAt": 1797276434,
+        "author": "thsottiaux",
+        "source": "saved-history"
+      }
+    ],
+    "parentStatus": "fetched"
+  },
+  "inputHash": "ea6ae9827e63697dd336679e30c35c2e5eddba730fd826c08a75603d95ea1527",
+  "requestPreparedAt": 1797494734991
 }
