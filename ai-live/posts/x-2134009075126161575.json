@@ -39,5 +39,27 @@
       "display": null
     }
   },
-  "queuedAt": 1797622529
+  "queuedAt": 1797622529,
+  "input": {
+    "author": "thsottiaux",
+    "id": "x:2134009075126161575",
+    "url": "https://x.com/thsottiaux/status/2134009075126161575",
+    "publishedAt": 1797622386,
+    "text": "Live video and audio rolling out to ChatGPT across all paid plans. It's also a big upgrade in quality of voice and intelligence. Future is now.",
+    "related": [
+      {
+        "relation": "quote",
+        "text": "A voice model that can listen, speak, and see—all at the same time. GPT-Live-1.2 brings: - Live video to talk about what you’re seeing - Better reasoning and instruction following - Screen sharing to show what’s happening on your phone - 15 new voices in ChatGPT and more natural…",
+        "author": "OpenAI",
+        "id": "x:2133960979360985268",
+        "url": "https://x.com/OpenAI/status/2133960979360985268",
+        "publishedAt": null,
+        "source": "feed"
+      }
+    ],
+    "recentContext": [],
+    "parentStatus": "not_applicable;quote:x:2133960979360985268=present"
+  },
+  "inputHash": "ede8afb0b7dae033c20b5bff7c979a9705dd40b924048b5889c228871f08822e",
+  "requestPreparedAt": 1797622535101
 }
