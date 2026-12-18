@@ -29,5 +29,17 @@
       "display": null
     }
   },
-  "queuedAt": 1797622529
+  "queuedAt": 1797622529,
+  "input": {
+    "author": "thsottiaux",
+    "id": "x:2134008577266188647",
+    "url": "https://x.com/thsottiaux/status/2134008577266188647",
+    "publishedAt": 1797622267,
+    "text": "What would make your team or company insta switch to GPT-6.3 Astra?",
+    "related": [],
+    "recentContext": [],
+    "parentStatus": "not_applicable"
+  },
+  "inputHash": "1f051c8554f858785e029806128bd6df1a3d209c04cbd3304b169cbb861026e7",
+  "requestPreparedAt": 1797622537358
 }
