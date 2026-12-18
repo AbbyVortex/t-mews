@@ -2568,13 +2568,30 @@
         "notified": 0,
         "notification_status": "not_relevant",
         "detection_latency_seconds": 51
+      },
+      {
+        "id": "x:2133735828254077216",
+        "x_status_id": "2133735828254077216",
+        "canonical_url": "https://x.com/thsottiaux/status/2133735828254077216",
+        "fingerprint": "7de007737328d89d877f4bbbc0950fe7c78117af2e95fab2a33200ecd44eab1d",
+        "published_at": 1797557239,
+        "detected_at": 1797557735,
+        "text": "So many tokens, such little time",
+        "source": "fxtwitter",
+        "kind": "post",
+        "classification": "IRRELEVANT",
+        "reason": "no usage reset or material allowance signal",
+        "baseline": 0,
+        "notified": 0,
+        "notification_status": "not_relevant",
+        "detection_latency_seconds": 496
       }
     ],
     "source_health": [
       {
         "source": "fxtwitter",
         "state": "online",
-        "last_success_at": 1797557139,
+        "last_success_at": 1797557735,
         "last_failure_at": 1797556536,
         "offline_since": null,
         "failure_episodes": 1315,
@@ -2592,7 +2609,7 @@
       },
       {
         "key": "aiLiveQueue",
-        "value": "[]"
+        "value": "[{\"id\":\"x:2133735828254077216\",\"queuedAt\":1797557735,\"radar\":true}]"
       },
       {
         "key": "baselineAt",
@@ -2608,7 +2625,7 @@
       },
       {
         "key": "lastSuccess",
-        "value": "1797557139"
+        "value": "1797557735"
       },
       {
         "key": "radarPublishedId",
@@ -3381,6 +3398,12 @@
         "event_type": "post_analysis",
         "created_at": 1797534927,
         "details": "{\"related\":[{\"xStatusId\":\"2133637258947235851\",\"url\":\"https://x.com/DaniyalMohaa/status/2133637258947235851\",\"author\":\"DaniyalMohaa\",\"relation\":\"quote\",\"text\":\"We’re launching managed authorization for supported plugins in ChatGPT, dots, and Codex. Admins can now auto-connect their teams to 20+ plugins, including @SlackHQ, @NotionHQ, and @figma, with @OpenAI-issued identity, @okta Cross App Access, and soon for @Microsoft Entra Agent I…\",\"provenance\":\"feed\"}],\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"Send this to your admin\"}}"
+      },
+      {
+        "id": "analysis:x:2133735828254077216",
+        "event_type": "post_analysis",
+        "created_at": 1797557735,
+        "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"So many tokens, such little time\"}}"
       },
       {
         "id": "notification:post:x:2128395632465576043",
@@ -4182,8 +4205,8 @@
   },
   "publicStatus": {
     "version": 1,
-    "lastRssSuccessAt": 1797557139,
-    "lastRssAttemptAt": 1797557139,
+    "lastRssSuccessAt": 1797557735,
+    "lastRssAttemptAt": 1797557735,
     "sourceState": "online",
     "error": null
   }
