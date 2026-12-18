@@ -1,9 +1,9 @@
 {
   "version": 1,
   "id": "x:2134009320413020164",
-  "status": "claimed",
+  "status": "decided",
   "createdAt": 1797622529,
-  "updatedAt": 1797622529,
+  "updatedAt": 1797622544,
   "model": "gpt-6.1-sol",
   "reasoning": "medium",
   "promptVersion": "tibo-live-20261127",
@@ -69,5 +69,29 @@
     "parentStatus": "fetched"
   },
   "inputHash": "780e1162504d1c2452350c263ccc536f2315b5748473f4cd37c4f01c5b962b32",
-  "requestPreparedAt": 1797622537428
+  "requestPreparedAt": 1797622537428,
+  "apiStartedAt": 1797622540770,
+  "actualModel": "gpt-6.1-sol",
+  "responseStatus": "completed",
+  "usage": {
+    "input_tokens": 1339,
+    "output_tokens": 99,
+    "total_tokens": 1438,
+    "cached_tokens": 1082,
+    "reasoning_tokens": 0
+  },
+  "referenceCostUsd": 0.0016122,
+  "result": {
+    "startsResetWatch": false,
+    "allowanceScope": "not_applicable",
+    "category": "unrelated",
+    "rationale": "取得済みの親投稿はMacのメニューバーへの追加方法で、返信はその操作をskydiveに頼む提案。使用枠、リセット付与、有料プラン条件の変更に関する情報はない。",
+    "confidence": 0.99,
+    "uncertainty": ""
+  },
+  "apiRequests": 1,
+  "apiCompletedAt": 1797622544356,
+  "elapsedMs": 8077,
+  "decidedAt": 1797622544356,
+  "detectedToDecisionMs": 15356
 }
