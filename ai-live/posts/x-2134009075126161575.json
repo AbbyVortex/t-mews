@@ -1,9 +1,9 @@
 {
   "version": 1,
   "id": "x:2134009075126161575",
-  "status": "claimed",
+  "status": "decided",
   "createdAt": 1797622529,
-  "updatedAt": 1797622529,
+  "updatedAt": 1797622543,
   "model": "gpt-6.1-sol",
   "reasoning": "medium",
   "promptVersion": "tibo-live-20261127",
@@ -61,5 +61,29 @@
     "parentStatus": "not_applicable;quote:x:2133960979360985268=present"
   },
   "inputHash": "ede8afb0b7dae033c20b5bff7c979a9705dd40b924048b5889c228871f08822e",
-  "requestPreparedAt": 1797622535101
+  "requestPreparedAt": 1797622535101,
+  "apiStartedAt": 1797622538453,
+  "actualModel": "gpt-6.1-sol",
+  "responseStatus": "completed",
+  "usage": {
+    "input_tokens": 1312,
+    "output_tokens": 123,
+    "total_tokens": 1435,
+    "cached_tokens": 0,
+    "reasoning_tokens": 32
+  },
+  "referenceCostUsd": 0.003854,
+  "result": {
+    "startsResetWatch": false,
+    "allowanceScope": "not_applicable",
+    "category": "unrelated",
+    "rationale": "有料プラン向けの動画・音声機能の展開と品質向上の告知。利用枠・制限・料金条件の変更やReset付与の情報ではない。",
+    "confidence": 0.98,
+    "uncertainty": ""
+  },
+  "apiRequests": 1,
+  "apiCompletedAt": 1797622543726,
+  "elapsedMs": 8627,
+  "decidedAt": 1797622543726,
+  "detectedToDecisionMs": 14726
 }
