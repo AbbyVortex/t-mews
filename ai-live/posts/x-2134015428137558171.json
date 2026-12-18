@@ -38,5 +38,36 @@
       "display": null
     }
   },
-  "queuedAt": 1797624940
+  "queuedAt": 1797624940,
+  "input": {
+    "author": "thsottiaux",
+    "id": "x:2134015428137558171",
+    "url": "https://x.com/thsottiaux/status/2134015428137558171",
+    "publishedAt": 1797623900,
+    "text": "@AdamHoltererer Persistent is persistent. Mild shock.",
+    "related": [
+      {
+        "relation": "reply",
+        "id": "x:2133996118807835046",
+        "url": "https://x.com/AdamHoltererer/status/2133996118807835046",
+        "text": "Persistent mode really burns your limits\n\nIt doesn't use more per call than High or xhigh. It just doesn't stop, so one prompt turns into thousands of calls",
+        "author": "AdamHoltererer",
+        "publishedAt": 1797619297,
+        "source": "fxtwitter-api-v2"
+      }
+    ],
+    "recentContext": [
+      {
+        "id": "x:2134009075126161575",
+        "url": "https://x.com/thsottiaux/status/2134009075126161575",
+        "text": "Live video and audio rolling out to ChatGPT across all paid plans. It's also a big upgrade in quality of voice and intelligence. Future is now.",
+        "publishedAt": 1797622386,
+        "author": "thsottiaux",
+        "source": "saved-history"
+      }
+    ],
+    "parentStatus": "fetched"
+  },
+  "inputHash": "efebd469d3c3b5b4510c9a1e14ae30352ebc94f1ff58fe1875e0b00dac61329a",
+  "requestPreparedAt": 1797624947870
 }
