@@ -38,5 +38,36 @@
       "display": null
     }
   },
-  "queuedAt": 1797623138
+  "queuedAt": 1797623138,
+  "input": {
+    "author": "thsottiaux",
+    "id": "x:2134010976093561292",
+    "url": "https://x.com/thsottiaux/status/2134010976093561292",
+    "publishedAt": 1797622839,
+    "text": "@Xentrilo Welcome",
+    "related": [
+      {
+        "relation": "reply",
+        "id": "x:2134008844510748698",
+        "url": "https://x.com/Xentrilo/status/2134008844510748698",
+        "text": "@thsottiaux Already switched. The extra usage helped a ton. And the quality of 63 Astra orchestration is next level. Kudos!",
+        "author": "Xentrilo",
+        "publishedAt": 1797622331,
+        "source": "fxtwitter-api-v2"
+      }
+    ],
+    "recentContext": [
+      {
+        "id": "x:2134009075126161575",
+        "url": "https://x.com/thsottiaux/status/2134009075126161575",
+        "text": "Live video and audio rolling out to ChatGPT across all paid plans. It's also a big upgrade in quality of voice and intelligence. Future is now.",
+        "publishedAt": 1797622386,
+        "author": "thsottiaux",
+        "source": "saved-history"
+      }
+    ],
+    "parentStatus": "fetched"
+  },
+  "inputHash": "a1f64279b7414fa99a8196e24280f7cf23ad9994c5580b68b0437f7b3ae3cd1a",
+  "requestPreparedAt": 1797623146354
 }
