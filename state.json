@@ -2449,13 +2449,30 @@
         "notified": 0,
         "notification_status": "not_relevant",
         "detection_latency_seconds": 299
+      },
+      {
+        "id": "x:2134014569794417020",
+        "x_status_id": "2134014569794417020",
+        "canonical_url": "https://x.com/thsottiaux/status/2134014569794417020",
+        "fingerprint": "72dbb3898610aa3f3e62616dd361bd909886c4e98d1c00cce94633eae9e1acae",
+        "published_at": 1797623696,
+        "detected_at": 1797623731,
+        "text": "@ajambrosino pls fix",
+        "source": "fxtwitter",
+        "kind": "reply",
+        "classification": "IRRELEVANT",
+        "reason": "no usage reset or material allowance signal",
+        "baseline": 0,
+        "notified": 0,
+        "notification_status": "not_relevant",
+        "detection_latency_seconds": 35
       }
     ],
     "source_health": [
       {
         "source": "fxtwitter",
         "state": "online",
-        "last_success_at": 1797623138,
+        "last_success_at": 1797623731,
         "last_failure_at": 1797621939,
         "offline_since": null,
         "failure_episodes": 1333,
@@ -2473,7 +2490,7 @@
       },
       {
         "key": "aiLiveQueue",
-        "value": "[]"
+        "value": "[{\"id\":\"x:2134014569794417020\",\"queuedAt\":1797623731,\"radar\":true}]"
       },
       {
         "key": "baselineAt",
@@ -2489,7 +2506,7 @@
       },
       {
         "key": "lastSuccess",
-        "value": "1797623138"
+        "value": "1797623731"
       },
       {
         "key": "radarPublishedId",
@@ -3256,6 +3273,12 @@
         "event_type": "post_analysis",
         "created_at": 1797623138,
         "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"@Xentrilo Welcome\"}}"
+      },
+      {
+        "id": "analysis:x:2134014569794417020",
+        "event_type": "post_analysis",
+        "created_at": 1797623731,
+        "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"@ajambrosino pls fix\"}}"
       },
       {
         "id": "notification:post:x:2131494304573215049",
@@ -4051,8 +4074,8 @@
   },
   "publicStatus": {
     "version": 1,
-    "lastRssSuccessAt": 1797623138,
-    "lastRssAttemptAt": 1797623138,
+    "lastRssSuccessAt": 1797623731,
+    "lastRssAttemptAt": 1797623731,
     "sourceState": "online",
     "error": null
   }
