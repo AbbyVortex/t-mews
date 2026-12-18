@@ -2381,17 +2381,68 @@
         "notified": 0,
         "notification_status": "not_relevant",
         "detection_latency_seconds": 496
+      },
+      {
+        "id": "x:2134008577266188647",
+        "x_status_id": "2134008577266188647",
+        "canonical_url": "https://x.com/thsottiaux/status/2134008577266188647",
+        "fingerprint": "0dd143a1c876d9709f2bccd80433216d9c0cb373450bf205cc421d9b4fa1658e",
+        "published_at": 1797622267,
+        "detected_at": 1797622529,
+        "text": "What would make your team or company insta switch to GPT-6.3 Astra?",
+        "source": "fxtwitter",
+        "kind": "post",
+        "classification": "IRRELEVANT",
+        "reason": "no usage reset or material allowance signal",
+        "baseline": 0,
+        "notified": 0,
+        "notification_status": "not_relevant",
+        "detection_latency_seconds": 262
+      },
+      {
+        "id": "x:2134009075126161575",
+        "x_status_id": "2134009075126161575",
+        "canonical_url": "https://x.com/thsottiaux/status/2134009075126161575",
+        "fingerprint": "e322e984d11edc20274722a103c87faedb04534ab0ef820dbbd13e2ef7c3c07e",
+        "published_at": 1797622386,
+        "detected_at": 1797622529,
+        "text": "Live video and audio rolling out to ChatGPT across all paid plans. It's also a big upgrade in quality of voice and intelligence. Future is now.",
+        "source": "fxtwitter",
+        "kind": "post",
+        "classification": "IRRELEVANT",
+        "reason": "no usage reset or material allowance signal",
+        "baseline": 0,
+        "notified": 0,
+        "notification_status": "not_relevant",
+        "detection_latency_seconds": 143
+      },
+      {
+        "id": "x:2134009320413020164",
+        "x_status_id": "2134009320413020164",
+        "canonical_url": "https://x.com/thsottiaux/status/2134009320413020164",
+        "fingerprint": "a401a3e908fab3a0365731ddeed54b5e921a10ab7eac77919cfa276fe84f1be4",
+        "published_at": 1797622444,
+        "detected_at": 1797622529,
+        "text": "@ChatGPT Ask skydive to do this for you",
+        "source": "fxtwitter",
+        "kind": "reply",
+        "classification": "IRRELEVANT",
+        "reason": "no usage reset or material allowance signal",
+        "baseline": 0,
+        "notified": 0,
+        "notification_status": "not_relevant",
+        "detection_latency_seconds": 85
       }
     ],
     "source_health": [
       {
         "source": "fxtwitter",
-        "state": "offline",
-        "last_success_at": 1797621333,
+        "state": "online",
+        "last_success_at": 1797622529,
         "last_failure_at": 1797621939,
-        "offline_since": 1797621939,
+        "offline_since": null,
         "failure_episodes": 1333,
-        "error": "http_404"
+        "error": null
       }
     ],
     "state": [
@@ -2405,7 +2456,7 @@
       },
       {
         "key": "aiLiveQueue",
-        "value": "[]"
+        "value": "[{\"id\":\"x:2134009320413020164\",\"queuedAt\":1797622529,\"radar\":true},{\"id\":\"x:2134009075126161575\",\"queuedAt\":1797622529,\"radar\":true},{\"id\":\"x:2134008577266188647\",\"queuedAt\":1797622529,\"radar\":true}]"
       },
       {
         "key": "baselineAt",
@@ -2421,11 +2472,7 @@
       },
       {
         "key": "lastSuccess",
-        "value": "1797621333"
-      },
-      {
-        "key": "outage",
-        "value": "1797621939"
+        "value": "1797622529"
       },
       {
         "key": "radarPublishedId",
@@ -3168,6 +3215,24 @@
         "event_type": "post_analysis",
         "created_at": 1797557735,
         "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"So many tokens, such little time\"}}"
+      },
+      {
+        "id": "analysis:x:2134008577266188647",
+        "event_type": "post_analysis",
+        "created_at": 1797622529,
+        "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"What would make your team or company insta switch to GPT-6.3 Astra?\"}}"
+      },
+      {
+        "id": "analysis:x:2134009075126161575",
+        "event_type": "post_analysis",
+        "created_at": 1797622529,
+        "details": "{\"related\":[{\"xStatusId\":\"2133960979360985268\",\"url\":\"https://x.com/OpenAI/status/2133960979360985268\",\"author\":\"OpenAI\",\"relation\":\"quote\",\"text\":\"A voice model that can listen, speak, and see—all at the same time. GPT-Live-1.2 brings: - Live video to talk about what you’re seeing - Better reasoning and instruction following - Screen sharing to show what’s happening on your phone - 15 new voices in ChatGPT and more natural…\",\"provenance\":\"feed\"}],\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"Live video and audio rolling out to ChatGPT across all paid plans.\"}}"
+      },
+      {
+        "id": "analysis:x:2134009320413020164",
+        "event_type": "post_analysis",
+        "created_at": 1797622529,
+        "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"@ChatGPT Ask skydive to do this for you\"}}"
       },
       {
         "id": "notification:post:x:2131494304573215049",
@@ -3963,9 +4028,9 @@
   },
   "publicStatus": {
     "version": 1,
-    "lastRssSuccessAt": 1797621333,
-    "lastRssAttemptAt": 1797621939,
-    "sourceState": "offline",
-    "error": "http_404"
+    "lastRssSuccessAt": 1797622529,
+    "lastRssAttemptAt": 1797622529,
+    "sourceState": "online",
+    "error": null
   }
 }
