@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "id": "x:2134010976093561292",
+  "status": "claimed",
+  "createdAt": 1797623138,
+  "updatedAt": 1797623138,
+  "model": "gpt-6.1-sol",
+  "reasoning": "medium",
+  "promptVersion": "tibo-live-20261127",
+  "machine": {
+    "classification": "IRRELEVANT",
+    "notify": false,
+    "reason": "no usage reset or material allowance signal",
+    "allowanceScope": "unknown",
+    "evidence": "@Xentrilo Welcome"
+  },
+  "candidate": {
+    "id": "x:2134010976093561292",
+    "url": "https://x.com/thsottiaux/status/2134010976093561292",
+    "text": "@Xentrilo Welcome",
+    "related": [],
+    "publishedAt": 1797622839,
+    "kind": "reply",
+    "discoveredAt": 1797623138,
+    "recentContext": [
+      {
+        "id": "x:2134009075126161575",
+        "url": "https://x.com/thsottiaux/status/2134009075126161575",
+        "text": "Live video and audio rolling out to ChatGPT across all paid plans. It's also a big upgrade in quality of voice and intelligence. Future is now.",
+        "publishedAt": 1797622386,
+        "author": "thsottiaux",
+        "source": "saved-history"
+      }
+    ],
+    "rule": {
+      "classification": "IRRELEVANT",
+      "notify": false,
+      "display": null
+    }
+  },
+  "queuedAt": 1797623138
+}
