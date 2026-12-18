@@ -38,5 +38,36 @@
       "display": null
     }
   },
-  "queuedAt": 1797622529
+  "queuedAt": 1797622529,
+  "input": {
+    "author": "thsottiaux",
+    "id": "x:2134009320413020164",
+    "url": "https://x.com/thsottiaux/status/2134009320413020164",
+    "publishedAt": 1797622444,
+    "text": "@ChatGPT Ask skydive to do this for you",
+    "related": [
+      {
+        "relation": "reply",
+        "id": "x:2133750215706571160",
+        "url": "https://x.com/ChatGPT/status/2133750215706571160",
+        "text": "Get to your dot faster on your Mac. \n\nAdd it to your menu bar by going to your dot’s profile > Customize > Menu bar.",
+        "author": "ChatGPT",
+        "publishedAt": 1797560669,
+        "source": "fxtwitter-api-v2"
+      }
+    ],
+    "recentContext": [
+      {
+        "id": "x:2134009075126161575",
+        "url": "https://x.com/thsottiaux/status/2134009075126161575",
+        "text": "Live video and audio rolling out to ChatGPT across all paid plans. It's also a big upgrade in quality of voice and intelligence. Future is now.",
+        "publishedAt": 1797622386,
+        "author": "thsottiaux",
+        "source": "saved-history"
+      }
+    ],
+    "parentStatus": "fetched"
+  },
+  "inputHash": "780e1162504d1c2452350c263ccc536f2315b5748473f4cd37c4f01c5b962b32",
+  "requestPreparedAt": 1797622537428
 }
