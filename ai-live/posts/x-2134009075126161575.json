@@ -1,0 +1,43 @@
+{
+  "version": 1,
+  "id": "x:2134009075126161575",
+  "status": "claimed",
+  "createdAt": 1797622529,
+  "updatedAt": 1797622529,
+  "model": "gpt-6.1-sol",
+  "reasoning": "medium",
+  "promptVersion": "tibo-live-20261127",
+  "machine": {
+    "classification": "IRRELEVANT",
+    "notify": false,
+    "reason": "no usage reset or material allowance signal",
+    "allowanceScope": "unknown",
+    "evidence": "Live video and audio rolling out to ChatGPT across all paid plans."
+  },
+  "candidate": {
+    "id": "x:2134009075126161575",
+    "url": "https://x.com/thsottiaux/status/2134009075126161575",
+    "text": "Live video and audio rolling out to ChatGPT across all paid plans. It's also a big upgrade in quality of voice and intelligence. Future is now.",
+    "related": [
+      {
+        "relation": "quote",
+        "text": "A voice model that can listen, speak, and see—all at the same time. GPT-Live-1.2 brings: - Live video to talk about what you’re seeing - Better reasoning and instruction following - Screen sharing to show what’s happening on your phone - 15 new voices in ChatGPT and more natural…",
+        "author": "OpenAI",
+        "id": "x:2133960979360985268",
+        "url": "https://x.com/OpenAI/status/2133960979360985268",
+        "publishedAt": null,
+        "source": "feed"
+      }
+    ],
+    "publishedAt": 1797622386,
+    "kind": "post",
+    "discoveredAt": 1797622529,
+    "recentContext": [],
+    "rule": {
+      "classification": "IRRELEVANT",
+      "notify": false,
+      "display": null
+    }
+  },
+  "queuedAt": 1797622529
+}
