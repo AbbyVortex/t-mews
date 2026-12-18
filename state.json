@@ -2432,13 +2432,30 @@
         "notified": 0,
         "notification_status": "not_relevant",
         "detection_latency_seconds": 85
+      },
+      {
+        "id": "x:2134010976093561292",
+        "x_status_id": "2134010976093561292",
+        "canonical_url": "https://x.com/thsottiaux/status/2134010976093561292",
+        "fingerprint": "9724fcc8c4d54231ba4870a4c8b6bd75f948d841c253749a0a471b205cbf4a08",
+        "published_at": 1797622839,
+        "detected_at": 1797623138,
+        "text": "@Xentrilo Welcome",
+        "source": "fxtwitter",
+        "kind": "reply",
+        "classification": "IRRELEVANT",
+        "reason": "no usage reset or material allowance signal",
+        "baseline": 0,
+        "notified": 0,
+        "notification_status": "not_relevant",
+        "detection_latency_seconds": 299
       }
     ],
     "source_health": [
       {
         "source": "fxtwitter",
         "state": "online",
-        "last_success_at": 1797622529,
+        "last_success_at": 1797623138,
         "last_failure_at": 1797621939,
         "offline_since": null,
         "failure_episodes": 1333,
@@ -2456,7 +2473,7 @@
       },
       {
         "key": "aiLiveQueue",
-        "value": "[]"
+        "value": "[{\"id\":\"x:2134010976093561292\",\"queuedAt\":1797623138,\"radar\":true}]"
       },
       {
         "key": "baselineAt",
@@ -2472,7 +2489,7 @@
       },
       {
         "key": "lastSuccess",
-        "value": "1797622529"
+        "value": "1797623138"
       },
       {
         "key": "radarPublishedId",
@@ -3233,6 +3250,12 @@
         "event_type": "post_analysis",
         "created_at": 1797622529,
         "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"@ChatGPT Ask skydive to do this for you\"}}"
+      },
+      {
+        "id": "analysis:x:2134010976093561292",
+        "event_type": "post_analysis",
+        "created_at": 1797623138,
+        "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"@Xentrilo Welcome\"}}"
       },
       {
         "id": "notification:post:x:2131494304573215049",
@@ -4028,8 +4051,8 @@
   },
   "publicStatus": {
     "version": 1,
-    "lastRssSuccessAt": 1797622529,
-    "lastRssAttemptAt": 1797622529,
+    "lastRssSuccessAt": 1797623138,
+    "lastRssAttemptAt": 1797623138,
     "sourceState": "online",
     "error": null
   }
