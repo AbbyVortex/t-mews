@@ -38,5 +38,36 @@
       "display": null
     }
   },
-  "queuedAt": 1797623731
+  "queuedAt": 1797623731,
+  "input": {
+    "author": "thsottiaux",
+    "id": "x:2134014569794417020",
+    "url": "https://x.com/thsottiaux/status/2134014569794417020",
+    "publishedAt": 1797623696,
+    "text": "@ajambrosino pls fix",
+    "related": [
+      {
+        "relation": "reply",
+        "id": "x:2133955744223691071",
+        "url": "https://x.com/ajambrosino/status/2133955744223691071",
+        "text": "these days i drop a screenshot into codex with a \"pls fix\" and it just seems to work",
+        "author": "ajambrosino",
+        "publishedAt": 1797609671,
+        "source": "fxtwitter-api-v2"
+      }
+    ],
+    "recentContext": [
+      {
+        "id": "x:2134009075126161575",
+        "url": "https://x.com/thsottiaux/status/2134009075126161575",
+        "text": "Live video and audio rolling out to ChatGPT across all paid plans. It's also a big upgrade in quality of voice and intelligence. Future is now.",
+        "publishedAt": 1797622386,
+        "author": "thsottiaux",
+        "source": "saved-history"
+      }
+    ],
+    "parentStatus": "fetched"
+  },
+  "inputHash": "c5ded5308936b64b00d8455f8c7c5bbd3c1a14033bbe39b57a468dd6404750a8",
+  "requestPreparedAt": 1797623736635
 }
