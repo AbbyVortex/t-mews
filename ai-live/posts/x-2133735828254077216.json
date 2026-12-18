@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "id": "x:2133735828254077216",
+  "status": "claimed",
+  "createdAt": 1797557735,
+  "updatedAt": 1797557735,
+  "model": "gpt-6.1-sol",
+  "reasoning": "medium",
+  "promptVersion": "tibo-live-20261127",
+  "machine": {
+    "classification": "IRRELEVANT",
+    "notify": false,
+    "reason": "no usage reset or material allowance signal",
+    "allowanceScope": "unknown",
+    "evidence": "So many tokens, such little time"
+  },
+  "candidate": {
+    "id": "x:2133735828254077216",
+    "url": "https://x.com/thsottiaux/status/2133735828254077216",
+    "text": "So many tokens, such little time",
+    "related": [],
+    "publishedAt": 1797557239,
+    "kind": "post",
+    "discoveredAt": 1797557735,
+    "recentContext": [],
+    "rule": {
+      "classification": "IRRELEVANT",
+      "notify": false,
+      "display": null
+    }
+  },
+  "queuedAt": 1797557735
+}
