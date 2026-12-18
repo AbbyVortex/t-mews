@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "id": "x:2134009320413020164",
+  "status": "claimed",
+  "createdAt": 1797622529,
+  "updatedAt": 1797622529,
+  "model": "gpt-6.1-sol",
+  "reasoning": "medium",
+  "promptVersion": "tibo-live-20261127",
+  "machine": {
+    "classification": "IRRELEVANT",
+    "notify": false,
+    "reason": "no usage reset or material allowance signal",
+    "allowanceScope": "unknown",
+    "evidence": "@ChatGPT Ask skydive to do this for you"
+  },
+  "candidate": {
+    "id": "x:2134009320413020164",
+    "url": "https://x.com/thsottiaux/status/2134009320413020164",
+    "text": "@ChatGPT Ask skydive to do this for you",
+    "related": [],
+    "publishedAt": 1797622444,
+    "kind": "reply",
+    "discoveredAt": 1797622529,
+    "recentContext": [
+      {
+        "id": "x:2134009075126161575",
+        "url": "https://x.com/thsottiaux/status/2134009075126161575",
+        "text": "Live video and audio rolling out to ChatGPT across all paid plans. It's also a big upgrade in quality of voice and intelligence. Future is now.",
+        "publishedAt": 1797622386,
+        "author": "thsottiaux",
+        "source": "saved-history"
+      }
+    ],
+    "rule": {
+      "classification": "IRRELEVANT",
+      "notify": false,
+      "display": null
+    }
+  },
+  "queuedAt": 1797622529
+}
