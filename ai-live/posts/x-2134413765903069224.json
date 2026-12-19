@@ -1,9 +1,9 @@
 {
   "version": 1,
   "id": "x:2134413765903069224",
-  "status": "decided",
+  "status": "complete",
   "createdAt": 1797719129,
-  "updatedAt": 1797719139,
+  "updatedAt": 1797719143,
   "model": "gpt-6.1-sol",
   "reasoning": "medium",
   "promptVersion": "tibo-live-20261127",
@@ -119,5 +119,26 @@
   "apiCompletedAt": 1797719139905,
   "elapsedMs": 4844,
   "decidedAt": 1797719139905,
-  "detectedToDecisionMs": 10905
+  "detectedToDecisionMs": 10905,
+  "delivery": {
+    "kind": "normal",
+    "mismatch": true,
+    "priority": 1,
+    "title": "💣 実施予告・配布 [判定不一致]",
+    "message": "🛠機械: 🍄 CANDIDATE\n🤖AI: 💣実施予告・配布 (announcement)\n理由: 前日のリセット予告を引用し「100%に戻った」と報告しており、予告の再掲ではなくリセット実施の新たな告知。\n\n投稿時刻: 2026/12/20 7:21:11 JST\n検知遅延: 4分18秒\n\n本人: Back to 100%. What will you do this weekend?\n引用元（@thsottiaux）: OK fine. Reset landing tomorrow by 4pm PST. Merry GPT-6.3 Astra.\nhttps://x.com/thsottiaux/status/2134162240869916889\nhttps://x.com/thsottiaux/status/2134413765903069224",
+    "id": "post:x:2134413765903069224",
+    "receipts": [
+      {
+        "id": "post:x:2134413765903069224",
+        "post_id": "x:2134413765903069224",
+        "kind": "alert",
+        "created_at": 1797719141,
+        "status": "sent",
+        "sent_at": 1797719142
+      }
+    ],
+    "detectedToFirstSendMs": 13000,
+    "detectedToLastSendMs": 13000,
+    "publishedToFirstSendMs": 271000
+  }
 }
