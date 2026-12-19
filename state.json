@@ -2415,17 +2415,34 @@
         "notified": 0,
         "notification_status": "not_relevant",
         "detection_latency_seconds": 87
+      },
+      {
+        "id": "x:2134354170841055365",
+        "x_status_id": "2134354170841055365",
+        "canonical_url": "https://x.com/thsottiaux/status/2134354170841055365",
+        "fingerprint": "846fed9b4950766e9a15a25c0017e3954d1d124755a8c16f9d5ee108a2558325",
+        "published_at": 1797704663,
+        "detected_at": 1797704740,
+        "text": "@AdamHoltererer Didn't expect it to be #1",
+        "source": "fxtwitter",
+        "kind": "reply",
+        "classification": "IRRELEVANT",
+        "reason": "no usage reset or material allowance signal",
+        "baseline": 0,
+        "notified": 0,
+        "notification_status": "not_relevant",
+        "detection_latency_seconds": 77
       }
     ],
     "source_health": [
       {
         "source": "fxtwitter",
-        "state": "offline",
-        "last_success_at": 1797703529,
+        "state": "online",
+        "last_success_at": 1797704740,
         "last_failure_at": 1797704127,
-        "offline_since": 1797704127,
+        "offline_since": null,
         "failure_episodes": 1355,
-        "error": "http_500"
+        "error": null
       }
     ],
     "state": [
@@ -2439,7 +2456,7 @@
       },
       {
         "key": "aiLiveQueue",
-        "value": "[]"
+        "value": "[{\"id\":\"x:2134354170841055365\",\"queuedAt\":1797704740,\"radar\":true}]"
       },
       {
         "key": "baselineAt",
@@ -2455,11 +2472,7 @@
       },
       {
         "key": "lastSuccess",
-        "value": "1797703529"
-      },
-      {
-        "key": "outage",
-        "value": "1797704127"
+        "value": "1797704740"
       },
       {
         "key": "radarPublishedId",
@@ -3250,6 +3263,12 @@
         "event_type": "post_analysis",
         "created_at": 1797662729,
         "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"@_samirism Fav update\"}}"
+      },
+      {
+        "id": "analysis:x:2134354170841055365",
+        "event_type": "post_analysis",
+        "created_at": 1797704740,
+        "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"@AdamHoltererer Didn't expect it to be #1\"}}"
       },
       {
         "id": "notification:post:x:2131494304573215049",
@@ -4073,9 +4092,9 @@
   },
   "publicStatus": {
     "version": 1,
-    "lastRssSuccessAt": 1797703529,
-    "lastRssAttemptAt": 1797704127,
-    "sourceState": "offline",
-    "error": "http_500"
+    "lastRssSuccessAt": 1797704740,
+    "lastRssAttemptAt": 1797704740,
+    "sourceState": "online",
+    "error": null
   }
 }
