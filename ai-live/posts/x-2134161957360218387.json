@@ -1,9 +1,9 @@
 {
   "version": 1,
   "id": "x:2134161957360218387",
-  "status": "decided",
+  "status": "complete",
   "createdAt": 1797660332,
-  "updatedAt": 1797660345,
+  "updatedAt": 1797660351,
   "model": "gpt-6.1-sol",
   "reasoning": "medium",
   "promptVersion": "tibo-live-20261127",
@@ -103,5 +103,26 @@
   "apiCompletedAt": 1797660345226,
   "elapsedMs": 6982,
   "decidedAt": 1797660345226,
-  "detectedToDecisionMs": 13226
+  "detectedToDecisionMs": 13226,
+  "delivery": {
+    "kind": "normal",
+    "mismatch": true,
+    "priority": 0,
+    "title": "🍄 AIが発見！ [判定不一致]",
+    "message": "🛠機械: — IRRELEVANT\n🤖AI: 🍄関連注意 (attention)\n理由: 公式の告知を引用。PlusとBusiness Standard向けに、Windows/MacでSkydiveを週最大1時間、1月2日まで追加料金なし・利用枠込みで使える期間限定特典があり、Plusに関わる重要な利用条件の情報。\n\n投稿時刻: 2026/12/19 14:40:36 JST\n検知遅延: 24分56秒\n\n本人: Microsoft Windows\nhttps://x.com/thsottiaux/status/2134161957360218387",
+    "id": "post:x:2134161957360218387",
+    "receipts": [
+      {
+        "id": "post:x:2134161957360218387",
+        "post_id": "x:2134161957360218387",
+        "kind": "alert",
+        "created_at": 1797660347,
+        "status": "sent",
+        "sent_at": 1797660349
+      }
+    ],
+    "detectedToFirstSendMs": 17000,
+    "detectedToLastSendMs": 17000,
+    "publishedToFirstSendMs": 1513000
+  }
 }
