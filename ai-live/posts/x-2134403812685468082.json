@@ -1,9 +1,9 @@
 {
   "version": 1,
   "id": "x:2134403812685468082",
-  "status": "claimed",
+  "status": "decided",
   "createdAt": 1797716734,
-  "updatedAt": 1797716734,
+  "updatedAt": 1797716746,
   "model": "gpt-6.1-sol",
   "reasoning": "medium",
   "promptVersion": "tibo-live-20261127",
@@ -85,5 +85,29 @@
     "parentStatus": "fetched"
   },
   "inputHash": "4413869d3ae6d6903d9a60cd5043c86a8abf7e5f5df7f3bab6570e880b72964e",
-  "requestPreparedAt": 1797716742620
+  "requestPreparedAt": 1797716742620,
+  "apiStartedAt": 1797716743621,
+  "actualModel": "gpt-6.1-sol",
+  "responseStatus": "completed",
+  "usage": {
+    "input_tokens": 1525,
+    "output_tokens": 92,
+    "total_tokens": 1617,
+    "cached_tokens": 1082,
+    "reasoning_tokens": 0
+  },
+  "referenceCostUsd": 0.0019142,
+  "result": {
+    "startsResetWatch": false,
+    "allowanceScope": "not_applicable",
+    "category": "unrelated",
+    "rationale": "取得済みの親投稿はSkydiveのテキストUIへの称賛で、❤️はその反応。リセットや利用枠・有料プラン条件に関する新情報はありません。",
+    "confidence": 0.99,
+    "uncertainty": ""
+  },
+  "apiRequests": 1,
+  "apiCompletedAt": 1797716746956,
+  "elapsedMs": 5405,
+  "decidedAt": 1797716746956,
+  "detectedToDecisionMs": 12956
 }
