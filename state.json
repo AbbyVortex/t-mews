@@ -2490,7 +2490,7 @@
       },
       {
         "key": "aiLiveQueue",
-        "value": "[{\"id\":\"x:2134403812685468082\",\"queuedAt\":1797716734,\"radar\":true},{\"id\":\"x:2134402533372358992\",\"queuedAt\":1797716734,\"radar\":true}]"
+        "value": "[{\"id\":\"x:2134403812685468082\",\"queuedAt\":1797716734,\"radar\":true}]"
       },
       {
         "key": "baselineAt",
