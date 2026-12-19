@@ -46,5 +46,44 @@
       "display": null
     }
   },
-  "queuedAt": 1797662729
+  "queuedAt": 1797662729,
+  "input": {
+    "author": "thsottiaux",
+    "id": "x:2134177160902721911",
+    "url": "https://x.com/thsottiaux/status/2134177160902721911",
+    "publishedAt": 1797662460,
+    "text": "@heyraj__ You forgot persistent mode. And then don't forget to megacook.",
+    "related": [
+      {
+        "relation": "reply",
+        "id": "x:2134176597838327882",
+        "url": "https://x.com/heyraj__/status/2134176597838327882",
+        "text": "okay boss",
+        "author": "heyraj__",
+        "publishedAt": 1797662326,
+        "source": "fxtwitter-api-v2"
+      }
+    ],
+    "recentContext": [
+      {
+        "id": "x:2134009075126161575",
+        "url": "https://x.com/thsottiaux/status/2134009075126161575",
+        "text": "Live video and audio rolling out to ChatGPT across all paid plans. It's also a big upgrade in quality of voice and intelligence. Future is now.",
+        "publishedAt": 1797622386,
+        "author": "thsottiaux",
+        "source": "saved-history"
+      },
+      {
+        "id": "x:2134162240869916889",
+        "url": "https://x.com/thsottiaux/status/2134162240869916889",
+        "text": "OK fine. Reset landing tomorrow by 4pm PST. Merry GPT-6.3 Astra.",
+        "publishedAt": 1797658903,
+        "author": "thsottiaux",
+        "source": "saved-history"
+      }
+    ],
+    "parentStatus": "fetched"
+  },
+  "inputHash": "903ed66a35436f344b6d5259c945ea527528f6b2ff8a490427ac386c67b32015",
+  "requestPreparedAt": 1797662734163
 }
