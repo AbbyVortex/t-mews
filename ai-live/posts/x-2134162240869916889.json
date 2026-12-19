@@ -1,9 +1,9 @@
 {
   "version": 1,
   "id": "x:2134162240869916889",
-  "status": "claimed",
+  "status": "decided",
   "createdAt": 1797660332,
-  "updatedAt": 1797660332,
+  "updatedAt": 1797660343,
   "model": "gpt-6.1-sol",
   "reasoning": "medium",
   "promptVersion": "tibo-live-20261127",
@@ -79,5 +79,29 @@
     "parentStatus": "not_applicable;quote:x:2133941874406859131=present"
   },
   "inputHash": "252ae5e4f165c210545235645191a4fa5ec2e7f8e0dc5dfd6a5fb8b1e215657e",
-  "requestPreparedAt": 1797660337008
+  "requestPreparedAt": 1797660337008,
+  "apiStartedAt": 1797660339434,
+  "actualModel": "gpt-6.1-sol",
+  "responseStatus": "completed",
+  "usage": {
+    "input_tokens": 1346,
+    "output_tokens": 88,
+    "total_tokens": 1434,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0
+  },
+  "referenceCostUsd": 0.003572,
+  "result": {
+    "startsResetWatch": true,
+    "allowanceScope": "not_applicable",
+    "category": "announcement",
+    "rationale": "Tibo本人が利用枠のリセットを明日午後4時（PST）までに実施すると明言。引用への単なる反応ではなく、新たな実施予告。",
+    "confidence": 0.99,
+    "uncertainty": ""
+  },
+  "apiRequests": 1,
+  "apiCompletedAt": 1797660343181,
+  "elapsedMs": 6174,
+  "decidedAt": 1797660343181,
+  "detectedToDecisionMs": 11181
 }
