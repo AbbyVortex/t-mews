@@ -2517,17 +2517,68 @@
         "notified": 1,
         "notification_status": "sent",
         "detection_latency_seconds": 1429
+      },
+      {
+        "id": "x:2134177160902721911",
+        "x_status_id": "2134177160902721911",
+        "canonical_url": "https://x.com/thsottiaux/status/2134177160902721911",
+        "fingerprint": "086de8696a0c5360382400dedabb3d137bfd30abab83b28931ccb8cdd591167a",
+        "published_at": 1797662460,
+        "detected_at": 1797662729,
+        "text": "@heyraj__ You forgot persistent mode. And then don't forget to megacook.",
+        "source": "fxtwitter",
+        "kind": "reply",
+        "classification": "IRRELEVANT",
+        "reason": "no usage reset or material allowance signal",
+        "baseline": 0,
+        "notified": 0,
+        "notification_status": "not_relevant",
+        "detection_latency_seconds": 269
+      },
+      {
+        "id": "x:2134177788513161531",
+        "x_status_id": "2134177788513161531",
+        "canonical_url": "https://x.com/thsottiaux/status/2134177788513161531",
+        "fingerprint": "8ec04eaf38c0783f775e2da390fd7d9d0c3338a801b1216c603e37a1243e62c8",
+        "published_at": 1797662610,
+        "detected_at": 1797662729,
+        "text": "@AdamHoltererer Careful. You're spitting facts.",
+        "source": "fxtwitter",
+        "kind": "reply",
+        "classification": "IRRELEVANT",
+        "reason": "no usage reset or material allowance signal",
+        "baseline": 0,
+        "notified": 0,
+        "notification_status": "not_relevant",
+        "detection_latency_seconds": 119
+      },
+      {
+        "id": "x:2134177924639232227",
+        "x_status_id": "2134177924639232227",
+        "canonical_url": "https://x.com/thsottiaux/status/2134177924639232227",
+        "fingerprint": "74ee73096650a8536fe6704d215121f53f2859d8eb2804dae76468547e2e45fa",
+        "published_at": 1797662642,
+        "detected_at": 1797662729,
+        "text": "@_samirism Fav update",
+        "source": "fxtwitter",
+        "kind": "reply",
+        "classification": "IRRELEVANT",
+        "reason": "no usage reset or material allowance signal",
+        "baseline": 0,
+        "notified": 0,
+        "notification_status": "not_relevant",
+        "detection_latency_seconds": 87
       }
     ],
     "source_health": [
       {
         "source": "fxtwitter",
-        "state": "offline",
-        "last_success_at": 1797661526,
+        "state": "online",
+        "last_success_at": 1797662729,
         "last_failure_at": 1797662127,
-        "offline_since": 1797662127,
+        "offline_since": null,
         "failure_episodes": 1346,
-        "error": "http_404"
+        "error": null
       }
     ],
     "state": [
@@ -2541,7 +2592,7 @@
       },
       {
         "key": "aiLiveQueue",
-        "value": "[]"
+        "value": "[{\"id\":\"x:2134177924639232227\",\"queuedAt\":1797662729,\"radar\":true},{\"id\":\"x:2134177788513161531\",\"queuedAt\":1797662729,\"radar\":true},{\"id\":\"x:2134177160902721911\",\"queuedAt\":1797662729,\"radar\":true}]"
       },
       {
         "key": "baselineAt",
@@ -2557,11 +2608,7 @@
       },
       {
         "key": "lastSuccess",
-        "value": "1797661526"
-      },
-      {
-        "key": "outage",
-        "value": "1797662127"
+        "value": "1797662729"
       },
       {
         "key": "radarPublishedId",
@@ -3352,6 +3399,24 @@
         "event_type": "post_analysis",
         "created_at": 1797660332,
         "details": "{\"related\":[{\"xStatusId\":\"2133941874406859131\",\"url\":\"https://x.com/kimmonismus/status/2133941874406859131\",\"author\":\"kimmonismus\",\"relation\":\"quote\",\"text\":\"Now that 6.3 is my daily driver, is miss @thsottiaux daily resets more than ever.\",\"provenance\":\"feed\"}],\"verdict\":{\"classification\":\"CANDIDATE\",\"notify\":true,\"reason\":\"author mentions reset; advisory does not confirm a reset or its timing\",\"display\":\"advisory\",\"evidence\":\"Reset landing tomorrow by 4pm PST.\"}}"
+      },
+      {
+        "id": "analysis:x:2134177160902721911",
+        "event_type": "post_analysis",
+        "created_at": 1797662729,
+        "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"@heyraj__ You forgot persistent mode.\"}}"
+      },
+      {
+        "id": "analysis:x:2134177788513161531",
+        "event_type": "post_analysis",
+        "created_at": 1797662729,
+        "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"@AdamHoltererer Careful.\"}}"
+      },
+      {
+        "id": "analysis:x:2134177924639232227",
+        "event_type": "post_analysis",
+        "created_at": 1797662729,
+        "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"@_samirism Fav update\"}}"
       },
       {
         "id": "notification:post:x:2131494304573215049",
@@ -4175,9 +4240,9 @@
   },
   "publicStatus": {
     "version": 1,
-    "lastRssSuccessAt": 1797661526,
-    "lastRssAttemptAt": 1797662127,
-    "sourceState": "offline",
-    "error": "http_404"
+    "lastRssSuccessAt": 1797662729,
+    "lastRssAttemptAt": 1797662729,
+    "sourceState": "online",
+    "error": null
   }
 }
