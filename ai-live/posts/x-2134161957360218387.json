@@ -48,5 +48,36 @@
       "display": null
     }
   },
-  "queuedAt": 1797660332
+  "queuedAt": 1797660332,
+  "input": {
+    "author": "thsottiaux",
+    "id": "x:2134161957360218387",
+    "url": "https://x.com/thsottiaux/status/2134161957360218387",
+    "publishedAt": 1797658836,
+    "text": "Microsoft Windows",
+    "related": [
+      {
+        "relation": "quote",
+        "text": "Skydive into the ChatGPT desktop app for Windows. And a little holiday treat rolling out today: Plus and Business Standard users on both Windows and Mac can take Skydive for a spin for up to an hour a week, free (usage included!), until January 2.",
+        "author": "ChatGPT",
+        "id": "x:2134029835479499198",
+        "url": "https://x.com/ChatGPT/status/2134029835479499198",
+        "publishedAt": null,
+        "source": "feed"
+      }
+    ],
+    "recentContext": [
+      {
+        "id": "x:2134009075126161575",
+        "url": "https://x.com/thsottiaux/status/2134009075126161575",
+        "text": "Live video and audio rolling out to ChatGPT across all paid plans. It's also a big upgrade in quality of voice and intelligence. Future is now.",
+        "publishedAt": 1797622386,
+        "author": "thsottiaux",
+        "source": "saved-history"
+      }
+    ],
+    "parentStatus": "not_applicable;quote:x:2134029835479499198=present"
+  },
+  "inputHash": "690597e8d55414a3e19dfb1e21125defc0a143770b1c87bf3c2b91abb2032ebd",
+  "requestPreparedAt": 1797660338245
 }
