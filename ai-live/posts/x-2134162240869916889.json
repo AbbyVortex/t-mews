@@ -1,9 +1,9 @@
 {
   "version": 1,
   "id": "x:2134162240869916889",
-  "status": "decided",
+  "status": "complete",
   "createdAt": 1797660332,
-  "updatedAt": 1797660343,
+  "updatedAt": 1797660347,
   "model": "gpt-6.1-sol",
   "reasoning": "medium",
   "promptVersion": "tibo-live-20261127",
@@ -103,5 +103,26 @@
   "apiCompletedAt": 1797660343181,
   "elapsedMs": 6174,
   "decidedAt": 1797660343181,
-  "detectedToDecisionMs": 11181
+  "detectedToDecisionMs": 11181,
+  "delivery": {
+    "kind": "normal",
+    "mismatch": true,
+    "priority": 1,
+    "title": "💣 実施予告・配布 [判定不一致]",
+    "message": "🛠機械: 🍄 CANDIDATE\n🤖AI: 💣実施予告・配布 (announcement)\n理由: Tibo本人が利用枠のリセットを明日午後4時（PST）までに実施すると明言。引用への単なる反応ではなく、新たな実施予告。\n\n投稿時刻: 2026/12/19 14:41:43 JST\n検知遅延: 23分49秒\nリセット期限（日本時間）: 2026/12/20 09:00 JST\nリセット期限（原文）: Reset landing tomorrow by 4pm PST.\n時区の根拠: 原文の PST\n\n本人: Reset landing tomorrow by 4pm PST.\n引用元（@kimmonismus）: Now that 6.3 is my daily driver, is miss @thsottiaux daily resets more than ever.\nhttps://x.com/kimmonismus/status/2133941874406859131\n本文: OK fine. Reset landing tomorrow by 4pm PST. Merry GPT-6.3 Astra.\nhttps://x.com/thsottiaux/status/2134162240869916889",
+    "id": "post:x:2134162240869916889",
+    "receipts": [
+      {
+        "id": "post:x:2134162240869916889",
+        "post_id": "x:2134162240869916889",
+        "kind": "alert",
+        "created_at": 1797660344,
+        "status": "sent",
+        "sent_at": 1797660345
+      }
+    ],
+    "detectedToFirstSendMs": 13000,
+    "detectedToLastSendMs": 13000,
+    "publishedToFirstSendMs": 1442000
+  }
 }
