@@ -1,9 +1,9 @@
 {
   "version": 1,
   "id": "x:2134161957360218387",
-  "status": "claimed",
+  "status": "decided",
   "createdAt": 1797660332,
-  "updatedAt": 1797660332,
+  "updatedAt": 1797660345,
   "model": "gpt-6.1-sol",
   "reasoning": "medium",
   "promptVersion": "tibo-live-20261127",
@@ -79,5 +79,29 @@
     "parentStatus": "not_applicable;quote:x:2134029835479499198=present"
   },
   "inputHash": "690597e8d55414a3e19dfb1e21125defc0a143770b1c87bf3c2b91abb2032ebd",
-  "requestPreparedAt": 1797660338245
+  "requestPreparedAt": 1797660338245,
+  "apiStartedAt": 1797660340426,
+  "actualModel": "gpt-6.1-sol",
+  "responseStatus": "completed",
+  "usage": {
+    "input_tokens": 1361,
+    "output_tokens": 150,
+    "total_tokens": 1511,
+    "cached_tokens": 1082,
+    "reasoning_tokens": 43
+  },
+  "referenceCostUsd": 0.0021662,
+  "result": {
+    "startsResetWatch": false,
+    "allowanceScope": "included",
+    "category": "attention",
+    "rationale": "公式の告知を引用。PlusとBusiness Standard向けに、Windows/MacでSkydiveを週最大1時間、1月2日まで追加料金なし・利用枠込みで使える期間限定特典があり、Plusに関わる重要な利用条件の情報。",
+    "confidence": 0.98,
+    "uncertainty": ""
+  },
+  "apiRequests": 1,
+  "apiCompletedAt": 1797660345226,
+  "elapsedMs": 6982,
+  "decidedAt": 1797660345226,
+  "detectedToDecisionMs": 13226
 }
