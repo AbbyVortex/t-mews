@@ -1,9 +1,9 @@
 {
   "version": 1,
   "id": "x:2134177788513161531",
-  "status": "claimed",
+  "status": "decided",
   "createdAt": 1797662729,
-  "updatedAt": 1797662729,
+  "updatedAt": 1797662742,
   "model": "gpt-6.1-sol",
   "reasoning": "medium",
   "promptVersion": "tibo-live-20261127",
@@ -85,5 +85,29 @@
     "parentStatus": "fetched"
   },
   "inputHash": "7015171bb33b04a41ff4b13b25dcdcf62887b84bab5c81b4b1891c9a4df81076",
-  "requestPreparedAt": 1797662735739
+  "requestPreparedAt": 1797662735739,
+  "apiStartedAt": 1797662737444,
+  "actualModel": "gpt-6.1-sol",
+  "responseStatus": "completed",
+  "usage": {
+    "input_tokens": 1406,
+    "output_tokens": 167,
+    "total_tokens": 1573,
+    "cached_tokens": 1082,
+    "reasoning_tokens": 48
+  },
+  "referenceCostUsd": 0.0024262,
+  "result": {
+    "startsResetWatch": false,
+    "allowanceScope": "unknown",
+    "category": "chatter",
+    "rationale": "「自分のChatGPT上限は半減していない」という個人の報告への同意。新たな上限変更や全体への公式な訂正、リセットの予告は示していない。",
+    "confidence": 0.9,
+    "uncertainty": "対象プランや、他の利用者にも上限据え置きを保証する意図かは不明。"
+  },
+  "apiRequests": 1,
+  "apiCompletedAt": 1797662742537,
+  "elapsedMs": 8209,
+  "decidedAt": 1797662742537,
+  "detectedToDecisionMs": 13537
 }
