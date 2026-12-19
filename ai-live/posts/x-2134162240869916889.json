@@ -48,5 +48,36 @@
       "display": "advisory"
     }
   },
-  "queuedAt": 1797660332
+  "queuedAt": 1797660332,
+  "input": {
+    "author": "thsottiaux",
+    "id": "x:2134162240869916889",
+    "url": "https://x.com/thsottiaux/status/2134162240869916889",
+    "publishedAt": 1797658903,
+    "text": "OK fine. Reset landing tomorrow by 4pm PST. Merry GPT-6.3 Astra.",
+    "related": [
+      {
+        "relation": "quote",
+        "text": "Now that 6.3 is my daily driver, is miss @thsottiaux daily resets more than ever.",
+        "author": "kimmonismus",
+        "id": "x:2133941874406859131",
+        "url": "https://x.com/kimmonismus/status/2133941874406859131",
+        "publishedAt": null,
+        "source": "feed"
+      }
+    ],
+    "recentContext": [
+      {
+        "id": "x:2134009075126161575",
+        "url": "https://x.com/thsottiaux/status/2134009075126161575",
+        "text": "Live video and audio rolling out to ChatGPT across all paid plans. It's also a big upgrade in quality of voice and intelligence. Future is now.",
+        "publishedAt": 1797622386,
+        "author": "thsottiaux",
+        "source": "saved-history"
+      }
+    ],
+    "parentStatus": "not_applicable;quote:x:2133941874406859131=present"
+  },
+  "inputHash": "252ae5e4f165c210545235645191a4fa5ec2e7f8e0dc5dfd6a5fb8b1e215657e",
+  "requestPreparedAt": 1797660337008
 }
