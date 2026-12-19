@@ -1,0 +1,52 @@
+{
+  "version": 1,
+  "id": "x:2134162240869916889",
+  "status": "claimed",
+  "createdAt": 1797660332,
+  "updatedAt": 1797660332,
+  "model": "gpt-6.1-sol",
+  "reasoning": "medium",
+  "promptVersion": "tibo-live-20261127",
+  "machine": {
+    "classification": "CANDIDATE",
+    "notify": true,
+    "reason": "author mentions reset; advisory does not confirm a reset or its timing",
+    "display": "advisory",
+    "evidence": "Reset landing tomorrow by 4pm PST."
+  },
+  "candidate": {
+    "id": "x:2134162240869916889",
+    "url": "https://x.com/thsottiaux/status/2134162240869916889",
+    "text": "OK fine. Reset landing tomorrow by 4pm PST. Merry GPT-6.3 Astra.",
+    "related": [
+      {
+        "relation": "quote",
+        "text": "Now that 6.3 is my daily driver, is miss @thsottiaux daily resets more than ever.",
+        "author": "kimmonismus",
+        "id": "x:2133941874406859131",
+        "url": "https://x.com/kimmonismus/status/2133941874406859131",
+        "publishedAt": null,
+        "source": "feed"
+      }
+    ],
+    "publishedAt": 1797658903,
+    "kind": "post",
+    "discoveredAt": 1797660332,
+    "recentContext": [
+      {
+        "id": "x:2134009075126161575",
+        "url": "https://x.com/thsottiaux/status/2134009075126161575",
+        "text": "Live video and audio rolling out to ChatGPT across all paid plans. It's also a big upgrade in quality of voice and intelligence. Future is now.",
+        "publishedAt": 1797622386,
+        "author": "thsottiaux",
+        "source": "saved-history"
+      }
+    ],
+    "rule": {
+      "classification": "CANDIDATE",
+      "notify": true,
+      "display": "advisory"
+    }
+  },
+  "queuedAt": 1797660332
+}
