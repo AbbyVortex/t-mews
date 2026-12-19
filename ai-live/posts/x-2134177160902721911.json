@@ -1,9 +1,9 @@
 {
   "version": 1,
   "id": "x:2134177160902721911",
-  "status": "claimed",
+  "status": "decided",
   "createdAt": 1797662729,
-  "updatedAt": 1797662729,
+  "updatedAt": 1797662740,
   "model": "gpt-6.1-sol",
   "reasoning": "medium",
   "promptVersion": "tibo-live-20261127",
@@ -85,5 +85,29 @@
     "parentStatus": "fetched"
   },
   "inputHash": "903ed66a35436f344b6d5259c945ea527528f6b2ff8a490427ac386c67b32015",
-  "requestPreparedAt": 1797662734163
+  "requestPreparedAt": 1797662734163,
+  "apiStartedAt": 1797662736437,
+  "actualModel": "gpt-6.1-sol",
+  "responseStatus": "completed",
+  "usage": {
+    "input_tokens": 1391,
+    "output_tokens": 113,
+    "total_tokens": 1504,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0
+  },
+  "referenceCostUsd": 0.003912,
+  "result": {
+    "startsResetWatch": false,
+    "allowanceScope": "not_applicable",
+    "category": "unrelated",
+    "rationale": "persistent modeとmegacookへの言及のみで、取得済みの返信先にもリセット・付与・利用枠変更に関する情報はない。",
+    "confidence": 0.97,
+    "uncertainty": "返信先は「okay boss」のみで、それ以前の会話内容は不明。近接するリセット告知との関連は確認できない。"
+  },
+  "apiRequests": 1,
+  "apiCompletedAt": 1797662740322,
+  "elapsedMs": 6977,
+  "decidedAt": 1797662740322,
+  "detectedToDecisionMs": 11322
 }
