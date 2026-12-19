@@ -1,0 +1,52 @@
+{
+  "version": 1,
+  "id": "x:2134161957360218387",
+  "status": "claimed",
+  "createdAt": 1797660332,
+  "updatedAt": 1797660332,
+  "model": "gpt-6.1-sol",
+  "reasoning": "medium",
+  "promptVersion": "tibo-live-20261127",
+  "machine": {
+    "classification": "IRRELEVANT",
+    "notify": false,
+    "reason": "no usage reset or material allowance signal",
+    "allowanceScope": "unknown",
+    "evidence": "Microsoft Windows"
+  },
+  "candidate": {
+    "id": "x:2134161957360218387",
+    "url": "https://x.com/thsottiaux/status/2134161957360218387",
+    "text": "Microsoft Windows",
+    "related": [
+      {
+        "relation": "quote",
+        "text": "Skydive into the ChatGPT desktop app for Windows. And a little holiday treat rolling out today: Plus and Business Standard users on both Windows and Mac can take Skydive for a spin for up to an hour a week, free (usage included!), until January 2.",
+        "author": "ChatGPT",
+        "id": "x:2134029835479499198",
+        "url": "https://x.com/ChatGPT/status/2134029835479499198",
+        "publishedAt": null,
+        "source": "feed"
+      }
+    ],
+    "publishedAt": 1797658836,
+    "kind": "post",
+    "discoveredAt": 1797660332,
+    "recentContext": [
+      {
+        "id": "x:2134009075126161575",
+        "url": "https://x.com/thsottiaux/status/2134009075126161575",
+        "text": "Live video and audio rolling out to ChatGPT across all paid plans. It's also a big upgrade in quality of voice and intelligence. Future is now.",
+        "publishedAt": 1797622386,
+        "author": "thsottiaux",
+        "source": "saved-history"
+      }
+    ],
+    "rule": {
+      "classification": "IRRELEVANT",
+      "notify": false,
+      "display": null
+    }
+  },
+  "queuedAt": 1797660332
+}
