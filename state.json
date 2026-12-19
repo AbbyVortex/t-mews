@@ -2466,13 +2466,30 @@
         "notified": 0,
         "notification_status": "not_relevant",
         "detection_latency_seconds": 236
+      },
+      {
+        "id": "x:2134413765903069224",
+        "x_status_id": "2134413765903069224",
+        "canonical_url": "https://x.com/thsottiaux/status/2134413765903069224",
+        "fingerprint": "ab36697e99a78efcf27e647b32109523fda46ec3cc30a962093b5117aa02b1cb",
+        "published_at": 1797718871,
+        "detected_at": 1797719129,
+        "text": "Back to 100%. What will you do this weekend?",
+        "source": "fxtwitter",
+        "kind": "post",
+        "classification": "CANDIDATE",
+        "reason": "author reply or quote refers to related reset content; related text is not an author announcement",
+        "baseline": 0,
+        "notified": 0,
+        "notification_status": "pending",
+        "detection_latency_seconds": 258
       }
     ],
     "source_health": [
       {
         "source": "fxtwitter",
         "state": "online",
-        "last_success_at": 1797718532,
+        "last_success_at": 1797719129,
         "last_failure_at": 1797715528,
         "offline_since": null,
         "failure_episodes": 1361,
@@ -2490,7 +2507,7 @@
       },
       {
         "key": "aiLiveQueue",
-        "value": "[]"
+        "value": "[{\"id\":\"x:2134413765903069224\",\"queuedAt\":1797719129,\"radar\":true}]"
       },
       {
         "key": "baselineAt",
@@ -2506,7 +2523,7 @@
       },
       {
         "key": "lastSuccess",
-        "value": "1797718532"
+        "value": "1797719129"
       },
       {
         "key": "radarPublishedId",
@@ -3315,6 +3332,12 @@
         "event_type": "post_analysis",
         "created_at": 1797716734,
         "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"@iambenslater @OpenAI ❤️\"}}"
+      },
+      {
+        "id": "analysis:x:2134413765903069224",
+        "event_type": "post_analysis",
+        "created_at": 1797719129,
+        "details": "{\"related\":[{\"xStatusId\":\"2134162240869916889\",\"url\":\"https://x.com/thsottiaux/status/2134162240869916889\",\"author\":\"thsottiaux\",\"relation\":\"quote\",\"text\":\"OK fine. Reset landing tomorrow by 4pm PST. Merry GPT-6.3 Astra.\",\"provenance\":\"feed\",\"publishedAt\":1797658903}],\"verdict\":{\"classification\":\"CANDIDATE\",\"notify\":true,\"display\":\"advisory\",\"reason\":\"author reply or quote refers to related reset content; related text is not an author announcement\",\"evidence\":\"Back to 100%. What will you do this weekend?\"}}"
       },
       {
         "id": "notification:post:x:2131494304573215049",
@@ -4138,8 +4161,8 @@
   },
   "publicStatus": {
     "version": 1,
-    "lastRssSuccessAt": 1797718532,
-    "lastRssAttemptAt": 1797718532,
+    "lastRssSuccessAt": 1797719129,
+    "lastRssAttemptAt": 1797719129,
     "sourceState": "online",
     "error": null
   }
