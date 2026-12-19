@@ -1,9 +1,9 @@
 {
   "version": 1,
   "id": "x:2134177924639232227",
-  "status": "claimed",
+  "status": "decided",
   "createdAt": 1797662729,
-  "updatedAt": 1797662729,
+  "updatedAt": 1797662740,
   "model": "gpt-6.1-sol",
   "reasoning": "medium",
   "promptVersion": "tibo-live-20261127",
@@ -85,5 +85,29 @@
     "parentStatus": "fetched"
   },
   "inputHash": "c8724c3d30d3676543a409d185e85e73f88602e1dc9e9fcbbdeec77f76dba0fa",
-  "requestPreparedAt": 1797662736190
+  "requestPreparedAt": 1797662736190,
+  "apiStartedAt": 1797662738353,
+  "actualModel": "gpt-6.1-sol",
+  "responseStatus": "completed",
+  "usage": {
+    "input_tokens": 1398,
+    "output_tokens": 82,
+    "total_tokens": 1480,
+    "cached_tokens": 1082,
+    "reasoning_tokens": 0
+  },
+  "referenceCostUsd": 0.0015602,
+  "result": {
+    "startsResetWatch": false,
+    "allowanceScope": "not_applicable",
+    "category": "unrelated",
+    "rationale": "Macのショートカット更新を好意的に評した返信で、利用枠・プラン変更やリセット付与に関する新情報はない。",
+    "confidence": 0.99,
+    "uncertainty": ""
+  },
+  "apiRequests": 1,
+  "apiCompletedAt": 1797662740990,
+  "elapsedMs": 5515,
+  "decidedAt": 1797662740990,
+  "detectedToDecisionMs": 11990
 }
