@@ -1,9 +1,9 @@
 {
   "version": 1,
   "id": "x:2134450547923259663",
-  "status": "claimed",
+  "status": "decided",
   "createdAt": 1797728131,
-  "updatedAt": 1797728131,
+  "updatedAt": 1797728147,
   "model": "gpt-6.1-sol",
   "reasoning": "medium",
   "promptVersion": "tibo-live-20261127",
@@ -85,5 +85,29 @@
     "parentStatus": "fetched"
   },
   "inputHash": "1e377aadf460be4e5a3664c4202c28a45808a99a5bf5097f52b231c6898d957c",
-  "requestPreparedAt": 1797728141864
+  "requestPreparedAt": 1797728141864,
+  "apiStartedAt": 1797728143815,
+  "actualModel": "gpt-6.1-sol",
+  "responseStatus": "completed",
+  "usage": {
+    "input_tokens": 1432,
+    "output_tokens": 92,
+    "total_tokens": 1524,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0
+  },
+  "referenceCostUsd": 0.003784,
+  "result": {
+    "startsResetWatch": false,
+    "allowanceScope": "not_applicable",
+    "category": "unrelated",
+    "rationale": "取得済みの返信先は画像生成・制作能力についての投稿で、Tiboの返信もその評価への反応です。利用枠・リセット・有料プラン変更の新情報はありません。",
+    "confidence": 0.99,
+    "uncertainty": ""
+  },
+  "apiRequests": 1,
+  "apiCompletedAt": 1797728147255,
+  "elapsedMs": 7359,
+  "decidedAt": 1797728147255,
+  "detectedToDecisionMs": 16255
 }
