@@ -2483,13 +2483,64 @@
         "notified": 1,
         "notification_status": "sent",
         "detection_latency_seconds": 258
+      },
+      {
+        "id": "x:2134450547923259663",
+        "x_status_id": "2134450547923259663",
+        "canonical_url": "https://x.com/thsottiaux/status/2134450547923259663",
+        "fingerprint": "8673ea717ff015f9ecf401d1783881acaae1fd8876ee3be11c384c84f436975e",
+        "published_at": 1797727641,
+        "detected_at": 1797728131,
+        "text": "@Dimillian What do you mean 6.3 Astra is cooked.",
+        "source": "fxtwitter",
+        "kind": "reply",
+        "classification": "IRRELEVANT",
+        "reason": "no usage reset or material allowance signal",
+        "baseline": 0,
+        "notified": 0,
+        "notification_status": "not_relevant",
+        "detection_latency_seconds": 490
+      },
+      {
+        "id": "x:2134450744753549321",
+        "x_status_id": "2134450744753549321",
+        "canonical_url": "https://x.com/thsottiaux/status/2134450744753549321",
+        "fingerprint": "ed92105090bacdac143f8f7db4518f05300186118a121e11b9550d54ccc2a2b8",
+        "published_at": 1797727688,
+        "detected_at": 1797728131,
+        "text": "@The_Alex Alex, we have other users",
+        "source": "fxtwitter",
+        "kind": "reply",
+        "classification": "IRRELEVANT",
+        "reason": "no usage reset or material allowance signal",
+        "baseline": 0,
+        "notified": 0,
+        "notification_status": "not_relevant",
+        "detection_latency_seconds": 443
+      },
+      {
+        "id": "x:2134451829195063562",
+        "x_status_id": "2134451829195063562",
+        "canonical_url": "https://x.com/thsottiaux/status/2134451829195063562",
+        "fingerprint": "f84b2b2e74b31c11d622be2f7376efe62ce06c1805c61b1e7a3adb75b2de464b",
+        "published_at": 1797727946,
+        "detected_at": 1797728131,
+        "text": "@_philschmid Interesting",
+        "source": "fxtwitter",
+        "kind": "reply",
+        "classification": "IRRELEVANT",
+        "reason": "no usage reset or material allowance signal",
+        "baseline": 0,
+        "notified": 0,
+        "notification_status": "not_relevant",
+        "detection_latency_seconds": 185
       }
     ],
     "source_health": [
       {
         "source": "fxtwitter",
         "state": "online",
-        "last_success_at": 1797727535,
+        "last_success_at": 1797728131,
         "last_failure_at": 1797715528,
         "offline_since": null,
         "failure_episodes": 1361,
@@ -2507,7 +2558,7 @@
       },
       {
         "key": "aiLiveQueue",
-        "value": "[]"
+        "value": "[{\"id\":\"x:2134451829195063562\",\"queuedAt\":1797728131,\"radar\":true},{\"id\":\"x:2134450744753549321\",\"queuedAt\":1797728131,\"radar\":true},{\"id\":\"x:2134450547923259663\",\"queuedAt\":1797728131,\"radar\":true}]"
       },
       {
         "key": "baselineAt",
@@ -2523,7 +2574,7 @@
       },
       {
         "key": "lastSuccess",
-        "value": "1797727535"
+        "value": "1797728131"
       },
       {
         "key": "radarPublishedId",
@@ -3338,6 +3389,24 @@
         "event_type": "post_analysis",
         "created_at": 1797719129,
         "details": "{\"related\":[{\"xStatusId\":\"2134162240869916889\",\"url\":\"https://x.com/thsottiaux/status/2134162240869916889\",\"author\":\"thsottiaux\",\"relation\":\"quote\",\"text\":\"OK fine. Reset landing tomorrow by 4pm PST. Merry GPT-6.3 Astra.\",\"provenance\":\"feed\",\"publishedAt\":1797658903}],\"verdict\":{\"classification\":\"CANDIDATE\",\"notify\":true,\"display\":\"advisory\",\"reason\":\"author reply or quote refers to related reset content; related text is not an author announcement\",\"evidence\":\"Back to 100%. What will you do this weekend?\"}}"
+      },
+      {
+        "id": "analysis:x:2134450547923259663",
+        "event_type": "post_analysis",
+        "created_at": 1797728131,
+        "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"@Dimillian What do you mean 6.3 Astra is cooked.\"}}"
+      },
+      {
+        "id": "analysis:x:2134450744753549321",
+        "event_type": "post_analysis",
+        "created_at": 1797728131,
+        "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"@The_Alex Alex, we have other users\"}}"
+      },
+      {
+        "id": "analysis:x:2134451829195063562",
+        "event_type": "post_analysis",
+        "created_at": 1797728131,
+        "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"@_philschmid Interesting\"}}"
       },
       {
         "id": "notification:post:x:2131494304573215049",
@@ -4175,8 +4244,8 @@
   },
   "publicStatus": {
     "version": 1,
-    "lastRssSuccessAt": 1797727535,
-    "lastRssAttemptAt": 1797727535,
+    "lastRssSuccessAt": 1797728131,
+    "lastRssAttemptAt": 1797728131,
     "sourceState": "online",
     "error": null
   }
