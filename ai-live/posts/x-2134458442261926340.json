@@ -1,9 +1,9 @@
 {
   "version": 1,
   "id": "x:2134458442261926340",
-  "status": "claimed",
+  "status": "decided",
   "createdAt": 1797729932,
-  "updatedAt": 1797729932,
+  "updatedAt": 1797729944,
   "model": "gpt-6.1-sol",
   "reasoning": "medium",
   "promptVersion": "tibo-live-20261127",
@@ -85,5 +85,29 @@
     "parentStatus": "fetched"
   },
   "inputHash": "61c05edeae5b923e8a41e518ab313be9987bd1f74dd5de38f06310f5ad43a6b4",
-  "requestPreparedAt": 1797729938298
+  "requestPreparedAt": 1797729938298,
+  "apiStartedAt": 1797729939278,
+  "actualModel": "gpt-6.1-sol",
+  "responseStatus": "completed",
+  "usage": {
+    "input_tokens": 1408,
+    "output_tokens": 164,
+    "total_tokens": 1572,
+    "cached_tokens": 0,
+    "reasoning_tokens": 51
+  },
+  "referenceCostUsd": 0.004456,
+  "result": {
+    "startsResetWatch": false,
+    "allowanceScope": "unknown",
+    "category": "chatter",
+    "rationale": "「もっと使えるなら追加料金を払いたい」という投稿への🤐のみの反応。料金・利用枠の具体的な提案や変更、リセットの新情報は示していない。",
+    "confidence": 0.88,
+    "uncertainty": "絵文字の意図と「skydive」の具体的な対象・プランは不明。"
+  },
+  "apiRequests": 1,
+  "apiCompletedAt": 1797729944980,
+  "elapsedMs": 7501,
+  "decidedAt": 1797729944980,
+  "detectedToDecisionMs": 12980
 }
