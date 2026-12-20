@@ -3,40 +3,6 @@
   "tables": {
     "posts": [
       {
-        "id": "x:2124277855131664869",
-        "x_status_id": "2124277855131664869",
-        "canonical_url": "https://x.com/thsottiaux/status/2124277855131664869",
-        "fingerprint": "1fd8b08d45b5104d6db0219455d259a4aa0b65cb2baf929993367bfae386270e",
-        "published_at": 1795302282,
-        "detected_at": 1796536533,
-        "text": "Going to check out this threads thing",
-        "source": "fxtwitter",
-        "kind": "post",
-        "classification": "IRRELEVANT",
-        "reason": "no usage reset or material allowance signal",
-        "baseline": 1,
-        "notified": 0,
-        "notification_status": "baseline",
-        "detection_latency_seconds": 1234251
-      },
-      {
-        "id": "x:2124322968499282388",
-        "x_status_id": "2124322968499282388",
-        "canonical_url": "https://x.com/thsottiaux/status/2124322968499282388",
-        "fingerprint": "0ad04cf20cdc58386f0a13c3bfe7183279204fc011c745d1af215453bf099029",
-        "published_at": 1795313038,
-        "detected_at": 1796536533,
-        "text": "Team is already preparing another big update, but how are things since yesterday’s update to the ChatGPT/Codex desktop app? What still requires attention and is not quite there?",
-        "source": "fxtwitter",
-        "kind": "post",
-        "classification": "IRRELEVANT",
-        "reason": "no usage reset or material allowance signal",
-        "baseline": 1,
-        "notified": 0,
-        "notification_status": "baseline",
-        "detection_latency_seconds": 1223495
-      },
-      {
         "id": "x:2124922313019953319",
         "x_status_id": "2124922313019953319",
         "canonical_url": "https://x.com/thsottiaux/status/2124922313019953319",
@@ -341,40 +307,6 @@
         "notified": 0,
         "notification_status": "baseline",
         "detection_latency_seconds": 1291158
-      },
-      {
-        "id": "x:2129126998606024901",
-        "x_status_id": "2129126998606024901",
-        "canonical_url": "https://x.com/thsottiaux/status/2129126998606024901",
-        "fingerprint": "471c981690786d6a27fdebed5779ac1d894e5ea5044ba942b0412ec7a8feaff5",
-        "published_at": 1796458408,
-        "detected_at": 1796458535,
-        "text": "@_aidan_clark_ Perplexing",
-        "source": "fxtwitter",
-        "kind": "reply",
-        "classification": "IRRELEVANT",
-        "reason": "no usage reset or material allowance signal",
-        "baseline": 0,
-        "notified": 0,
-        "notification_status": "not_relevant",
-        "detection_latency_seconds": 127
-      },
-      {
-        "id": "x:2129127328727101543",
-        "x_status_id": "2129127328727101543",
-        "canonical_url": "https://x.com/thsottiaux/status/2129127328727101543",
-        "fingerprint": "d943ec8984eaf923fb897e75895d7afb7bca5fd7ee6ebbaaa8f888c440961115",
-        "published_at": 1796458487,
-        "detected_at": 1796458535,
-        "text": "@AnthropicAI @merettm Everyone liked this",
-        "source": "fxtwitter",
-        "kind": "reply",
-        "classification": "IRRELEVANT",
-        "reason": "no usage reset or material allowance signal",
-        "baseline": 0,
-        "notified": 0,
-        "notification_status": "not_relevant",
-        "detection_latency_seconds": 48
       },
       {
         "id": "x:2129471889466957865",
@@ -2557,7 +2489,7 @@
       {
         "source": "fxtwitter",
         "state": "online",
-        "last_success_at": 1797749733,
+        "last_success_at": 1797750327,
         "last_failure_at": 1797744337,
         "offline_since": null,
         "failure_episodes": 1366,
@@ -2587,11 +2519,11 @@
       },
       {
         "key": "lastCleanup",
-        "value": "1797663927"
+        "value": "1797750327"
       },
       {
         "key": "lastSuccess",
-        "value": "1797749733"
+        "value": "1797750327"
       },
       {
         "key": "radarPublishedId",
@@ -2603,12 +2535,6 @@
       }
     ],
     "events": [
-      {
-        "id": "analysis:x:2124322968499282388",
-        "event_type": "post_analysis",
-        "created_at": 1796536533,
-        "details": "{\"related\":[{\"xStatusId\":\"2123840812534452296\",\"url\":\"https://x.com/ajambrosino/status/2123840812534452296\",\"author\":\"ajambrosino\",\"relation\":\"quote\",\"text\":\"NEW: - ChatGPT Space for Plus! - new, simpler visual design across the app - huge performance improvements everywhere - completely rebuilt threads– better perf and design - redesigned Space home - much faster pages and slides - edit pages on mobile - more reliable Codex Remote m…\",\"provenance\":\"feed\"}],\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"Team is already preparing another big update, but how are things since yesterday’s update to the ChatGPT/Codex desktop app?\"}}"
-      },
       {
         "id": "analysis:x:2124923055072043052",
         "event_type": "post_analysis",
@@ -2650,18 +2576,6 @@
         "event_type": "post_analysis",
         "created_at": 1796969134,
         "details": "{\"verdict\":{\"classification\":\"CANDIDATE\",\"notify\":true,\"reason\":\"author mentions reset; advisory does not confirm a reset or its timing\",\"display\":\"advisory\",\"evidence\":\"Banked reset is online\"}}"
-      },
-      {
-        "id": "analysis:x:2129126998606024901",
-        "event_type": "post_analysis",
-        "created_at": 1796458535,
-        "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"@_aidan_clark_ Perplexing\"}}"
-      },
-      {
-        "id": "analysis:x:2129127328727101543",
-        "event_type": "post_analysis",
-        "created_at": 1796458535,
-        "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"@AnthropicAI @merettm Everyone liked this\"}}"
       },
       {
         "id": "analysis:x:2129471889466957865",
@@ -4267,8 +4181,8 @@
   },
   "publicStatus": {
     "version": 1,
-    "lastRssSuccessAt": 1797749733,
-    "lastRssAttemptAt": 1797749733,
+    "lastRssSuccessAt": 1797750327,
+    "lastRssAttemptAt": 1797750327,
     "sourceState": "online",
     "error": null
   }
