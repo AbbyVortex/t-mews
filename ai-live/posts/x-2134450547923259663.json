@@ -46,5 +46,44 @@
       "display": null
     }
   },
-  "queuedAt": 1797728131
+  "queuedAt": 1797728131,
+  "input": {
+    "author": "thsottiaux",
+    "id": "x:2134450547923259663",
+    "url": "https://x.com/thsottiaux/status/2134450547923259663",
+    "publishedAt": 1797727641,
+    "text": "@Dimillian What do you mean 6.3 Astra is cooked.",
+    "related": [
+      {
+        "relation": "reply",
+        "id": "x:2133803767246275050",
+        "url": "https://x.com/Dimillian/status/2133803767246275050",
+        "text": "New scene in Afterlight finished baking, once again GPT-6.3 Astra is cooked. It's crazy how we're at point now where we can build an almost photorealistic version of any concepts, that was just possible with imagen before.",
+        "author": "Dimillian",
+        "publishedAt": 1797573436,
+        "source": "fxtwitter-api-v2"
+      }
+    ],
+    "recentContext": [
+      {
+        "id": "x:2134009075126161575",
+        "url": "https://x.com/thsottiaux/status/2134009075126161575",
+        "text": "Live video and audio rolling out to ChatGPT across all paid plans. It's also a big upgrade in quality of voice and intelligence. Future is now.",
+        "publishedAt": 1797622386,
+        "author": "thsottiaux",
+        "source": "saved-history"
+      },
+      {
+        "id": "x:2134162240869916889",
+        "url": "https://x.com/thsottiaux/status/2134162240869916889",
+        "text": "OK fine. Reset landing tomorrow by 4pm PST. Merry GPT-6.3 Astra.",
+        "publishedAt": 1797658903,
+        "author": "thsottiaux",
+        "source": "saved-history"
+      }
+    ],
+    "parentStatus": "fetched"
+  },
+  "inputHash": "1e377aadf460be4e5a3664c4202c28a45808a99a5bf5097f52b231c6898d957c",
+  "requestPreparedAt": 1797728141864
 }
