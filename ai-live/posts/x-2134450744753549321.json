@@ -1,9 +1,9 @@
 {
   "version": 1,
   "id": "x:2134450744753549321",
-  "status": "claimed",
+  "status": "decided",
   "createdAt": 1797728131,
-  "updatedAt": 1797728131,
+  "updatedAt": 1797728149,
   "model": "gpt-6.1-sol",
   "reasoning": "medium",
   "promptVersion": "tibo-live-20261127",
@@ -85,5 +85,29 @@
     "parentStatus": "fetched"
   },
   "inputHash": "88190789f5563bf89b9c71a838fb32c0175e0b10705188c559a2d6c5ca83d613",
-  "requestPreparedAt": 1797728144785
+  "requestPreparedAt": 1797728144785,
+  "apiStartedAt": 1797728147188,
+  "actualModel": "gpt-6.1-sol",
+  "responseStatus": "completed",
+  "usage": {
+    "input_tokens": 1390,
+    "output_tokens": 90,
+    "total_tokens": 1480,
+    "cached_tokens": 1082,
+    "reasoning_tokens": 0
+  },
+  "referenceCostUsd": 0.0016242,
+  "result": {
+    "startsResetWatch": false,
+    "allowanceScope": "not_applicable",
+    "category": "chatter",
+    "rationale": "リセットが再び重要になったという親投稿への軽い応答。他の利用者にも言及しているだけで、新たな付与や実施時刻、利用条件の情報はありません。",
+    "confidence": 0.98,
+    "uncertainty": ""
+  },
+  "apiRequests": 1,
+  "apiCompletedAt": 1797728149974,
+  "elapsedMs": 7171,
+  "decidedAt": 1797728149974,
+  "detectedToDecisionMs": 18974
 }
