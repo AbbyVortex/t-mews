@@ -1,9 +1,9 @@
 {
   "version": 1,
   "id": "x:2134451829195063562",
-  "status": "claimed",
+  "status": "decided",
   "createdAt": 1797728131,
-  "updatedAt": 1797728131,
+  "updatedAt": 1797728148,
   "model": "gpt-6.1-sol",
   "reasoning": "medium",
   "promptVersion": "tibo-live-20261127",
@@ -85,5 +85,29 @@
     "parentStatus": "fetched"
   },
   "inputHash": "565bdc43ca156ceaeda3eca9065b678ed95aaf5fb329fa856f899fde81019dcc",
-  "requestPreparedAt": 1797728142320
+  "requestPreparedAt": 1797728142320,
+  "apiStartedAt": 1797728146014,
+  "actualModel": "gpt-6.1-sol",
+  "responseStatus": "completed",
+  "usage": {
+    "input_tokens": 1479,
+    "output_tokens": 86,
+    "total_tokens": 1565,
+    "cached_tokens": 1082,
+    "reasoning_tokens": 0
+  },
+  "referenceCostUsd": 0.0017622,
+  "result": {
+    "startsResetWatch": false,
+    "allowanceScope": "not_applicable",
+    "category": "unrelated",
+    "rationale": "Geminiのモデル構成・命名に対する反応で、Codex/ChatGPTのリセットや利用枠・有料プラン変更に関する情報ではありません。",
+    "confidence": 0.99,
+    "uncertainty": ""
+  },
+  "apiRequests": 1,
+  "apiCompletedAt": 1797728148326,
+  "elapsedMs": 6976,
+  "decidedAt": 1797728148326,
+  "detectedToDecisionMs": 17326
 }
