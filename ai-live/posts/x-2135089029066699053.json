@@ -1,0 +1,60 @@
+{
+  "version": 1,
+  "id": "x:2135089029066699053",
+  "status": "claimed",
+  "createdAt": 1797879930,
+  "updatedAt": 1797879930,
+  "model": "gpt-6.1-sol",
+  "reasoning": "medium",
+  "promptVersion": "tibo-live-20261127",
+  "machine": {
+    "classification": "IRRELEVANT",
+    "notify": false,
+    "reason": "no usage reset or material allowance signal",
+    "allowanceScope": "unknown",
+    "evidence": "?!"
+  },
+  "candidate": {
+    "id": "x:2135089029066699053",
+    "url": "https://x.com/thsottiaux/status/2135089029066699053",
+    "text": "?!",
+    "related": [
+      {
+        "relation": "quote",
+        "text": "I’ve never seen demand grow as fast as it has for GPT-6.3 Astra. The infra teams are pulling off miracles to keep everything stable. I’ll share some graphs and stats later, but in a single week we added roughly as much TPM as all of ChatGPT was handling last July..",
+        "author": "thsottiaux",
+        "id": "x:2134916389551132815",
+        "url": "https://x.com/thsottiaux/status/2134916389551132815",
+        "publishedAt": 1797838706,
+        "source": "feed"
+      }
+    ],
+    "publishedAt": 1797879867,
+    "kind": "post",
+    "discoveredAt": 1797879930,
+    "recentContext": [
+      {
+        "id": "x:2134009075126161575",
+        "url": "https://x.com/thsottiaux/status/2134009075126161575",
+        "text": "Live video and audio rolling out to ChatGPT across all paid plans. It's also a big upgrade in quality of voice and intelligence. Future is now.",
+        "publishedAt": 1797622386,
+        "author": "thsottiaux",
+        "source": "saved-history"
+      },
+      {
+        "id": "x:2134162240869916889",
+        "url": "https://x.com/thsottiaux/status/2134162240869916889",
+        "text": "OK fine. Reset landing tomorrow by 4pm PST. Merry GPT-6.3 Astra.",
+        "publishedAt": 1797658903,
+        "author": "thsottiaux",
+        "source": "saved-history"
+      }
+    ],
+    "rule": {
+      "classification": "IRRELEVANT",
+      "notify": false,
+      "display": null
+    }
+  },
+  "queuedAt": 1797879930
+}
