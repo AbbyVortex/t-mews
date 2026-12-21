@@ -48,5 +48,36 @@
       "display": null
     }
   },
-  "queuedAt": 1797886529
+  "queuedAt": 1797886529,
+  "input": {
+    "author": "thsottiaux",
+    "id": "x:2135116346262430156",
+    "url": "https://x.com/thsottiaux/status/2135116346262430156",
+    "publishedAt": 1797886380,
+    "text": "Big day for cyber defenders. We're bringing new frontier capabilities to Daybreak Blue & Red.",
+    "related": [
+      {
+        "relation": "quote",
+        "text": "Introducing GPT-6.2 Cyber—our best model for finding exploits, writing patches, and red teaming those fixes before release. Working with maintainers, we’ve also heard how important it is for everyone to use frontier models to fix bugs as fast as they’re found and reported. That’…",
+        "author": "OpenAI",
+        "id": "x:2135114759423078503",
+        "url": "https://x.com/OpenAI/status/2135114759423078503",
+        "publishedAt": null,
+        "source": "feed"
+      }
+    ],
+    "recentContext": [
+      {
+        "id": "x:2134162240869916889",
+        "url": "https://x.com/thsottiaux/status/2134162240869916889",
+        "text": "OK fine. Reset landing tomorrow by 4pm PST. Merry GPT-6.3 Astra.",
+        "publishedAt": 1797658903,
+        "author": "thsottiaux",
+        "source": "saved-history"
+      }
+    ],
+    "parentStatus": "not_applicable;quote:x:2135114759423078503=present"
+  },
+  "inputHash": "f927637fcdec24c9c08643599e3d5eae4f1f8b7cbfd73e87fa8966c02a242bfc",
+  "requestPreparedAt": 1797886532748
 }
