@@ -1,9 +1,9 @@
 {
   "version": 1,
   "id": "x:2135116346262430156",
-  "status": "claimed",
+  "status": "decided",
   "createdAt": 1797886529,
-  "updatedAt": 1797886529,
+  "updatedAt": 1797886537,
   "model": "gpt-6.1-sol",
   "reasoning": "medium",
   "promptVersion": "tibo-live-20261127",
@@ -79,5 +79,29 @@
     "parentStatus": "not_applicable;quote:x:2135114759423078503=present"
   },
   "inputHash": "f927637fcdec24c9c08643599e3d5eae4f1f8b7cbfd73e87fa8966c02a242bfc",
-  "requestPreparedAt": 1797886532748
+  "requestPreparedAt": 1797886532748,
+  "apiStartedAt": 1797886533686,
+  "actualModel": "gpt-6.1-sol",
+  "responseStatus": "completed",
+  "usage": {
+    "input_tokens": 1369,
+    "output_tokens": 85,
+    "total_tokens": 1454,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0
+  },
+  "referenceCostUsd": 0.003588,
+  "result": {
+    "startsResetWatch": false,
+    "allowanceScope": "not_applicable",
+    "category": "unrelated",
+    "rationale": "サイバー防御向けモデル機能の紹介で、使用量リセットや付与、利用枠・有料プラン条件の変更を示す情報はありません。",
+    "confidence": 0.99,
+    "uncertainty": ""
+  },
+  "apiRequests": 1,
+  "apiCompletedAt": 1797886537160,
+  "elapsedMs": 4412,
+  "decidedAt": 1797886537160,
+  "detectedToDecisionMs": 8160
 }
