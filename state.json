@@ -2483,13 +2483,30 @@
         "notified": 0,
         "notification_status": "not_relevant",
         "detection_latency_seconds": 21
+      },
+      {
+        "id": "x:2135116346262430156",
+        "x_status_id": "2135116346262430156",
+        "canonical_url": "https://x.com/thsottiaux/status/2135116346262430156",
+        "fingerprint": "2cbc54267959b66139f0833bfc46445578077380a7259e47d3ae549b2e10019e",
+        "published_at": 1797886380,
+        "detected_at": 1797886529,
+        "text": "Big day for cyber defenders. We're bringing new frontier capabilities to Daybreak Blue & Red.",
+        "source": "fxtwitter",
+        "kind": "post",
+        "classification": "IRRELEVANT",
+        "reason": "no usage reset or material allowance signal",
+        "baseline": 0,
+        "notified": 0,
+        "notification_status": "not_relevant",
+        "detection_latency_seconds": 149
       }
     ],
     "source_health": [
       {
         "source": "fxtwitter",
         "state": "online",
-        "last_success_at": 1797885929,
+        "last_success_at": 1797886529,
         "last_failure_at": 1797883527,
         "offline_since": null,
         "failure_episodes": 1404,
@@ -2507,7 +2524,7 @@
       },
       {
         "key": "aiLiveQueue",
-        "value": "[]"
+        "value": "[{\"id\":\"x:2135116346262430156\",\"queuedAt\":1797886529,\"radar\":true}]"
       },
       {
         "key": "baselineAt",
@@ -2523,7 +2540,7 @@
       },
       {
         "key": "lastSuccess",
-        "value": "1797885929"
+        "value": "1797886529"
       },
       {
         "key": "radarPublishedId",
@@ -3344,6 +3361,12 @@
         "event_type": "post_analysis",
         "created_at": 1797879930,
         "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"Codex app was Feb 2 this year?!\"}}"
+      },
+      {
+        "id": "analysis:x:2135116346262430156",
+        "event_type": "post_analysis",
+        "created_at": 1797886529,
+        "details": "{\"related\":[{\"xStatusId\":\"2135114759423078503\",\"url\":\"https://x.com/OpenAI/status/2135114759423078503\",\"author\":\"OpenAI\",\"relation\":\"quote\",\"text\":\"Introducing GPT-6.2 Cyber—our best model for finding exploits, writing patches, and red teaming those fixes before release. Working with maintainers, we’ve also heard how important it is for everyone to use frontier models to fix bugs as fast as they’re found and reported. That’…\",\"provenance\":\"feed\"}],\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"Big day for cyber defenders.\"}}"
       },
       {
         "id": "notification:post:x:2131494304573215049",
@@ -4181,8 +4204,8 @@
   },
   "publicStatus": {
     "version": 1,
-    "lastRssSuccessAt": 1797885929,
-    "lastRssAttemptAt": 1797885929,
+    "lastRssSuccessAt": 1797886529,
+    "lastRssAttemptAt": 1797886529,
     "sourceState": "online",
     "error": null
   }
