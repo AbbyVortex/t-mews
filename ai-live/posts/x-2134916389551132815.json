@@ -1,9 +1,9 @@
 {
   "version": 1,
   "id": "x:2134916389551132815",
-  "status": "claimed",
+  "status": "decided",
   "createdAt": 1797839139,
-  "updatedAt": 1797839139,
+  "updatedAt": 1797839150,
   "model": "gpt-6.1-sol",
   "reasoning": "medium",
   "promptVersion": "tibo-live-20261127",
@@ -75,5 +75,29 @@
     "parentStatus": "not_applicable"
   },
   "inputHash": "afe9f2a7f7c9b7a381b814f83ff20645633aab655ba942c49804a069fed0bd1c",
-  "requestPreparedAt": 1797839146144
+  "requestPreparedAt": 1797839146144,
+  "apiStartedAt": 1797839147113,
+  "actualModel": "gpt-6.1-sol",
+  "responseStatus": "completed",
+  "usage": {
+    "input_tokens": 1373,
+    "output_tokens": 89,
+    "total_tokens": 1462,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0
+  },
+  "referenceCostUsd": 0.003636,
+  "result": {
+    "startsResetWatch": false,
+    "allowanceScope": "not_applicable",
+    "category": "unrelated",
+    "rationale": "需要増とインフラ全体のTPM処理能力増強についての報告。ユーザーの利用上限・有料プラン条件の変更やリセットの新情報はない。",
+    "confidence": 0.99,
+    "uncertainty": ""
+  },
+  "apiRequests": 1,
+  "apiCompletedAt": 1797839150880,
+  "elapsedMs": 4736,
+  "decidedAt": 1797839150880,
+  "detectedToDecisionMs": 11880
 }
