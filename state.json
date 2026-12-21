@@ -2449,13 +2449,47 @@
         "notified": 0,
         "notification_status": "not_relevant",
         "detection_latency_seconds": 817
+      },
+      {
+        "id": "x:2135089029066699053",
+        "x_status_id": "2135089029066699053",
+        "canonical_url": "https://x.com/thsottiaux/status/2135089029066699053",
+        "fingerprint": "76d155bf6dc0716724b2348cb79b6b5f3b4280abdf3edf3ccac0f95054973a9e",
+        "published_at": 1797879867,
+        "detected_at": 1797879930,
+        "text": "?!",
+        "source": "fxtwitter",
+        "kind": "post",
+        "classification": "IRRELEVANT",
+        "reason": "no usage reset or material allowance signal",
+        "baseline": 0,
+        "notified": 0,
+        "notification_status": "not_relevant",
+        "detection_latency_seconds": 63
+      },
+      {
+        "id": "x:2135089206490013913",
+        "x_status_id": "2135089206490013913",
+        "canonical_url": "https://x.com/thsottiaux/status/2135089206490013913",
+        "fingerprint": "26460c3c1d8591515017aeab2b840b2504a3f88d30c8d5fa950764f1824170a2",
+        "published_at": 1797879909,
+        "detected_at": 1797879930,
+        "text": "Codex app was Feb 2 this year?! @ajambrosino",
+        "source": "fxtwitter",
+        "kind": "post",
+        "classification": "IRRELEVANT",
+        "reason": "no usage reset or material allowance signal",
+        "baseline": 0,
+        "notified": 0,
+        "notification_status": "not_relevant",
+        "detection_latency_seconds": 21
       }
     ],
     "source_health": [
       {
         "source": "fxtwitter",
         "state": "online",
-        "last_success_at": 1797879334,
+        "last_success_at": 1797879930,
         "last_failure_at": 1797876928,
         "offline_since": null,
         "failure_episodes": 1402,
@@ -2473,7 +2507,7 @@
       },
       {
         "key": "aiLiveQueue",
-        "value": "[]"
+        "value": "[{\"id\":\"x:2135089029066699053\",\"queuedAt\":1797879930,\"radar\":true},{\"id\":\"x:2135089206490013913\",\"queuedAt\":1797879930,\"radar\":true}]"
       },
       {
         "key": "baselineAt",
@@ -2489,7 +2523,7 @@
       },
       {
         "key": "lastSuccess",
-        "value": "1797879334"
+        "value": "1797879930"
       },
       {
         "key": "radarPublishedId",
@@ -3298,6 +3332,18 @@
         "event_type": "post_analysis",
         "created_at": 1797840928,
         "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"@Justrandomsfuff No.\"}}"
+      },
+      {
+        "id": "analysis:x:2135089029066699053",
+        "event_type": "post_analysis",
+        "created_at": 1797879930,
+        "details": "{\"related\":[{\"xStatusId\":\"2134916389551132815\",\"url\":\"https://x.com/thsottiaux/status/2134916389551132815\",\"author\":\"thsottiaux\",\"relation\":\"quote\",\"text\":\"I’ve never seen demand grow as fast as it has for GPT-6.3 Astra. The infra teams are pulling off miracles to keep everything stable. I’ll share some graphs and stats later, but in a single week we added roughly as much TPM as all of ChatGPT was handling last July..\",\"provenance\":\"feed\",\"publishedAt\":1797838706}],\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"?!\"}}"
+      },
+      {
+        "id": "analysis:x:2135089206490013913",
+        "event_type": "post_analysis",
+        "created_at": 1797879930,
+        "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"Codex app was Feb 2 this year?!\"}}"
       },
       {
         "id": "notification:post:x:2131494304573215049",
@@ -4135,8 +4181,8 @@
   },
   "publicStatus": {
     "version": 1,
-    "lastRssSuccessAt": 1797879334,
-    "lastRssAttemptAt": 1797879334,
+    "lastRssSuccessAt": 1797879930,
+    "lastRssAttemptAt": 1797879930,
     "sourceState": "online",
     "error": null
   }
