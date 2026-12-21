@@ -1,9 +1,9 @@
 {
   "version": 1,
   "id": "x:2135089029066699053",
-  "status": "claimed",
+  "status": "decided",
   "createdAt": 1797879930,
-  "updatedAt": 1797879930,
+  "updatedAt": 1797879943,
   "model": "gpt-6.1-sol",
   "reasoning": "medium",
   "promptVersion": "tibo-live-20261127",
@@ -95,5 +95,29 @@
     "parentStatus": "not_applicable;quote:x:2134916389551132815=present"
   },
   "inputHash": "b796d0f1c2175080e0ce5cce5911a8f6ce2e7431848cb745ed287ffd971148be",
-  "requestPreparedAt": 1797879937628
+  "requestPreparedAt": 1797879937628,
+  "apiStartedAt": 1797879939772,
+  "actualModel": "gpt-6.1-sol",
+  "responseStatus": "completed",
+  "usage": {
+    "input_tokens": 1443,
+    "output_tokens": 90,
+    "total_tokens": 1533,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0
+  },
+  "referenceCostUsd": 0.003786,
+  "result": {
+    "startsResetWatch": false,
+    "allowanceScope": "not_applicable",
+    "category": "unrelated",
+    "rationale": "引用先は需要増とインフラの処理容量増強についての報告で、利用枠変更やリセットの告知ではない。「?!」にも新たな関連情報はない。",
+    "confidence": 0.99,
+    "uncertainty": ""
+  },
+  "apiRequests": 1,
+  "apiCompletedAt": 1797879943337,
+  "elapsedMs": 5710,
+  "decidedAt": 1797879943337,
+  "detectedToDecisionMs": 13337
 }
