@@ -2415,17 +2415,34 @@
         "notified": 0,
         "notification_status": "not_relevant",
         "detection_latency_seconds": 409
+      },
+      {
+        "id": "x:2134916389551132815",
+        "x_status_id": "2134916389551132815",
+        "canonical_url": "https://x.com/thsottiaux/status/2134916389551132815",
+        "fingerprint": "db33c06ec4b2221ee136ab779bbe770c794049b9e334bb6fa75579f9d4b7b300",
+        "published_at": 1797838706,
+        "detected_at": 1797839139,
+        "text": "I’ve never seen demand grow as fast as it has for GPT-6.3 Astra. The infra teams are pulling off miracles to keep everything stable.\n\nI’ll share some graphs and stats later, but in a single week we added roughly as much TPM as all of ChatGPT was handling last July..",
+        "source": "fxtwitter",
+        "kind": "post",
+        "classification": "IRRELEVANT",
+        "reason": "no usage reset or material allowance signal",
+        "baseline": 0,
+        "notified": 0,
+        "notification_status": "not_relevant",
+        "detection_latency_seconds": 433
       }
     ],
     "source_health": [
       {
         "source": "fxtwitter",
-        "state": "offline",
-        "last_success_at": 1797837932,
+        "state": "online",
+        "last_success_at": 1797839139,
         "last_failure_at": 1797838528,
-        "offline_since": 1797838528,
+        "offline_since": null,
         "failure_episodes": 1390,
-        "error": "http_404"
+        "error": null
       }
     ],
     "state": [
@@ -2439,7 +2456,7 @@
       },
       {
         "key": "aiLiveQueue",
-        "value": "[]"
+        "value": "[{\"id\":\"x:2134916389551132815\",\"queuedAt\":1797839139,\"radar\":true}]"
       },
       {
         "key": "baselineAt",
@@ -2455,11 +2472,7 @@
       },
       {
         "key": "lastSuccess",
-        "value": "1797837932"
-      },
-      {
-        "key": "outage",
-        "value": "1797838528"
+        "value": "1797839139"
       },
       {
         "key": "radarPublishedId",
@@ -3256,6 +3269,12 @@
         "event_type": "post_analysis",
         "created_at": 1797729932,
         "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"@chrisalbon 🤐\"}}"
+      },
+      {
+        "id": "analysis:x:2134916389551132815",
+        "event_type": "post_analysis",
+        "created_at": 1797839139,
+        "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"I’ve never seen demand grow as fast as it has for GPT-6.3 Astra.\"}}"
       },
       {
         "id": "notification:post:x:2131494304573215049",
@@ -4093,9 +4112,9 @@
   },
   "publicStatus": {
     "version": 1,
-    "lastRssSuccessAt": 1797837932,
-    "lastRssAttemptAt": 1797838528,
-    "sourceState": "offline",
-    "error": "http_404"
+    "lastRssSuccessAt": 1797839139,
+    "lastRssAttemptAt": 1797839139,
+    "sourceState": "online",
+    "error": null
   }
 }
