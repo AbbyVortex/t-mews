@@ -29,5 +29,27 @@
       "display": null
     }
   },
-  "queuedAt": 1797922530
+  "queuedAt": 1797922530,
+  "input": {
+    "author": "thsottiaux",
+    "id": "x:2135266551179694191",
+    "url": "https://x.com/thsottiaux/status/2135266551179694191",
+    "publishedAt": 1797922191,
+    "text": "@PENGYWAN It's a good tornado",
+    "related": [
+      {
+        "relation": "reply",
+        "id": "x:2135100581387833645",
+        "url": "https://x.com/PENGYWAN/status/2135100581387833645",
+        "text": "Pretty bold of Anthropic to launch their new models on the same day as my tornado video.\n\nAnyway, here's what Astra built from scratch in Blender.",
+        "author": "PENGYWAN",
+        "publishedAt": 1797882621,
+        "source": "fxtwitter-api-v2"
+      }
+    ],
+    "recentContext": [],
+    "parentStatus": "fetched"
+  },
+  "inputHash": "ffa345c4b1c42634f541f2741bf9075e284221c77902d765041d8d32ed380ee6",
+  "requestPreparedAt": 1797922540236
 }
