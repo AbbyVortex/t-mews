@@ -1,9 +1,9 @@
 {
   "version": 1,
   "id": "x:2135266551179694191",
-  "status": "claimed",
+  "status": "decided",
   "createdAt": 1797922530,
-  "updatedAt": 1797922530,
+  "updatedAt": 1797922548,
   "model": "gpt-6.1-sol",
   "reasoning": "medium",
   "promptVersion": "tibo-live-20261127",
@@ -51,5 +51,29 @@
     "parentStatus": "fetched"
   },
   "inputHash": "ffa345c4b1c42634f541f2741bf9075e284221c77902d765041d8d32ed380ee6",
-  "requestPreparedAt": 1797922540236
+  "requestPreparedAt": 1797922540236,
+  "apiStartedAt": 1797922543324,
+  "actualModel": "gpt-6.1-sol",
+  "responseStatus": "completed",
+  "usage": {
+    "input_tokens": 1256,
+    "output_tokens": 88,
+    "total_tokens": 1344,
+    "cached_tokens": 1082,
+    "reasoning_tokens": 0
+  },
+  "referenceCostUsd": 0.0013362,
+  "result": {
+    "startsResetWatch": false,
+    "allowanceScope": "not_applicable",
+    "category": "unrelated",
+    "rationale": "取得済みの親投稿はBlenderで制作した竜巻動画の話で、返信もその感想。利用枠・リセット・有料プランへの言及はない。",
+    "confidence": 0.99,
+    "uncertainty": ""
+  },
+  "apiRequests": 1,
+  "apiCompletedAt": 1797922548362,
+  "elapsedMs": 9610,
+  "decidedAt": 1797922548362,
+  "detectedToDecisionMs": 18362
 }
