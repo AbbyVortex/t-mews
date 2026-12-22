@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "id": "x:2135266551179694191",
+  "status": "claimed",
+  "createdAt": 1797922530,
+  "updatedAt": 1797922530,
+  "model": "gpt-6.1-sol",
+  "reasoning": "medium",
+  "promptVersion": "tibo-live-20261127",
+  "machine": {
+    "classification": "IRRELEVANT",
+    "notify": false,
+    "reason": "no usage reset or material allowance signal",
+    "allowanceScope": "unknown",
+    "evidence": "@PENGYWAN It's a good tornado"
+  },
+  "candidate": {
+    "id": "x:2135266551179694191",
+    "url": "https://x.com/thsottiaux/status/2135266551179694191",
+    "text": "@PENGYWAN It's a good tornado",
+    "related": [],
+    "publishedAt": 1797922191,
+    "kind": "reply",
+    "discoveredAt": 1797922530,
+    "recentContext": [],
+    "rule": {
+      "classification": "IRRELEVANT",
+      "notify": false,
+      "display": null
+    }
+  },
+  "queuedAt": 1797922530
+}
