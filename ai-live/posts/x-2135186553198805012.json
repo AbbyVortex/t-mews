@@ -38,5 +38,36 @@
       "display": null
     }
   },
-  "queuedAt": 1797903330
+  "queuedAt": 1797903330,
+  "input": {
+    "author": "thsottiaux",
+    "id": "x:2135186553198805012",
+    "url": "https://x.com/thsottiaux/status/2135186553198805012",
+    "publishedAt": 1797903118,
+    "text": "@jsnnsa unexpected",
+    "related": [
+      {
+        "relation": "reply",
+        "id": "x:2135103633641656421",
+        "url": "https://x.com/jsnnsa/status/2135103633641656421",
+        "text": "i’ve been testing opus 5.6\n\nif it had launched before astra, it would’ve been the best model in the world for 3d and games by a mile\n\nright now, astra seems just as good while being faster and cheaper\n\nclaude still has a clear edge if you’re running massive agent swarms",
+        "author": "jsnnsa",
+        "publishedAt": 1797883349,
+        "source": "fxtwitter-api-v2"
+      }
+    ],
+    "recentContext": [
+      {
+        "id": "x:2134162240869916889",
+        "url": "https://x.com/thsottiaux/status/2134162240869916889",
+        "text": "OK fine. Reset landing tomorrow by 4pm PST. Merry GPT-6.3 Astra.",
+        "publishedAt": 1797658903,
+        "author": "thsottiaux",
+        "source": "saved-history"
+      }
+    ],
+    "parentStatus": "fetched"
+  },
+  "inputHash": "f10331dbd34ec993327ea8e7f7d16124dfc989b0a327f2c74626dfda485aa2ef",
+  "requestPreparedAt": 1797903337953
 }
