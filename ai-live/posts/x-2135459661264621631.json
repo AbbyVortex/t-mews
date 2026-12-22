@@ -29,5 +29,27 @@
       "display": null
     }
   },
-  "queuedAt": 1797968732
+  "queuedAt": 1797968732,
+  "input": {
+    "author": "thsottiaux",
+    "id": "x:2135459661264621631",
+    "url": "https://x.com/thsottiaux/status/2135459661264621631",
+    "publishedAt": 1797968232,
+    "text": "@TimJayas You're special too",
+    "related": [
+      {
+        "relation": "reply",
+        "id": "x:2135270449328349257",
+        "url": "https://x.com/TimJayas/status/2135270449328349257",
+        "text": "no way even Tibo feels Opus 5.6 is better than GPT-6.3 Astra 😭",
+        "author": "TimJayas",
+        "publishedAt": 1797923121,
+        "source": "fxtwitter-api-v2"
+      }
+    ],
+    "recentContext": [],
+    "parentStatus": "fetched"
+  },
+  "inputHash": "ca197d4c623683987d2af722371e09b9244978592e179725e2528b2dafef42bb",
+  "requestPreparedAt": 1797968740349
 }
