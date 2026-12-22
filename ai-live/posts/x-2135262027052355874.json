@@ -1,9 +1,9 @@
 {
   "version": 1,
   "id": "x:2135262027052355874",
-  "status": "claimed",
+  "status": "decided",
   "createdAt": 1797921328,
-  "updatedAt": 1797921328,
+  "updatedAt": 1797921339,
   "model": "gpt-6.1-sol",
   "reasoning": "medium",
   "promptVersion": "tibo-live-20261127",
@@ -51,5 +51,29 @@
     "parentStatus": "fetched"
   },
   "inputHash": "75dae3e4ed010472b30603def943090039b25b4b0725b1b6721cea736abe32de",
-  "requestPreparedAt": 1797921334665
+  "requestPreparedAt": 1797921334665,
+  "apiStartedAt": 1797921335696,
+  "actualModel": "gpt-6.1-sol",
+  "responseStatus": "completed",
+  "usage": {
+    "input_tokens": 1315,
+    "output_tokens": 91,
+    "total_tokens": 1406,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0
+  },
+  "referenceCostUsd": 0.00354,
+  "result": {
+    "startsResetWatch": false,
+    "allowanceScope": "not_applicable",
+    "category": "unrelated",
+    "rationale": "大量のトークン予算を並列エージェントで使うという軽い返信。Codex/ChatGPTの利用枠、料金プラン変更、リセット付与の情報はない。",
+    "confidence": 0.99,
+    "uncertainty": ""
+  },
+  "apiRequests": 1,
+  "apiCompletedAt": 1797921339593,
+  "elapsedMs": 6085,
+  "decidedAt": 1797921339593,
+  "detectedToDecisionMs": 11593
 }
