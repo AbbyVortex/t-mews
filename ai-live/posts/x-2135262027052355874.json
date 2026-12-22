@@ -29,5 +29,27 @@
       "display": null
     }
   },
-  "queuedAt": 1797921328
+  "queuedAt": 1797921328,
+  "input": {
+    "author": "thsottiaux",
+    "id": "x:2135262027052355874",
+    "url": "https://x.com/thsottiaux/status/2135262027052355874",
+    "publishedAt": 1797921113,
+    "text": "@snowmaker Only one way to spend $100M/mo, you gotta swarm it",
+    "related": [
+      {
+        "relation": "reply",
+        "id": "x:2135253293211460017",
+        "url": "https://x.com/snowmaker/status/2135253293211460017",
+        "text": "Using Astra 6.3 and Opus 5.6 to build 3D worlds is the first time I have felt budget limited with AI.\n\nI'm lucky to have very generous token budgets from working at YC so I haven't felt this before, but now I know exactly how I'd spend $100M/mo in tokens.\n\nIf other people are similar, this is potentially a step function change in token usage.",
+        "author": "snowmaker",
+        "publishedAt": 1797919030,
+        "source": "fxtwitter-api-v2"
+      }
+    ],
+    "recentContext": [],
+    "parentStatus": "fetched"
+  },
+  "inputHash": "75dae3e4ed010472b30603def943090039b25b4b0725b1b6721cea736abe32de",
+  "requestPreparedAt": 1797921334665
 }
