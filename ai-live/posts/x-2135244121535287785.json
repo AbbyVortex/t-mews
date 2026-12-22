@@ -38,5 +38,36 @@
       "display": null
     }
   },
-  "queuedAt": 1797917732
+  "queuedAt": 1797917732,
+  "input": {
+    "author": "thsottiaux",
+    "id": "x:2135244121535287785",
+    "url": "https://x.com/thsottiaux/status/2135244121535287785",
+    "publishedAt": 1797916844,
+    "text": "@_jayyy18_13k I checked and we did not pay this man",
+    "related": [
+      {
+        "relation": "reply",
+        "id": "x:2135152793254346812",
+        "url": "https://x.com/_jayyy18_13k/status/2135152793254346812",
+        "text": "GPT-6.3 Astra > Claude Opus 5.6",
+        "author": "_jayyy18_13k",
+        "publishedAt": 1797895069,
+        "source": "fxtwitter-api-v2"
+      }
+    ],
+    "recentContext": [
+      {
+        "id": "x:2134162240869916889",
+        "url": "https://x.com/thsottiaux/status/2134162240869916889",
+        "text": "OK fine. Reset landing tomorrow by 4pm PST. Merry GPT-6.3 Astra.",
+        "publishedAt": 1797658903,
+        "author": "thsottiaux",
+        "source": "saved-history"
+      }
+    ],
+    "parentStatus": "fetched"
+  },
+  "inputHash": "552d7a9b3deaa9c0d902f86011af12bfea32be724756fce45db4ff2fc3ae46a8",
+  "requestPreparedAt": 1797917758695
 }
