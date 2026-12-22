@@ -1,9 +1,9 @@
 {
   "version": 1,
   "id": "x:2135188013458305415",
-  "status": "claimed",
+  "status": "decided",
   "createdAt": 1797903928,
-  "updatedAt": 1797903928,
+  "updatedAt": 1797903947,
   "model": "gpt-6.1-sol",
   "reasoning": "medium",
   "promptVersion": "tibo-live-20261127",
@@ -69,5 +69,29 @@
     "parentStatus": "fetched"
   },
   "inputHash": "cfe8f7ea6c52db58d646233d8ecc3f48f5b2dc77fbfb1d1764875104a95c00c8",
-  "requestPreparedAt": 1797903941758
+  "requestPreparedAt": 1797903941758,
+  "apiStartedAt": 1797903942943,
+  "actualModel": "gpt-6.1-sol",
+  "responseStatus": "completed",
+  "usage": {
+    "input_tokens": 1406,
+    "output_tokens": 89,
+    "total_tokens": 1495,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0
+  },
+  "referenceCostUsd": 0.003702,
+  "result": {
+    "startsResetWatch": false,
+    "allowanceScope": "not_applicable",
+    "category": "unrelated",
+    "rationale": "取得済みの返信先はモデルによる制作物の比較で、本人の返信もその内容への反応。利用枠、プラン変更、リセット付与の新情報はない。",
+    "confidence": 0.99,
+    "uncertainty": ""
+  },
+  "apiRequests": 1,
+  "apiCompletedAt": 1797903947315,
+  "elapsedMs": 6385,
+  "decidedAt": 1797903947315,
+  "detectedToDecisionMs": 19315
 }
