@@ -2636,13 +2636,30 @@
         "notified": 0,
         "notification_status": "not_relevant",
         "detection_latency_seconds": 789
+      },
+      {
+        "id": "x:2135262027052355874",
+        "x_status_id": "2135262027052355874",
+        "canonical_url": "https://x.com/thsottiaux/status/2135262027052355874",
+        "fingerprint": "aa4f08a16e8ca8b40d67d69319af2a5db24d50ffad14b6f5b9015a1965d3cae5",
+        "published_at": 1797921113,
+        "detected_at": 1797921328,
+        "text": "@snowmaker Only one way to spend $100M/mo, you gotta swarm it",
+        "source": "fxtwitter",
+        "kind": "reply",
+        "classification": "IRRELEVANT",
+        "reason": "no usage reset or material allowance signal",
+        "baseline": 0,
+        "notified": 0,
+        "notification_status": "not_relevant",
+        "detection_latency_seconds": 215
       }
     ],
     "source_health": [
       {
         "source": "fxtwitter",
         "state": "online",
-        "last_success_at": 1797920732,
+        "last_success_at": 1797921328,
         "last_failure_at": 1797919530,
         "offline_since": null,
         "failure_episodes": 1412,
@@ -2660,7 +2677,7 @@
       },
       {
         "key": "aiLiveQueue",
-        "value": "[]"
+        "value": "[{\"id\":\"x:2135262027052355874\",\"queuedAt\":1797921328,\"radar\":true}]"
       },
       {
         "key": "baselineAt",
@@ -2676,7 +2693,7 @@
       },
       {
         "key": "lastSuccess",
-        "value": "1797920732"
+        "value": "1797921328"
       },
       {
         "key": "radarPublishedId",
@@ -3553,6 +3570,12 @@
         "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"https://openai.com/index/introducing-gpt-6-2-cyber/\"}}"
       },
       {
+        "id": "analysis:x:2135262027052355874",
+        "event_type": "post_analysis",
+        "created_at": 1797921328,
+        "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"@snowmaker Only one way to spend $100M/mo, you gotta swarm it\"}}"
+      },
+      {
         "id": "notification:post:x:2131494304573215049",
         "event_type": "notification_sent",
         "created_at": 1797023992,
@@ -4388,8 +4411,8 @@
   },
   "publicStatus": {
     "version": 1,
-    "lastRssSuccessAt": 1797920732,
-    "lastRssAttemptAt": 1797920732,
+    "lastRssSuccessAt": 1797921328,
+    "lastRssAttemptAt": 1797921328,
     "sourceState": "online",
     "error": null
   }
