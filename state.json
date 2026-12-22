@@ -2534,13 +2534,30 @@
         "notified": 0,
         "notification_status": "not_relevant",
         "detection_latency_seconds": 212
+      },
+      {
+        "id": "x:2135188013458305415",
+        "x_status_id": "2135188013458305415",
+        "canonical_url": "https://x.com/thsottiaux/status/2135188013458305415",
+        "fingerprint": "7339f4af38c74a852ec98a3b9b2faeb9a48adcab659d4f422b9adda560f5fc66",
+        "published_at": 1797903466,
+        "detected_at": 1797903928,
+        "text": "@DaxiaZ92304 @threejs @OpenAI @claudeai This guy is driving the second car",
+        "source": "fxtwitter",
+        "kind": "reply",
+        "classification": "IRRELEVANT",
+        "reason": "no usage reset or material allowance signal",
+        "baseline": 0,
+        "notified": 0,
+        "notification_status": "not_relevant",
+        "detection_latency_seconds": 462
       }
     ],
     "source_health": [
       {
         "source": "fxtwitter",
         "state": "online",
-        "last_success_at": 1797903330,
+        "last_success_at": 1797903928,
         "last_failure_at": 1797900929,
         "offline_since": null,
         "failure_episodes": 1408,
@@ -2558,7 +2575,7 @@
       },
       {
         "key": "aiLiveQueue",
-        "value": "[]"
+        "value": "[{\"id\":\"x:2135188013458305415\",\"queuedAt\":1797903928,\"radar\":true}]"
       },
       {
         "key": "baselineAt",
@@ -2574,7 +2591,7 @@
       },
       {
         "key": "lastSuccess",
-        "value": "1797903330"
+        "value": "1797903928"
       },
       {
         "key": "radarPublishedId",
@@ -3415,6 +3432,12 @@
         "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"@jsnnsa unexpected\"}}"
       },
       {
+        "id": "analysis:x:2135188013458305415",
+        "event_type": "post_analysis",
+        "created_at": 1797903928,
+        "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"@DaxiaZ92304 @threejs @OpenAI @claudeai This guy is driving the second car\"}}"
+      },
+      {
         "id": "notification:post:x:2131494304573215049",
         "event_type": "notification_sent",
         "created_at": 1797023992,
@@ -4250,8 +4273,8 @@
   },
   "publicStatus": {
     "version": 1,
-    "lastRssSuccessAt": 1797903330,
-    "lastRssAttemptAt": 1797903330,
+    "lastRssSuccessAt": 1797903928,
+    "lastRssAttemptAt": 1797903928,
     "sourceState": "online",
     "error": null
   }
