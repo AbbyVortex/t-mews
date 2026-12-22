@@ -2551,17 +2551,102 @@
         "notified": 0,
         "notification_status": "not_relevant",
         "detection_latency_seconds": 462
+      },
+      {
+        "id": "x:2135243369303728155",
+        "x_status_id": "2135243369303728155",
+        "canonical_url": "https://x.com/thsottiaux/status/2135243369303728155",
+        "fingerprint": "f11c1994f8f2a5b0a8c8ce6c58c0452c1596f2491c240d500ca88dda18448950",
+        "published_at": 1797916664,
+        "detected_at": 1797917732,
+        "text": "@s_streichsbier Give us feedback, what needs to be better?",
+        "source": "fxtwitter",
+        "kind": "reply",
+        "classification": "IRRELEVANT",
+        "reason": "no usage reset or material allowance signal",
+        "baseline": 0,
+        "notified": 0,
+        "notification_status": "not_relevant",
+        "detection_latency_seconds": 1068
+      },
+      {
+        "id": "x:2135243751832363451",
+        "x_status_id": "2135243751832363451",
+        "canonical_url": "https://x.com/thsottiaux/status/2135243751832363451",
+        "fingerprint": "3198fa9003222508abcafde18c55535ad0d61277662d634814911b68a9973077",
+        "published_at": 1797916756,
+        "detected_at": 1797917732,
+        "text": "Daybreak users, what could we improve? Big or small.",
+        "source": "fxtwitter",
+        "kind": "post",
+        "classification": "IRRELEVANT",
+        "reason": "no usage reset or material allowance signal",
+        "baseline": 0,
+        "notified": 0,
+        "notification_status": "not_relevant",
+        "detection_latency_seconds": 976
+      },
+      {
+        "id": "x:2135243967897931967",
+        "x_status_id": "2135243967897931967",
+        "canonical_url": "https://x.com/thsottiaux/status/2135243967897931967",
+        "fingerprint": "6eb8444fe2cf7d9b242c6eb013474f14b7c57c36ad154db763ab6009f7a4b9f1",
+        "published_at": 1797916807,
+        "detected_at": 1797917732,
+        "text": "@wan73184085 What happened",
+        "source": "fxtwitter",
+        "kind": "reply",
+        "classification": "IRRELEVANT",
+        "reason": "no usage reset or material allowance signal",
+        "baseline": 0,
+        "notified": 0,
+        "notification_status": "not_relevant",
+        "detection_latency_seconds": 925
+      },
+      {
+        "id": "x:2135244121535287785",
+        "x_status_id": "2135244121535287785",
+        "canonical_url": "https://x.com/thsottiaux/status/2135244121535287785",
+        "fingerprint": "833265e3a72dd06ab3952519dd7f61bc0a57e34a06ed0bdd2d1f9a1ce5ef335b",
+        "published_at": 1797916844,
+        "detected_at": 1797917732,
+        "text": "@_jayyy18_13k I checked and we did not pay this man",
+        "source": "fxtwitter",
+        "kind": "reply",
+        "classification": "IRRELEVANT",
+        "reason": "no usage reset or material allowance signal",
+        "baseline": 0,
+        "notified": 0,
+        "notification_status": "not_relevant",
+        "detection_latency_seconds": 888
+      },
+      {
+        "id": "x:2135244540336316427",
+        "x_status_id": "2135244540336316427",
+        "canonical_url": "https://x.com/thsottiaux/status/2135244540336316427",
+        "fingerprint": "012149d3e583325d5a4848f5334519d55a0fd039bf85cb02aa8d755613cdd2f5",
+        "published_at": 1797916943,
+        "detected_at": 1797917732,
+        "text": "https://openai.com/index/introducing-gpt-6-2-cyber/",
+        "source": "fxtwitter",
+        "kind": "post",
+        "classification": "IRRELEVANT",
+        "reason": "no usage reset or material allowance signal",
+        "baseline": 0,
+        "notified": 0,
+        "notification_status": "not_relevant",
+        "detection_latency_seconds": 789
       }
     ],
     "source_health": [
       {
         "source": "fxtwitter",
-        "state": "offline",
-        "last_success_at": 1797915932,
+        "state": "online",
+        "last_success_at": 1797917732,
         "last_failure_at": 1797917129,
-        "offline_since": 1797916531,
+        "offline_since": null,
         "failure_episodes": 1411,
-        "error": "http_404"
+        "error": null
       }
     ],
     "state": [
@@ -2575,7 +2660,7 @@
       },
       {
         "key": "aiLiveQueue",
-        "value": "[]"
+        "value": "[{\"id\":\"x:2135243751832363451\",\"queuedAt\":1797917732,\"radar\":true},{\"id\":\"x:2135244540336316427\",\"queuedAt\":1797917732,\"radar\":true},{\"id\":\"x:2135244121535287785\",\"queuedAt\":1797917732,\"radar\":true},{\"id\":\"x:2135243967897931967\",\"queuedAt\":1797917732,\"radar\":true},{\"id\":\"x:2135243369303728155\",\"queuedAt\":1797917732,\"radar\":true}]"
       },
       {
         "key": "baselineAt",
@@ -2591,11 +2676,7 @@
       },
       {
         "key": "lastSuccess",
-        "value": "1797915932"
-      },
-      {
-        "key": "outage",
-        "value": "1797916531"
+        "value": "1797917732"
       },
       {
         "key": "radarPublishedId",
@@ -3442,6 +3523,36 @@
         "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"@DaxiaZ92304 @threejs @OpenAI @claudeai This guy is driving the second car\"}}"
       },
       {
+        "id": "analysis:x:2135243369303728155",
+        "event_type": "post_analysis",
+        "created_at": 1797917732,
+        "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"@s_streichsbier Give us feedback, what needs to be better?\"}}"
+      },
+      {
+        "id": "analysis:x:2135243751832363451",
+        "event_type": "post_analysis",
+        "created_at": 1797917732,
+        "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"Daybreak users, what could we improve?\"}}"
+      },
+      {
+        "id": "analysis:x:2135243967897931967",
+        "event_type": "post_analysis",
+        "created_at": 1797917732,
+        "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"@wan73184085 What happened\"}}"
+      },
+      {
+        "id": "analysis:x:2135244121535287785",
+        "event_type": "post_analysis",
+        "created_at": 1797917732,
+        "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"@_jayyy18_13k I checked and we did not pay this man\"}}"
+      },
+      {
+        "id": "analysis:x:2135244540336316427",
+        "event_type": "post_analysis",
+        "created_at": 1797917732,
+        "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"https://openai.com/index/introducing-gpt-6-2-cyber/\"}}"
+      },
+      {
         "id": "notification:post:x:2131494304573215049",
         "event_type": "notification_sent",
         "created_at": 1797023992,
@@ -4277,9 +4388,9 @@
   },
   "publicStatus": {
     "version": 1,
-    "lastRssSuccessAt": 1797915932,
-    "lastRssAttemptAt": 1797917129,
-    "sourceState": "offline",
-    "error": "http_404"
+    "lastRssSuccessAt": 1797917732,
+    "lastRssAttemptAt": 1797917732,
+    "sourceState": "online",
+    "error": null
   }
 }
