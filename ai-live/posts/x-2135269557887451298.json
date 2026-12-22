@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "id": "x:2135269557887451298",
+  "status": "claimed",
+  "createdAt": 1797923137,
+  "updatedAt": 1797923137,
+  "model": "gpt-6.1-sol",
+  "reasoning": "medium",
+  "promptVersion": "tibo-live-20261127",
+  "machine": {
+    "classification": "IRRELEVANT",
+    "notify": false,
+    "reason": "no usage reset or material allowance signal",
+    "allowanceScope": "unknown",
+    "evidence": "@niodev_ Just you, you're special"
+  },
+  "candidate": {
+    "id": "x:2135269557887451298",
+    "url": "https://x.com/thsottiaux/status/2135269557887451298",
+    "text": "@niodev_ Just you, you're special",
+    "related": [],
+    "publishedAt": 1797922908,
+    "kind": "reply",
+    "discoveredAt": 1797923137,
+    "recentContext": [],
+    "rule": {
+      "classification": "IRRELEVANT",
+      "notify": false,
+      "display": null
+    }
+  },
+  "queuedAt": 1797923137
+}
