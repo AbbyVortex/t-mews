@@ -2653,13 +2653,30 @@
         "notified": 0,
         "notification_status": "not_relevant",
         "detection_latency_seconds": 215
+      },
+      {
+        "id": "x:2135264206672781354",
+        "x_status_id": "2135264206672781354",
+        "canonical_url": "https://x.com/thsottiaux/status/2135264206672781354",
+        "fingerprint": "0de268fa5870d88228e882b490eece464a91b90a5ad4392f9c04664678b869e4",
+        "published_at": 1797921632,
+        "detected_at": 1797921937,
+        "text": "@josusanmartin This tweet went almost as viral as GPT-6.3 Astra",
+        "source": "fxtwitter",
+        "kind": "reply",
+        "classification": "IRRELEVANT",
+        "reason": "no usage reset or material allowance signal",
+        "baseline": 0,
+        "notified": 0,
+        "notification_status": "not_relevant",
+        "detection_latency_seconds": 305
       }
     ],
     "source_health": [
       {
         "source": "fxtwitter",
         "state": "online",
-        "last_success_at": 1797921328,
+        "last_success_at": 1797921937,
         "last_failure_at": 1797919530,
         "offline_since": null,
         "failure_episodes": 1412,
@@ -2677,7 +2694,7 @@
       },
       {
         "key": "aiLiveQueue",
-        "value": "[]"
+        "value": "[{\"id\":\"x:2135264206672781354\",\"queuedAt\":1797921937,\"radar\":true}]"
       },
       {
         "key": "baselineAt",
@@ -2693,7 +2710,7 @@
       },
       {
         "key": "lastSuccess",
-        "value": "1797921328"
+        "value": "1797921937"
       },
       {
         "key": "radarPublishedId",
@@ -3576,6 +3593,12 @@
         "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"@snowmaker Only one way to spend $100M/mo, you gotta swarm it\"}}"
       },
       {
+        "id": "analysis:x:2135264206672781354",
+        "event_type": "post_analysis",
+        "created_at": 1797921937,
+        "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"@josusanmartin This tweet went almost as viral as GPT-6.3 Astra\"}}"
+      },
+      {
         "id": "notification:post:x:2131494304573215049",
         "event_type": "notification_sent",
         "created_at": 1797023992,
@@ -4411,8 +4434,8 @@
   },
   "publicStatus": {
     "version": 1,
-    "lastRssSuccessAt": 1797921328,
-    "lastRssAttemptAt": 1797921328,
+    "lastRssSuccessAt": 1797921937,
+    "lastRssAttemptAt": 1797921937,
     "sourceState": "online",
     "error": null
   }
