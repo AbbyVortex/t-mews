@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "id": "x:2135244540336316427",
+  "status": "claimed",
+  "createdAt": 1797917732,
+  "updatedAt": 1797917732,
+  "model": "gpt-6.1-sol",
+  "reasoning": "medium",
+  "promptVersion": "tibo-live-20261127",
+  "machine": {
+    "classification": "IRRELEVANT",
+    "notify": false,
+    "reason": "no usage reset or material allowance signal",
+    "allowanceScope": "unknown",
+    "evidence": "https://openai.com/index/introducing-gpt-6-2-cyber/"
+  },
+  "candidate": {
+    "id": "x:2135244540336316427",
+    "url": "https://x.com/thsottiaux/status/2135244540336316427",
+    "text": "https://openai.com/index/introducing-gpt-6-2-cyber/",
+    "related": [],
+    "publishedAt": 1797916943,
+    "kind": "post",
+    "discoveredAt": 1797917732,
+    "recentContext": [
+      {
+        "id": "x:2134162240869916889",
+        "url": "https://x.com/thsottiaux/status/2134162240869916889",
+        "text": "OK fine. Reset landing tomorrow by 4pm PST. Merry GPT-6.3 Astra.",
+        "publishedAt": 1797658903,
+        "author": "thsottiaux",
+        "source": "saved-history"
+      }
+    ],
+    "rule": {
+      "classification": "IRRELEVANT",
+      "notify": false,
+      "display": null
+    }
+  },
+  "queuedAt": 1797917732
+}
