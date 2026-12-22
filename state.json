@@ -2500,13 +2500,47 @@
         "notified": 0,
         "notification_status": "not_relevant",
         "detection_latency_seconds": 149
+      },
+      {
+        "id": "x:2135185860178116978",
+        "x_status_id": "2135185860178116978",
+        "canonical_url": "https://x.com/thsottiaux/status/2135185860178116978",
+        "fingerprint": "880d71f56010ff2547ea4d851559e229acfe214163232a74d0150c6b2e6b5a22",
+        "published_at": 1797902953,
+        "detected_at": 1797903330,
+        "text": "@kloss_xyz Keep trolling, we'll keep shipping",
+        "source": "fxtwitter",
+        "kind": "reply",
+        "classification": "IRRELEVANT",
+        "reason": "no usage reset or material allowance signal",
+        "baseline": 0,
+        "notified": 0,
+        "notification_status": "not_relevant",
+        "detection_latency_seconds": 377
+      },
+      {
+        "id": "x:2135186553198805012",
+        "x_status_id": "2135186553198805012",
+        "canonical_url": "https://x.com/thsottiaux/status/2135186553198805012",
+        "fingerprint": "bbacb68921f725517a6142ff9c76ac609b1e8f0e7640bb781b683c248c8a072d",
+        "published_at": 1797903118,
+        "detected_at": 1797903330,
+        "text": "@jsnnsa unexpected",
+        "source": "fxtwitter",
+        "kind": "reply",
+        "classification": "IRRELEVANT",
+        "reason": "no usage reset or material allowance signal",
+        "baseline": 0,
+        "notified": 0,
+        "notification_status": "not_relevant",
+        "detection_latency_seconds": 212
       }
     ],
     "source_health": [
       {
         "source": "fxtwitter",
         "state": "online",
-        "last_success_at": 1797902138,
+        "last_success_at": 1797903330,
         "last_failure_at": 1797900929,
         "offline_since": null,
         "failure_episodes": 1408,
@@ -2524,7 +2558,7 @@
       },
       {
         "key": "aiLiveQueue",
-        "value": "[]"
+        "value": "[{\"id\":\"x:2135186553198805012\",\"queuedAt\":1797903330,\"radar\":true},{\"id\":\"x:2135185860178116978\",\"queuedAt\":1797903330,\"radar\":true}]"
       },
       {
         "key": "baselineAt",
@@ -2540,7 +2574,7 @@
       },
       {
         "key": "lastSuccess",
-        "value": "1797902138"
+        "value": "1797903330"
       },
       {
         "key": "radarPublishedId",
@@ -3367,6 +3401,18 @@
         "event_type": "post_analysis",
         "created_at": 1797886529,
         "details": "{\"related\":[{\"xStatusId\":\"2135114759423078503\",\"url\":\"https://x.com/OpenAI/status/2135114759423078503\",\"author\":\"OpenAI\",\"relation\":\"quote\",\"text\":\"Introducing GPT-6.2 Cyber—our best model for finding exploits, writing patches, and red teaming those fixes before release. Working with maintainers, we’ve also heard how important it is for everyone to use frontier models to fix bugs as fast as they’re found and reported. That’…\",\"provenance\":\"feed\"}],\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"Big day for cyber defenders.\"}}"
+      },
+      {
+        "id": "analysis:x:2135185860178116978",
+        "event_type": "post_analysis",
+        "created_at": 1797903330,
+        "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"@kloss_xyz Keep trolling, we'll keep shipping\"}}"
+      },
+      {
+        "id": "analysis:x:2135186553198805012",
+        "event_type": "post_analysis",
+        "created_at": 1797903330,
+        "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"@jsnnsa unexpected\"}}"
       },
       {
         "id": "notification:post:x:2131494304573215049",
@@ -4204,8 +4250,8 @@
   },
   "publicStatus": {
     "version": 1,
-    "lastRssSuccessAt": 1797902138,
-    "lastRssAttemptAt": 1797902138,
+    "lastRssSuccessAt": 1797903330,
+    "lastRssAttemptAt": 1797903330,
     "sourceState": "online",
     "error": null
   }
