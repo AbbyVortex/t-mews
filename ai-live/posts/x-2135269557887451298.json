@@ -29,5 +29,27 @@
       "display": null
     }
   },
-  "queuedAt": 1797923137
+  "queuedAt": 1797923137,
+  "input": {
+    "author": "thsottiaux",
+    "id": "x:2135269557887451298",
+    "url": "https://x.com/thsottiaux/status/2135269557887451298",
+    "publishedAt": 1797922908,
+    "text": "@niodev_ Just you, you're special",
+    "related": [
+      {
+        "relation": "reply",
+        "id": "x:2135226752117223819",
+        "url": "https://x.com/niodev_/status/2135226752117223819",
+        "text": "just me or Astra 6.3 feels much better than opus 5.6?",
+        "author": "niodev_",
+        "publishedAt": 1797912702,
+        "source": "fxtwitter-api-v2"
+      }
+    ],
+    "recentContext": [],
+    "parentStatus": "fetched"
+  },
+  "inputHash": "d9dcf6ebe5ce828e8ed140ba7a12eeef76deefddb0be3f5a0705d72d8ae58e0d",
+  "requestPreparedAt": 1797923143074
 }
