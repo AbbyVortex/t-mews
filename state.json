@@ -2636,13 +2636,30 @@
         "notified": 0,
         "notification_status": "not_relevant",
         "detection_latency_seconds": 229
+      },
+      {
+        "id": "x:2135459661264621631",
+        "x_status_id": "2135459661264621631",
+        "canonical_url": "https://x.com/thsottiaux/status/2135459661264621631",
+        "fingerprint": "d22e1bf4e3d0cd4d40980eb562cbc28d397006003de6ce8fd02310d9fafc3081",
+        "published_at": 1797968232,
+        "detected_at": 1797968732,
+        "text": "@TimJayas You're special too",
+        "source": "fxtwitter",
+        "kind": "reply",
+        "classification": "IRRELEVANT",
+        "reason": "no usage reset or material allowance signal",
+        "baseline": 0,
+        "notified": 0,
+        "notification_status": "not_relevant",
+        "detection_latency_seconds": 500
       }
     ],
     "source_health": [
       {
         "source": "fxtwitter",
         "state": "online",
-        "last_success_at": 1797968127,
+        "last_success_at": 1797968732,
         "last_failure_at": 1797963932,
         "offline_since": null,
         "failure_episodes": 1420,
@@ -2660,7 +2677,7 @@
       },
       {
         "key": "aiLiveQueue",
-        "value": "[]"
+        "value": "[{\"id\":\"x:2135459661264621631\",\"queuedAt\":1797968732,\"radar\":true}]"
       },
       {
         "key": "baselineAt",
@@ -2676,7 +2693,7 @@
       },
       {
         "key": "lastSuccess",
-        "value": "1797968127"
+        "value": "1797968732"
       },
       {
         "key": "radarPublishedId",
@@ -3571,6 +3588,12 @@
         "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"@niodev_ Just you, you're special\"}}"
       },
       {
+        "id": "analysis:x:2135459661264621631",
+        "event_type": "post_analysis",
+        "created_at": 1797968732,
+        "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"@TimJayas You're special too\"}}"
+      },
+      {
         "id": "notification:post:x:2131494304573215049",
         "event_type": "notification_sent",
         "created_at": 1797023992,
@@ -4406,8 +4429,8 @@
   },
   "publicStatus": {
     "version": 1,
-    "lastRssSuccessAt": 1797968127,
-    "lastRssAttemptAt": 1797968127,
+    "lastRssSuccessAt": 1797968732,
+    "lastRssAttemptAt": 1797968732,
     "sourceState": "online",
     "error": null
   }
