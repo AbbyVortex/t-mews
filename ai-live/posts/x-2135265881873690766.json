@@ -29,5 +29,17 @@
       "display": null
     }
   },
-  "queuedAt": 1797922530
+  "queuedAt": 1797922530,
+  "input": {
+    "author": "thsottiaux",
+    "id": "x:2135265881873690766",
+    "url": "https://x.com/thsottiaux/status/2135265881873690766",
+    "publishedAt": 1797922032,
+    "text": "Agree 6.3 Astra did a good job here, but there is a big difference that I want to highlight. It is *much* easier to recreate than to do something from scratch.\n\nThe first example is generated entirely from nothing, just through the imagination of GPT-Ada. The second one is a reproduction, a bit like decalcomania. It is much easier, yet it still looks worse.",
+    "related": [],
+    "recentContext": [],
+    "parentStatus": "not_applicable"
+  },
+  "inputHash": "646a0523807e70fc983354fa063498df5616e031e97b9b36abacd186e0a0ba8b",
+  "requestPreparedAt": 1797922537146
 }
