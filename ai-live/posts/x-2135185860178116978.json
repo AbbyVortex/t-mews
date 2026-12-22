@@ -1,9 +1,9 @@
 {
   "version": 1,
   "id": "x:2135185860178116978",
-  "status": "claimed",
+  "status": "decided",
   "createdAt": 1797903330,
-  "updatedAt": 1797903330,
+  "updatedAt": 1797903341,
   "model": "gpt-6.1-sol",
   "reasoning": "medium",
   "promptVersion": "tibo-live-20261127",
@@ -69,5 +69,29 @@
     "parentStatus": "fetched"
   },
   "inputHash": "04a8560919b598d42c9eea4d41b62218f2eb4d7267467b4320a19cc5af872837",
-  "requestPreparedAt": 1797903336995
+  "requestPreparedAt": 1797903336995,
+  "apiStartedAt": 1797903338035,
+  "actualModel": "gpt-6.1-sol",
+  "responseStatus": "completed",
+  "usage": {
+    "input_tokens": 1360,
+    "output_tokens": 89,
+    "total_tokens": 1449,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0
+  },
+  "referenceCostUsd": 0.00361,
+  "result": {
+    "startsResetWatch": false,
+    "allowanceScope": "not_applicable",
+    "category": "unrelated",
+    "rationale": "取得済みの返信先はモデルの品質改善と批判への対応についての投稿です。本人の返信にもリセット付与や利用枠・有料プラン変更の情報はありません。",
+    "confidence": 0.99,
+    "uncertainty": ""
+  },
+  "apiRequests": 1,
+  "apiCompletedAt": 1797903341803,
+  "elapsedMs": 5931,
+  "decidedAt": 1797903341803,
+  "detectedToDecisionMs": 11803
 }
