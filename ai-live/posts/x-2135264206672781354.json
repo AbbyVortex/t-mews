@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "id": "x:2135264206672781354",
+  "status": "claimed",
+  "createdAt": 1797921937,
+  "updatedAt": 1797921937,
+  "model": "gpt-6.1-sol",
+  "reasoning": "medium",
+  "promptVersion": "tibo-live-20261127",
+  "machine": {
+    "classification": "IRRELEVANT",
+    "notify": false,
+    "reason": "no usage reset or material allowance signal",
+    "allowanceScope": "unknown",
+    "evidence": "@josusanmartin This tweet went almost as viral as GPT-6.3 Astra"
+  },
+  "candidate": {
+    "id": "x:2135264206672781354",
+    "url": "https://x.com/thsottiaux/status/2135264206672781354",
+    "text": "@josusanmartin This tweet went almost as viral as GPT-6.3 Astra",
+    "related": [],
+    "publishedAt": 1797921632,
+    "kind": "reply",
+    "discoveredAt": 1797921937,
+    "recentContext": [],
+    "rule": {
+      "classification": "IRRELEVANT",
+      "notify": false,
+      "display": null
+    }
+  },
+  "queuedAt": 1797921937
+}
