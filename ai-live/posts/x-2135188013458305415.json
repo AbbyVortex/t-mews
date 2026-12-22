@@ -38,5 +38,36 @@
       "display": null
     }
   },
-  "queuedAt": 1797903928
+  "queuedAt": 1797903928,
+  "input": {
+    "author": "thsottiaux",
+    "id": "x:2135188013458305415",
+    "url": "https://x.com/thsottiaux/status/2135188013458305415",
+    "publishedAt": 1797903466,
+    "text": "@DaxiaZ92304 @threejs @OpenAI @claudeai This guy is driving the second car",
+    "related": [
+      {
+        "relation": "reply",
+        "id": "x:2135156057303650538",
+        "url": "https://x.com/DaxiaZ92304/status/2135156057303650538",
+        "text": "今天绝对是 OpenAI 的至暗之日。\n\n刚发了个不公开的 Ada 模型，转头就被 Opus 5.6 狙击了。\n\n上：GPT Ada（Blender）\n下：Opus 5.6（three.js）\n\n下面这个是照着上面复刻的，opus5.6使用three.js一遍出",
+        "author": "DaxiaZ92304",
+        "publishedAt": 1797895847,
+        "source": "fxtwitter-api-v2"
+      }
+    ],
+    "recentContext": [
+      {
+        "id": "x:2134162240869916889",
+        "url": "https://x.com/thsottiaux/status/2134162240869916889",
+        "text": "OK fine. Reset landing tomorrow by 4pm PST. Merry GPT-6.3 Astra.",
+        "publishedAt": 1797658903,
+        "author": "thsottiaux",
+        "source": "saved-history"
+      }
+    ],
+    "parentStatus": "fetched"
+  },
+  "inputHash": "cfe8f7ea6c52db58d646233d8ecc3f48f5b2dc77fbfb1d1764875104a95c00c8",
+  "requestPreparedAt": 1797903941758
 }
