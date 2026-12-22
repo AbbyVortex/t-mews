@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "id": "x:2135265881873690766",
+  "status": "claimed",
+  "createdAt": 1797922530,
+  "updatedAt": 1797922530,
+  "model": "gpt-6.1-sol",
+  "reasoning": "medium",
+  "promptVersion": "tibo-live-20261127",
+  "machine": {
+    "classification": "IRRELEVANT",
+    "notify": false,
+    "reason": "no usage reset or material allowance signal",
+    "allowanceScope": "unknown",
+    "evidence": "Agree 6.3 Astra did a good job here, but there is a big difference that I want to highlight."
+  },
+  "candidate": {
+    "id": "x:2135265881873690766",
+    "url": "https://x.com/thsottiaux/status/2135265881873690766",
+    "text": "Agree 6.3 Astra did a good job here, but there is a big difference that I want to highlight. It is *much* easier to recreate than to do something from scratch.\n\nThe first example is generated entirely from nothing, just through the imagination of GPT-Ada. The second one is a reproduction, a bit like decalcomania. It is much easier, yet it still looks worse.",
+    "related": [],
+    "publishedAt": 1797922032,
+    "kind": "post",
+    "discoveredAt": 1797922530,
+    "recentContext": [],
+    "rule": {
+      "classification": "IRRELEVANT",
+      "notify": false,
+      "display": null
+    }
+  },
+  "queuedAt": 1797922530
+}
