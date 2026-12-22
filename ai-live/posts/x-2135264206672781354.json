@@ -29,5 +29,27 @@
       "display": null
     }
   },
-  "queuedAt": 1797921937
+  "queuedAt": 1797921937,
+  "input": {
+    "author": "thsottiaux",
+    "id": "x:2135264206672781354",
+    "url": "https://x.com/thsottiaux/status/2135264206672781354",
+    "publishedAt": 1797921632,
+    "text": "@josusanmartin This tweet went almost as viral as GPT-6.3 Astra",
+    "related": [
+      {
+        "relation": "reply",
+        "id": "x:2135097955418034198",
+        "url": "https://x.com/josusanmartin/status/2135097955418034198",
+        "text": "First rule of any AI lab is to never label your y-axis.",
+        "author": "josusanmartin",
+        "publishedAt": 1797881995,
+        "source": "fxtwitter-api-v2"
+      }
+    ],
+    "recentContext": [],
+    "parentStatus": "fetched"
+  },
+  "inputHash": "bcbe28d5693a240cab95a24ecfef1a2e61932b4a2fb38059aaea8447830d5d46",
+  "requestPreparedAt": 1797921944539
 }
