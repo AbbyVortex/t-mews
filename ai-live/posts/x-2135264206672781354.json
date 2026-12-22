@@ -1,9 +1,9 @@
 {
   "version": 1,
   "id": "x:2135264206672781354",
-  "status": "claimed",
+  "status": "decided",
   "createdAt": 1797921937,
-  "updatedAt": 1797921937,
+  "updatedAt": 1797921949,
   "model": "gpt-6.1-sol",
   "reasoning": "medium",
   "promptVersion": "tibo-live-20261127",
@@ -51,5 +51,29 @@
     "parentStatus": "fetched"
   },
   "inputHash": "bcbe28d5693a240cab95a24ecfef1a2e61932b4a2fb38059aaea8447830d5d46",
-  "requestPreparedAt": 1797921944539
+  "requestPreparedAt": 1797921944539,
+  "apiStartedAt": 1797921945557,
+  "actualModel": "gpt-6.1-sol",
+  "responseStatus": "completed",
+  "usage": {
+    "input_tokens": 1248,
+    "output_tokens": 93,
+    "total_tokens": 1341,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0
+  },
+  "referenceCostUsd": 0.003426,
+  "result": {
+    "startsResetWatch": false,
+    "allowanceScope": "not_applicable",
+    "category": "unrelated",
+    "rationale": "グラフの縦軸表記に関する投稿への、拡散度をめぐる冗談です。利用枠・リセット付与・有料プラン変更の情報はありません。",
+    "confidence": 0.99,
+    "uncertainty": ""
+  },
+  "apiRequests": 1,
+  "apiCompletedAt": 1797921949655,
+  "elapsedMs": 6044,
+  "decidedAt": 1797921949655,
+  "detectedToDecisionMs": 12655
 }
