@@ -29,5 +29,27 @@
       "display": null
     }
   },
-  "queuedAt": 1797922530
+  "queuedAt": 1797922530,
+  "input": {
+    "author": "thsottiaux",
+    "id": "x:2135267190563590246",
+    "url": "https://x.com/thsottiaux/status/2135267190563590246",
+    "publishedAt": 1797922344,
+    "text": "@onuro Cmn, Astra 6.2 was not that bad",
+    "related": [
+      {
+        "relation": "reply",
+        "id": "x:2135132456718082222",
+        "url": "https://x.com/onuro/status/2135132456718082222",
+        "text": "My experience with Opus 5.6 so far:\n\n1- It has Astra 6.2 awfulness vibes in terms of communicating w the model. \n\n2- Opus 5.6 Max mode is painfully slow and I don't know what it's doing for hours sometimes while consuming insane amount of tokens. \n\n3- While it's phenomenal in terms of tasks in creativity, it's not as good an all-round model like Astra 6.3.\n\nOne good thing: This is the second time a top #3 frontier models having regressions, meaning human control becomes more and more valuable.",
+        "author": "onuro",
+        "publishedAt": 1797890221,
+        "source": "fxtwitter-api-v2"
+      }
+    ],
+    "recentContext": [],
+    "parentStatus": "fetched"
+  },
+  "inputHash": "3b4e33511592e86508ee800538c9d89f2105d739b98be7077e2c37b6ff087c77",
+  "requestPreparedAt": 1797922539913
 }
