@@ -1,9 +1,9 @@
 {
   "version": 1,
   "id": "x:2135186553198805012",
-  "status": "claimed",
+  "status": "decided",
   "createdAt": 1797903330,
-  "updatedAt": 1797903330,
+  "updatedAt": 1797903346,
   "model": "gpt-6.1-sol",
   "reasoning": "medium",
   "promptVersion": "tibo-live-20261127",
@@ -69,5 +69,29 @@
     "parentStatus": "fetched"
   },
   "inputHash": "f10331dbd34ec993327ea8e7f7d16124dfc989b0a327f2c74626dfda485aa2ef",
-  "requestPreparedAt": 1797903337953
+  "requestPreparedAt": 1797903337953,
+  "apiStartedAt": 1797903339449,
+  "actualModel": "gpt-6.1-sol",
+  "responseStatus": "completed",
+  "usage": {
+    "input_tokens": 1364,
+    "output_tokens": 86,
+    "total_tokens": 1450,
+    "cached_tokens": 1082,
+    "reasoning_tokens": 0
+  },
+  "referenceCostUsd": 0.0015322,
+  "result": {
+    "startsResetWatch": false,
+    "allowanceScope": "not_applicable",
+    "category": "unrelated",
+    "rationale": "取得済みの返信先はモデルの性能・速度・価格の比較で、「unexpected」はその反応。利用枠やリセット付与、プラン変更の情報ではない。",
+    "confidence": 0.99,
+    "uncertainty": ""
+  },
+  "apiRequests": 1,
+  "apiCompletedAt": 1797903346538,
+  "elapsedMs": 9583,
+  "decidedAt": 1797903346538,
+  "detectedToDecisionMs": 16538
 }
