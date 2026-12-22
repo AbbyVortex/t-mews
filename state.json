@@ -2670,13 +2670,64 @@
         "notified": 0,
         "notification_status": "not_relevant",
         "detection_latency_seconds": 305
+      },
+      {
+        "id": "x:2135265881873690766",
+        "x_status_id": "2135265881873690766",
+        "canonical_url": "https://x.com/thsottiaux/status/2135265881873690766",
+        "fingerprint": "4cd6e073094c6a12f6bd9b2ed6b221efa78846b5e0587abef7402bfa27956e52",
+        "published_at": 1797922032,
+        "detected_at": 1797922530,
+        "text": "Agree 6.3 Astra did a good job here, but there is a big difference that I want to highlight. It is *much* easier to recreate than to do something from scratch.\n\nThe first example is generated entirely from nothing, just through the imagination of GPT-Ada. The second one is a reproduction, a bit like decalcomania. It is much easier, yet it still looks worse.",
+        "source": "fxtwitter",
+        "kind": "post",
+        "classification": "IRRELEVANT",
+        "reason": "no usage reset or material allowance signal",
+        "baseline": 0,
+        "notified": 0,
+        "notification_status": "not_relevant",
+        "detection_latency_seconds": 498
+      },
+      {
+        "id": "x:2135266551179694191",
+        "x_status_id": "2135266551179694191",
+        "canonical_url": "https://x.com/thsottiaux/status/2135266551179694191",
+        "fingerprint": "67755681e270e843c793643320f6fb51222c1c92d6429be575219d5a41753048",
+        "published_at": 1797922191,
+        "detected_at": 1797922530,
+        "text": "@PENGYWAN It's a good tornado",
+        "source": "fxtwitter",
+        "kind": "reply",
+        "classification": "IRRELEVANT",
+        "reason": "no usage reset or material allowance signal",
+        "baseline": 0,
+        "notified": 0,
+        "notification_status": "not_relevant",
+        "detection_latency_seconds": 339
+      },
+      {
+        "id": "x:2135267190563590246",
+        "x_status_id": "2135267190563590246",
+        "canonical_url": "https://x.com/thsottiaux/status/2135267190563590246",
+        "fingerprint": "610855206a2680a84d0af3797c103ce872e75936fb3d188ccaa15a24e8cd4dbe",
+        "published_at": 1797922344,
+        "detected_at": 1797922530,
+        "text": "@onuro Cmn, Astra 6.2 was not that bad",
+        "source": "fxtwitter",
+        "kind": "reply",
+        "classification": "IRRELEVANT",
+        "reason": "no usage reset or material allowance signal",
+        "baseline": 0,
+        "notified": 0,
+        "notification_status": "not_relevant",
+        "detection_latency_seconds": 186
       }
     ],
     "source_health": [
       {
         "source": "fxtwitter",
         "state": "online",
-        "last_success_at": 1797921937,
+        "last_success_at": 1797922530,
         "last_failure_at": 1797919530,
         "offline_since": null,
         "failure_episodes": 1412,
@@ -2694,7 +2745,7 @@
       },
       {
         "key": "aiLiveQueue",
-        "value": "[]"
+        "value": "[{\"id\":\"x:2135267190563590246\",\"queuedAt\":1797922530,\"radar\":true},{\"id\":\"x:2135266551179694191\",\"queuedAt\":1797922530,\"radar\":true},{\"id\":\"x:2135265881873690766\",\"queuedAt\":1797922530,\"radar\":true}]"
       },
       {
         "key": "baselineAt",
@@ -2710,7 +2761,7 @@
       },
       {
         "key": "lastSuccess",
-        "value": "1797921937"
+        "value": "1797922530"
       },
       {
         "key": "radarPublishedId",
@@ -3599,6 +3650,24 @@
         "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"@josusanmartin This tweet went almost as viral as GPT-6.3 Astra\"}}"
       },
       {
+        "id": "analysis:x:2135265881873690766",
+        "event_type": "post_analysis",
+        "created_at": 1797922530,
+        "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"Agree 6.3 Astra did a good job here, but there is a big difference that I want to highlight.\"}}"
+      },
+      {
+        "id": "analysis:x:2135266551179694191",
+        "event_type": "post_analysis",
+        "created_at": 1797922530,
+        "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"@PENGYWAN It's a good tornado\"}}"
+      },
+      {
+        "id": "analysis:x:2135267190563590246",
+        "event_type": "post_analysis",
+        "created_at": 1797922530,
+        "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"@onuro Cmn, Astra 6.2 was not that bad\"}}"
+      },
+      {
         "id": "notification:post:x:2131494304573215049",
         "event_type": "notification_sent",
         "created_at": 1797023992,
@@ -4434,8 +4503,8 @@
   },
   "publicStatus": {
     "version": 1,
-    "lastRssSuccessAt": 1797921937,
-    "lastRssAttemptAt": 1797921937,
+    "lastRssSuccessAt": 1797922530,
+    "lastRssAttemptAt": 1797922530,
     "sourceState": "online",
     "error": null
   }
