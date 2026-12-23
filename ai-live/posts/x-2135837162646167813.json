@@ -1,0 +1,43 @@
+{
+  "version": 1,
+  "id": "x:2135837162646167813",
+  "status": "claimed",
+  "createdAt": 1798058728,
+  "updatedAt": 1798058728,
+  "model": "gpt-6.1-sol",
+  "reasoning": "medium",
+  "promptVersion": "tibo-live-20261127",
+  "machine": {
+    "classification": "IRRELEVANT",
+    "notify": false,
+    "reason": "no usage reset or material allowance signal",
+    "allowanceScope": "unknown",
+    "evidence": "Code can do it all in the hands of a skilled operator"
+  },
+  "candidate": {
+    "id": "x:2135837162646167813",
+    "url": "https://x.com/thsottiaux/status/2135837162646167813",
+    "text": "Code can do it all in the hands of a skilled operator",
+    "related": [
+      {
+        "relation": "quote",
+        "text": "What you are about to see was created collaboratively between humans and GPT-Ada, one of our Voyager models. https://openai.com/index/animating-worlds/",
+        "author": "OpenAI",
+        "id": "x:2135793003688288338",
+        "url": "https://x.com/OpenAI/status/2135793003688288338",
+        "publishedAt": null,
+        "source": "feed"
+      }
+    ],
+    "publishedAt": 1798058236,
+    "kind": "post",
+    "discoveredAt": 1798058728,
+    "recentContext": [],
+    "rule": {
+      "classification": "IRRELEVANT",
+      "notify": false,
+      "display": null
+    }
+  },
+  "queuedAt": 1798058728
+}
