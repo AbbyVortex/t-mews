@@ -1,9 +1,9 @@
 {
   "version": 1,
   "id": "x:2135873593020199358",
-  "status": "claimed",
+  "status": "decided",
   "createdAt": 1798067134,
-  "updatedAt": 1798067134,
+  "updatedAt": 1798067143,
   "model": "gpt-6.1-sol",
   "reasoning": "medium",
   "promptVersion": "tibo-live-20261127",
@@ -41,5 +41,29 @@
     "parentStatus": "not_applicable"
   },
   "inputHash": "60bd68198f03ccdf7a1b356a317a8bdc870af0e923894e482752697e798ee682",
-  "requestPreparedAt": 1798067138628
+  "requestPreparedAt": 1798067138628,
+  "apiStartedAt": 1798067139754,
+  "actualModel": "gpt-6.1-sol",
+  "responseStatus": "completed",
+  "usage": {
+    "input_tokens": 1160,
+    "output_tokens": 83,
+    "total_tokens": 1243,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0
+  },
+  "referenceCostUsd": 0.00315,
+  "result": {
+    "startsResetWatch": false,
+    "allowanceScope": "not_applicable",
+    "category": "unrelated",
+    "rationale": "ユーモアに関する投稿で、Codex/ChatGPTの利用枠、リセット付与、有料プラン変更との関連は示されていません。",
+    "confidence": 0.99,
+    "uncertainty": ""
+  },
+  "apiRequests": 1,
+  "apiCompletedAt": 1798067143477,
+  "elapsedMs": 4850,
+  "decidedAt": 1798067143477,
+  "detectedToDecisionMs": 9477
 }
