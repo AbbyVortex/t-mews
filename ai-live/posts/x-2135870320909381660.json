@@ -29,5 +29,27 @@
       "display": null
     }
   },
-  "queuedAt": 1798066529
+  "queuedAt": 1798066529,
+  "input": {
+    "author": "thsottiaux",
+    "id": "x:2135870320909381660",
+    "url": "https://x.com/thsottiaux/status/2135870320909381660",
+    "publishedAt": 1798066141,
+    "text": "@hydralabsai Kindly delete this and please don't lie to your users. Hope this is resolved in a few hours or will be in touch through other means.",
+    "related": [
+      {
+        "relation": "reply",
+        "id": "x:2135839457144095192",
+        "url": "https://x.com/hydralabsai/status/2135839457144095192",
+        "text": "GPT-Ada is live on HydraLabs\n\nOpenAI put it behind Voyager invites\n\nWe put it on one prepaid API key\n$0.54 input / $2.03 output per 1M tokens\n\n1.05M context and 105 models under one key\n\nUp to 45% bonus on packs, 20% extra on custom top-ups\n\nNo subscription, no auto renewal, pay as you go\n\nClaude Code, Codex, Cursor and MCP ready",
+        "author": "hydralabsai",
+        "publishedAt": 1798058783,
+        "source": "fxtwitter-api-v2"
+      }
+    ],
+    "recentContext": [],
+    "parentStatus": "fetched"
+  },
+  "inputHash": "6ce87cdc41387f20bd23802ffdce1e68bda9067c5bbf85b3839e2caf13290ca2",
+  "requestPreparedAt": 1798066535676
 }
