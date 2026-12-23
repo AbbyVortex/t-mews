@@ -39,5 +39,27 @@
       "display": null
     }
   },
-  "queuedAt": 1798058728
+  "queuedAt": 1798058728,
+  "input": {
+    "author": "thsottiaux",
+    "id": "x:2135837162646167813",
+    "url": "https://x.com/thsottiaux/status/2135837162646167813",
+    "publishedAt": 1798058236,
+    "text": "Code can do it all in the hands of a skilled operator",
+    "related": [
+      {
+        "relation": "quote",
+        "text": "What you are about to see was created collaboratively between humans and GPT-Ada, one of our Voyager models. https://openai.com/index/animating-worlds/",
+        "author": "OpenAI",
+        "id": "x:2135793003688288338",
+        "url": "https://x.com/OpenAI/status/2135793003688288338",
+        "publishedAt": null,
+        "source": "feed"
+      }
+    ],
+    "recentContext": [],
+    "parentStatus": "not_applicable;quote:x:2135793003688288338=present"
+  },
+  "inputHash": "2c68f1f8c6bb846f22539443da21bec66f223a1640566db9b3da06d71b2896d0",
+  "requestPreparedAt": 1798058734708
 }
