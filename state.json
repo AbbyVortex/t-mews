@@ -2653,13 +2653,47 @@
         "notified": 0,
         "notification_status": "not_relevant",
         "detection_latency_seconds": 500
+      },
+      {
+        "id": "x:2135597714704670741",
+        "x_status_id": "2135597714704670741",
+        "canonical_url": "https://x.com/thsottiaux/status/2135597714704670741",
+        "fingerprint": "1c503cf1e1288367be6cc665c124d66df03e48f516bf01865dd4f76636e44ba3",
+        "published_at": 1798001147,
+        "detected_at": 1798001730,
+        "text": "Imagine not having tried 6.3 Astra yet",
+        "source": "fxtwitter",
+        "kind": "post",
+        "classification": "IRRELEVANT",
+        "reason": "no usage reset or material allowance signal",
+        "baseline": 0,
+        "notified": 0,
+        "notification_status": "not_relevant",
+        "detection_latency_seconds": 583
+      },
+      {
+        "id": "x:2135597804961857644",
+        "x_status_id": "2135597804961857644",
+        "canonical_url": "https://x.com/thsottiaux/status/2135597804961857644",
+        "fingerprint": "cbc78e344fae2b453ca456bf0d4247c129c87b4ceff16786b74e5b672e06c332",
+        "published_at": 1798001168,
+        "detected_at": 1798001730,
+        "text": "@niodev_ blink",
+        "source": "fxtwitter",
+        "kind": "reply",
+        "classification": "IRRELEVANT",
+        "reason": "no usage reset or material allowance signal",
+        "baseline": 0,
+        "notified": 0,
+        "notification_status": "not_relevant",
+        "detection_latency_seconds": 562
       }
     ],
     "source_health": [
       {
         "source": "fxtwitter",
         "state": "online",
-        "last_success_at": 1798001136,
+        "last_success_at": 1798001730,
         "last_failure_at": 1797999340,
         "offline_since": null,
         "failure_episodes": 1425,
@@ -2677,7 +2711,7 @@
       },
       {
         "key": "aiLiveQueue",
-        "value": "[]"
+        "value": "[{\"id\":\"x:2135597804961857644\",\"queuedAt\":1798001730,\"radar\":true},{\"id\":\"x:2135597714704670741\",\"queuedAt\":1798001730,\"radar\":true}]"
       },
       {
         "key": "baselineAt",
@@ -2693,7 +2727,7 @@
       },
       {
         "key": "lastSuccess",
-        "value": "1798001136"
+        "value": "1798001730"
       },
       {
         "key": "radarPublishedId",
@@ -3594,6 +3628,18 @@
         "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"@TimJayas You're special too\"}}"
       },
       {
+        "id": "analysis:x:2135597714704670741",
+        "event_type": "post_analysis",
+        "created_at": 1798001730,
+        "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"Imagine not having tried 6.3 Astra yet\"}}"
+      },
+      {
+        "id": "analysis:x:2135597804961857644",
+        "event_type": "post_analysis",
+        "created_at": 1798001730,
+        "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"@niodev_ blink\"}}"
+      },
+      {
         "id": "notification:post:x:2131494304573215049",
         "event_type": "notification_sent",
         "created_at": 1797023992,
@@ -4429,8 +4475,8 @@
   },
   "publicStatus": {
     "version": 1,
-    "lastRssSuccessAt": 1798001136,
-    "lastRssAttemptAt": 1798001136,
+    "lastRssSuccessAt": 1798001730,
+    "lastRssAttemptAt": 1798001730,
     "sourceState": "online",
     "error": null
   }
