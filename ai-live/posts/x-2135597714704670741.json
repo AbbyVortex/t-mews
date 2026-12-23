@@ -1,9 +1,9 @@
 {
   "version": 1,
   "id": "x:2135597714704670741",
-  "status": "claimed",
+  "status": "decided",
   "createdAt": 1798001730,
-  "updatedAt": 1798001730,
+  "updatedAt": 1798001739,
   "model": "gpt-6.1-sol",
   "reasoning": "medium",
   "promptVersion": "tibo-live-20261127",
@@ -41,5 +41,29 @@
     "parentStatus": "not_applicable"
   },
   "inputHash": "d4dcf9bd99cb1770d585d368316f3da2238be758c11d0a147eb5feac8ef2d7a1",
-  "requestPreparedAt": 1798001733501
+  "requestPreparedAt": 1798001733501,
+  "apiStartedAt": 1798001735724,
+  "actualModel": "gpt-6.1-sol",
+  "responseStatus": "completed",
+  "usage": {
+    "input_tokens": 1163,
+    "output_tokens": 78,
+    "total_tokens": 1241,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0
+  },
+  "referenceCostUsd": 0.003106,
+  "result": {
+    "startsResetWatch": false,
+    "allowanceScope": "not_applicable",
+    "category": "unrelated",
+    "rationale": "6.3 Astraの試用を促す投稿で、利用枠・リセット付与・有料プラン変更についての情報はない。",
+    "confidence": 0.99,
+    "uncertainty": ""
+  },
+  "apiRequests": 1,
+  "apiCompletedAt": 1798001739722,
+  "elapsedMs": 6223,
+  "decidedAt": 1798001739722,
+  "detectedToDecisionMs": 9722
 }
