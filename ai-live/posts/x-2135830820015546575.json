@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "id": "x:2135830820015546575",
+  "status": "claimed",
+  "createdAt": 1798057530,
+  "updatedAt": 1798057530,
+  "model": "gpt-6.1-sol",
+  "reasoning": "medium",
+  "promptVersion": "tibo-live-20261127",
+  "machine": {
+    "classification": "IRRELEVANT",
+    "notify": false,
+    "reason": "no usage reset or material allowance signal",
+    "allowanceScope": "unknown",
+    "evidence": "@AdamHoltererer"
+  },
+  "candidate": {
+    "id": "x:2135830820015546575",
+    "url": "https://x.com/thsottiaux/status/2135830820015546575",
+    "text": "@AdamHoltererer",
+    "related": [],
+    "publishedAt": 1798056723,
+    "kind": "reply",
+    "discoveredAt": 1798057530,
+    "recentContext": [],
+    "rule": {
+      "classification": "IRRELEVANT",
+      "notify": false,
+      "display": null
+    }
+  },
+  "queuedAt": 1798057530
+}
