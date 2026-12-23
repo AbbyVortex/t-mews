@@ -2636,13 +2636,30 @@
         "notified": 0,
         "notification_status": "not_relevant",
         "detection_latency_seconds": 213
+      },
+      {
+        "id": "x:2135885764068323510",
+        "x_status_id": "2135885764068323510",
+        "canonical_url": "https://x.com/thsottiaux/status/2135885764068323510",
+        "fingerprint": "1b42b3c034c36353adde6df172e82d4345d39d51c74f2279e185ce192cf0ed42",
+        "published_at": 1798069823,
+        "detected_at": 1798070129,
+        "text": "@adonis_singh look mom, no game engine",
+        "source": "fxtwitter",
+        "kind": "reply",
+        "classification": "IRRELEVANT",
+        "reason": "no usage reset or material allowance signal",
+        "baseline": 0,
+        "notified": 0,
+        "notification_status": "not_relevant",
+        "detection_latency_seconds": 306
       }
     ],
     "source_health": [
       {
         "source": "fxtwitter",
         "state": "online",
-        "last_success_at": 1798069530,
+        "last_success_at": 1798070129,
         "last_failure_at": 1798067728,
         "offline_since": null,
         "failure_episodes": 1442,
@@ -2660,7 +2677,7 @@
       },
       {
         "key": "aiLiveQueue",
-        "value": "[]"
+        "value": "[{\"id\":\"x:2135885764068323510\",\"queuedAt\":1798070129,\"radar\":true}]"
       },
       {
         "key": "baselineAt",
@@ -2676,7 +2693,7 @@
       },
       {
         "key": "lastSuccess",
-        "value": "1798069530"
+        "value": "1798070129"
       },
       {
         "key": "radarPublishedId",
@@ -3601,6 +3618,12 @@
         "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"My dot knows my kind of humor\"}}"
       },
       {
+        "id": "analysis:x:2135885764068323510",
+        "event_type": "post_analysis",
+        "created_at": 1798070129,
+        "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"@adonis_singh look mom, no game engine\"}}"
+      },
+      {
         "id": "notification:post:x:2131494304573215049",
         "event_type": "notification_sent",
         "created_at": 1797023992,
@@ -4436,8 +4459,8 @@
   },
   "publicStatus": {
     "version": 1,
-    "lastRssSuccessAt": 1798069530,
-    "lastRssAttemptAt": 1798069530,
+    "lastRssSuccessAt": 1798070129,
+    "lastRssAttemptAt": 1798070129,
     "sourceState": "online",
     "error": null
   }
