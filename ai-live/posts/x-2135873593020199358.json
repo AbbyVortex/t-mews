@@ -29,5 +29,17 @@
       "display": null
     }
   },
-  "queuedAt": 1798067134
+  "queuedAt": 1798067134,
+  "input": {
+    "author": "thsottiaux",
+    "id": "x:2135873593020199358",
+    "url": "https://x.com/thsottiaux/status/2135873593020199358",
+    "publishedAt": 1798066921,
+    "text": "My dot knows my kind of humor",
+    "related": [],
+    "recentContext": [],
+    "parentStatus": "not_applicable"
+  },
+  "inputHash": "60bd68198f03ccdf7a1b356a317a8bdc870af0e923894e482752697e798ee682",
+  "requestPreparedAt": 1798067138628
 }
