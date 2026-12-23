@@ -1,9 +1,9 @@
 {
   "version": 1,
   "id": "x:2135885764068323510",
-  "status": "claimed",
+  "status": "decided",
   "createdAt": 1798070129,
-  "updatedAt": 1798070129,
+  "updatedAt": 1798070140,
   "model": "gpt-6.1-sol",
   "reasoning": "medium",
   "promptVersion": "tibo-live-20261127",
@@ -51,5 +51,29 @@
     "parentStatus": "fetched"
   },
   "inputHash": "b7dcdd7cdf7853f8a0800a7ecdbbcb28d78e96cbbc71fe156a4f63971bcc3d11",
-  "requestPreparedAt": 1798070136422
+  "requestPreparedAt": 1798070136422,
+  "apiStartedAt": 1798070137537,
+  "actualModel": "gpt-6.1-sol",
+  "responseStatus": "completed",
+  "usage": {
+    "input_tokens": 1241,
+    "output_tokens": 82,
+    "total_tokens": 1323,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0
+  },
+  "referenceCostUsd": 0.003302,
+  "result": {
+    "startsResetWatch": false,
+    "allowanceScope": "not_applicable",
+    "category": "unrelated",
+    "rationale": "ゲームエンジンを使わないコード制作についての冗談で、利用枠・リセット付与・有料プラン変更との関連はありません。",
+    "confidence": 0.99,
+    "uncertainty": ""
+  },
+  "apiRequests": 1,
+  "apiCompletedAt": 1798070140899,
+  "elapsedMs": 4588,
+  "decidedAt": 1798070140899,
+  "detectedToDecisionMs": 11899
 }
