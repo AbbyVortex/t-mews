@@ -29,5 +29,27 @@
       "display": null
     }
   },
-  "queuedAt": 1798005331
+  "queuedAt": 1798005331,
+  "input": {
+    "author": "thsottiaux",
+    "id": "x:2135615064686363040",
+    "url": "https://x.com/thsottiaux/status/2135615064686363040",
+    "publishedAt": 1798005283,
+    "text": "@lucas_builds",
+    "related": [
+      {
+        "relation": "reply",
+        "id": "x:2135337053894365203",
+        "url": "https://x.com/lucas_builds/status/2135337053894365203",
+        "text": "Why the hell are people still using 6.3 Astra or Gemini 4 Neon when Opus 5.6 exists? 😂",
+        "author": "lucas_builds",
+        "publishedAt": 1797939000,
+        "source": "fxtwitter-api-v2"
+      }
+    ],
+    "recentContext": [],
+    "parentStatus": "fetched"
+  },
+  "inputHash": "0881a7c034b563fe70bed5ae37f5cc40f1d7902942b8a749749cd2a992e9c7c5",
+  "requestPreparedAt": 1798005336428
 }
