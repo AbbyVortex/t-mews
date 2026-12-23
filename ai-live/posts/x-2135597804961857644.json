@@ -1,9 +1,9 @@
 {
   "version": 1,
   "id": "x:2135597804961857644",
-  "status": "claimed",
+  "status": "decided",
   "createdAt": 1798001730,
-  "updatedAt": 1798001730,
+  "updatedAt": 1798001740,
   "model": "gpt-6.1-sol",
   "reasoning": "medium",
   "promptVersion": "tibo-live-20261127",
@@ -51,5 +51,29 @@
     "parentStatus": "fetched"
   },
   "inputHash": "2c14e44541bf78bf9be30dc65345e9dc682a3a4ca65c50c4fe3530f097585d7e",
-  "requestPreparedAt": 1798001735625
+  "requestPreparedAt": 1798001735625,
+  "apiStartedAt": 1798001736770,
+  "actualModel": "gpt-6.1-sol",
+  "responseStatus": "completed",
+  "usage": {
+    "input_tokens": 1250,
+    "output_tokens": 107,
+    "total_tokens": 1357,
+    "cached_tokens": 1082,
+    "reasoning_tokens": 0
+  },
+  "referenceCostUsd": 0.0015142,
+  "result": {
+    "startsResetWatch": false,
+    "allowanceScope": "not_applicable",
+    "category": "unrelated",
+    "rationale": "取得済みの親投稿に対する「blink」という冗談の返答で、リセット付与や利用枠・有料プラン変更を示す情報はありません。",
+    "confidence": 0.98,
+    "uncertainty": "親投稿の「そう言う」の対象となる元の発言は提示されていません。"
+  },
+  "apiRequests": 1,
+  "apiCompletedAt": 1798001740329,
+  "elapsedMs": 5585,
+  "decidedAt": 1798001740329,
+  "detectedToDecisionMs": 10329
 }
