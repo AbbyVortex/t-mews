@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "id": "x:2135873593020199358",
+  "status": "claimed",
+  "createdAt": 1798067134,
+  "updatedAt": 1798067134,
+  "model": "gpt-6.1-sol",
+  "reasoning": "medium",
+  "promptVersion": "tibo-live-20261127",
+  "machine": {
+    "classification": "IRRELEVANT",
+    "notify": false,
+    "reason": "no usage reset or material allowance signal",
+    "allowanceScope": "unknown",
+    "evidence": "My dot knows my kind of humor"
+  },
+  "candidate": {
+    "id": "x:2135873593020199358",
+    "url": "https://x.com/thsottiaux/status/2135873593020199358",
+    "text": "My dot knows my kind of humor",
+    "related": [],
+    "publishedAt": 1798066921,
+    "kind": "post",
+    "discoveredAt": 1798067134,
+    "recentContext": [],
+    "rule": {
+      "classification": "IRRELEVANT",
+      "notify": false,
+      "display": null
+    }
+  },
+  "queuedAt": 1798067134
+}
