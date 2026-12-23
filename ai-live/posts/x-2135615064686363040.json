@@ -1,9 +1,9 @@
 {
   "version": 1,
   "id": "x:2135615064686363040",
-  "status": "claimed",
+  "status": "decided",
   "createdAt": 1798005331,
-  "updatedAt": 1798005331,
+  "updatedAt": 1798005343,
   "model": "gpt-6.1-sol",
   "reasoning": "medium",
   "promptVersion": "tibo-live-20261127",
@@ -51,5 +51,29 @@
     "parentStatus": "fetched"
   },
   "inputHash": "0881a7c034b563fe70bed5ae37f5cc40f1d7902942b8a749749cd2a992e9c7c5",
-  "requestPreparedAt": 1798005336428
+  "requestPreparedAt": 1798005336428,
+  "apiStartedAt": 1798005337600,
+  "actualModel": "gpt-6.1-sol",
+  "responseStatus": "completed",
+  "usage": {
+    "input_tokens": 1249,
+    "output_tokens": 87,
+    "total_tokens": 1336,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0
+  },
+  "referenceCostUsd": 0.003368,
+  "result": {
+    "startsResetWatch": false,
+    "allowanceScope": "not_applicable",
+    "category": "unrelated",
+    "rationale": "本文は相手へのメンションのみで、取得済みの親投稿もモデル比較の話題です。利用枠・プラン変更やリセット付与の情報はありません。",
+    "confidence": 0.99,
+    "uncertainty": ""
+  },
+  "apiRequests": 1,
+  "apiCompletedAt": 1798005343359,
+  "elapsedMs": 7013,
+  "decidedAt": 1798005343359,
+  "detectedToDecisionMs": 12359
 }
