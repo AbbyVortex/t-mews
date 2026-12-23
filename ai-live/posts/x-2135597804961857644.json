@@ -29,5 +29,27 @@
       "display": null
     }
   },
-  "queuedAt": 1798001730
+  "queuedAt": 1798001730,
+  "input": {
+    "author": "thsottiaux",
+    "id": "x:2135597804961857644",
+    "url": "https://x.com/thsottiaux/status/2135597804961857644",
+    "publishedAt": 1798001168,
+    "text": "@niodev_ blink",
+    "related": [
+      {
+        "relation": "reply",
+        "id": "x:2135270250992341191",
+        "url": "https://x.com/niodev_/status/2135270250992341191",
+        "text": "@thsottiaux blink twice if you’re contractually obligated to say that\n\nalso, it’s an honor seeing you here!",
+        "author": "niodev_",
+        "publishedAt": 1797923073,
+        "source": "fxtwitter-api-v2"
+      }
+    ],
+    "recentContext": [],
+    "parentStatus": "fetched"
+  },
+  "inputHash": "2c14e44541bf78bf9be30dc65345e9dc682a3a4ca65c50c4fe3530f097585d7e",
+  "requestPreparedAt": 1798001735625
 }
