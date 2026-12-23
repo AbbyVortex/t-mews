@@ -1,9 +1,9 @@
 {
   "version": 1,
   "id": "x:2135870320909381660",
-  "status": "claimed",
+  "status": "decided",
   "createdAt": 1798066529,
-  "updatedAt": 1798066529,
+  "updatedAt": 1798066540,
   "model": "gpt-6.1-sol",
   "reasoning": "medium",
   "promptVersion": "tibo-live-20261127",
@@ -51,5 +51,29 @@
     "parentStatus": "fetched"
   },
   "inputHash": "6ce87cdc41387f20bd23802ffdce1e68bda9067c5bbf85b3839e2caf13290ca2",
-  "requestPreparedAt": 1798066535676
+  "requestPreparedAt": 1798066535676,
+  "apiStartedAt": 1798066536723,
+  "actualModel": "gpt-6.1-sol",
+  "responseStatus": "completed",
+  "usage": {
+    "input_tokens": 1351,
+    "output_tokens": 99,
+    "total_tokens": 1450,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0
+  },
+  "referenceCostUsd": 0.003692,
+  "result": {
+    "startsResetWatch": false,
+    "allowanceScope": "not_applicable",
+    "category": "unrelated",
+    "rationale": "外部API業者のモデル提供に関する宣伝を虚偽として削除要請している投稿。Codex/ChatGPTの利用枠、リセット付与、有料プラン条件の変更を示すものではない。",
+    "confidence": 0.99,
+    "uncertainty": ""
+  },
+  "apiRequests": 1,
+  "apiCompletedAt": 1798066540559,
+  "elapsedMs": 6369,
+  "decidedAt": 1798066540559,
+  "detectedToDecisionMs": 11559
 }
