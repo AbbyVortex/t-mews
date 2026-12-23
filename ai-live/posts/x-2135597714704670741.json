@@ -29,5 +29,17 @@
       "display": null
     }
   },
-  "queuedAt": 1798001730
+  "queuedAt": 1798001730,
+  "input": {
+    "author": "thsottiaux",
+    "id": "x:2135597714704670741",
+    "url": "https://x.com/thsottiaux/status/2135597714704670741",
+    "publishedAt": 1798001147,
+    "text": "Imagine not having tried 6.3 Astra yet",
+    "related": [],
+    "recentContext": [],
+    "parentStatus": "not_applicable"
+  },
+  "inputHash": "d4dcf9bd99cb1770d585d368316f3da2238be758c11d0a147eb5feac8ef2d7a1",
+  "requestPreparedAt": 1798001733501
 }
