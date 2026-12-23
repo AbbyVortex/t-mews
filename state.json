@@ -2585,13 +2585,30 @@
         "notified": 0,
         "notification_status": "not_relevant",
         "detection_latency_seconds": 73
+      },
+      {
+        "id": "x:2135837162646167813",
+        "x_status_id": "2135837162646167813",
+        "canonical_url": "https://x.com/thsottiaux/status/2135837162646167813",
+        "fingerprint": "2ed44f4cd773acab7a87376d954b348846556e74ea0041849160f1c7cd16ba35",
+        "published_at": 1798058236,
+        "detected_at": 1798058728,
+        "text": "Code can do it all in the hands of a skilled operator",
+        "source": "fxtwitter",
+        "kind": "post",
+        "classification": "IRRELEVANT",
+        "reason": "no usage reset or material allowance signal",
+        "baseline": 0,
+        "notified": 0,
+        "notification_status": "not_relevant",
+        "detection_latency_seconds": 492
       }
     ],
     "source_health": [
       {
         "source": "fxtwitter",
         "state": "online",
-        "last_success_at": 1798058128,
+        "last_success_at": 1798058728,
         "last_failure_at": 1798056930,
         "offline_since": null,
         "failure_episodes": 1439,
@@ -2609,7 +2626,7 @@
       },
       {
         "key": "aiLiveQueue",
-        "value": "[]"
+        "value": "[{\"id\":\"x:2135837162646167813\",\"queuedAt\":1798058728,\"radar\":true}]"
       },
       {
         "key": "baselineAt",
@@ -2625,7 +2642,7 @@
       },
       {
         "key": "lastSuccess",
-        "value": "1798058128"
+        "value": "1798058728"
       },
       {
         "key": "radarPublishedId",
@@ -3532,6 +3549,12 @@
         "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"Wild what it takes to enjoy a slice of toast these days\"}}"
       },
       {
+        "id": "analysis:x:2135837162646167813",
+        "event_type": "post_analysis",
+        "created_at": 1798058728,
+        "details": "{\"related\":[{\"xStatusId\":\"2135793003688288338\",\"url\":\"https://x.com/OpenAI/status/2135793003688288338\",\"author\":\"OpenAI\",\"relation\":\"quote\",\"text\":\"What you are about to see was created collaboratively between humans and GPT-Ada, one of our Voyager models. https://openai.com/index/animating-worlds/\",\"provenance\":\"feed\"}],\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"Code can do it all in the hands of a skilled operator\"}}"
+      },
+      {
         "id": "notification:post:x:2131494304573215049",
         "event_type": "notification_sent",
         "created_at": 1797023992,
@@ -4367,8 +4390,8 @@
   },
   "publicStatus": {
     "version": 1,
-    "lastRssSuccessAt": 1798058128,
-    "lastRssAttemptAt": 1798058128,
+    "lastRssSuccessAt": 1798058728,
+    "lastRssAttemptAt": 1798058728,
     "sourceState": "online",
     "error": null
   }
