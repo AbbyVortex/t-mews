@@ -1,9 +1,9 @@
 {
   "version": 1,
   "id": "x:2135837162646167813",
-  "status": "claimed",
+  "status": "decided",
   "createdAt": 1798058728,
-  "updatedAt": 1798058728,
+  "updatedAt": 1798058739,
   "model": "gpt-6.1-sol",
   "reasoning": "medium",
   "promptVersion": "tibo-live-20261127",
@@ -61,5 +61,29 @@
     "parentStatus": "not_applicable;quote:x:2135793003688288338=present"
   },
   "inputHash": "2c68f1f8c6bb846f22539443da21bec66f223a1640566db9b3da06d71b2896d0",
-  "requestPreparedAt": 1798058734708
+  "requestPreparedAt": 1798058734708,
+  "apiStartedAt": 1798058735738,
+  "actualModel": "gpt-6.1-sol",
+  "responseStatus": "completed",
+  "usage": {
+    "input_tokens": 1264,
+    "output_tokens": 82,
+    "total_tokens": 1346,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0
+  },
+  "referenceCostUsd": 0.003348,
+  "result": {
+    "startsResetWatch": false,
+    "allowanceScope": "not_applicable",
+    "category": "unrelated",
+    "rationale": "人間とGPT-Adaによる共同制作への反応であり、使用枠、リセット付与、有料プランの変更に関する情報はありません。",
+    "confidence": 0.99,
+    "uncertainty": ""
+  },
+  "apiRequests": 1,
+  "apiCompletedAt": 1798058739609,
+  "elapsedMs": 4902,
+  "decidedAt": 1798058739609,
+  "detectedToDecisionMs": 11609
 }
