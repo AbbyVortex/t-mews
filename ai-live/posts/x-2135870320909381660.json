@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "id": "x:2135870320909381660",
+  "status": "claimed",
+  "createdAt": 1798066529,
+  "updatedAt": 1798066529,
+  "model": "gpt-6.1-sol",
+  "reasoning": "medium",
+  "promptVersion": "tibo-live-20261127",
+  "machine": {
+    "classification": "IRRELEVANT",
+    "notify": false,
+    "reason": "no usage reset or material allowance signal",
+    "allowanceScope": "unknown",
+    "evidence": "@hydralabsai Kindly delete this and please don't lie to your users."
+  },
+  "candidate": {
+    "id": "x:2135870320909381660",
+    "url": "https://x.com/thsottiaux/status/2135870320909381660",
+    "text": "@hydralabsai Kindly delete this and please don't lie to your users. Hope this is resolved in a few hours or will be in touch through other means.",
+    "related": [],
+    "publishedAt": 1798066141,
+    "kind": "reply",
+    "discoveredAt": 1798066529,
+    "recentContext": [],
+    "rule": {
+      "classification": "IRRELEVANT",
+      "notify": false,
+      "display": null
+    }
+  },
+  "queuedAt": 1798066529
+}
