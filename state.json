@@ -2568,13 +2568,30 @@
         "notified": 0,
         "notification_status": "not_relevant",
         "detection_latency_seconds": 807
+      },
+      {
+        "id": "x:2135836404206977379",
+        "x_status_id": "2135836404206977379",
+        "canonical_url": "https://x.com/thsottiaux/status/2135836404206977379",
+        "fingerprint": "d5e9aa4e32c670df6653622199fc7111e47d92953dca56b0e6823c1f97091afe",
+        "published_at": 1798058055,
+        "detected_at": 1798058128,
+        "text": "Wild what it takes to enjoy a slice of toast these days",
+        "source": "fxtwitter",
+        "kind": "post",
+        "classification": "IRRELEVANT",
+        "reason": "no usage reset or material allowance signal",
+        "baseline": 0,
+        "notified": 0,
+        "notification_status": "not_relevant",
+        "detection_latency_seconds": 73
       }
     ],
     "source_health": [
       {
         "source": "fxtwitter",
         "state": "online",
-        "last_success_at": 1798057530,
+        "last_success_at": 1798058128,
         "last_failure_at": 1798056930,
         "offline_since": null,
         "failure_episodes": 1439,
@@ -2592,7 +2609,7 @@
       },
       {
         "key": "aiLiveQueue",
-        "value": "[]"
+        "value": "[{\"id\":\"x:2135836404206977379\",\"queuedAt\":1798058128,\"radar\":true}]"
       },
       {
         "key": "baselineAt",
@@ -2608,7 +2625,7 @@
       },
       {
         "key": "lastSuccess",
-        "value": "1798057530"
+        "value": "1798058128"
       },
       {
         "key": "radarPublishedId",
@@ -3509,6 +3526,12 @@
         "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"@AdamHoltererer\"}}"
       },
       {
+        "id": "analysis:x:2135836404206977379",
+        "event_type": "post_analysis",
+        "created_at": 1798058128,
+        "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"Wild what it takes to enjoy a slice of toast these days\"}}"
+      },
+      {
         "id": "notification:post:x:2131494304573215049",
         "event_type": "notification_sent",
         "created_at": 1797023992,
@@ -4344,8 +4367,8 @@
   },
   "publicStatus": {
     "version": 1,
-    "lastRssSuccessAt": 1798057530,
-    "lastRssAttemptAt": 1798057530,
+    "lastRssSuccessAt": 1798058128,
+    "lastRssAttemptAt": 1798058128,
     "sourceState": "online",
     "error": null
   }
