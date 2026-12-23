@@ -2619,13 +2619,30 @@
         "notified": 0,
         "notification_status": "not_relevant",
         "detection_latency_seconds": 388
+      },
+      {
+        "id": "x:2135873593020199358",
+        "x_status_id": "2135873593020199358",
+        "canonical_url": "https://x.com/thsottiaux/status/2135873593020199358",
+        "fingerprint": "8c580f9efc7928e88f7ea7e2d7fb587626ffabd5dfed973ba4e7898565cf21f8",
+        "published_at": 1798066921,
+        "detected_at": 1798067134,
+        "text": "My dot knows my kind of humor",
+        "source": "fxtwitter",
+        "kind": "post",
+        "classification": "IRRELEVANT",
+        "reason": "no usage reset or material allowance signal",
+        "baseline": 0,
+        "notified": 0,
+        "notification_status": "not_relevant",
+        "detection_latency_seconds": 213
       }
     ],
     "source_health": [
       {
         "source": "fxtwitter",
         "state": "online",
-        "last_success_at": 1798066529,
+        "last_success_at": 1798067134,
         "last_failure_at": 1798062326,
         "offline_since": null,
         "failure_episodes": 1441,
@@ -2643,7 +2660,7 @@
       },
       {
         "key": "aiLiveQueue",
-        "value": "[]"
+        "value": "[{\"id\":\"x:2135873593020199358\",\"queuedAt\":1798067134,\"radar\":true}]"
       },
       {
         "key": "baselineAt",
@@ -2659,7 +2676,7 @@
       },
       {
         "key": "lastSuccess",
-        "value": "1798066529"
+        "value": "1798067134"
       },
       {
         "key": "radarPublishedId",
@@ -3578,6 +3595,12 @@
         "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"@hydralabsai Kindly delete this and please don't lie to your users.\"}}"
       },
       {
+        "id": "analysis:x:2135873593020199358",
+        "event_type": "post_analysis",
+        "created_at": 1798067134,
+        "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"My dot knows my kind of humor\"}}"
+      },
+      {
         "id": "notification:post:x:2131494304573215049",
         "event_type": "notification_sent",
         "created_at": 1797023992,
@@ -4413,8 +4436,8 @@
   },
   "publicStatus": {
     "version": 1,
-    "lastRssSuccessAt": 1798066529,
-    "lastRssAttemptAt": 1798066529,
+    "lastRssSuccessAt": 1798067134,
+    "lastRssAttemptAt": 1798067134,
     "sourceState": "online",
     "error": null
   }
