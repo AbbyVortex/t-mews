@@ -29,5 +29,27 @@
       "display": null
     }
   },
-  "queuedAt": 1798005331
+  "queuedAt": 1798005331,
+  "input": {
+    "author": "thsottiaux",
+    "id": "x:2135613618087690659",
+    "url": "https://x.com/thsottiaux/status/2135613618087690659",
+    "publishedAt": 1798004938,
+    "text": "@mylesBaiM I'll forgive you because you're a ChatGPT Loyalist",
+    "related": [
+      {
+        "relation": "reply",
+        "id": "x:2135558962108109010",
+        "url": "https://x.com/mylesBaiM/status/2135558962108109010",
+        "text": "tibo这小子就在高强度刷X  \n\n但是只回复给GPT吹牛逼的帖子 \n\n我昨天的6.3Astra>Opus5.6的帖子就给我点赞了但是没有评论 \n\n怎么才能把他钓鱼到我这评论来让我恶心他一下",
+        "author": "mylesBaiM",
+        "publishedAt": 1797991907,
+        "source": "fxtwitter-api-v2"
+      }
+    ],
+    "recentContext": [],
+    "parentStatus": "fetched"
+  },
+  "inputHash": "c06f562d264902772ed2dce71379cbfcd4bcd621b5c4436a58a1fa6b22ea9712",
+  "requestPreparedAt": 1798005336664
 }
