@@ -1,9 +1,9 @@
 {
   "version": 1,
   "id": "x:2135836404206977379",
-  "status": "claimed",
+  "status": "decided",
   "createdAt": 1798058128,
-  "updatedAt": 1798058128,
+  "updatedAt": 1798058136,
   "model": "gpt-6.1-sol",
   "reasoning": "medium",
   "promptVersion": "tibo-live-20261127",
@@ -41,5 +41,29 @@
     "parentStatus": "not_applicable"
   },
   "inputHash": "3b85ce8c008f8d6a5433fa5c77415a5cae4c7c26dd0d6481b82008e14a092a8d",
-  "requestPreparedAt": 1798058131766
+  "requestPreparedAt": 1798058131766,
+  "apiStartedAt": 1798058132921,
+  "actualModel": "gpt-6.1-sol",
+  "responseStatus": "completed",
+  "usage": {
+    "input_tokens": 1165,
+    "output_tokens": 89,
+    "total_tokens": 1254,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0
+  },
+  "referenceCostUsd": 0.00322,
+  "result": {
+    "startsResetWatch": false,
+    "allowanceScope": "not_applicable",
+    "category": "unrelated",
+    "rationale": "トーストを楽しむための手間についての雑感で、Codex／ChatGPTの利用枠、リセット付与、有料プラン変更との関連は示されていません。",
+    "confidence": 0.99,
+    "uncertainty": ""
+  },
+  "apiRequests": 1,
+  "apiCompletedAt": 1798058136559,
+  "elapsedMs": 4793,
+  "decidedAt": 1798058136559,
+  "detectedToDecisionMs": 8559
 }
