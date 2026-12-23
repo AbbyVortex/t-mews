@@ -29,5 +29,27 @@
       "display": null
     }
   },
-  "queuedAt": 1798057530
+  "queuedAt": 1798057530,
+  "input": {
+    "author": "thsottiaux",
+    "id": "x:2135830820015546575",
+    "url": "https://x.com/thsottiaux/status/2135830820015546575",
+    "publishedAt": 1798056723,
+    "text": "@AdamHoltererer",
+    "related": [
+      {
+        "relation": "reply",
+        "id": "x:2135724604765200812",
+        "url": "https://x.com/AdamHoltererer/status/2135724604765200812",
+        "text": "Never buy a yearly AI plan",
+        "author": "AdamHoltererer",
+        "publishedAt": 1798031400,
+        "source": "fxtwitter-api-v2"
+      }
+    ],
+    "recentContext": [],
+    "parentStatus": "fetched"
+  },
+  "inputHash": "f812fde90a21cdb7612754c9f29a8bbc56e85ed0f4b4c75cdc3a173be85bc30a",
+  "requestPreparedAt": 1798057538991
 }
