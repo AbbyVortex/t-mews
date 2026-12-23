@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "id": "x:2135836404206977379",
+  "status": "claimed",
+  "createdAt": 1798058128,
+  "updatedAt": 1798058128,
+  "model": "gpt-6.1-sol",
+  "reasoning": "medium",
+  "promptVersion": "tibo-live-20261127",
+  "machine": {
+    "classification": "IRRELEVANT",
+    "notify": false,
+    "reason": "no usage reset or material allowance signal",
+    "allowanceScope": "unknown",
+    "evidence": "Wild what it takes to enjoy a slice of toast these days"
+  },
+  "candidate": {
+    "id": "x:2135836404206977379",
+    "url": "https://x.com/thsottiaux/status/2135836404206977379",
+    "text": "Wild what it takes to enjoy a slice of toast these days",
+    "related": [],
+    "publishedAt": 1798058055,
+    "kind": "post",
+    "discoveredAt": 1798058128,
+    "recentContext": [],
+    "rule": {
+      "classification": "IRRELEVANT",
+      "notify": false,
+      "display": null
+    }
+  },
+  "queuedAt": 1798058128
+}
