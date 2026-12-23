@@ -2551,17 +2551,34 @@
         "notified": 0,
         "notification_status": "not_relevant",
         "detection_latency_seconds": 48
+      },
+      {
+        "id": "x:2135830820015546575",
+        "x_status_id": "2135830820015546575",
+        "canonical_url": "https://x.com/thsottiaux/status/2135830820015546575",
+        "fingerprint": "5f43c789ddc2a078a597c846f60690bc5fb334eb244a76c7bbe4544aadb0048d",
+        "published_at": 1798056723,
+        "detected_at": 1798057530,
+        "text": "@AdamHoltererer",
+        "source": "fxtwitter",
+        "kind": "reply",
+        "classification": "IRRELEVANT",
+        "reason": "no usage reset or material allowance signal",
+        "baseline": 0,
+        "notified": 0,
+        "notification_status": "not_relevant",
+        "detection_latency_seconds": 807
       }
     ],
     "source_health": [
       {
         "source": "fxtwitter",
-        "state": "offline",
-        "last_success_at": 1798056337,
+        "state": "online",
+        "last_success_at": 1798057530,
         "last_failure_at": 1798056930,
-        "offline_since": 1798056930,
+        "offline_since": null,
         "failure_episodes": 1439,
-        "error": "http_500"
+        "error": null
       }
     ],
     "state": [
@@ -2575,7 +2592,7 @@
       },
       {
         "key": "aiLiveQueue",
-        "value": "[]"
+        "value": "[{\"id\":\"x:2135830820015546575\",\"queuedAt\":1798057530,\"radar\":true}]"
       },
       {
         "key": "baselineAt",
@@ -2591,11 +2608,7 @@
       },
       {
         "key": "lastSuccess",
-        "value": "1798056337"
-      },
-      {
-        "key": "outage",
-        "value": "1798056930"
+        "value": "1798057530"
       },
       {
         "key": "radarPublishedId",
@@ -3490,6 +3503,12 @@
         "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"@lucas_builds\"}}"
       },
       {
+        "id": "analysis:x:2135830820015546575",
+        "event_type": "post_analysis",
+        "created_at": 1798057530,
+        "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"@AdamHoltererer\"}}"
+      },
+      {
         "id": "notification:post:x:2131494304573215049",
         "event_type": "notification_sent",
         "created_at": 1797023992,
@@ -4325,9 +4344,9 @@
   },
   "publicStatus": {
     "version": 1,
-    "lastRssSuccessAt": 1798056337,
-    "lastRssAttemptAt": 1798056930,
-    "sourceState": "offline",
-    "error": "http_500"
+    "lastRssSuccessAt": 1798057530,
+    "lastRssAttemptAt": 1798057530,
+    "sourceState": "online",
+    "error": null
   }
 }
