@@ -2653,13 +2653,30 @@
         "notified": 0,
         "notification_status": "not_relevant",
         "detection_latency_seconds": 306
+      },
+      {
+        "id": "x:2135894450614550969",
+        "x_status_id": "2135894450614550969",
+        "canonical_url": "https://x.com/thsottiaux/status/2135894450614550969",
+        "fingerprint": "6c5ad2976468971fc09273d0638bad30341577091a9ec23cf84d3df7e7b12629",
+        "published_at": 1798071894,
+        "detected_at": 1798071933,
+        "text": "Sound on. You can now generate sound for all your animation work, game dev, podcasts, videos, ... or just for fun (generating one for my reset button right now). Things were weirdly silent before.",
+        "source": "fxtwitter",
+        "kind": "post",
+        "classification": "CANDIDATE",
+        "reason": "author mentions reset; advisory does not confirm a reset or its timing",
+        "baseline": 0,
+        "notified": 0,
+        "notification_status": "pending",
+        "detection_latency_seconds": 39
       }
     ],
     "source_health": [
       {
         "source": "fxtwitter",
         "state": "online",
-        "last_success_at": 1798071331,
+        "last_success_at": 1798071933,
         "last_failure_at": 1798067728,
         "offline_since": null,
         "failure_episodes": 1442,
@@ -2677,7 +2694,7 @@
       },
       {
         "key": "aiLiveQueue",
-        "value": "[]"
+        "value": "[{\"id\":\"x:2135894450614550969\",\"queuedAt\":1798071933,\"radar\":true}]"
       },
       {
         "key": "baselineAt",
@@ -2693,7 +2710,7 @@
       },
       {
         "key": "lastSuccess",
-        "value": "1798071331"
+        "value": "1798071933"
       },
       {
         "key": "radarPublishedId",
@@ -3624,6 +3641,12 @@
         "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"@adonis_singh look mom, no game engine\"}}"
       },
       {
+        "id": "analysis:x:2135894450614550969",
+        "event_type": "post_analysis",
+        "created_at": 1798071933,
+        "details": "{\"related\":[{\"xStatusId\":\"2135893530501685493\",\"url\":\"https://x.com/OpenAIDevs/status/2135893530501685493\",\"author\":\"OpenAIDevs\",\"relation\":\"quote\",\"text\":\"We’ve improved sound generation in ChatGPT and Codex. Generate and layer realistic audio effects, ambience, instrumental music, and speech in high-fidelity stereo for your games, videos, and worlds. Headphones on 🔊\",\"provenance\":\"feed\"}],\"verdict\":{\"classification\":\"CANDIDATE\",\"notify\":true,\"reason\":\"author mentions reset; advisory does not confirm a reset or its timing\",\"display\":\"advisory\",\"evidence\":\"or just for fun (generating one for my reset button right now).\"}}"
+      },
+      {
         "id": "notification:post:x:2131494304573215049",
         "event_type": "notification_sent",
         "created_at": 1797023992,
@@ -4459,8 +4482,8 @@
   },
   "publicStatus": {
     "version": 1,
-    "lastRssSuccessAt": 1798071331,
-    "lastRssAttemptAt": 1798071331,
+    "lastRssSuccessAt": 1798071933,
+    "lastRssAttemptAt": 1798071933,
     "sourceState": "online",
     "error": null
   }
