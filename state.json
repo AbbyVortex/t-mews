@@ -2585,17 +2585,34 @@
         "notified": 1,
         "notification_status": "sent",
         "detection_latency_seconds": 39
+      },
+      {
+        "id": "x:2136217819234935272",
+        "x_status_id": "2136217819234935272",
+        "canonical_url": "https://x.com/thsottiaux/status/2136217819234935272",
+        "fingerprint": "9f1562c04356bb5ec5067dfa630a5a9b65121ce8d35494a269aaa3031f457746",
+        "published_at": 1798148991,
+        "detected_at": 1798149930,
+        "text": "@Lumixlvow @niodev_ Yes",
+        "source": "fxtwitter",
+        "kind": "reply",
+        "classification": "IRRELEVANT",
+        "reason": "no usage reset or material allowance signal",
+        "baseline": 0,
+        "notified": 0,
+        "notification_status": "not_relevant",
+        "detection_latency_seconds": 939
       }
     ],
     "source_health": [
       {
         "source": "fxtwitter",
-        "state": "offline",
-        "last_success_at": 1798148727,
+        "state": "online",
+        "last_success_at": 1798149930,
         "last_failure_at": 1798149330,
-        "offline_since": 1798149330,
+        "offline_since": null,
         "failure_episodes": 1463,
-        "error": "http_404"
+        "error": null
       }
     ],
     "state": [
@@ -2609,7 +2626,7 @@
       },
       {
         "key": "aiLiveQueue",
-        "value": "[]"
+        "value": "[{\"id\":\"x:2136217819234935272\",\"queuedAt\":1798149930,\"radar\":true}]"
       },
       {
         "key": "baselineAt",
@@ -2625,11 +2642,7 @@
       },
       {
         "key": "lastSuccess",
-        "value": "1798148727"
-      },
-      {
-        "key": "outage",
-        "value": "1798149330"
+        "value": "1798149930"
       },
       {
         "key": "radarPublishedId",
@@ -3554,6 +3567,12 @@
         "details": "{\"related\":[{\"xStatusId\":\"2135893530501685493\",\"url\":\"https://x.com/OpenAIDevs/status/2135893530501685493\",\"author\":\"OpenAIDevs\",\"relation\":\"quote\",\"text\":\"We’ve improved sound generation in ChatGPT and Codex. Generate and layer realistic audio effects, ambience, instrumental music, and speech in high-fidelity stereo for your games, videos, and worlds. Headphones on 🔊\",\"provenance\":\"feed\"}],\"verdict\":{\"classification\":\"CANDIDATE\",\"notify\":true,\"reason\":\"author mentions reset; advisory does not confirm a reset or its timing\",\"display\":\"advisory\",\"evidence\":\"or just for fun (generating one for my reset button right now).\"}}"
       },
       {
+        "id": "analysis:x:2136217819234935272",
+        "event_type": "post_analysis",
+        "created_at": 1798149930,
+        "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"@Lumixlvow @niodev_ Yes\"}}"
+      },
+      {
         "id": "notification:post:x:2131494304573215049",
         "event_type": "notification_sent",
         "created_at": 1797023992,
@@ -4403,9 +4422,9 @@
   },
   "publicStatus": {
     "version": 1,
-    "lastRssSuccessAt": 1798148727,
-    "lastRssAttemptAt": 1798149330,
-    "sourceState": "offline",
-    "error": "http_404"
+    "lastRssSuccessAt": 1798149930,
+    "lastRssAttemptAt": 1798149930,
+    "sourceState": "online",
+    "error": null
   }
 }
