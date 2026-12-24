@@ -1,9 +1,9 @@
 {
   "version": 1,
   "id": "x:2136217819234935272",
-  "status": "claimed",
+  "status": "decided",
   "createdAt": 1798149930,
-  "updatedAt": 1798149930,
+  "updatedAt": 1798149940,
   "model": "gpt-6.1-sol",
   "reasoning": "medium",
   "promptVersion": "tibo-live-20261127",
@@ -69,5 +69,29 @@
     "parentStatus": "fetched"
   },
   "inputHash": "1ef96f44f866a66eac2da449c2b4710d20fef7b73ffe13fa1179edee2db02ab7",
-  "requestPreparedAt": 1798149936261
+  "requestPreparedAt": 1798149936261,
+  "apiStartedAt": 1798149937236,
+  "actualModel": "gpt-6.1-sol",
+  "responseStatus": "completed",
+  "usage": {
+    "input_tokens": 1345,
+    "output_tokens": 77,
+    "total_tokens": 1422,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0
+  },
+  "referenceCostUsd": 0.00346,
+  "result": {
+    "startsResetWatch": false,
+    "allowanceScope": "not_applicable",
+    "category": "unrelated",
+    "rationale": "「仕事はXを見ること？」という質問への肯定で、利用枠・リセット・有料プランに関する情報はない。",
+    "confidence": 0.99,
+    "uncertainty": ""
+  },
+  "apiRequests": 1,
+  "apiCompletedAt": 1798149940156,
+  "elapsedMs": 4807,
+  "decidedAt": 1798149940156,
+  "detectedToDecisionMs": 10156
 }
