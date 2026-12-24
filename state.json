@@ -2677,10 +2677,10 @@
         "source": "fxtwitter",
         "state": "offline",
         "last_success_at": 1798077928,
-        "last_failure_at": 1798078528,
+        "last_failure_at": 1798079129,
         "offline_since": 1798078528,
         "failure_episodes": 1446,
-        "error": "http_500"
+        "error": "http_404"
       }
     ],
     "state": [
@@ -4501,8 +4501,8 @@
   "publicStatus": {
     "version": 1,
     "lastRssSuccessAt": 1798077928,
-    "lastRssAttemptAt": 1798078528,
+    "lastRssAttemptAt": 1798079129,
     "sourceState": "offline",
-    "error": "http_500"
+    "error": "http_404"
   }
 }
