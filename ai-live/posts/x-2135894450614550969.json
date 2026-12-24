@@ -1,0 +1,43 @@
+{
+  "version": 1,
+  "id": "x:2135894450614550969",
+  "status": "claimed",
+  "createdAt": 1798071933,
+  "updatedAt": 1798071933,
+  "model": "gpt-6.1-sol",
+  "reasoning": "medium",
+  "promptVersion": "tibo-live-20261127",
+  "machine": {
+    "classification": "CANDIDATE",
+    "notify": true,
+    "reason": "author mentions reset; advisory does not confirm a reset or its timing",
+    "display": "advisory",
+    "evidence": "or just for fun (generating one for my reset button right now)."
+  },
+  "candidate": {
+    "id": "x:2135894450614550969",
+    "url": "https://x.com/thsottiaux/status/2135894450614550969",
+    "text": "Sound on. You can now generate sound for all your animation work, game dev, podcasts, videos, ... or just for fun (generating one for my reset button right now). Things were weirdly silent before.",
+    "related": [
+      {
+        "relation": "quote",
+        "text": "We’ve improved sound generation in ChatGPT and Codex. Generate and layer realistic audio effects, ambience, instrumental music, and speech in high-fidelity stereo for your games, videos, and worlds. Headphones on 🔊",
+        "author": "OpenAIDevs",
+        "id": "x:2135893530501685493",
+        "url": "https://x.com/OpenAIDevs/status/2135893530501685493",
+        "publishedAt": null,
+        "source": "feed"
+      }
+    ],
+    "publishedAt": 1798071894,
+    "kind": "post",
+    "discoveredAt": 1798071933,
+    "recentContext": [],
+    "rule": {
+      "classification": "CANDIDATE",
+      "notify": true,
+      "display": "advisory"
+    }
+  },
+  "queuedAt": 1798071933
+}
