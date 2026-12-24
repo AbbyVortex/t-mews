@@ -1,9 +1,9 @@
 {
   "version": 1,
   "id": "x:2135894450614550969",
-  "status": "decided",
+  "status": "complete",
   "createdAt": 1798071933,
-  "updatedAt": 1798071944,
+  "updatedAt": 1798071949,
   "model": "gpt-6.1-sol",
   "reasoning": "medium",
   "promptVersion": "tibo-live-20261127",
@@ -85,5 +85,26 @@
   "apiCompletedAt": 1798071944327,
   "elapsedMs": 5135,
   "decidedAt": 1798071944327,
-  "detectedToDecisionMs": 11327
+  "detectedToDecisionMs": 11327,
+  "delivery": {
+    "kind": "diagnostic",
+    "mismatch": true,
+    "priority": -1,
+    "title": "🔎 判定不一致",
+    "message": "🛠機械: 🍄 CANDIDATE\n🤖AI: 雑談・通知価値なし (chatter)\n理由: 音声生成機能の紹介で、リセットボタンへの言及は冗談的な用途例です。利用枠リセットや付与、上限・プラン変更の新情報はありません。\n\n投稿時刻: 2026/12/24 9:24:54 JST\n検知遅延: 39秒\n\n本人: or just for fun (generating one for my reset button right now).\n本文: Sound on. You can now generate sound for all your animation work, game dev, podcasts, videos, ... or just for fun (generating one for my reset button right now). Things were weirdly silent before.\nhttps://x.com/thsottiaux/status/2135894450614550969",
+    "id": "post:x:2135894450614550969",
+    "receipts": [
+      {
+        "id": "post:x:2135894450614550969",
+        "post_id": "x:2135894450614550969",
+        "kind": "ai-diagnostic",
+        "created_at": 1798071945,
+        "status": "sent",
+        "sent_at": 1798071947
+      }
+    ],
+    "detectedToFirstSendMs": 14000,
+    "detectedToLastSendMs": 14000,
+    "publishedToFirstSendMs": 53000
+  }
 }
