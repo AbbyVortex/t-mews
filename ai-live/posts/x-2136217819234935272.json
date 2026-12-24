@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "id": "x:2136217819234935272",
+  "status": "claimed",
+  "createdAt": 1798149930,
+  "updatedAt": 1798149930,
+  "model": "gpt-6.1-sol",
+  "reasoning": "medium",
+  "promptVersion": "tibo-live-20261127",
+  "machine": {
+    "classification": "IRRELEVANT",
+    "notify": false,
+    "reason": "no usage reset or material allowance signal",
+    "allowanceScope": "unknown",
+    "evidence": "@Lumixlvow @niodev_ Yes"
+  },
+  "candidate": {
+    "id": "x:2136217819234935272",
+    "url": "https://x.com/thsottiaux/status/2136217819234935272",
+    "text": "@Lumixlvow @niodev_ Yes",
+    "related": [],
+    "publishedAt": 1798148991,
+    "kind": "reply",
+    "discoveredAt": 1798149930,
+    "recentContext": [
+      {
+        "id": "x:2135894450614550969",
+        "url": "https://x.com/thsottiaux/status/2135894450614550969",
+        "text": "Sound on. You can now generate sound for all your animation work, game dev, podcasts, videos, ... or just for fun (generating one for my reset button right now). Things were weirdly silent before.",
+        "publishedAt": 1798071894,
+        "author": "thsottiaux",
+        "source": "saved-history"
+      }
+    ],
+    "rule": {
+      "classification": "IRRELEVANT",
+      "notify": false,
+      "display": null
+    }
+  },
+  "queuedAt": 1798149930
+}
