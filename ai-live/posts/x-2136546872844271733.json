@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "id": "x:2136546872844271733",
+  "status": "claimed",
+  "createdAt": 1798227928,
+  "updatedAt": 1798227928,
+  "model": "gpt-6.1-sol",
+  "reasoning": "medium",
+  "promptVersion": "tibo-live-20261127",
+  "machine": {
+    "classification": "IRRELEVANT",
+    "notify": false,
+    "reason": "no usage reset or material allowance signal",
+    "allowanceScope": "unknown",
+    "evidence": "What would you like under your Christmas tree this year?"
+  },
+  "candidate": {
+    "id": "x:2136546872844271733",
+    "url": "https://x.com/thsottiaux/status/2136546872844271733",
+    "text": "What would you like under your Christmas tree this year?",
+    "related": [],
+    "publishedAt": 1798227444,
+    "kind": "post",
+    "discoveredAt": 1798227928,
+    "recentContext": [
+      {
+        "id": "x:2135894450614550969",
+        "url": "https://x.com/thsottiaux/status/2135894450614550969",
+        "text": "Sound on. You can now generate sound for all your animation work, game dev, podcasts, videos, ... or just for fun (generating one for my reset button right now). Things were weirdly silent before.",
+        "publishedAt": 1798071894,
+        "author": "thsottiaux",
+        "source": "saved-history"
+      }
+    ],
+    "rule": {
+      "classification": "IRRELEVANT",
+      "notify": false,
+      "display": null
+    }
+  },
+  "queuedAt": 1798227928
+}
