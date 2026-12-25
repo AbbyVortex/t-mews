@@ -1,9 +1,9 @@
 {
   "version": 1,
   "id": "x:2136607024532292070",
-  "status": "claimed",
+  "status": "decided",
   "createdAt": 1798242329,
-  "updatedAt": 1798242329,
+  "updatedAt": 1798242339,
   "model": "gpt-6.1-sol",
   "reasoning": "medium",
   "promptVersion": "tibo-live-20261127",
@@ -101,5 +101,29 @@
     "parentStatus": "fetched"
   },
   "inputHash": "563c2e00d47ac3ad4c875e2234f809e92670f065863c84a9ae1fd44e51d6a19a",
-  "requestPreparedAt": 1798242334895
+  "requestPreparedAt": 1798242334895,
+  "apiStartedAt": 1798242335853,
+  "actualModel": "gpt-6.1-sol",
+  "responseStatus": "completed",
+  "usage": {
+    "input_tokens": 1503,
+    "output_tokens": 82,
+    "total_tokens": 1585,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0
+  },
+  "referenceCostUsd": 0.003826,
+  "result": {
+    "startsResetWatch": false,
+    "allowanceScope": "not_applicable",
+    "category": "unrelated",
+    "rationale": "Theo個人のAI利用費用や収入源についての軽口で、リセット付与や利用枠・有料プラン変更の情報ではない。",
+    "confidence": 0.99,
+    "uncertainty": ""
+  },
+  "apiRequests": 1,
+  "apiCompletedAt": 1798242339294,
+  "elapsedMs": 4503,
+  "decidedAt": 1798242339294,
+  "detectedToDecisionMs": 10294
 }
