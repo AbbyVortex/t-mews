@@ -1,9 +1,9 @@
 {
   "version": 1,
   "id": "x:2136546872844271733",
-  "status": "claimed",
+  "status": "decided",
   "createdAt": 1798227928,
-  "updatedAt": 1798227928,
+  "updatedAt": 1798227942,
   "model": "gpt-6.1-sol",
   "reasoning": "medium",
   "promptVersion": "tibo-live-20261127",
@@ -59,5 +59,29 @@
     "parentStatus": "not_applicable"
   },
   "inputHash": "b4e1cb82659713fcc99404f9ae0da84e061bea10737dc247e9ad54cc775fcd85",
-  "requestPreparedAt": 1798227937906
+  "requestPreparedAt": 1798227937906,
+  "apiStartedAt": 1798227939945,
+  "actualModel": "gpt-6.1-sol",
+  "responseStatus": "completed",
+  "usage": {
+    "input_tokens": 1262,
+    "output_tokens": 82,
+    "total_tokens": 1344,
+    "cached_tokens": 1082,
+    "reasoning_tokens": 0
+  },
+  "referenceCostUsd": 0.0012882,
+  "result": {
+    "startsResetWatch": false,
+    "allowanceScope": "not_applicable",
+    "category": "unrelated",
+    "rationale": "クリスマスに欲しいものを尋ねる一般的な投稿で、利用枠やReset付与、料金プランへの具体的な言及はない。",
+    "confidence": 0.98,
+    "uncertainty": ""
+  },
+  "apiRequests": 1,
+  "apiCompletedAt": 1798227942188,
+  "elapsedMs": 4283,
+  "decidedAt": 1798227942188,
+  "detectedToDecisionMs": 14188
 }
