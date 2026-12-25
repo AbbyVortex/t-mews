@@ -1,9 +1,9 @@
 {
   "version": 1,
   "id": "x:2136547424890200433",
-  "status": "decided",
+  "status": "complete",
   "createdAt": 1798227928,
-  "updatedAt": 1798227942,
+  "updatedAt": 1798227948,
   "model": "gpt-6.1-sol",
   "reasoning": "medium",
   "promptVersion": "tibo-live-20261127",
@@ -83,5 +83,26 @@
   "apiCompletedAt": 1798227942204,
   "elapsedMs": 5343,
   "decidedAt": 1798227942204,
-  "detectedToDecisionMs": 14204
+  "detectedToDecisionMs": 14204,
+  "delivery": {
+    "kind": "normal",
+    "mismatch": true,
+    "priority": 1,
+    "title": "💣 実施予告・配布 [判定不一致]",
+    "message": "🛠機械: 🍄 CANDIDATE\n🤖AI: 💣実施予告・配布 (announcement)\n理由: 本日午後1時（PST）より前にResetが実施されると明言。具体的な実施時刻の新情報であり、直近のボタンへの言及とは異なる正式な予告。\n\n投稿時刻: 2026/12/26 4:39:35 JST\n検知遅延: 5分53秒\nリセット期限（日本時間）: 2026/12/26 06:00 JST\nリセット期限（原文）: Reset lands before 1pm PST today.\n時区の根拠: 原文の PST\n\n本人: Reset lands before 1pm PST today.\n本文: Reset lands before 1pm PST today. Hope you have a fabulous day.\nhttps://x.com/thsottiaux/status/2136547424890200433",
+    "id": "post:x:2136547424890200433",
+    "receipts": [
+      {
+        "id": "post:x:2136547424890200433",
+        "post_id": "x:2136547424890200433",
+        "kind": "alert",
+        "created_at": 1798227944,
+        "status": "sent",
+        "sent_at": 1798227946
+      }
+    ],
+    "detectedToFirstSendMs": 18000,
+    "detectedToLastSendMs": 18000,
+    "publishedToFirstSendMs": 371000
+  }
 }
