@@ -1,9 +1,9 @@
 {
   "version": 1,
   "id": "x:2136595292728484104",
-  "status": "decided",
+  "status": "complete",
   "createdAt": 1798239327,
-  "updatedAt": 1798239337,
+  "updatedAt": 1798239341,
   "model": "gpt-6.1-sol",
   "reasoning": "medium",
   "promptVersion": "tibo-live-20261127",
@@ -119,5 +119,26 @@
   "apiCompletedAt": 1798239337265,
   "elapsedMs": 4360,
   "decidedAt": 1798239337265,
-  "detectedToDecisionMs": 10265
+  "detectedToDecisionMs": 10265,
+  "delivery": {
+    "kind": "normal",
+    "mismatch": true,
+    "priority": 1,
+    "title": "💣 実施予告・配布 [判定不一致]",
+    "message": "🛠機械: 🍄 CANDIDATE\n🤖AI: 💣実施予告・配布 (announcement)\n理由: 先のリセットがほぼ反映済みと報告し、2回目が翌日16時PSTまでに実施されると新たに明言している。\n\n投稿時刻: 2026/12/26 7:49:48 JST\n検知遅延: 5分39秒\nリセット期限（日本時間）: 2026/12/27 09:00 JST\nリセット期限（原文）: Second reset landing tomorrow by 4pm PST.\n時区の根拠: 原文の PST\n\n本人: Second reset landing tomorrow by 4pm PST.\n引用元（@thsottiaux）: Reset lands before 1pm PST today. Hope you have a fabulous day.\nhttps://x.com/thsottiaux/status/2136547424890200433\n本文: Mostly propagated. Second reset landing tomorrow by 4pm PST. Enjoy the holidays.\nhttps://x.com/thsottiaux/status/2136595292728484104",
+    "id": "post:x:2136595292728484104",
+    "receipts": [
+      {
+        "id": "post:x:2136595292728484104",
+        "post_id": "x:2136595292728484104",
+        "kind": "alert",
+        "created_at": 1798239338,
+        "status": "sent",
+        "sent_at": 1798239340
+      }
+    ],
+    "detectedToFirstSendMs": 13000,
+    "detectedToLastSendMs": 13000,
+    "publishedToFirstSendMs": 352000
+  }
 }
