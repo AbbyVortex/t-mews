@@ -2568,13 +2568,47 @@
         "notified": 0,
         "notification_status": "not_relevant",
         "detection_latency_seconds": 43
+      },
+      {
+        "id": "x:2136546872844271733",
+        "x_status_id": "2136546872844271733",
+        "canonical_url": "https://x.com/thsottiaux/status/2136546872844271733",
+        "fingerprint": "3d2872a04e2d85ca764266dc30738013fa044bfa9fc757037d24b805ce5cdb52",
+        "published_at": 1798227444,
+        "detected_at": 1798227928,
+        "text": "What would you like under your Christmas tree this year?",
+        "source": "fxtwitter",
+        "kind": "post",
+        "classification": "IRRELEVANT",
+        "reason": "no usage reset or material allowance signal",
+        "baseline": 0,
+        "notified": 0,
+        "notification_status": "not_relevant",
+        "detection_latency_seconds": 484
+      },
+      {
+        "id": "x:2136547424890200433",
+        "x_status_id": "2136547424890200433",
+        "canonical_url": "https://x.com/thsottiaux/status/2136547424890200433",
+        "fingerprint": "baa0cb2345543c505f2eb7af5c9b21d9df4dee37c934ffa94f945706cfdf5bb5",
+        "published_at": 1798227575,
+        "detected_at": 1798227928,
+        "text": "Reset lands before 1pm PST today. Hope you have a fabulous day.",
+        "source": "fxtwitter",
+        "kind": "post",
+        "classification": "CANDIDATE",
+        "reason": "author mentions reset; advisory does not confirm a reset or its timing",
+        "baseline": 0,
+        "notified": 0,
+        "notification_status": "pending",
+        "detection_latency_seconds": 353
       }
     ],
     "source_health": [
       {
         "source": "fxtwitter",
         "state": "online",
-        "last_success_at": 1798227328,
+        "last_success_at": 1798227928,
         "last_failure_at": 1798224927,
         "offline_since": null,
         "failure_episodes": 1483,
@@ -2592,7 +2626,7 @@
       },
       {
         "key": "aiLiveQueue",
-        "value": "[]"
+        "value": "[{\"id\":\"x:2136547424890200433\",\"queuedAt\":1798227928,\"radar\":true},{\"id\":\"x:2136546872844271733\",\"queuedAt\":1798227928,\"radar\":true}]"
       },
       {
         "key": "baselineAt",
@@ -2608,7 +2642,7 @@
       },
       {
         "key": "lastSuccess",
-        "value": "1798227328"
+        "value": "1798227928"
       },
       {
         "key": "radarPublishedId",
@@ -3527,6 +3561,18 @@
         "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"Merry Christmas\"}}"
       },
       {
+        "id": "analysis:x:2136546872844271733",
+        "event_type": "post_analysis",
+        "created_at": 1798227928,
+        "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"What would you like under your Christmas tree this year?\"}}"
+      },
+      {
+        "id": "analysis:x:2136547424890200433",
+        "event_type": "post_analysis",
+        "created_at": 1798227928,
+        "details": "{\"verdict\":{\"classification\":\"CANDIDATE\",\"notify\":true,\"reason\":\"author mentions reset; advisory does not confirm a reset or its timing\",\"display\":\"advisory\",\"evidence\":\"Reset lands before 1pm PST today.\"}}"
+      },
+      {
         "id": "notification:post:x:2131494304573215049",
         "event_type": "notification_sent",
         "created_at": 1797023992,
@@ -4376,8 +4422,8 @@
   },
   "publicStatus": {
     "version": 1,
-    "lastRssSuccessAt": 1798227328,
-    "lastRssAttemptAt": 1798227328,
+    "lastRssSuccessAt": 1798227928,
+    "lastRssAttemptAt": 1798227928,
     "sourceState": "online",
     "error": null
   }
