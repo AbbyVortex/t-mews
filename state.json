@@ -2619,13 +2619,30 @@
         "notified": 0,
         "notification_status": "not_relevant",
         "detection_latency_seconds": 429
+      },
+      {
+        "id": "x:2136595292728484104",
+        "x_status_id": "2136595292728484104",
+        "canonical_url": "https://x.com/thsottiaux/status/2136595292728484104",
+        "fingerprint": "610b43d58b869b5a05e83d6a58a02219fb2855050b39f9bad859c00e59ecdf43",
+        "published_at": 1798238988,
+        "detected_at": 1798239327,
+        "text": "Mostly propagated. Second reset landing tomorrow by 4pm PST. Enjoy the holidays.",
+        "source": "fxtwitter",
+        "kind": "post",
+        "classification": "CANDIDATE",
+        "reason": "author mentions reset; advisory does not confirm a reset or its timing",
+        "baseline": 0,
+        "notified": 0,
+        "notification_status": "pending",
+        "detection_latency_seconds": 339
       }
     ],
     "source_health": [
       {
         "source": "fxtwitter",
         "state": "online",
-        "last_success_at": 1798238728,
+        "last_success_at": 1798239327,
         "last_failure_at": 1798235726,
         "offline_since": null,
         "failure_episodes": 1486,
@@ -2643,7 +2660,7 @@
       },
       {
         "key": "aiLiveQueue",
-        "value": "[]"
+        "value": "[{\"id\":\"x:2136595292728484104\",\"queuedAt\":1798239327,\"radar\":true}]"
       },
       {
         "key": "baselineAt",
@@ -2659,7 +2676,7 @@
       },
       {
         "key": "lastSuccess",
-        "value": "1798238728"
+        "value": "1798239327"
       },
       {
         "key": "radarPublishedId",
@@ -3596,6 +3613,12 @@
         "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"@ajambrosino @BubbleBrain or so you say\"}}"
       },
       {
+        "id": "analysis:x:2136595292728484104",
+        "event_type": "post_analysis",
+        "created_at": 1798239327,
+        "details": "{\"related\":[{\"xStatusId\":\"2136547424890200433\",\"url\":\"https://x.com/thsottiaux/status/2136547424890200433\",\"author\":\"thsottiaux\",\"relation\":\"quote\",\"text\":\"Reset lands before 1pm PST today. Hope you have a fabulous day.\",\"provenance\":\"feed\",\"publishedAt\":1798227575}],\"verdict\":{\"classification\":\"CANDIDATE\",\"notify\":true,\"reason\":\"author mentions reset; advisory does not confirm a reset or its timing\",\"display\":\"advisory\",\"evidence\":\"Second reset landing tomorrow by 4pm PST.\"}}"
+      },
+      {
         "id": "notification:post:x:2131494304573215049",
         "event_type": "notification_sent",
         "created_at": 1797023992,
@@ -4459,8 +4482,8 @@
   },
   "publicStatus": {
     "version": 1,
-    "lastRssSuccessAt": 1798238728,
-    "lastRssAttemptAt": 1798238728,
+    "lastRssSuccessAt": 1798239327,
+    "lastRssAttemptAt": 1798239327,
     "sourceState": "online",
     "error": null
   }
