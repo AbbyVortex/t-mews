@@ -1,9 +1,9 @@
 {
   "version": 1,
   "id": "x:2136554661037646150",
-  "status": "claimed",
+  "status": "decided",
   "createdAt": 1798229730,
-  "updatedAt": 1798229730,
+  "updatedAt": 1798229740,
   "model": "gpt-6.1-sol",
   "reasoning": "medium",
   "promptVersion": "tibo-live-20261127",
@@ -85,5 +85,29 @@
     "parentStatus": "fetched"
   },
   "inputHash": "d6f19320ae8c222dc4c590e8f4cc128fb7a4ea315502b923636e3ca8ca89fe62",
-  "requestPreparedAt": 1798229736145
+  "requestPreparedAt": 1798229736145,
+  "apiStartedAt": 1798229737135,
+  "actualModel": "gpt-6.1-sol",
+  "responseStatus": "completed",
+  "usage": {
+    "input_tokens": 1403,
+    "output_tokens": 82,
+    "total_tokens": 1485,
+    "cached_tokens": 1082,
+    "reasoning_tokens": 0
+  },
+  "referenceCostUsd": 0.0015702,
+  "result": {
+    "startsResetWatch": false,
+    "allowanceScope": "not_applicable",
+    "category": "unrelated",
+    "rationale": "取得済みの返信先は写真についての発言で、本人の返答にも利用枠・Reset・有料プランに関する新情報はありません。",
+    "confidence": 0.99,
+    "uncertainty": ""
+  },
+  "apiRequests": 1,
+  "apiCompletedAt": 1798229740232,
+  "elapsedMs": 5611,
+  "decidedAt": 1798229740232,
+  "detectedToDecisionMs": 10232
 }
