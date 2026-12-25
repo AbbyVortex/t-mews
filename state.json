@@ -2551,13 +2551,30 @@
         "notified": 0,
         "notification_status": "not_relevant",
         "detection_latency_seconds": 939
+      },
+      {
+        "id": "x:2136546208084885541",
+        "x_status_id": "2136546208084885541",
+        "canonical_url": "https://x.com/thsottiaux/status/2136546208084885541",
+        "fingerprint": "11b461605d903a36adfc48d3db5cb80016ffe7722007b494949c3ad265663c41",
+        "published_at": 1798227285,
+        "detected_at": 1798227328,
+        "text": "Merry Christmas",
+        "source": "fxtwitter",
+        "kind": "post",
+        "classification": "IRRELEVANT",
+        "reason": "no usage reset or material allowance signal",
+        "baseline": 0,
+        "notified": 0,
+        "notification_status": "not_relevant",
+        "detection_latency_seconds": 43
       }
     ],
     "source_health": [
       {
         "source": "fxtwitter",
         "state": "online",
-        "last_success_at": 1798226729,
+        "last_success_at": 1798227328,
         "last_failure_at": 1798224927,
         "offline_since": null,
         "failure_episodes": 1483,
@@ -2575,7 +2592,7 @@
       },
       {
         "key": "aiLiveQueue",
-        "value": "[]"
+        "value": "[{\"id\":\"x:2136546208084885541\",\"queuedAt\":1798227328,\"radar\":true}]"
       },
       {
         "key": "baselineAt",
@@ -2591,7 +2608,7 @@
       },
       {
         "key": "lastSuccess",
-        "value": "1798226729"
+        "value": "1798227328"
       },
       {
         "key": "radarPublishedId",
@@ -3504,6 +3521,12 @@
         "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"@Lumixlvow @niodev_ Yes\"}}"
       },
       {
+        "id": "analysis:x:2136546208084885541",
+        "event_type": "post_analysis",
+        "created_at": 1798227328,
+        "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"Merry Christmas\"}}"
+      },
+      {
         "id": "notification:post:x:2131494304573215049",
         "event_type": "notification_sent",
         "created_at": 1797023992,
@@ -4353,8 +4376,8 @@
   },
   "publicStatus": {
     "version": 1,
-    "lastRssSuccessAt": 1798226729,
-    "lastRssAttemptAt": 1798226729,
+    "lastRssSuccessAt": 1798227328,
+    "lastRssAttemptAt": 1798227328,
     "sourceState": "online",
     "error": null
   }
