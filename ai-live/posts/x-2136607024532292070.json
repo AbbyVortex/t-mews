@@ -54,5 +54,52 @@
       "display": null
     }
   },
-  "queuedAt": 1798242329
+  "queuedAt": 1798242329,
+  "input": {
+    "author": "thsottiaux",
+    "id": "x:2136607024532292070",
+    "url": "https://x.com/thsottiaux/status/2136607024532292070",
+    "publishedAt": 1798241785,
+    "text": "@KinderDev I think someone must be paying him",
+    "related": [
+      {
+        "relation": "reply",
+        "id": "x:2136355290153201817",
+        "url": "https://x.com/KinderDev/status/2136355290153201817",
+        "text": "I love Theo. But genuinely, how does he pay for all of his AI usage & what is his actual job??\n\nT3 is fully free & an amazing tool but it doesn’t make any money",
+        "author": "KinderDev",
+        "publishedAt": 1798181767,
+        "source": "fxtwitter-api-v2"
+      }
+    ],
+    "recentContext": [
+      {
+        "id": "x:2135894450614550969",
+        "url": "https://x.com/thsottiaux/status/2135894450614550969",
+        "text": "Sound on. You can now generate sound for all your animation work, game dev, podcasts, videos, ... or just for fun (generating one for my reset button right now). Things were weirdly silent before.",
+        "publishedAt": 1798071894,
+        "author": "thsottiaux",
+        "source": "saved-history"
+      },
+      {
+        "id": "x:2136547424890200433",
+        "url": "https://x.com/thsottiaux/status/2136547424890200433",
+        "text": "Reset lands before 1pm PST today. Hope you have a fabulous day.",
+        "publishedAt": 1798227575,
+        "author": "thsottiaux",
+        "source": "saved-history"
+      },
+      {
+        "id": "x:2136595292728484104",
+        "url": "https://x.com/thsottiaux/status/2136595292728484104",
+        "text": "Mostly propagated. Second reset landing tomorrow by 4pm PST. Enjoy the holidays.",
+        "publishedAt": 1798238988,
+        "author": "thsottiaux",
+        "source": "saved-history"
+      }
+    ],
+    "parentStatus": "fetched"
+  },
+  "inputHash": "563c2e00d47ac3ad4c875e2234f809e92670f065863c84a9ae1fd44e51d6a19a",
+  "requestPreparedAt": 1798242334895
 }
