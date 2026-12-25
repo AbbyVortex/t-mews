@@ -2602,13 +2602,30 @@
         "notified": 1,
         "notification_status": "sent",
         "detection_latency_seconds": 353
+      },
+      {
+        "id": "x:2136554661037646150",
+        "x_status_id": "2136554661037646150",
+        "canonical_url": "https://x.com/thsottiaux/status/2136554661037646150",
+        "fingerprint": "45f393f9db21263e2df53e6d170276497e708f73cbb36b0cc9d88f95aea80e8a",
+        "published_at": 1798229301,
+        "detected_at": 1798229730,
+        "text": "@ajambrosino @BubbleBrain or so you say",
+        "source": "fxtwitter",
+        "kind": "reply",
+        "classification": "IRRELEVANT",
+        "reason": "no usage reset or material allowance signal",
+        "baseline": 0,
+        "notified": 0,
+        "notification_status": "not_relevant",
+        "detection_latency_seconds": 429
       }
     ],
     "source_health": [
       {
         "source": "fxtwitter",
         "state": "online",
-        "last_success_at": 1798229130,
+        "last_success_at": 1798229730,
         "last_failure_at": 1798224927,
         "offline_since": null,
         "failure_episodes": 1483,
@@ -2626,7 +2643,7 @@
       },
       {
         "key": "aiLiveQueue",
-        "value": "[]"
+        "value": "[{\"id\":\"x:2136554661037646150\",\"queuedAt\":1798229730,\"radar\":true}]"
       },
       {
         "key": "baselineAt",
@@ -2642,7 +2659,7 @@
       },
       {
         "key": "lastSuccess",
-        "value": "1798229130"
+        "value": "1798229730"
       },
       {
         "key": "radarPublishedId",
@@ -3573,6 +3590,12 @@
         "details": "{\"verdict\":{\"classification\":\"CANDIDATE\",\"notify\":true,\"reason\":\"author mentions reset; advisory does not confirm a reset or its timing\",\"display\":\"advisory\",\"evidence\":\"Reset lands before 1pm PST today.\"}}"
       },
       {
+        "id": "analysis:x:2136554661037646150",
+        "event_type": "post_analysis",
+        "created_at": 1798229730,
+        "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"@ajambrosino @BubbleBrain or so you say\"}}"
+      },
+      {
         "id": "notification:post:x:2131494304573215049",
         "event_type": "notification_sent",
         "created_at": 1797023992,
@@ -4436,8 +4459,8 @@
   },
   "publicStatus": {
     "version": 1,
-    "lastRssSuccessAt": 1798229130,
-    "lastRssAttemptAt": 1798229130,
+    "lastRssSuccessAt": 1798229730,
+    "lastRssAttemptAt": 1798229730,
     "sourceState": "online",
     "error": null
   }
