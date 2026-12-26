@@ -1,9 +1,9 @@
 {
   "version": 1,
   "id": "x:2136700672422650068",
-  "status": "claimed",
+  "status": "decided",
   "createdAt": 1798265128,
-  "updatedAt": 1798265128,
+  "updatedAt": 1798265140,
   "model": "gpt-6.1-sol",
   "reasoning": "medium",
   "promptVersion": "tibo-live-20261127",
@@ -91,5 +91,29 @@
     "parentStatus": "not_applicable"
   },
   "inputHash": "0a37324ed62bbb53e531fdc1e5527b1df47b6456d6d3792c2863e7e072b0df33",
-  "requestPreparedAt": 1798265135124
+  "requestPreparedAt": 1798265135124,
+  "apiStartedAt": 1798265137215,
+  "actualModel": "gpt-6.1-sol",
+  "responseStatus": "completed",
+  "usage": {
+    "input_tokens": 1393,
+    "output_tokens": 109,
+    "total_tokens": 1502,
+    "cached_tokens": 1082,
+    "reasoning_tokens": 0
+  },
+  "referenceCostUsd": 0.0018202,
+  "result": {
+    "startsResetWatch": false,
+    "allowanceScope": "not_applicable",
+    "category": "unrelated",
+    "rationale": "「Got swarmed」だけでは、リセット付与や利用枠・有料プラン変更との関連は確認できません。直近のリセット告知だけでは本投稿を結び付けられません。",
+    "confidence": 0.97,
+    "uncertainty": "何に殺到されたのかを示す文脈がありません。"
+  },
+  "apiRequests": 1,
+  "apiCompletedAt": 1798265140055,
+  "elapsedMs": 4932,
+  "decidedAt": 1798265140055,
+  "detectedToDecisionMs": 12055
 }
