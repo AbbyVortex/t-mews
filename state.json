@@ -2687,13 +2687,30 @@
         "notified": 0,
         "notification_status": "not_relevant",
         "detection_latency_seconds": 1016
+      },
+      {
+        "id": "x:2136714611739308541",
+        "x_status_id": "2136714611739308541",
+        "canonical_url": "https://x.com/thsottiaux/status/2136714611739308541",
+        "fingerprint": "cb3b1e0fa33603bfd477906f50a15978f72a88e484b97e40c8f8f76a77871a31",
+        "published_at": 1798267436,
+        "detected_at": 1798267528,
+        "text": "@zhoushuijie @kimmonismus Watch me",
+        "source": "fxtwitter",
+        "kind": "reply",
+        "classification": "IRRELEVANT",
+        "reason": "no usage reset or material allowance signal",
+        "baseline": 0,
+        "notified": 0,
+        "notification_status": "not_relevant",
+        "detection_latency_seconds": 92
       }
     ],
     "source_health": [
       {
         "source": "fxtwitter",
         "state": "online",
-        "last_success_at": 1798266927,
+        "last_success_at": 1798267528,
         "last_failure_at": 1798266333,
         "offline_since": null,
         "failure_episodes": 1495,
@@ -2711,7 +2728,7 @@
       },
       {
         "key": "aiLiveQueue",
-        "value": "[]"
+        "value": "[{\"id\":\"x:2136714611739308541\",\"queuedAt\":1798267528,\"radar\":true}]"
       },
       {
         "key": "baselineAt",
@@ -2727,7 +2744,7 @@
       },
       {
         "key": "lastSuccess",
-        "value": "1798266927"
+        "value": "1798267528"
       },
       {
         "key": "radarPublishedId",
@@ -3688,6 +3705,12 @@
         "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"Got swarmed\"}}"
       },
       {
+        "id": "analysis:x:2136714611739308541",
+        "event_type": "post_analysis",
+        "created_at": 1798267528,
+        "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"@zhoushuijie @kimmonismus Watch me\"}}"
+      },
+      {
         "id": "notification:post:x:2131494304573215049",
         "event_type": "notification_sent",
         "created_at": 1797023992,
@@ -4565,8 +4588,8 @@
   },
   "publicStatus": {
     "version": 1,
-    "lastRssSuccessAt": 1798266927,
-    "lastRssAttemptAt": 1798266927,
+    "lastRssSuccessAt": 1798267528,
+    "lastRssAttemptAt": 1798267528,
     "sourceState": "online",
     "error": null
   }
