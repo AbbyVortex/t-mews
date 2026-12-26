@@ -2653,17 +2653,51 @@
         "notified": 0,
         "notification_status": "not_relevant",
         "detection_latency_seconds": 544
+      },
+      {
+        "id": "x:2136700390423064813",
+        "x_status_id": "2136700390423064813",
+        "canonical_url": "https://x.com/thsottiaux/status/2136700390423064813",
+        "fingerprint": "7d50fe0a11aacbdd69def9af16902da97cd9d23fc6c16c5aa5ef0f8e4d34cc84",
+        "published_at": 1798264045,
+        "detected_at": 1798265128,
+        "text": "Megacooked a christmas dinner",
+        "source": "fxtwitter",
+        "kind": "post",
+        "classification": "IRRELEVANT",
+        "reason": "no usage reset or material allowance signal",
+        "baseline": 0,
+        "notified": 0,
+        "notification_status": "not_relevant",
+        "detection_latency_seconds": 1083
+      },
+      {
+        "id": "x:2136700672422650068",
+        "x_status_id": "2136700672422650068",
+        "canonical_url": "https://x.com/thsottiaux/status/2136700672422650068",
+        "fingerprint": "f4e716170e965d762382d46c2f2559b7e08d0b92731e0b50cfeb7216a34e8919",
+        "published_at": 1798264112,
+        "detected_at": 1798265128,
+        "text": "Got swarmed",
+        "source": "fxtwitter",
+        "kind": "post",
+        "classification": "IRRELEVANT",
+        "reason": "no usage reset or material allowance signal",
+        "baseline": 0,
+        "notified": 0,
+        "notification_status": "not_relevant",
+        "detection_latency_seconds": 1016
       }
     ],
     "source_health": [
       {
         "source": "fxtwitter",
-        "state": "offline",
-        "last_success_at": 1798263932,
+        "state": "online",
+        "last_success_at": 1798265128,
         "last_failure_at": 1798264534,
-        "offline_since": 1798264534,
+        "offline_since": null,
         "failure_episodes": 1494,
-        "error": "http_404"
+        "error": null
       }
     ],
     "state": [
@@ -2677,7 +2711,7 @@
       },
       {
         "key": "aiLiveQueue",
-        "value": "[]"
+        "value": "[{\"id\":\"x:2136700390423064813\",\"queuedAt\":1798265128,\"radar\":true},{\"id\":\"x:2136700672422650068\",\"queuedAt\":1798265128,\"radar\":true}]"
       },
       {
         "key": "baselineAt",
@@ -2693,11 +2727,7 @@
       },
       {
         "key": "lastSuccess",
-        "value": "1798263932"
-      },
-      {
-        "key": "outage",
-        "value": "1798264534"
+        "value": "1798265128"
       },
       {
         "key": "radarPublishedId",
@@ -3646,6 +3676,18 @@
         "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"@KinderDev I think someone must be paying him\"}}"
       },
       {
+        "id": "analysis:x:2136700390423064813",
+        "event_type": "post_analysis",
+        "created_at": 1798265128,
+        "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"Megacooked a christmas dinner\"}}"
+      },
+      {
+        "id": "analysis:x:2136700672422650068",
+        "event_type": "post_analysis",
+        "created_at": 1798265128,
+        "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"Got swarmed\"}}"
+      },
+      {
         "id": "notification:post:x:2131494304573215049",
         "event_type": "notification_sent",
         "created_at": 1797023992,
@@ -4523,9 +4565,9 @@
   },
   "publicStatus": {
     "version": 1,
-    "lastRssSuccessAt": 1798263932,
-    "lastRssAttemptAt": 1798264534,
-    "sourceState": "offline",
-    "error": "http_404"
+    "lastRssSuccessAt": 1798265128,
+    "lastRssAttemptAt": 1798265128,
+    "sourceState": "online",
+    "error": null
   }
 }
