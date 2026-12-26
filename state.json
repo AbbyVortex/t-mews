@@ -2344,8 +2344,8 @@
         "classification": "IRRELEVANT",
         "reason": "no usage reset or material allowance signal",
         "baseline": 0,
-        "notified": 0,
-        "notification_status": "not_relevant",
+        "notified": 1,
+        "notification_status": "sent",
         "detection_latency_seconds": 261
       },
       {
@@ -3308,6 +3308,12 @@
         "event_type": "notification_sent",
         "created_at": 1798239340,
         "details": "{\"kind\":\"alert\",\"postId\":\"x:2136595292728484104\"}"
+      },
+      {
+        "id": "notification:post:x:2136950463580999714",
+        "event_type": "notification_sent",
+        "created_at": 1798323952,
+        "details": "{\"kind\":\"alert\",\"postId\":\"x:2136950463580999714\"}"
       }
     ],
     "notifications": [
@@ -4012,8 +4018,8 @@
         "post_id": "x:2136950463580999714",
         "kind": "alert",
         "created_at": 1798323949,
-        "status": "sending",
-        "sent_at": null
+        "status": "sent",
+        "sent_at": 1798323952
       },
       {
         "id": "recovered:1791101351",
