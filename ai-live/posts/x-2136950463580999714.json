@@ -1,9 +1,9 @@
 {
   "version": 1,
   "id": "x:2136950463580999714",
-  "status": "claimed",
+  "status": "decided",
   "createdAt": 1798323928,
-  "updatedAt": 1798323928,
+  "updatedAt": 1798323947,
   "model": "gpt-6.1-sol",
   "reasoning": "medium",
   "promptVersion": "tibo-live-20261127",
@@ -91,5 +91,29 @@
     "parentStatus": "not_applicable"
   },
   "inputHash": "7d86b0b5d869e65521eae286f90cb2210237fae0e00a545ca0357c1a661b28ec",
-  "requestPreparedAt": 1798323936026
+  "requestPreparedAt": 1798323936026,
+  "apiStartedAt": 1798323939344,
+  "actualModel": "gpt-6.1-sol",
+  "responseStatus": "completed",
+  "usage": {
+    "input_tokens": 1393,
+    "output_tokens": 321,
+    "total_tokens": 1714,
+    "cached_tokens": 0,
+    "reasoning_tokens": 195
+  },
+  "referenceCostUsd": 0.005996,
+  "result": {
+    "startsResetWatch": true,
+    "allowanceScope": "not_applicable",
+    "category": "attention",
+    "rationale": "前日の「第2弾リセットは明日」予告に続く「その時が来た」は、予告された次段階の開始を示唆する新たな合図。",
+    "confidence": 0.85,
+    "uncertainty": "本文単独ではリセットを明示しておらず、付与完了も未確認。過去の予告との時系列に基づく判断。"
+  },
+  "apiRequests": 1,
+  "apiCompletedAt": 1798323947668,
+  "elapsedMs": 11643,
+  "decidedAt": 1798323947668,
+  "detectedToDecisionMs": 19668
 }
