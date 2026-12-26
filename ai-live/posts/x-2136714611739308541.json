@@ -1,9 +1,9 @@
 {
   "version": 1,
   "id": "x:2136714611739308541",
-  "status": "claimed",
+  "status": "decided",
   "createdAt": 1798267528,
-  "updatedAt": 1798267528,
+  "updatedAt": 1798267540,
   "model": "gpt-6.1-sol",
   "reasoning": "medium",
   "promptVersion": "tibo-live-20261127",
@@ -101,5 +101,29 @@
     "parentStatus": "fetched"
   },
   "inputHash": "0da543630fab12140d178013f685983a1c790df25cb9c0f709809ae649f4e590",
-  "requestPreparedAt": 1798267535176
+  "requestPreparedAt": 1798267535176,
+  "apiStartedAt": 1798267536158,
+  "actualModel": "gpt-6.1-sol",
+  "responseStatus": "completed",
+  "usage": {
+    "input_tokens": 1488,
+    "output_tokens": 147,
+    "total_tokens": 1635,
+    "cached_tokens": 0,
+    "reasoning_tokens": 27
+  },
+  "referenceCostUsd": 0.004446,
+  "result": {
+    "startsResetWatch": false,
+    "allowanceScope": "not_applicable",
+    "category": "unrelated",
+    "rationale": "「Watch me」は提案を実行する含みがありますが、取得済みの親投稿には提案の内容がなく、リセットや利用枠・料金プランとの関連を確認できません。",
+    "confidence": 0.91,
+    "uncertainty": "提案の元投稿が未取得です。直近のリセット告知だけでは、この返信との関連は判断できません。"
+  },
+  "apiRequests": 1,
+  "apiCompletedAt": 1798267540532,
+  "elapsedMs": 6202,
+  "decidedAt": 1798267540532,
+  "detectedToDecisionMs": 12532
 }
