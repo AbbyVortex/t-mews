@@ -1,9 +1,9 @@
 {
   "version": 1,
   "id": "x:2136951193494839677",
-  "status": "claimed",
+  "status": "decided",
   "createdAt": 1798323928,
-  "updatedAt": 1798323928,
+  "updatedAt": 1798323949,
   "model": "gpt-6.1-sol",
   "reasoning": "medium",
   "promptVersion": "tibo-live-20261127",
@@ -101,5 +101,29 @@
     "parentStatus": "fetched"
   },
   "inputHash": "47af5cfde78d5cc7e910a144f5bb88b7e372cf3dd9eb21557fd8f14d3aa62e07",
-  "requestPreparedAt": 1798323939352
+  "requestPreparedAt": 1798323939352,
+  "apiStartedAt": 1798323941476,
+  "actualModel": "gpt-6.1-sol",
+  "responseStatus": "completed",
+  "usage": {
+    "input_tokens": 1475,
+    "output_tokens": 299,
+    "total_tokens": 1774,
+    "cached_tokens": 1082,
+    "reasoning_tokens": 176
+  },
+  "referenceCostUsd": 0.0038842,
+  "result": {
+    "startsResetWatch": true,
+    "allowanceScope": "not_applicable",
+    "category": "attention",
+    "rationale": "残り27%という相手に「あと10分」と返信。前日の翌日リセット予告と整合し、実施直前を示す新たな時間的ヒントとして有用。",
+    "confidence": 0.93,
+    "uncertainty": "リセットへの直接の言及はなく、「10分」の対象は取得済みの返信と過去の予告からの解釈。"
+  },
+  "apiRequests": 1,
+  "apiCompletedAt": 1798323949144,
+  "elapsedMs": 10832,
+  "decidedAt": 1798323949144,
+  "detectedToDecisionMs": 21144
 }
