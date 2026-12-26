@@ -2313,17 +2313,34 @@
         "notified": 0,
         "notification_status": "not_relevant",
         "detection_latency_seconds": 92
+      },
+      {
+        "id": "x:2136896907243102428",
+        "x_status_id": "2136896907243102428",
+        "canonical_url": "https://x.com/thsottiaux/status/2136896907243102428",
+        "fingerprint": "c98b5168ac2ce1767bfb9cf616caab74ba2dd498de834793b74bef4711e8c9c4",
+        "published_at": 1798310898,
+        "detected_at": 1798311936,
+        "text": "@Aly12138 My job is to find the needles in the haystack",
+        "source": "fxtwitter",
+        "kind": "reply",
+        "classification": "IRRELEVANT",
+        "reason": "no usage reset or material allowance signal",
+        "baseline": 0,
+        "notified": 0,
+        "notification_status": "not_relevant",
+        "detection_latency_seconds": 1038
       }
     ],
     "source_health": [
       {
         "source": "fxtwitter",
-        "state": "offline",
-        "last_success_at": 1798310729,
+        "state": "online",
+        "last_success_at": 1798311936,
         "last_failure_at": 1798311327,
-        "offline_since": 1798311327,
+        "offline_since": null,
         "failure_episodes": 1509,
-        "error": "http_500"
+        "error": null
       }
     ],
     "state": [
@@ -2337,7 +2354,7 @@
       },
       {
         "key": "aiLiveQueue",
-        "value": "[]"
+        "value": "[{\"id\":\"x:2136896907243102428\",\"queuedAt\":1798311936,\"radar\":true}]"
       },
       {
         "key": "baselineAt",
@@ -2353,11 +2370,7 @@
       },
       {
         "key": "lastSuccess",
-        "value": "1798310729"
-      },
-      {
-        "key": "outage",
-        "value": "1798311327"
+        "value": "1798311936"
       },
       {
         "key": "radarPublishedId",
@@ -3184,6 +3197,12 @@
         "event_type": "post_analysis",
         "created_at": 1798267528,
         "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"@zhoushuijie @kimmonismus Watch me\"}}"
+      },
+      {
+        "id": "analysis:x:2136896907243102428",
+        "event_type": "post_analysis",
+        "created_at": 1798311936,
+        "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"@Aly12138 My job is to find the needles in the haystack\"}}"
       },
       {
         "id": "notification:post:x:2134161957360218387",
@@ -4051,9 +4070,9 @@
   },
   "publicStatus": {
     "version": 1,
-    "lastRssSuccessAt": 1798310729,
-    "lastRssAttemptAt": 1798311327,
-    "sourceState": "offline",
-    "error": "http_500"
+    "lastRssSuccessAt": 1798311936,
+    "lastRssAttemptAt": 1798311936,
+    "sourceState": "online",
+    "error": null
   }
 }
