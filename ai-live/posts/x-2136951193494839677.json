@@ -1,9 +1,9 @@
 {
   "version": 1,
   "id": "x:2136951193494839677",
-  "status": "decided",
+  "status": "complete",
   "createdAt": 1798323928,
-  "updatedAt": 1798323949,
+  "updatedAt": 1798323957,
   "model": "gpt-6.1-sol",
   "reasoning": "medium",
   "promptVersion": "tibo-live-20261127",
@@ -125,5 +125,26 @@
   "apiCompletedAt": 1798323949144,
   "elapsedMs": 10832,
   "decidedAt": 1798323949144,
-  "detectedToDecisionMs": 21144
+  "detectedToDecisionMs": 21144,
+  "delivery": {
+    "kind": "normal",
+    "mismatch": true,
+    "priority": 0,
+    "title": "🍄 AIが発見！ [判定不一致]",
+    "message": "🛠機械: — IRRELEVANT\n🤖AI: 🍄関連注意 (attention)\n理由: 残り27%という相手に「あと10分」と返信。前日の翌日リセット予告と整合し、実施直前を示す新たな時間的ヒントとして有用。\n不確実性: リセットへの直接の言及はなく、「10分」の対象は取得済みの返信と過去の予告からの解釈。\n\n投稿時刻: 2026/12/27 7:24:01 JST\n検知遅延: 1分27秒\n\n本人: @javpixel_art You have 10 mins\nhttps://x.com/thsottiaux/status/2136951193494839677",
+    "id": "post:x:2136951193494839677",
+    "receipts": [
+      {
+        "id": "post:x:2136951193494839677",
+        "post_id": "x:2136951193494839677",
+        "kind": "alert",
+        "created_at": 1798323953,
+        "status": "sent",
+        "sent_at": 1798323956
+      }
+    ],
+    "detectedToFirstSendMs": 28000,
+    "detectedToLastSendMs": 28000,
+    "publishedToFirstSendMs": 115000
+  }
 }
