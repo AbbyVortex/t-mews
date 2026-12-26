@@ -1,9 +1,9 @@
 {
   "version": 1,
   "id": "x:2136896907243102428",
-  "status": "claimed",
+  "status": "decided",
   "createdAt": 1798311936,
-  "updatedAt": 1798311936,
+  "updatedAt": 1798311948,
   "model": "gpt-6.1-sol",
   "reasoning": "medium",
   "promptVersion": "tibo-live-20261127",
@@ -101,5 +101,29 @@
     "parentStatus": "fetched"
   },
   "inputHash": "e8eaf9d71e56e663717e656fba3c2e10294e96d0d580168b1722ae16647b2cf8",
-  "requestPreparedAt": 1798311942947
+  "requestPreparedAt": 1798311942947,
+  "apiStartedAt": 1798311944168,
+  "actualModel": "gpt-6.1-sol",
+  "responseStatus": "completed",
+  "usage": {
+    "input_tokens": 1536,
+    "output_tokens": 87,
+    "total_tokens": 1623,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0
+  },
+  "referenceCostUsd": 0.003942,
+  "result": {
+    "startsResetWatch": false,
+    "allowanceScope": "not_applicable",
+    "category": "unrelated",
+    "rationale": "OpenAIでの仕事内容を尋ねる投稿への比喩的な返答であり、リセット付与や利用枠・有料プランに関する新情報はない。",
+    "confidence": 0.99,
+    "uncertainty": ""
+  },
+  "apiRequests": 1,
+  "apiCompletedAt": 1798311948680,
+  "elapsedMs": 6906,
+  "decidedAt": 1798311948680,
+  "detectedToDecisionMs": 12680
 }
