@@ -1,9 +1,9 @@
 {
   "version": 1,
   "id": "x:2136700390423064813",
-  "status": "claimed",
+  "status": "decided",
   "createdAt": 1798265128,
-  "updatedAt": 1798265128,
+  "updatedAt": 1798265140,
   "model": "gpt-6.1-sol",
   "reasoning": "medium",
   "promptVersion": "tibo-live-20261127",
@@ -91,5 +91,29 @@
     "parentStatus": "not_applicable"
   },
   "inputHash": "a948b6ef9ec5430dcd42ba20f7e3e6698701830781de5802856dfa6d7214bd84",
-  "requestPreparedAt": 1798265133889
+  "requestPreparedAt": 1798265133889,
+  "apiStartedAt": 1798265136243,
+  "actualModel": "gpt-6.1-sol",
+  "responseStatus": "completed",
+  "usage": {
+    "input_tokens": 1396,
+    "output_tokens": 75,
+    "total_tokens": 1471,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0
+  },
+  "referenceCostUsd": 0.003542,
+  "result": {
+    "startsResetWatch": false,
+    "allowanceScope": "not_applicable",
+    "category": "unrelated",
+    "rationale": "クリスマスの夕食についての投稿で、利用枠・リセット・有料プランに関する新情報はない。",
+    "confidence": 0.99,
+    "uncertainty": ""
+  },
+  "apiRequests": 1,
+  "apiCompletedAt": 1798265140589,
+  "elapsedMs": 6701,
+  "decidedAt": 1798265140589,
+  "detectedToDecisionMs": 12589
 }
