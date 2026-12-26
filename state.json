@@ -2330,13 +2330,64 @@
         "notified": 0,
         "notification_status": "not_relevant",
         "detection_latency_seconds": 1038
+      },
+      {
+        "id": "x:2136950463580999714",
+        "x_status_id": "2136950463580999714",
+        "canonical_url": "https://x.com/thsottiaux/status/2136950463580999714",
+        "fingerprint": "9f0dee9cf7d710c5d14ae7252190d351cddf08c9c58eea04254969c8cf90f934",
+        "published_at": 1798323667,
+        "detected_at": 1798323928,
+        "text": "It is time",
+        "source": "fxtwitter",
+        "kind": "post",
+        "classification": "IRRELEVANT",
+        "reason": "no usage reset or material allowance signal",
+        "baseline": 0,
+        "notified": 0,
+        "notification_status": "not_relevant",
+        "detection_latency_seconds": 261
+      },
+      {
+        "id": "x:2136950577896870018",
+        "x_status_id": "2136950577896870018",
+        "canonical_url": "https://x.com/thsottiaux/status/2136950577896870018",
+        "fingerprint": "43da426f6a0feb56e866da84dd808ca21a97e155d2f041744b7e47253876eeb8",
+        "published_at": 1798323695,
+        "detected_at": 1798323928,
+        "text": "Give it 15 mins, should be all set",
+        "source": "fxtwitter",
+        "kind": "post",
+        "classification": "IRRELEVANT",
+        "reason": "no usage reset or material allowance signal",
+        "baseline": 0,
+        "notified": 0,
+        "notification_status": "not_relevant",
+        "detection_latency_seconds": 233
+      },
+      {
+        "id": "x:2136951193494839677",
+        "x_status_id": "2136951193494839677",
+        "canonical_url": "https://x.com/thsottiaux/status/2136951193494839677",
+        "fingerprint": "3482594b764b9906b18f1f5007239a22239a73a63d1d3a2b40c32a8d17de92a6",
+        "published_at": 1798323841,
+        "detected_at": 1798323928,
+        "text": "@javpixel_art You have 10 mins",
+        "source": "fxtwitter",
+        "kind": "reply",
+        "classification": "IRRELEVANT",
+        "reason": "no usage reset or material allowance signal",
+        "baseline": 0,
+        "notified": 0,
+        "notification_status": "not_relevant",
+        "detection_latency_seconds": 87
       }
     ],
     "source_health": [
       {
         "source": "fxtwitter",
         "state": "online",
-        "last_success_at": 1798323330,
+        "last_success_at": 1798323928,
         "last_failure_at": 1798320333,
         "offline_since": null,
         "failure_episodes": 1512,
@@ -2354,7 +2405,7 @@
       },
       {
         "key": "aiLiveQueue",
-        "value": "[]"
+        "value": "[{\"id\":\"x:2136950463580999714\",\"queuedAt\":1798323928,\"radar\":true},{\"id\":\"x:2136951193494839677\",\"queuedAt\":1798323928,\"radar\":true},{\"id\":\"x:2136950577896870018\",\"queuedAt\":1798323928,\"radar\":true}]"
       },
       {
         "key": "baselineAt",
@@ -2370,7 +2421,7 @@
       },
       {
         "key": "lastSuccess",
-        "value": "1798323330"
+        "value": "1798323928"
       },
       {
         "key": "radarPublishedId",
@@ -3203,6 +3254,24 @@
         "event_type": "post_analysis",
         "created_at": 1798311936,
         "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"@Aly12138 My job is to find the needles in the haystack\"}}"
+      },
+      {
+        "id": "analysis:x:2136950463580999714",
+        "event_type": "post_analysis",
+        "created_at": 1798323928,
+        "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"It is time\"}}"
+      },
+      {
+        "id": "analysis:x:2136950577896870018",
+        "event_type": "post_analysis",
+        "created_at": 1798323928,
+        "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"Give it 15 mins, should be all set\"}}"
+      },
+      {
+        "id": "analysis:x:2136951193494839677",
+        "event_type": "post_analysis",
+        "created_at": 1798323928,
+        "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"@javpixel_art You have 10 mins\"}}"
       },
       {
         "id": "notification:post:x:2134161957360218387",
@@ -4070,8 +4139,8 @@
   },
   "publicStatus": {
     "version": 1,
-    "lastRssSuccessAt": 1798323330,
-    "lastRssAttemptAt": 1798323330,
+    "lastRssSuccessAt": 1798323928,
+    "lastRssAttemptAt": 1798323928,
     "sourceState": "online",
     "error": null
   }
