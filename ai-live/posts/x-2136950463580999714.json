@@ -1,9 +1,9 @@
 {
   "version": 1,
   "id": "x:2136950463580999714",
-  "status": "decided",
+  "status": "complete",
   "createdAt": 1798323928,
-  "updatedAt": 1798323947,
+  "updatedAt": 1798323953,
   "model": "gpt-6.1-sol",
   "reasoning": "medium",
   "promptVersion": "tibo-live-20261127",
@@ -115,5 +115,26 @@
   "apiCompletedAt": 1798323947668,
   "elapsedMs": 11643,
   "decidedAt": 1798323947668,
-  "detectedToDecisionMs": 19668
+  "detectedToDecisionMs": 19668,
+  "delivery": {
+    "kind": "normal",
+    "mismatch": true,
+    "priority": 0,
+    "title": "🍄 AIが発見！ [判定不一致]",
+    "message": "🛠機械: — IRRELEVANT\n🤖AI: 🍄関連注意 (attention)\n理由: 前日の「第2弾リセットは明日」予告に続く「その時が来た」は、予告された次段階の開始を示唆する新たな合図。\n不確実性: 本文単独ではリセットを明示しておらず、付与完了も未確認。過去の予告との時系列に基づく判断。\n\n投稿時刻: 2026/12/27 7:21:07 JST\n検知遅延: 4分21秒\n\n本人: It is time\nhttps://x.com/thsottiaux/status/2136950463580999714",
+    "id": "post:x:2136950463580999714",
+    "receipts": [
+      {
+        "id": "post:x:2136950463580999714",
+        "post_id": "x:2136950463580999714",
+        "kind": "alert",
+        "created_at": 1798323949,
+        "status": "sent",
+        "sent_at": 1798323952
+      }
+    ],
+    "detectedToFirstSendMs": 24000,
+    "detectedToLastSendMs": 24000,
+    "publishedToFirstSendMs": 285000
+  }
 }
