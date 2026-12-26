@@ -1,9 +1,9 @@
 {
   "version": 1,
   "id": "x:2136950577896870018",
-  "status": "claimed",
+  "status": "decided",
   "createdAt": 1798323928,
-  "updatedAt": 1798323928,
+  "updatedAt": 1798323946,
   "model": "gpt-6.1-sol",
   "reasoning": "medium",
   "promptVersion": "tibo-live-20261127",
@@ -91,5 +91,29 @@
     "parentStatus": "not_applicable"
   },
   "inputHash": "c4a5c533d4a483aeaba8e6865e1d54cd8eb6cbf04fca8f0636c0e2c6794065e7",
-  "requestPreparedAt": 1798323937208
+  "requestPreparedAt": 1798323937208,
+  "apiStartedAt": 1798323940498,
+  "actualModel": "gpt-6.1-sol",
+  "responseStatus": "completed",
+  "usage": {
+    "input_tokens": 1400,
+    "output_tokens": 218,
+    "total_tokens": 1618,
+    "cached_tokens": 1082,
+    "reasoning_tokens": 101
+  },
+  "referenceCostUsd": 0.0029242,
+  "result": {
+    "startsResetWatch": false,
+    "allowanceScope": "not_applicable",
+    "category": "unrelated",
+    "rationale": "「15分待てば整う」とだけ述べており、リセットや利用枠との関連を確認できない。過去の告知だけでは今回の対象を特定できない。",
+    "confidence": 0.88,
+    "uncertainty": "何が15分後に整うのか不明で、関連する返信・引用の証拠もない。"
+  },
+  "apiRequests": 1,
+  "apiCompletedAt": 1798323946451,
+  "elapsedMs": 9244,
+  "decidedAt": 1798323946451,
+  "detectedToDecisionMs": 18451
 }
