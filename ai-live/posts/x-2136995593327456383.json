@@ -1,9 +1,9 @@
 {
   "version": 1,
   "id": "x:2136995593327456383",
-  "status": "claimed",
+  "status": "decided",
   "createdAt": 1798334727,
-  "updatedAt": 1798334727,
+  "updatedAt": 1798334742,
   "model": "gpt-6.1-sol",
   "reasoning": "medium",
   "promptVersion": "tibo-live-20261127",
@@ -85,5 +85,29 @@
     "parentStatus": "fetched"
   },
   "inputHash": "64b55761f13b836f93ebaf84e75c41a7837306a0bc899d29ccda97a0ca7bb770",
-  "requestPreparedAt": 1798334736494
+  "requestPreparedAt": 1798334736494,
+  "apiStartedAt": 1798334737385,
+  "actualModel": "gpt-6.1-sol",
+  "responseStatus": "completed",
+  "usage": {
+    "input_tokens": 1389,
+    "output_tokens": 242,
+    "total_tokens": 1631,
+    "cached_tokens": 1082,
+    "reasoning_tokens": 116
+  },
+  "referenceCostUsd": 0.0031422,
+  "result": {
+    "startsResetWatch": false,
+    "allowanceScope": "not_applicable",
+    "category": "attention",
+    "rationale": "Plusにリセットが届かないという質問に、滞っていた処理が通ったと回答。既存リセットの配布状況に関する重要な続報で、新たな付与の予告ではない。",
+    "confidence": 0.92,
+    "uncertainty": "対象ユーザー全員への反映完了や、具体的な適用範囲までは明示されていない。"
+  },
+  "apiRequests": 1,
+  "apiCompletedAt": 1798334742511,
+  "elapsedMs": 7980,
+  "decidedAt": 1798334742511,
+  "detectedToDecisionMs": 15511
 }
