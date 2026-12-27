@@ -1,9 +1,9 @@
 {
   "version": 1,
   "id": "x:2136995950824673692",
-  "status": "decided",
+  "status": "complete",
   "createdAt": 1798334727,
-  "updatedAt": 1798334740,
+  "updatedAt": 1798334746,
   "model": "gpt-6.1-sol",
   "reasoning": "medium",
   "promptVersion": "tibo-live-20261127",
@@ -119,5 +119,26 @@
   "apiCompletedAt": 1798334740611,
   "elapsedMs": 7035,
   "decidedAt": 1798334740612,
-  "detectedToDecisionMs": 13612
+  "detectedToDecisionMs": 13612,
+  "delivery": {
+    "kind": "normal",
+    "mismatch": true,
+    "priority": 1,
+    "title": "💣 実施予告・配布 [判定不一致]",
+    "message": "🛠機械: 🍄 CANDIDATE\n🤖AI: 💣実施予告・配布 (announcement)\n理由: Plus向けリセットの遅延解消・完了を報告し、さらに翌日午後4時（PST）までに別のリセットが来ると告知。既存予告に対する実施報告と新たな翌日分の予告。\n\n投稿時刻: 2026/12/27 10:21:52 JST\n検知遅延: 3分35秒\nリセット期限（日本時間）: 2026/12/28 09:00 JST\nリセット期限（原文）: Plus reset got a bit stuck, but done now. Tomorrow there is another one to celebrate the holidays. Lands by 4pm PST.\n時区の根拠: 原文の PST\n\n本人: Plus reset got a bit stuck, but done now.\n本文: Plus reset got a bit stuck, but done now. Tomorrow there is another one to celebrate the holidays. Lands by 4pm PST.\nhttps://x.com/thsottiaux/status/2136995950824673692",
+    "id": "post:x:2136995950824673692",
+    "receipts": [
+      {
+        "id": "post:x:2136995950824673692",
+        "post_id": "x:2136995950824673692",
+        "kind": "alert",
+        "created_at": 1798334741,
+        "status": "sent",
+        "sent_at": 1798334743
+      }
+    ],
+    "detectedToFirstSendMs": 16000,
+    "detectedToLastSendMs": 16000,
+    "publishedToFirstSendMs": 231000
+  }
 }
