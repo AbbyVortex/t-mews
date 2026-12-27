@@ -1,9 +1,9 @@
 {
   "version": 1,
   "id": "x:2136995622184190262",
-  "status": "decided",
+  "status": "complete",
   "createdAt": 1798334727,
-  "updatedAt": 1798334770,
+  "updatedAt": 1798334777,
   "model": "gpt-6.1-sol",
   "reasoning": "medium",
   "promptVersion": "tibo-live-20261127",
@@ -109,5 +109,26 @@
   "apiCompletedAt": 1798334770712,
   "elapsedMs": 12823,
   "decidedAt": 1798334770712,
-  "detectedToDecisionMs": 43712
+  "detectedToDecisionMs": 43712,
+  "delivery": {
+    "kind": "normal",
+    "mismatch": true,
+    "priority": 0,
+    "title": "🍄 AIが発見！ [判定不一致]",
+    "message": "🛠機械: — IRRELEVANT\n🤖AI: 🍄関連注意 (attention)\n理由: Plusユーザーの未反映らしき報告に、滞留が解消したと回答。既告知のリセット配布に関する有用な続報とみられるが、新たな配布段階の告知ではない。\n不確実性: 取得済みの返信先にもリセットの明記はなく、解消した対象の特定には上位の会話が不足しています。\n\n投稿時刻: 2026/12/27 10:20:34 JST\n検知遅延: 4分53秒\n\n本人: @SuperformerIbby @dawidziemba4 Was stuck, got through\nhttps://x.com/thsottiaux/status/2136995622184190262",
+    "id": "post:x:2136995622184190262",
+    "receipts": [
+      {
+        "id": "post:x:2136995622184190262",
+        "post_id": "x:2136995622184190262",
+        "kind": "alert",
+        "created_at": 1798334775,
+        "status": "sent",
+        "sent_at": 1798334776
+      }
+    ],
+    "detectedToFirstSendMs": 49000,
+    "detectedToLastSendMs": 49000,
+    "publishedToFirstSendMs": 342000
+  }
 }
