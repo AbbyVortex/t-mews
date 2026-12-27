@@ -1,9 +1,9 @@
 {
   "version": 1,
   "id": "x:2136995593327456383",
-  "status": "decided",
+  "status": "complete",
   "createdAt": 1798334727,
-  "updatedAt": 1798334742,
+  "updatedAt": 1798334750,
   "model": "gpt-6.1-sol",
   "reasoning": "medium",
   "promptVersion": "tibo-live-20261127",
@@ -109,5 +109,26 @@
   "apiCompletedAt": 1798334742511,
   "elapsedMs": 7980,
   "decidedAt": 1798334742511,
-  "detectedToDecisionMs": 15511
+  "detectedToDecisionMs": 15511,
+  "delivery": {
+    "kind": "normal",
+    "mismatch": true,
+    "priority": 0,
+    "title": "🍄 AIが発見！ [判定不一致]",
+    "message": "🛠機械: — IRRELEVANT\n🤖AI: 🍄関連注意 (attention)\n理由: Plusにリセットが届かないという質問に、滞っていた処理が通ったと回答。既存リセットの配布状況に関する重要な続報で、新たな付与の予告ではない。\n不確実性: 対象ユーザー全員への反映完了や、具体的な適用範囲までは明示されていない。\n\n投稿時刻: 2026/12/27 10:20:27 JST\n検知遅延: 5分0秒\n\n本人: @YvonneL_YL Was stuck, got through\nhttps://x.com/thsottiaux/status/2136995593327456383",
+    "id": "post:x:2136995593327456383",
+    "receipts": [
+      {
+        "id": "post:x:2136995593327456383",
+        "post_id": "x:2136995593327456383",
+        "kind": "alert",
+        "created_at": 1798334746,
+        "status": "sent",
+        "sent_at": 1798334748
+      }
+    ],
+    "detectedToFirstSendMs": 21000,
+    "detectedToLastSendMs": 21000,
+    "publishedToFirstSendMs": 321000
+  }
 }
