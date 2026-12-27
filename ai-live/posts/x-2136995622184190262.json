@@ -1,9 +1,9 @@
 {
   "version": 1,
   "id": "x:2136995622184190262",
-  "status": "claimed",
+  "status": "decided",
   "createdAt": 1798334727,
-  "updatedAt": 1798334727,
+  "updatedAt": 1798334770,
   "model": "gpt-6.1-sol",
   "reasoning": "medium",
   "promptVersion": "tibo-live-20261127",
@@ -85,5 +85,29 @@
     "parentStatus": "fetched"
   },
   "inputHash": "d4cc685f56963a2a02942ce81e30f976c1381f75e231bb5bd8c9c4bc516a1789",
-  "requestPreparedAt": 1798334759684
+  "requestPreparedAt": 1798334759684,
+  "apiStartedAt": 1798334763199,
+  "actualModel": "gpt-6.1-sol",
+  "responseStatus": "completed",
+  "usage": {
+    "input_tokens": 1387,
+    "output_tokens": 342,
+    "total_tokens": 1729,
+    "cached_tokens": 1082,
+    "reasoning_tokens": 207
+  },
+  "referenceCostUsd": 0.0041382,
+  "result": {
+    "startsResetWatch": false,
+    "allowanceScope": "not_applicable",
+    "category": "attention",
+    "rationale": "Plusユーザーの未反映らしき報告に、滞留が解消したと回答。既告知のリセット配布に関する有用な続報とみられるが、新たな配布段階の告知ではない。",
+    "confidence": 0.79,
+    "uncertainty": "取得済みの返信先にもリセットの明記はなく、解消した対象の特定には上位の会話が不足しています。"
+  },
+  "apiRequests": 1,
+  "apiCompletedAt": 1798334770712,
+  "elapsedMs": 12823,
+  "decidedAt": 1798334770712,
+  "detectedToDecisionMs": 43712
 }
