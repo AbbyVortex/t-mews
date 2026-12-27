@@ -2381,13 +2381,115 @@
         "notified": 1,
         "notification_status": "sent",
         "detection_latency_seconds": 87
+      },
+      {
+        "id": "x:2136995593327456383",
+        "x_status_id": "2136995593327456383",
+        "canonical_url": "https://x.com/thsottiaux/status/2136995593327456383",
+        "fingerprint": "cbdfb7693953205d70a444906cbc2742540e0ca93ef30477d9144a947bf07c3e",
+        "published_at": 1798334427,
+        "detected_at": 1798334727,
+        "text": "@YvonneL_YL Was stuck, got through",
+        "source": "fxtwitter",
+        "kind": "reply",
+        "classification": "IRRELEVANT",
+        "reason": "no usage reset or material allowance signal",
+        "baseline": 0,
+        "notified": 0,
+        "notification_status": "not_relevant",
+        "detection_latency_seconds": 300
+      },
+      {
+        "id": "x:2136995607223169235",
+        "x_status_id": "2136995607223169235",
+        "canonical_url": "https://x.com/thsottiaux/status/2136995607223169235",
+        "fingerprint": "6fdc82f745af4c725500c5759ea0102722ef732a876b00ac7dee7079b4a89c96",
+        "published_at": 1798334430,
+        "detected_at": 1798334727,
+        "text": "@whynot_actnow Was stuck, got through",
+        "source": "fxtwitter",
+        "kind": "reply",
+        "classification": "IRRELEVANT",
+        "reason": "no usage reset or material allowance signal",
+        "baseline": 0,
+        "notified": 0,
+        "notification_status": "not_relevant",
+        "detection_latency_seconds": 297
+      },
+      {
+        "id": "x:2136995622184190262",
+        "x_status_id": "2136995622184190262",
+        "canonical_url": "https://x.com/thsottiaux/status/2136995622184190262",
+        "fingerprint": "75d80c5f68733260f148d304b2b9b136c8fac578c5e7efa88c879b30da5ee8d2",
+        "published_at": 1798334434,
+        "detected_at": 1798334727,
+        "text": "@SuperformerIbby @dawidziemba4 Was stuck, got through",
+        "source": "fxtwitter",
+        "kind": "reply",
+        "classification": "IRRELEVANT",
+        "reason": "no usage reset or material allowance signal",
+        "baseline": 0,
+        "notified": 0,
+        "notification_status": "not_relevant",
+        "detection_latency_seconds": 293
+      },
+      {
+        "id": "x:2136995636528726368",
+        "x_status_id": "2136995636528726368",
+        "canonical_url": "https://x.com/thsottiaux/status/2136995636528726368",
+        "fingerprint": "105068007732f1c9ab40c24aad089db56cedfb17daac6b298e6f24fc7bf438fc",
+        "published_at": 1798334437,
+        "detected_at": 1798334727,
+        "text": "@ItzChickenYall Was stuck, got through",
+        "source": "fxtwitter",
+        "kind": "reply",
+        "classification": "IRRELEVANT",
+        "reason": "no usage reset or material allowance signal",
+        "baseline": 0,
+        "notified": 0,
+        "notification_status": "not_relevant",
+        "detection_latency_seconds": 290
+      },
+      {
+        "id": "x:2136995950824673692",
+        "x_status_id": "2136995950824673692",
+        "canonical_url": "https://x.com/thsottiaux/status/2136995950824673692",
+        "fingerprint": "3b1206e169592d22acee73bd3a977a533d817eb15fa39d7b858f919994242c3a",
+        "published_at": 1798334512,
+        "detected_at": 1798334727,
+        "text": "Plus reset got a bit stuck, but done now. Tomorrow there is another one to celebrate the holidays. Lands by 4pm PST.",
+        "source": "fxtwitter",
+        "kind": "post",
+        "classification": "CANDIDATE",
+        "reason": "author mentions reset; advisory does not confirm a reset or its timing",
+        "baseline": 0,
+        "notified": 0,
+        "notification_status": "pending",
+        "detection_latency_seconds": 215
+      },
+      {
+        "id": "x:2136996318010884315",
+        "x_status_id": "2136996318010884315",
+        "canonical_url": "https://x.com/thsottiaux/status/2136996318010884315",
+        "fingerprint": "f273ad0cfdf827630cf9c671e8a1ea61f5e891368a121b7d370b69d2ed39c7ce",
+        "published_at": 1798334600,
+        "detected_at": 1798334727,
+        "text": "@AIDispatchLab Better be on top of your token game with a name like that",
+        "source": "fxtwitter",
+        "kind": "reply",
+        "classification": "IRRELEVANT",
+        "reason": "no usage reset or material allowance signal",
+        "baseline": 0,
+        "notified": 0,
+        "notification_status": "not_relevant",
+        "detection_latency_seconds": 127
       }
     ],
     "source_health": [
       {
         "source": "fxtwitter",
         "state": "online",
-        "last_success_at": 1798334130,
+        "last_success_at": 1798334727,
         "last_failure_at": 1798332935,
         "offline_since": null,
         "failure_episodes": 1514,
@@ -2405,7 +2507,7 @@
       },
       {
         "key": "aiLiveQueue",
-        "value": "[]"
+        "value": "[{\"id\":\"x:2136996318010884315\",\"queuedAt\":1798334727,\"radar\":true},{\"id\":\"x:2136995950824673692\",\"queuedAt\":1798334727,\"radar\":true},{\"id\":\"x:2136995636528726368\",\"queuedAt\":1798334727,\"radar\":true},{\"id\":\"x:2136995622184190262\",\"queuedAt\":1798334727,\"radar\":true},{\"id\":\"x:2136995607223169235\",\"queuedAt\":1798334727,\"radar\":true},{\"id\":\"x:2136995593327456383\",\"queuedAt\":1798334727,\"radar\":true}]"
       },
       {
         "key": "baselineAt",
@@ -2421,7 +2523,7 @@
       },
       {
         "key": "lastSuccess",
-        "value": "1798334130"
+        "value": "1798334727"
       },
       {
         "key": "radarPublishedId",
@@ -3272,6 +3374,42 @@
         "event_type": "post_analysis",
         "created_at": 1798323928,
         "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"@javpixel_art You have 10 mins\"}}"
+      },
+      {
+        "id": "analysis:x:2136995593327456383",
+        "event_type": "post_analysis",
+        "created_at": 1798334727,
+        "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"@YvonneL_YL Was stuck, got through\"}}"
+      },
+      {
+        "id": "analysis:x:2136995607223169235",
+        "event_type": "post_analysis",
+        "created_at": 1798334727,
+        "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"@whynot_actnow Was stuck, got through\"}}"
+      },
+      {
+        "id": "analysis:x:2136995622184190262",
+        "event_type": "post_analysis",
+        "created_at": 1798334727,
+        "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"@SuperformerIbby @dawidziemba4 Was stuck, got through\"}}"
+      },
+      {
+        "id": "analysis:x:2136995636528726368",
+        "event_type": "post_analysis",
+        "created_at": 1798334727,
+        "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"@ItzChickenYall Was stuck, got through\"}}"
+      },
+      {
+        "id": "analysis:x:2136995950824673692",
+        "event_type": "post_analysis",
+        "created_at": 1798334727,
+        "details": "{\"related\":[{\"xStatusId\":\"2136950463580999714\",\"url\":\"https://x.com/thsottiaux/status/2136950463580999714\",\"author\":\"thsottiaux\",\"relation\":\"quote\",\"text\":\"It is time\",\"provenance\":\"feed\",\"publishedAt\":1798323667}],\"verdict\":{\"classification\":\"CANDIDATE\",\"notify\":true,\"reason\":\"author mentions reset; advisory does not confirm a reset or its timing\",\"display\":\"advisory\",\"evidence\":\"Plus reset got a bit stuck, but done now.\"}}"
+      },
+      {
+        "id": "analysis:x:2136996318010884315",
+        "event_type": "post_analysis",
+        "created_at": 1798334727,
+        "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"@AIDispatchLab Better be on top of your token game with a name like that\"}}"
       },
       {
         "id": "notification:post:x:2134161957360218387",
@@ -4167,8 +4305,8 @@
   },
   "publicStatus": {
     "version": 1,
-    "lastRssSuccessAt": 1798334130,
-    "lastRssAttemptAt": 1798334130,
+    "lastRssSuccessAt": 1798334727,
+    "lastRssAttemptAt": 1798334727,
     "sourceState": "online",
     "error": null
   }
