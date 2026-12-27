@@ -2500,13 +2500,30 @@
         "notified": 0,
         "notification_status": "not_relevant",
         "detection_latency_seconds": 40
+      },
+      {
+        "id": "x:2137032230476333092",
+        "x_status_id": "2137032230476333092",
+        "canonical_url": "https://x.com/thsottiaux/status/2137032230476333092",
+        "fingerprint": "0adf285d524d7ff9fa0c1e834dd2d4c3763fa0d2889929e4e4144eae1936505c",
+        "published_at": 1798343162,
+        "detected_at": 1798343730,
+        "text": "The holidays is putting our GPU fleet to the test. Didn't expect you all to have so much to do",
+        "source": "fxtwitter",
+        "kind": "post",
+        "classification": "IRRELEVANT",
+        "reason": "no usage reset or material allowance signal",
+        "baseline": 0,
+        "notified": 0,
+        "notification_status": "not_relevant",
+        "detection_latency_seconds": 568
       }
     ],
     "source_health": [
       {
         "source": "fxtwitter",
         "state": "online",
-        "last_success_at": 1798343125,
+        "last_success_at": 1798343730,
         "last_failure_at": 1798341328,
         "offline_since": null,
         "failure_episodes": 1518,
@@ -2524,7 +2541,7 @@
       },
       {
         "key": "aiLiveQueue",
-        "value": "[]"
+        "value": "[{\"id\":\"x:2137032230476333092\",\"queuedAt\":1798343730,\"radar\":true}]"
       },
       {
         "key": "baselineAt",
@@ -2540,7 +2557,7 @@
       },
       {
         "key": "lastSuccess",
-        "value": "1798343125"
+        "value": "1798343730"
       },
       {
         "key": "radarPublishedId",
@@ -3433,6 +3450,12 @@
         "event_type": "post_analysis",
         "created_at": 1798343125,
         "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"@beffjezos We might have gotten carried away\"}}"
+      },
+      {
+        "id": "analysis:x:2137032230476333092",
+        "event_type": "post_analysis",
+        "created_at": 1798343730,
+        "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"The holidays is putting our GPU fleet to the test.\"}}"
       },
       {
         "id": "notification:post:x:2134161957360218387",
@@ -4398,8 +4421,8 @@
   },
   "publicStatus": {
     "version": 1,
-    "lastRssSuccessAt": 1798343125,
-    "lastRssAttemptAt": 1798343125,
+    "lastRssSuccessAt": 1798343730,
+    "lastRssAttemptAt": 1798343730,
     "sourceState": "online",
     "error": null
   }
