@@ -1,9 +1,9 @@
 {
   "version": 1,
   "id": "x:2136995607223169235",
-  "status": "claimed",
+  "status": "decided",
   "createdAt": 1798334727,
-  "updatedAt": 1798334727,
+  "updatedAt": 1798334743,
   "model": "gpt-6.1-sol",
   "reasoning": "medium",
   "promptVersion": "tibo-live-20261127",
@@ -85,5 +85,29 @@
     "parentStatus": "fetched"
   },
   "inputHash": "2e7b1da173fe1c7d83d4f0c1369c20192fef7aac9b25f50256330bd852305b1d",
-  "requestPreparedAt": 1798334737392
+  "requestPreparedAt": 1798334737392,
+  "apiStartedAt": 1798334738347,
+  "actualModel": "gpt-6.1-sol",
+  "responseStatus": "completed",
+  "usage": {
+    "input_tokens": 1392,
+    "output_tokens": 225,
+    "total_tokens": 1617,
+    "cached_tokens": 1082,
+    "reasoning_tokens": 96
+  },
+  "referenceCostUsd": 0.0029782,
+  "result": {
+    "startsResetWatch": false,
+    "allowanceScope": "not_applicable",
+    "category": "attention",
+    "rationale": "期限を過ぎてもリセットされないとの報告に、処理の詰まりが解消した旨を回答。既告知のリセットに関する重要なフォローアップで、新たな付与や段階の告知ではない。",
+    "confidence": 0.9,
+    "uncertainty": "解消が報告者個人に限るのか、配信全体を指すのかは不明。"
+  },
+  "apiRequests": 1,
+  "apiCompletedAt": 1798334743118,
+  "elapsedMs": 7592,
+  "decidedAt": 1798334743118,
+  "detectedToDecisionMs": 16118
 }
