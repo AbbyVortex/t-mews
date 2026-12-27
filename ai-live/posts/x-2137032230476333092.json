@@ -1,9 +1,9 @@
 {
   "version": 1,
   "id": "x:2137032230476333092",
-  "status": "claimed",
+  "status": "decided",
   "createdAt": 1798343730,
-  "updatedAt": 1798343730,
+  "updatedAt": 1798343741,
   "model": "gpt-6.1-sol",
   "reasoning": "medium",
   "promptVersion": "tibo-live-20261127",
@@ -91,5 +91,29 @@
     "parentStatus": "not_applicable"
   },
   "inputHash": "3eac492103aabd78d7e2407c5390d2fae94d109e175ec24066bb698a673f8898",
-  "requestPreparedAt": 1798343736659
+  "requestPreparedAt": 1798343736659,
+  "apiStartedAt": 1798343737690,
+  "actualModel": "gpt-6.1-sol",
+  "responseStatus": "completed",
+  "usage": {
+    "input_tokens": 1395,
+    "output_tokens": 107,
+    "total_tokens": 1502,
+    "cached_tokens": 0,
+    "reasoning_tokens": 26
+  },
+  "referenceCostUsd": 0.00386,
+  "result": {
+    "startsResetWatch": false,
+    "allowanceScope": "not_applicable",
+    "category": "unrelated",
+    "rationale": "休日の利用増によるGPU負荷への感想で、リセット配布や利用枠・有料プラン変更の新情報はありません。",
+    "confidence": 0.97,
+    "uncertainty": ""
+  },
+  "apiRequests": 1,
+  "apiCompletedAt": 1798343741254,
+  "elapsedMs": 4595,
+  "decidedAt": 1798343741254,
+  "detectedToDecisionMs": 11254
 }
