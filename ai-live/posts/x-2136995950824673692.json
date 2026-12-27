@@ -1,9 +1,9 @@
 {
   "version": 1,
   "id": "x:2136995950824673692",
-  "status": "claimed",
+  "status": "decided",
   "createdAt": 1798334727,
-  "updatedAt": 1798334727,
+  "updatedAt": 1798334740,
   "model": "gpt-6.1-sol",
   "reasoning": "medium",
   "promptVersion": "tibo-live-20261127",
@@ -95,5 +95,29 @@
     "parentStatus": "not_applicable;quote:x:2136950463580999714=present"
   },
   "inputHash": "ff68d1e1e392a946fc7a51eeecb34a93b15107c268a1fbe50fce3038621b5a38",
-  "requestPreparedAt": 1798334733577
+  "requestPreparedAt": 1798334733577,
+  "apiStartedAt": 1798334736496,
+  "actualModel": "gpt-6.1-sol",
+  "responseStatus": "completed",
+  "usage": {
+    "input_tokens": 1394,
+    "output_tokens": 140,
+    "total_tokens": 1534,
+    "cached_tokens": 0,
+    "reasoning_tokens": 30
+  },
+  "referenceCostUsd": 0.004188,
+  "result": {
+    "startsResetWatch": true,
+    "allowanceScope": "not_applicable",
+    "category": "announcement",
+    "rationale": "Plus向けリセットの遅延解消・完了を報告し、さらに翌日午後4時（PST）までに別のリセットが来ると告知。既存予告に対する実施報告と新たな翌日分の予告。",
+    "confidence": 0.99,
+    "uncertainty": ""
+  },
+  "apiRequests": 1,
+  "apiCompletedAt": 1798334740611,
+  "elapsedMs": 7035,
+  "decidedAt": 1798334740612,
+  "detectedToDecisionMs": 13612
 }
