@@ -1,9 +1,9 @@
 {
   "version": 1,
   "id": "x:2136996318010884315",
-  "status": "claimed",
+  "status": "decided",
   "createdAt": 1798334727,
-  "updatedAt": 1798334727,
+  "updatedAt": 1798334767,
   "model": "gpt-6.1-sol",
   "reasoning": "medium",
   "promptVersion": "tibo-live-20261127",
@@ -101,5 +101,29 @@
     "parentStatus": "fetched"
   },
   "inputHash": "98148ba0254b0a4600f0efa7e6d5de98f2b5fac09ec74df6d5da7ad391331734",
-  "requestPreparedAt": 1798334764084
+  "requestPreparedAt": 1798334764084,
+  "apiStartedAt": 1798334765070,
+  "actualModel": "gpt-6.1-sol",
+  "responseStatus": "completed",
+  "usage": {
+    "input_tokens": 1504,
+    "output_tokens": 95,
+    "total_tokens": 1599,
+    "cached_tokens": 1082,
+    "reasoning_tokens": 0
+  },
+  "referenceCostUsd": 0.0019022,
+  "result": {
+    "startsResetWatch": false,
+    "allowanceScope": "not_applicable",
+    "category": "chatter",
+    "rationale": "既存リセットへの不満に対する、アカウント名とトークン管理を絡めた冗談。新たな付与、手動リセット対応、利用枠変更の情報はない。",
+    "confidence": 0.99,
+    "uncertainty": ""
+  },
+  "apiRequests": 1,
+  "apiCompletedAt": 1798334767161,
+  "elapsedMs": 5193,
+  "decidedAt": 1798334767161,
+  "detectedToDecisionMs": 40161
 }
