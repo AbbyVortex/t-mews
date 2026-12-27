@@ -46,5 +46,44 @@
       "display": null
     }
   },
-  "queuedAt": 1798334727
+  "queuedAt": 1798334727,
+  "input": {
+    "author": "thsottiaux",
+    "id": "x:2136995622184190262",
+    "url": "https://x.com/thsottiaux/status/2136995622184190262",
+    "publishedAt": 1798334434,
+    "text": "@SuperformerIbby @dawidziemba4 Was stuck, got through",
+    "related": [
+      {
+        "relation": "reply",
+        "id": "x:2136972105686397273",
+        "url": "https://x.com/SuperformerIbby/status/2136972105686397273",
+        "text": "@dawidziemba4 @thsottiaux I'm plus - nope",
+        "author": "SuperformerIbby",
+        "publishedAt": 1798328827,
+        "source": "fxtwitter-api-v2"
+      }
+    ],
+    "recentContext": [
+      {
+        "id": "x:2136547424890200433",
+        "url": "https://x.com/thsottiaux/status/2136547424890200433",
+        "text": "Reset lands before 1pm PST today. Hope you have a fabulous day.",
+        "publishedAt": 1798227575,
+        "author": "thsottiaux",
+        "source": "saved-history"
+      },
+      {
+        "id": "x:2136595292728484104",
+        "url": "https://x.com/thsottiaux/status/2136595292728484104",
+        "text": "Mostly propagated. Second reset landing tomorrow by 4pm PST. Enjoy the holidays.",
+        "publishedAt": 1798238988,
+        "author": "thsottiaux",
+        "source": "saved-history"
+      }
+    ],
+    "parentStatus": "fetched"
+  },
+  "inputHash": "d4cc685f56963a2a02942ce81e30f976c1381f75e231bb5bd8c9c4bc516a1789",
+  "requestPreparedAt": 1798334759684
 }
