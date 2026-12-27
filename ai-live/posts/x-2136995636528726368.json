@@ -1,9 +1,9 @@
 {
   "version": 1,
   "id": "x:2136995636528726368",
-  "status": "claimed",
+  "status": "decided",
   "createdAt": 1798334727,
-  "updatedAt": 1798334727,
+  "updatedAt": 1798334768,
   "model": "gpt-6.1-sol",
   "reasoning": "medium",
   "promptVersion": "tibo-live-20261127",
@@ -85,5 +85,29 @@
     "parentStatus": "fetched"
   },
   "inputHash": "c3c040b6a5dbb6352ba765857bbe0d7b85571e1d5ca66d1f866051c5e233933c",
-  "requestPreparedAt": 1798334762720
+  "requestPreparedAt": 1798334762720,
+  "apiStartedAt": 1798334764193,
+  "actualModel": "gpt-6.1-sol",
+  "responseStatus": "completed",
+  "usage": {
+    "input_tokens": 1384,
+    "output_tokens": 193,
+    "total_tokens": 1577,
+    "cached_tokens": 1082,
+    "reasoning_tokens": 68
+  },
+  "referenceCostUsd": 0.0026422,
+  "result": {
+    "startsResetWatch": true,
+    "allowanceScope": "not_applicable",
+    "category": "announcement",
+    "rationale": "Resetを催促する返信に「滞っていたが通った」と回答。先行する第2回Resetの予告も踏まえ、配信の詰まりが解消したことを伝える新たな進捗報告。",
+    "confidence": 0.9,
+    "uncertainty": "全利用者への反映完了や正確な配信時刻は明示されていない。"
+  },
+  "apiRequests": 1,
+  "apiCompletedAt": 1798334768212,
+  "elapsedMs": 7429,
+  "decidedAt": 1798334768212,
+  "detectedToDecisionMs": 41212
 }
