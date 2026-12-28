@@ -38,5 +38,26 @@
       "display": "advisory"
     }
   },
-  "queuedAt": 1798499129
+  "queuedAt": 1798499129,
+  "input": {
+    "author": "thsottiaux",
+    "id": "x:2137685978311720999",
+    "url": "https://x.com/thsottiaux/status/2137685978311720999",
+    "publishedAt": 1798499028,
+    "text": "We thought about shipping some spyware, but instead we're going to stick to the script and ship a reset by 4pm PST. Enjoy.",
+    "related": [],
+    "recentContext": [
+      {
+        "id": "x:2136995950824673692",
+        "url": "https://x.com/thsottiaux/status/2136995950824673692",
+        "text": "Plus reset got a bit stuck, but done now. Tomorrow there is another one to celebrate the holidays. Lands by 4pm PST.",
+        "publishedAt": 1798334512,
+        "author": "thsottiaux",
+        "source": "saved-history"
+      }
+    ],
+    "parentStatus": "not_applicable"
+  },
+  "inputHash": "35396b247897b47aca7ea4288804aeb9ab7168c0ca9a0bb01dcad56478c3e5d2",
+  "requestPreparedAt": 1798499134941
 }
