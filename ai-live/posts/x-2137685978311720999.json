@@ -1,9 +1,9 @@
 {
   "version": 1,
   "id": "x:2137685978311720999",
-  "status": "decided",
+  "status": "complete",
   "createdAt": 1798499129,
-  "updatedAt": 1798499140,
+  "updatedAt": 1798499144,
   "model": "gpt-6.1-sol",
   "reasoning": "medium",
   "promptVersion": "tibo-live-20261127",
@@ -83,5 +83,26 @@
   "apiCompletedAt": 1798499140235,
   "elapsedMs": 5294,
   "decidedAt": 1798499140235,
-  "detectedToDecisionMs": 11235
+  "detectedToDecisionMs": 11235,
+  "delivery": {
+    "kind": "normal",
+    "mismatch": true,
+    "priority": 1,
+    "title": "💣 実施予告・配布 [判定不一致]",
+    "message": "🛠機械: 🍄 CANDIDATE\n🤖AI: 💣実施予告・配布 (announcement)\n理由: 午後4時（PST）までにリセットを実施すると明言。過去投稿の予告とは別日時の投稿で、新たな実施予定を示している。\n不確実性: 今回の対象プランは明示されていない。\n\n投稿時刻: 2026/12/29 8:03:48 JST\n検知遅延: 1分41秒\nリセット期限（日本時間）: 未確定（日付を確定できない）\nリセット期限（原文）: instead we're going to stick to the script and ship a reset by 4pm PST.\n\n本人: We thought about shipping some spyware, but instead we're going to stick to the script and ship a reset by 4pm PST.\n本文: We thought about shipping some spyware, but instead we're going to stick to the script and ship a reset by 4pm PST. Enjoy.\nhttps://x.com/thsottiaux/status/2137685978311720999",
+    "id": "post:x:2137685978311720999",
+    "receipts": [
+      {
+        "id": "post:x:2137685978311720999",
+        "post_id": "x:2137685978311720999",
+        "kind": "alert",
+        "created_at": 1798499141,
+        "status": "sent",
+        "sent_at": 1798499142
+      }
+    ],
+    "detectedToFirstSendMs": 13000,
+    "detectedToLastSendMs": 13000,
+    "publishedToFirstSendMs": 114000
+  }
 }
