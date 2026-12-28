@@ -3,312 +3,6 @@
   "tables": {
     "posts": [
       {
-        "id": "x:2132177882277662828",
-        "x_status_id": "2132177882277662828",
-        "canonical_url": "https://x.com/thsottiaux/status/2132177882277662828",
-        "fingerprint": "5db231efb90e2d2d48e1de0f5431877cfe594af8e70c10800fc14093679e7d29",
-        "published_at": 1797185795,
-        "detected_at": 1797186336,
-        "text": "@StefanoGPT Hey Stefano. The 3X applies to the weekly limit, while the 5h limit remains unchanged on Plus. On Pro plans, there is no 5h limit.",
-        "source": "fxtwitter",
-        "kind": "reply",
-        "classification": "CANDIDATE",
-        "reason": "possible usage signal without a confirmed change or strong hint",
-        "baseline": 0,
-        "notified": 0,
-        "notification_status": "not_relevant",
-        "detection_latency_seconds": 541
-      },
-      {
-        "id": "x:2132228353155649680",
-        "x_status_id": "2132228353155649680",
-        "canonical_url": "https://x.com/thsottiaux/status/2132228353155649680",
-        "fingerprint": "187fb8ef2fae1eea0358c3a10d06fce84499f88c8e1e5c5b236481f97bcc243e",
-        "published_at": 1797197828,
-        "detected_at": 1797198337,
-        "text": "@aryanshipsstuff yw",
-        "source": "fxtwitter",
-        "kind": "reply",
-        "classification": "IRRELEVANT",
-        "reason": "no usage reset or material allowance signal",
-        "baseline": 0,
-        "notified": 0,
-        "notification_status": "not_relevant",
-        "detection_latency_seconds": 509
-      },
-      {
-        "id": "x:2132228425872199909",
-        "x_status_id": "2132228425872199909",
-        "canonical_url": "https://x.com/thsottiaux/status/2132228425872199909",
-        "fingerprint": "d82cfd7e224614858d6116d54bf7c56b8c8d4bd8309056c7c362f08f9c06620f",
-        "published_at": 1797197846,
-        "detected_at": 1797198337,
-        "text": "@vulnix0x4 Enjoy",
-        "source": "fxtwitter",
-        "kind": "reply",
-        "classification": "IRRELEVANT",
-        "reason": "no usage reset or material allowance signal",
-        "baseline": 0,
-        "notified": 0,
-        "notification_status": "not_relevant",
-        "detection_latency_seconds": 491
-      },
-      {
-        "id": "x:2132228712339001574",
-        "x_status_id": "2132228712339001574",
-        "canonical_url": "https://x.com/thsottiaux/status/2132228712339001574",
-        "fingerprint": "b1263df5627e542689d051dc210e59a758dab183a69f99d09c45b8869d4a2bad",
-        "published_at": 1797197914,
-        "detected_at": 1797198337,
-        "text": "@aibuilderclub_ Not the case, you're just making stuff up! It's 3X across all usage of GPT-6.3 Astra.",
-        "source": "fxtwitter",
-        "kind": "reply",
-        "classification": "IRRELEVANT",
-        "reason": "no usage reset or material allowance signal",
-        "baseline": 0,
-        "notified": 0,
-        "notification_status": "not_relevant",
-        "detection_latency_seconds": 423
-      },
-      {
-        "id": "x:2132228983186162023",
-        "x_status_id": "2132228983186162023",
-        "canonical_url": "https://x.com/thsottiaux/status/2132228983186162023",
-        "fingerprint": "655d4979fe0833cc95d8b83dddb96e405f0cce76e88bbdd0b6de003d54209ef7",
-        "published_at": 1797197979,
-        "detected_at": 1797198337,
-        "text": "@mark_k Actually it's a 1-parameter model running on a single raspberry pi for everyone.",
-        "source": "fxtwitter",
-        "kind": "reply",
-        "classification": "IRRELEVANT",
-        "reason": "no usage reset or material allowance signal",
-        "baseline": 0,
-        "notified": 0,
-        "notification_status": "not_relevant",
-        "detection_latency_seconds": 358
-      },
-      {
-        "id": "x:2132237310758633485",
-        "x_status_id": "2132237310758633485",
-        "canonical_url": "https://x.com/thsottiaux/status/2132237310758633485",
-        "fingerprint": "795837d66b075414c1109b0aedb5c74c15f5b28f41139c28118bc3244dd32de5",
-        "published_at": 1797199964,
-        "detected_at": 1797200130,
-        "text": "@thomasahle @AdamHoltererer Do your magic.",
-        "source": "fxtwitter",
-        "kind": "reply",
-        "classification": "IRRELEVANT",
-        "reason": "no usage reset or material allowance signal",
-        "baseline": 0,
-        "notified": 0,
-        "notification_status": "not_relevant",
-        "detection_latency_seconds": 166
-      },
-      {
-        "id": "x:2132238759802675613",
-        "x_status_id": "2132238759802675613",
-        "canonical_url": "https://x.com/thsottiaux/status/2132238759802675613",
-        "fingerprint": "9278c8a4f1d03e188d24946c9fdd07e8ee4bb6542e1af7b12169949c5302a90a",
-        "published_at": 1797200310,
-        "detected_at": 1797200730,
-        "text": "Ended up handing out 600 codes. Here is a small recap of what happened.",
-        "source": "fxtwitter",
-        "kind": "post",
-        "classification": "IRRELEVANT",
-        "reason": "no usage reset or material allowance signal",
-        "baseline": 0,
-        "notified": 0,
-        "notification_status": "not_relevant",
-        "detection_latency_seconds": 420
-      },
-      {
-        "id": "x:2132239810144477510",
-        "x_status_id": "2132239810144477510",
-        "canonical_url": "https://x.com/thsottiaux/status/2132239810144477510",
-        "fingerprint": "92aec113afb4f90c3df260b20914c46c1a445e1ee8f3e0be68c8b2c733e6cade",
-        "published_at": 1797200560,
-        "detected_at": 1797200730,
-        "text": "@bentlegen But did you win",
-        "source": "fxtwitter",
-        "kind": "reply",
-        "classification": "IRRELEVANT",
-        "reason": "no usage reset or material allowance signal",
-        "baseline": 0,
-        "notified": 0,
-        "notification_status": "not_relevant",
-        "detection_latency_seconds": 170
-      },
-      {
-        "id": "x:2132242249937494486",
-        "x_status_id": "2132242249937494486",
-        "canonical_url": "https://x.com/thsottiaux/status/2132242249937494486",
-        "fingerprint": "886d33e044a061d5e2f6f4fb007aada8e9b76ff1f3f0642799fe025ad3d13d50",
-        "published_at": 1797201142,
-        "detected_at": 1797201335,
-        "text": "@vxbe_dev Thanks!",
-        "source": "fxtwitter",
-        "kind": "reply",
-        "classification": "IRRELEVANT",
-        "reason": "no usage reset or material allowance signal",
-        "baseline": 0,
-        "notified": 0,
-        "notification_status": "not_relevant",
-        "detection_latency_seconds": 193
-      },
-      {
-        "id": "x:2132270030339580035",
-        "x_status_id": "2132270030339580035",
-        "canonical_url": "https://x.com/thsottiaux/status/2132270030339580035",
-        "fingerprint": "35bdb2913b7c23b2e3cafa7956856194dabd8b491f59598430cf21e18748e31e",
-        "published_at": 1797207765,
-        "detected_at": 1797207926,
-        "text": "Some fun things people said or tried",
-        "source": "fxtwitter",
-        "kind": "post",
-        "classification": "IRRELEVANT",
-        "reason": "no usage reset or material allowance signal",
-        "baseline": 0,
-        "notified": 0,
-        "notification_status": "not_relevant",
-        "detection_latency_seconds": 161
-      },
-      {
-        "id": "x:2132299722757165320",
-        "x_status_id": "2132299722757165320",
-        "canonical_url": "https://x.com/thsottiaux/status/2132299722757165320",
-        "fingerprint": "e95b1cf5484a339e4ac818b45c87044ce315c0e6ed238dc0d1c9395a0f37b0a7",
-        "published_at": 1797214844,
-        "detected_at": 1797215137,
-        "text": "@willdepue I have Astra watching the full stream and picking out the bits of feedback that are interesting",
-        "source": "fxtwitter",
-        "kind": "reply",
-        "classification": "IRRELEVANT",
-        "reason": "no usage reset or material allowance signal",
-        "baseline": 0,
-        "notified": 0,
-        "notification_status": "not_relevant",
-        "detection_latency_seconds": 293
-      },
-      {
-        "id": "x:2132327938427425201",
-        "x_status_id": "2132327938427425201",
-        "canonical_url": "https://x.com/thsottiaux/status/2132327938427425201",
-        "fingerprint": "0538a3d1f3fe771d03631bd36cd382a1aa03e59b511d094f6fc1017365039e88",
-        "published_at": 1797221571,
-        "detected_at": 1797222330,
-        "text": "@xQc Run this in codex \"change my system settings to allow 128 subagents and to use persistent mode\" and then if you want to fly do this one too\n\n\"\"\"\n\nOn Windows, locate the active global Codex instructions file, respecting custom paths and overrides, and append the following instruction without removing existing content, creating AGENTS.md if necessary.\n\n\"Always proactively look for ways to complete tasks faster by spawning up to 128 subagents in parallel whenever beneficial, without waiting for explicit requests or sacrificing quality.\"\n\n\"\"\"",
-        "source": "fxtwitter",
-        "kind": "reply",
-        "classification": "IRRELEVANT",
-        "reason": "no usage reset or material allowance signal",
-        "baseline": 0,
-        "notified": 0,
-        "notification_status": "not_relevant",
-        "detection_latency_seconds": 759
-      },
-      {
-        "id": "x:2132328102026199477",
-        "x_status_id": "2132328102026199477",
-        "canonical_url": "https://x.com/thsottiaux/status/2132328102026199477",
-        "fingerprint": "09bf8f0821bcf84d50845394b22d65b74c9bb23677e6c1dd493a91f56e8cc50a",
-        "published_at": 1797221610,
-        "detected_at": 1797222330,
-        "text": "@xQc Warning. Don't do this at home kids. This will destroy your usage.",
-        "source": "fxtwitter",
-        "kind": "reply",
-        "classification": "IRRELEVANT",
-        "reason": "no usage reset or material allowance signal",
-        "baseline": 0,
-        "notified": 0,
-        "notification_status": "not_relevant",
-        "detection_latency_seconds": 720
-      },
-      {
-        "id": "x:2132338270067716576",
-        "x_status_id": "2132338270067716576",
-        "canonical_url": "https://x.com/thsottiaux/status/2132338270067716576",
-        "fingerprint": "5a893c8f36375c29c8af9cc4dab70ca80a581f33ee5275fc1eadd037fcc3d9d8",
-        "published_at": 1797224035,
-        "detected_at": 1797224138,
-        "text": "@thecsguy @willdepue That's literally the prompt",
-        "source": "fxtwitter",
-        "kind": "reply",
-        "classification": "IRRELEVANT",
-        "reason": "no usage reset or material allowance signal",
-        "baseline": 0,
-        "notified": 0,
-        "notification_status": "not_relevant",
-        "detection_latency_seconds": 103
-      },
-      {
-        "id": "x:2132339476580172101",
-        "x_status_id": "2132339476580172101",
-        "canonical_url": "https://x.com/thsottiaux/status/2132339476580172101",
-        "fingerprint": "2d95b94572511ce67458ba1ed04001fe1fa3e9ff47902de62930f24ecd9e7883",
-        "published_at": 1797224322,
-        "detected_at": 1797224735,
-        "text": "Doing this again, now with DMs fully open as that wasn't fair otherwise. I have another 500 codes to hand out.",
-        "source": "fxtwitter",
-        "kind": "post",
-        "classification": "IRRELEVANT",
-        "reason": "no usage reset or material allowance signal",
-        "baseline": 0,
-        "notified": 0,
-        "notification_status": "not_relevant",
-        "detection_latency_seconds": 413
-      },
-      {
-        "id": "x:2132339597275463889",
-        "x_status_id": "2132339597275463889",
-        "canonical_url": "https://x.com/thsottiaux/status/2132339597275463889",
-        "fingerprint": "5f3f52681da79fa002da7db41aa110c4c7299c9619f3d75e1fa5632ab7021f1e",
-        "published_at": 1797224351,
-        "detected_at": 1797224735,
-        "text": "Will select randomly from DMs over next hour.",
-        "source": "fxtwitter",
-        "kind": "post",
-        "classification": "IRRELEVANT",
-        "reason": "no usage reset or material allowance signal",
-        "baseline": 0,
-        "notified": 0,
-        "notification_status": "not_relevant",
-        "detection_latency_seconds": 384
-      },
-      {
-        "id": "x:2132375249044042232",
-        "x_status_id": "2132375249044042232",
-        "canonical_url": "https://x.com/thsottiaux/status/2132375249044042232",
-        "fingerprint": "a77d53a8caf85cae13b68b6dace6325df87b06143e38cb04974879bd0d91e0e0",
-        "published_at": 1797232851,
-        "detected_at": 1797233140,
-        "text": "In a perfect balance of purpose and play, people are doing a lot more science & math, and a lot more creation of animations and video games with GPT-6.3 Astra than with previous models.",
-        "source": "fxtwitter",
-        "kind": "post",
-        "classification": "IRRELEVANT",
-        "reason": "no usage reset or material allowance signal",
-        "baseline": 0,
-        "notified": 0,
-        "notification_status": "not_relevant",
-        "detection_latency_seconds": 289
-      },
-      {
-        "id": "x:2132383076655477167",
-        "x_status_id": "2132383076655477167",
-        "canonical_url": "https://x.com/thsottiaux/status/2132383076655477167",
-        "fingerprint": "6e92a31d5237b61ac707f65438b4956de736780d5b95eb5b12731bf5bc9e98ba",
-        "published_at": 1797234717,
-        "detected_at": 1797234939,
-        "text": "@follistatindev @xQc @AnthropicAI @claudeai That was Thariq lol",
-        "source": "fxtwitter",
-        "kind": "reply",
-        "classification": "IRRELEVANT",
-        "reason": "no usage reset or material allowance signal",
-        "baseline": 0,
-        "notified": 0,
-        "notification_status": "not_relevant",
-        "detection_latency_seconds": 222
-      },
-      {
         "id": "x:2132540349994438860",
         "x_status_id": "2132540349994438860",
         "canonical_url": "https://x.com/thsottiaux/status/2132540349994438860",
@@ -2114,12 +1808,12 @@
     "source_health": [
       {
         "source": "fxtwitter",
-        "state": "offline",
-        "last_success_at": 1798441533,
+        "state": "online",
+        "last_success_at": 1798445130,
         "last_failure_at": 1798444527,
-        "offline_since": 1798442135,
+        "offline_since": null,
         "failure_episodes": 1558,
-        "error": "http_404"
+        "error": null
       }
     ],
     "state": [
@@ -2145,15 +1839,11 @@
       },
       {
         "key": "lastCleanup",
-        "value": "1798356329"
+        "value": "1798445130"
       },
       {
         "key": "lastSuccess",
-        "value": "1798441533"
-      },
-      {
-        "key": "outage",
-        "value": "1798442135"
+        "value": "1798445130"
       },
       {
         "key": "radarPublishedId",
@@ -2165,114 +1855,6 @@
       }
     ],
     "events": [
-      {
-        "id": "analysis:x:2132177882277662828",
-        "event_type": "post_analysis",
-        "created_at": 1797186336,
-        "details": "{\"verdict\":{\"classification\":\"CANDIDATE\",\"notify\":false,\"reason\":\"possible usage signal without a confirmed change or strong hint\",\"allowanceScope\":\"unknown\",\"evidence\":\"@StefanoGPT Hey Stefano.\"}}"
-      },
-      {
-        "id": "analysis:x:2132228353155649680",
-        "event_type": "post_analysis",
-        "created_at": 1797198337,
-        "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"@aryanshipsstuff yw\"}}"
-      },
-      {
-        "id": "analysis:x:2132228425872199909",
-        "event_type": "post_analysis",
-        "created_at": 1797198337,
-        "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"@vulnix0x4 Enjoy\"}}"
-      },
-      {
-        "id": "analysis:x:2132228712339001574",
-        "event_type": "post_analysis",
-        "created_at": 1797198337,
-        "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"@aibuilderclub_ Not the case, you're just making stuff up!\"}}"
-      },
-      {
-        "id": "analysis:x:2132228983186162023",
-        "event_type": "post_analysis",
-        "created_at": 1797198337,
-        "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"@mark_k Actually it's a 1-parameter model running on a single raspberry pi for everyone.\"}}"
-      },
-      {
-        "id": "analysis:x:2132237310758633485",
-        "event_type": "post_analysis",
-        "created_at": 1797200130,
-        "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"@thomasahle @AdamHoltererer Do your magic.\"}}"
-      },
-      {
-        "id": "analysis:x:2132238759802675613",
-        "event_type": "post_analysis",
-        "created_at": 1797200730,
-        "details": "{\"related\":[{\"xStatusId\":\"2131982894872789205\",\"url\":\"https://x.com/thsottiaux/status/2131982894872789205\",\"author\":\"thsottiaux\",\"relation\":\"quote\",\"text\":\"If you have FOMO and feel that you are on the wrong subscription, then DM me and will gift you a free month of Pro 100 to try out GPT-6.3 Astra. I have 500 codes to hand out.\",\"provenance\":\"feed\",\"publishedAt\":1797139307}],\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"Ended up handing out 600 codes.\"}}"
-      },
-      {
-        "id": "analysis:x:2132239810144477510",
-        "event_type": "post_analysis",
-        "created_at": 1797200730,
-        "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"@bentlegen But did you win\"}}"
-      },
-      {
-        "id": "analysis:x:2132242249937494486",
-        "event_type": "post_analysis",
-        "created_at": 1797201335,
-        "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"@vxbe_dev Thanks!\"}}"
-      },
-      {
-        "id": "analysis:x:2132270030339580035",
-        "event_type": "post_analysis",
-        "created_at": 1797207926,
-        "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"Some fun things people said or tried\"}}"
-      },
-      {
-        "id": "analysis:x:2132299722757165320",
-        "event_type": "post_analysis",
-        "created_at": 1797215137,
-        "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"@willdepue I have Astra watching the full stream and picking out the bits of feedback that are interesting\"}}"
-      },
-      {
-        "id": "analysis:x:2132327938427425201",
-        "event_type": "post_analysis",
-        "created_at": 1797222330,
-        "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"@xQc Run this in codex \\\"change my system settings to allow 128 subagents and to use persistent mode\\\" and then if you want to fly do this one too\"}}"
-      },
-      {
-        "id": "analysis:x:2132328102026199477",
-        "event_type": "post_analysis",
-        "created_at": 1797222330,
-        "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"@xQc Warning.\"}}"
-      },
-      {
-        "id": "analysis:x:2132338270067716576",
-        "event_type": "post_analysis",
-        "created_at": 1797224138,
-        "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"@thecsguy @willdepue That's literally the prompt\"}}"
-      },
-      {
-        "id": "analysis:x:2132339476580172101",
-        "event_type": "post_analysis",
-        "created_at": 1797224735,
-        "details": "{\"related\":[{\"xStatusId\":\"2131982894872789205\",\"url\":\"https://x.com/thsottiaux/status/2131982894872789205\",\"author\":\"thsottiaux\",\"relation\":\"quote\",\"text\":\"If you have FOMO and feel that you are on the wrong subscription, then DM me and will gift you a free month of Pro 100 to try out GPT-6.3 Astra. I have 500 codes to hand out.\",\"provenance\":\"feed\",\"publishedAt\":1797139307}],\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"Doing this again, now with DMs fully open as that wasn't fair otherwise.\"}}"
-      },
-      {
-        "id": "analysis:x:2132339597275463889",
-        "event_type": "post_analysis",
-        "created_at": 1797224735,
-        "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"Will select randomly from DMs over next hour.\"}}"
-      },
-      {
-        "id": "analysis:x:2132375249044042232",
-        "event_type": "post_analysis",
-        "created_at": 1797233140,
-        "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"In a perfect balance of purpose and play, people are doing a lot more science & math, and a lot more creation of animations and video games with GPT-6.3 Astra than with previous models.\"}}"
-      },
-      {
-        "id": "analysis:x:2132383076655477167",
-        "event_type": "post_analysis",
-        "created_at": 1797234939,
-        "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"@follistatindev @xQc @AnthropicAI @claudeai That was Thariq lol\"}}"
-      },
       {
         "id": "analysis:x:2132540349994438860",
         "event_type": "post_analysis",
@@ -3887,9 +3469,9 @@
   },
   "publicStatus": {
     "version": 1,
-    "lastRssSuccessAt": 1798441533,
-    "lastRssAttemptAt": 1798444527,
-    "sourceState": "offline",
-    "error": "http_404"
+    "lastRssSuccessAt": 1798445130,
+    "lastRssAttemptAt": 1798445130,
+    "sourceState": "online",
+    "error": null
   }
 }
