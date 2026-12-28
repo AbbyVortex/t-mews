@@ -1,9 +1,9 @@
 {
   "version": 1,
   "id": "x:2137338978378641753",
-  "status": "decided",
+  "status": "complete",
   "createdAt": 1798416330,
-  "updatedAt": 1798416343,
+  "updatedAt": 1798416347,
   "model": "gpt-6.1-sol",
   "reasoning": "medium",
   "promptVersion": "tibo-live-20261127",
@@ -115,5 +115,26 @@
   "apiCompletedAt": 1798416343310,
   "elapsedMs": 6809,
   "decidedAt": 1798416343310,
-  "detectedToDecisionMs": 13310
+  "detectedToDecisionMs": 13310,
+  "delivery": {
+    "kind": "normal",
+    "mismatch": true,
+    "priority": 1,
+    "title": "💣 AIが発見！ [判定不一致]",
+    "message": "🛠機械: — IRRELEVANT\n🤖AI: 💣実施予告・配布 (announcement)\n理由: 前日の「翌日16時PSTまでに追加リセット」という予告に続く、実行・反映開始の報告。16時に操作し、世界への反映に10〜15分とする新しい進捗情報。\n不確実性: 本文にリセットの明記はないが、直前の予告と日時が一致している。\n\n投稿時刻: 2026/12/28 9:04:56 JST\n検知遅延: 34秒\n\n本人: At 4pm PST today, something was pressed.\n本文: At 4pm PST today, something was pressed. It takes 10-15 minutes for the world to notice.\nhttps://x.com/thsottiaux/status/2137338978378641753",
+    "id": "post:x:2137338978378641753",
+    "receipts": [
+      {
+        "id": "post:x:2137338978378641753",
+        "post_id": "x:2137338978378641753",
+        "kind": "alert",
+        "created_at": 1798416344,
+        "status": "sent",
+        "sent_at": 1798416346
+      }
+    ],
+    "detectedToFirstSendMs": 16000,
+    "detectedToLastSendMs": 16000,
+    "publishedToFirstSendMs": 50000
+  }
 }
