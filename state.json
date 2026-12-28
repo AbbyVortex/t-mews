@@ -1803,17 +1803,34 @@
         "notified": 1,
         "notification_status": "sent",
         "detection_latency_seconds": 34
+      },
+      {
+        "id": "x:2137685978311720999",
+        "x_status_id": "2137685978311720999",
+        "canonical_url": "https://x.com/thsottiaux/status/2137685978311720999",
+        "fingerprint": "8c7ca8d840d6ad83ff961b3e91e68deb89a485cb5d65f22c1377e5d672b8ce3c",
+        "published_at": 1798499028,
+        "detected_at": 1798499129,
+        "text": "We thought about shipping some spyware, but instead we're going to stick to the script and ship a reset by 4pm PST. Enjoy.",
+        "source": "fxtwitter",
+        "kind": "post",
+        "classification": "CANDIDATE",
+        "reason": "author mentions reset; advisory does not confirm a reset or its timing",
+        "baseline": 0,
+        "notified": 0,
+        "notification_status": "pending",
+        "detection_latency_seconds": 101
       }
     ],
     "source_health": [
       {
         "source": "fxtwitter",
-        "state": "offline",
-        "last_success_at": 1798497931,
+        "state": "online",
+        "last_success_at": 1798499129,
         "last_failure_at": 1798498527,
-        "offline_since": 1798498527,
+        "offline_since": null,
         "failure_episodes": 1581,
-        "error": "http_404"
+        "error": null
       }
     ],
     "state": [
@@ -1827,7 +1844,7 @@
       },
       {
         "key": "aiLiveQueue",
-        "value": "[]"
+        "value": "[{\"id\":\"x:2137685978311720999\",\"queuedAt\":1798499129,\"radar\":true}]"
       },
       {
         "key": "baselineAt",
@@ -1843,11 +1860,7 @@
       },
       {
         "key": "lastSuccess",
-        "value": "1798497931"
-      },
-      {
-        "key": "outage",
-        "value": "1798498527"
+        "value": "1798499129"
       },
       {
         "key": "radarPublishedId",
@@ -2494,6 +2507,12 @@
         "event_type": "post_analysis",
         "created_at": 1798416330,
         "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"At 4pm PST today, something was pressed.\"}}"
+      },
+      {
+        "id": "analysis:x:2137685978311720999",
+        "event_type": "post_analysis",
+        "created_at": 1798499129,
+        "details": "{\"verdict\":{\"classification\":\"CANDIDATE\",\"notify\":true,\"reason\":\"author mentions reset; advisory does not confirm a reset or its timing\",\"display\":\"advisory\",\"evidence\":\"We thought about shipping some spyware, but instead we're going to stick to the script and ship a reset by 4pm PST.\"}}"
       },
       {
         "id": "notification:post:x:2134161957360218387",
@@ -3473,9 +3492,9 @@
   },
   "publicStatus": {
     "version": 1,
-    "lastRssSuccessAt": 1798497931,
-    "lastRssAttemptAt": 1798498527,
-    "sourceState": "offline",
-    "error": "http_404"
+    "lastRssSuccessAt": 1798499129,
+    "lastRssAttemptAt": 1798499129,
+    "sourceState": "online",
+    "error": null
   }
 }
