@@ -2092,13 +2092,30 @@
         "notified": 0,
         "notification_status": "not_relevant",
         "detection_latency_seconds": 568
+      },
+      {
+        "id": "x:2137338978378641753",
+        "x_status_id": "2137338978378641753",
+        "canonical_url": "https://x.com/thsottiaux/status/2137338978378641753",
+        "fingerprint": "fdf1b5a8f303bf0149e5ef18c9e44cd7b71221b389f0ef4f003523e385c0e7c9",
+        "published_at": 1798416296,
+        "detected_at": 1798416330,
+        "text": "At 4pm PST today, something was pressed. It takes 10-15 minutes for the world to notice.",
+        "source": "fxtwitter",
+        "kind": "post",
+        "classification": "IRRELEVANT",
+        "reason": "no usage reset or material allowance signal",
+        "baseline": 0,
+        "notified": 0,
+        "notification_status": "not_relevant",
+        "detection_latency_seconds": 34
       }
     ],
     "source_health": [
       {
         "source": "fxtwitter",
         "state": "online",
-        "last_success_at": 1798415728,
+        "last_success_at": 1798416330,
         "last_failure_at": 1798412134,
         "offline_since": null,
         "failure_episodes": 1546,
@@ -2116,7 +2133,7 @@
       },
       {
         "key": "aiLiveQueue",
-        "value": "[]"
+        "value": "[{\"id\":\"x:2137338978378641753\",\"queuedAt\":1798416330,\"radar\":true}]"
       },
       {
         "key": "baselineAt",
@@ -2132,7 +2149,7 @@
       },
       {
         "key": "lastSuccess",
-        "value": "1798415728"
+        "value": "1798416330"
       },
       {
         "key": "radarPublishedId",
@@ -2881,6 +2898,12 @@
         "event_type": "post_analysis",
         "created_at": 1798343730,
         "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"The holidays is putting our GPU fleet to the test.\"}}"
+      },
+      {
+        "id": "analysis:x:2137338978378641753",
+        "event_type": "post_analysis",
+        "created_at": 1798416330,
+        "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"At 4pm PST today, something was pressed.\"}}"
       },
       {
         "id": "notification:post:x:2134161957360218387",
@@ -3846,8 +3869,8 @@
   },
   "publicStatus": {
     "version": 1,
-    "lastRssSuccessAt": 1798415728,
-    "lastRssAttemptAt": 1798415728,
+    "lastRssSuccessAt": 1798416330,
+    "lastRssAttemptAt": 1798416330,
     "sourceState": "online",
     "error": null
   }
