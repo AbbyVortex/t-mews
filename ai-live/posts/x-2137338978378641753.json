@@ -1,9 +1,9 @@
 {
   "version": 1,
   "id": "x:2137338978378641753",
-  "status": "claimed",
+  "status": "decided",
   "createdAt": 1798416330,
-  "updatedAt": 1798416330,
+  "updatedAt": 1798416343,
   "model": "gpt-6.1-sol",
   "reasoning": "medium",
   "promptVersion": "tibo-live-20261127",
@@ -91,5 +91,29 @@
     "parentStatus": "not_applicable"
   },
   "inputHash": "1c23335fa63cb4d2e42497926e002ea9e7cf831cc1a972ae5130e074a4caf039",
-  "requestPreparedAt": 1798416336501
+  "requestPreparedAt": 1798416336501,
+  "apiStartedAt": 1798416337682,
+  "actualModel": "gpt-6.1-sol",
+  "responseStatus": "completed",
+  "usage": {
+    "input_tokens": 1397,
+    "output_tokens": 200,
+    "total_tokens": 1597,
+    "cached_tokens": 0,
+    "reasoning_tokens": 77
+  },
+  "referenceCostUsd": 0.004794,
+  "result": {
+    "startsResetWatch": true,
+    "allowanceScope": "not_applicable",
+    "category": "announcement",
+    "rationale": "前日の「翌日16時PSTまでに追加リセット」という予告に続く、実行・反映開始の報告。16時に操作し、世界への反映に10〜15分とする新しい進捗情報。",
+    "confidence": 0.96,
+    "uncertainty": "本文にリセットの明記はないが、直前の予告と日時が一致している。"
+  },
+  "apiRequests": 1,
+  "apiCompletedAt": 1798416343310,
+  "elapsedMs": 6809,
+  "decidedAt": 1798416343310,
+  "detectedToDecisionMs": 13310
 }
