@@ -1,9 +1,9 @@
 {
   "version": 1,
   "id": "x:2137718503365054966",
-  "status": "claimed",
+  "status": "decided",
   "createdAt": 1798506928,
-  "updatedAt": 1798506928,
+  "updatedAt": 1798506947,
   "model": "gpt-6.1-sol",
   "reasoning": "medium",
   "promptVersion": "tibo-live-20261127",
@@ -91,5 +91,29 @@
     "parentStatus": "not_applicable"
   },
   "inputHash": "b90b79a9f3748f55cbfbea458692fd58c2b10b705625210861f363ef5e1a8d1e",
-  "requestPreparedAt": 1798506941379
+  "requestPreparedAt": 1798506941379,
+  "apiStartedAt": 1798506943443,
+  "actualModel": "gpt-6.1-sol",
+  "responseStatus": "completed",
+  "usage": {
+    "input_tokens": 1642,
+    "output_tokens": 100,
+    "total_tokens": 1742,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0
+  },
+  "referenceCostUsd": 0.004284,
+  "result": {
+    "startsResetWatch": false,
+    "allowanceScope": "not_applicable",
+    "category": "unrelated",
+    "rationale": "トークナイザーによるトークン数の違いと、タスク完了単価でモデルを評価する考え方の解説。利用枠・有料プラン条件の変更やReset付与の新情報はない。",
+    "confidence": 0.99,
+    "uncertainty": ""
+  },
+  "apiRequests": 1,
+  "apiCompletedAt": 1798506947052,
+  "elapsedMs": 5674,
+  "decidedAt": 1798506947052,
+  "detectedToDecisionMs": 19052
 }
