@@ -1,9 +1,9 @@
 {
   "version": 1,
   "id": "x:2136713824992731588",
-  "status": "claimed",
+  "status": "decided",
   "createdAt": 1798569329,
-  "updatedAt": 1798569329,
+  "updatedAt": 1798569346,
   "model": "gpt-6.1-sol",
   "reasoning": "medium",
   "promptVersion": "tibo-live-20261127",
@@ -101,5 +101,29 @@
     "parentStatus": "fetched"
   },
   "inputHash": "7332d404781f53c0fd99e1d0c11400e85149378307d3fe4caa34862bbe4ac71a",
-  "requestPreparedAt": 1798569339499
+  "requestPreparedAt": 1798569339499,
+  "apiStartedAt": 1798569341125,
+  "actualModel": "gpt-6.1-sol",
+  "responseStatus": "completed",
+  "usage": {
+    "input_tokens": 1510,
+    "output_tokens": 161,
+    "total_tokens": 1671,
+    "cached_tokens": 1082,
+    "reasoning_tokens": 45
+  },
+  "referenceCostUsd": 0.0025742,
+  "result": {
+    "startsResetWatch": true,
+    "allowanceScope": "not_applicable",
+    "category": "attention",
+    "rationale": "実際のリセットへの返信で、数日間毎日リセットする案を示唆。既報の翌日分を超える追加実施の新たな予告として注目に値する。",
+    "confidence": 0.94,
+    "uncertainty": "問いかけ形式であり、連日の実施確約や具体的な日程は未提示。"
+  },
+  "apiRequests": 1,
+  "apiCompletedAt": 1798569346838,
+  "elapsedMs": 9416,
+  "decidedAt": 1798569346838,
+  "detectedToDecisionMs": 17838
 }
