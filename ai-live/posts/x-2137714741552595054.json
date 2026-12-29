@@ -1,9 +1,9 @@
 {
   "version": 1,
   "id": "x:2137714741552595054",
-  "status": "decided",
+  "status": "complete",
   "createdAt": 1798506337,
-  "updatedAt": 1798506348,
+  "updatedAt": 1798506352,
   "model": "gpt-6.1-sol",
   "reasoning": "medium",
   "promptVersion": "tibo-live-20261127",
@@ -109,5 +109,26 @@
   "apiCompletedAt": 1798506348537,
   "elapsedMs": 5262,
   "decidedAt": 1798506348537,
-  "detectedToDecisionMs": 11537
+  "detectedToDecisionMs": 11537,
+  "delivery": {
+    "kind": "normal",
+    "mismatch": true,
+    "priority": 1,
+    "title": "💣 実施予告・配布 [判定不一致]",
+    "message": "🛠機械: 🍄 CANDIDATE\n🤖AI: 💣実施予告・配布 (announcement)\n理由: Tibo本人が「明日またリセットする」と明言。直近の当日16時PSTまでの実施告知とは別に、翌日の追加リセットを予告する新情報。\n\n投稿時刻: 2026/12/29 9:58:05 JST\n検知遅延: 7分32秒\n\n本人: @mgeorgi We will reset again tomorrow\nhttps://x.com/thsottiaux/status/2137714741552595054",
+    "id": "post:x:2137714741552595054",
+    "receipts": [
+      {
+        "id": "post:x:2137714741552595054",
+        "post_id": "x:2137714741552595054",
+        "kind": "alert",
+        "created_at": 1798506350,
+        "status": "sent",
+        "sent_at": 1798506351
+      }
+    ],
+    "detectedToFirstSendMs": 14000,
+    "detectedToLastSendMs": 14000,
+    "publishedToFirstSendMs": 466000
+  }
 }
