@@ -1,9 +1,9 @@
 {
   "version": 1,
   "id": "x:2136713824992731588",
-  "status": "decided",
+  "status": "complete",
   "createdAt": 1798569329,
-  "updatedAt": 1798569346,
+  "updatedAt": 1798569351,
   "model": "gpt-6.1-sol",
   "reasoning": "medium",
   "promptVersion": "tibo-live-20261127",
@@ -125,5 +125,26 @@
   "apiCompletedAt": 1798569346838,
   "elapsedMs": 9416,
   "decidedAt": 1798569346838,
-  "detectedToDecisionMs": 17838
+  "detectedToDecisionMs": 17838,
+  "delivery": {
+    "kind": "normal",
+    "mismatch": false,
+    "priority": 0,
+    "title": "🍄 関連注意報",
+    "message": "🛠機械: 🍄 CANDIDATE\n🤖AI: 🍄関連注意 (attention)\n理由: 実際のリセットへの返信で、数日間毎日リセットする案を示唆。既報の翌日分を超える追加実施の新たな予告として注目に値する。\n不確実性: 問いかけ形式であり、連日の実施確約や具体的な日程は未提示。\n\n投稿時刻: 2026/12/26 15:40:48 JST\n検知遅延: 5034分41秒\n\n本人: @kimmonismus How about I reset every single day for a few days.\n本文: @kimmonismus How about I reset every single day for a few days. Also, merry Christmas Chubby.\nhttps://x.com/thsottiaux/status/2136713824992731588",
+    "id": "post:x:2136713824992731588",
+    "receipts": [
+      {
+        "id": "post:x:2136713824992731588",
+        "post_id": "x:2136713824992731588",
+        "kind": "alert",
+        "created_at": 1798569348,
+        "status": "sent",
+        "sent_at": 1798569350
+      }
+    ],
+    "detectedToFirstSendMs": 21000,
+    "detectedToLastSendMs": 21000,
+    "publishedToFirstSendMs": 302102000
+  }
 }
