@@ -1837,13 +1837,47 @@
         "notified": 1,
         "notification_status": "sent",
         "detection_latency_seconds": 452
+      },
+      {
+        "id": "x:2137716780995125550",
+        "x_status_id": "2137716780995125550",
+        "canonical_url": "https://x.com/thsottiaux/status/2137716780995125550",
+        "fingerprint": "4f992fc36d3d46847ac445f5b059fe6d547b34714ac58e0f42fd08938ace8baa",
+        "published_at": 1798506372,
+        "detected_at": 1798506928,
+        "text": "@neerajjj6785 I offer you a choice. You take the blue pill, you forget everything about tokens and go back to your blissfully adorable life. You take the red pill, I show you how deep the token rabbit hole goes. And teach you a thing or two about task efficiency while we're at it.",
+        "source": "fxtwitter",
+        "kind": "reply",
+        "classification": "IRRELEVANT",
+        "reason": "no usage reset or material allowance signal",
+        "baseline": 0,
+        "notified": 0,
+        "notification_status": "not_relevant",
+        "detection_latency_seconds": 556
+      },
+      {
+        "id": "x:2137718503365054966",
+        "x_status_id": "2137718503365054966",
+        "canonical_url": "https://x.com/thsottiaux/status/2137718503365054966",
+        "fingerprint": "8d5bdc52f6699ea99b6c816de837449af518fea648cd48a9118419b1e6770fe5",
+        "published_at": 1798506782,
+        "detected_at": 1798506928,
+        "text": "Still here?\n\nGood.\n\nYou think those are tokens you're counting?\n\nお誕生日おめでとう\n\nHappy birthday.\n\n27 bytes.\n\n14 tokens in GPT-3.\n\n9 tokens in GPT-4.\n\nSame message. Same bytes. Almost half the tokens.\n\nThe text hasn't changed. Only the machine reading it has.\n\nYou see, there is no universal token.\n\nAnd yet, entire industries are comparing the price of a million of them.\n\nBut we're barely scratching the surface.\n\nWhat if I told you that even if every model used the exact same tokenizer, you'd still be asking the wrong question?\n\nOne model takes 1,000 tokens to solve a problem. Another takes 10,000. A third takes 500, gets it wrong, and sends you back to the beginning.\n\nNow throw in reasoning, tool calls, retries, and the occasional infinite loop of an autonomous agent.\n\nSuddenly, that cheap million tokens doesn't look so cheap anymore.\n\nYou've been asking how much a token costs. You should be asking how much it costs to successfully complete a task. \n\nNow tell me… what exactly have you been optimizing for?",
+        "source": "fxtwitter",
+        "kind": "post",
+        "classification": "IRRELEVANT",
+        "reason": "no usage reset or material allowance signal",
+        "baseline": 0,
+        "notified": 0,
+        "notification_status": "not_relevant",
+        "detection_latency_seconds": 146
       }
     ],
     "source_health": [
       {
         "source": "fxtwitter",
         "state": "online",
-        "last_success_at": 1798506337,
+        "last_success_at": 1798506928,
         "last_failure_at": 1798504536,
         "offline_since": null,
         "failure_episodes": 1584,
@@ -1861,7 +1895,7 @@
       },
       {
         "key": "aiLiveQueue",
-        "value": "[]"
+        "value": "[{\"id\":\"x:2137716780995125550\",\"queuedAt\":1798506928,\"radar\":true},{\"id\":\"x:2137718503365054966\",\"queuedAt\":1798506928,\"radar\":true}]"
       },
       {
         "key": "baselineAt",
@@ -1877,7 +1911,7 @@
       },
       {
         "key": "lastSuccess",
-        "value": "1798506337"
+        "value": "1798506928"
       },
       {
         "key": "radarPublishedId",
@@ -2536,6 +2570,18 @@
         "event_type": "post_analysis",
         "created_at": 1798506337,
         "details": "{\"verdict\":{\"classification\":\"CANDIDATE\",\"notify\":true,\"reason\":\"author mentions reset; advisory does not confirm a reset or its timing\",\"display\":\"advisory\",\"evidence\":\"@mgeorgi We will reset again tomorrow\"}}"
+      },
+      {
+        "id": "analysis:x:2137716780995125550",
+        "event_type": "post_analysis",
+        "created_at": 1798506928,
+        "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"@neerajjj6785 I offer you a choice.\"}}"
+      },
+      {
+        "id": "analysis:x:2137718503365054966",
+        "event_type": "post_analysis",
+        "created_at": 1798506928,
+        "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"Still here?\"}}"
       },
       {
         "id": "notification:post:x:2134161957360218387",
@@ -3543,8 +3589,8 @@
   },
   "publicStatus": {
     "version": 1,
-    "lastRssSuccessAt": 1798506337,
-    "lastRssAttemptAt": 1798506337,
+    "lastRssSuccessAt": 1798506928,
+    "lastRssAttemptAt": 1798506928,
     "sourceState": "online",
     "error": null
   }
