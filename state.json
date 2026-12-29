@@ -1820,13 +1820,30 @@
         "notified": 1,
         "notification_status": "sent",
         "detection_latency_seconds": 101
+      },
+      {
+        "id": "x:2137714741552595054",
+        "x_status_id": "2137714741552595054",
+        "canonical_url": "https://x.com/thsottiaux/status/2137714741552595054",
+        "fingerprint": "e9ced783dd24fefd0ea3b8c4be05c47764ecb59fe152f221623c44fed66736b8",
+        "published_at": 1798505885,
+        "detected_at": 1798506337,
+        "text": "@mgeorgi We will reset again tomorrow",
+        "source": "fxtwitter",
+        "kind": "reply",
+        "classification": "CANDIDATE",
+        "reason": "author mentions reset; advisory does not confirm a reset or its timing",
+        "baseline": 0,
+        "notified": 0,
+        "notification_status": "pending",
+        "detection_latency_seconds": 452
       }
     ],
     "source_health": [
       {
         "source": "fxtwitter",
         "state": "online",
-        "last_success_at": 1798505735,
+        "last_success_at": 1798506337,
         "last_failure_at": 1798504536,
         "offline_since": null,
         "failure_episodes": 1584,
@@ -1844,7 +1861,7 @@
       },
       {
         "key": "aiLiveQueue",
-        "value": "[]"
+        "value": "[{\"id\":\"x:2137714741552595054\",\"queuedAt\":1798506337,\"radar\":true}]"
       },
       {
         "key": "baselineAt",
@@ -1860,7 +1877,7 @@
       },
       {
         "key": "lastSuccess",
-        "value": "1798505735"
+        "value": "1798506337"
       },
       {
         "key": "radarPublishedId",
@@ -2513,6 +2530,12 @@
         "event_type": "post_analysis",
         "created_at": 1798499129,
         "details": "{\"verdict\":{\"classification\":\"CANDIDATE\",\"notify\":true,\"reason\":\"author mentions reset; advisory does not confirm a reset or its timing\",\"display\":\"advisory\",\"evidence\":\"We thought about shipping some spyware, but instead we're going to stick to the script and ship a reset by 4pm PST.\"}}"
+      },
+      {
+        "id": "analysis:x:2137714741552595054",
+        "event_type": "post_analysis",
+        "created_at": 1798506337,
+        "details": "{\"verdict\":{\"classification\":\"CANDIDATE\",\"notify\":true,\"reason\":\"author mentions reset; advisory does not confirm a reset or its timing\",\"display\":\"advisory\",\"evidence\":\"@mgeorgi We will reset again tomorrow\"}}"
       },
       {
         "id": "notification:post:x:2134161957360218387",
@@ -3506,8 +3529,8 @@
   },
   "publicStatus": {
     "version": 1,
-    "lastRssSuccessAt": 1798505735,
-    "lastRssAttemptAt": 1798505735,
+    "lastRssSuccessAt": 1798506337,
+    "lastRssAttemptAt": 1798506337,
     "sourceState": "online",
     "error": null
   }
