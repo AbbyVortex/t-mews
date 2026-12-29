@@ -54,5 +54,52 @@
       "display": "advisory"
     }
   },
-  "queuedAt": 1798569329
+  "queuedAt": 1798569329,
+  "input": {
+    "author": "thsottiaux",
+    "id": "x:2136713824992731588",
+    "url": "https://x.com/thsottiaux/status/2136713824992731588",
+    "publishedAt": 1798267248,
+    "text": "@kimmonismus How about I reset every single day for a few days. Also, merry Christmas Chubby.",
+    "related": [
+      {
+        "relation": "reply",
+        "id": "x:2136608236107419854",
+        "url": "https://x.com/kimmonismus/status/2136608236107419854",
+        "text": "Don’t want to sound ungrateful but instead of a second reset within 24 hours one banked reset would have made more sense to me.\n\nStill take it tho",
+        "author": "kimmonismus",
+        "publishedAt": 1798242074,
+        "source": "fxtwitter-api-v2"
+      }
+    ],
+    "recentContext": [
+      {
+        "id": "x:2135894450614550969",
+        "url": "https://x.com/thsottiaux/status/2135894450614550969",
+        "text": "Sound on. You can now generate sound for all your animation work, game dev, podcasts, videos, ... or just for fun (generating one for my reset button right now). Things were weirdly silent before.",
+        "publishedAt": 1798071894,
+        "author": "thsottiaux",
+        "source": "saved-history"
+      },
+      {
+        "id": "x:2136547424890200433",
+        "url": "https://x.com/thsottiaux/status/2136547424890200433",
+        "text": "Reset lands before 1pm PST today. Hope you have a fabulous day.",
+        "publishedAt": 1798227575,
+        "author": "thsottiaux",
+        "source": "saved-history"
+      },
+      {
+        "id": "x:2136595292728484104",
+        "url": "https://x.com/thsottiaux/status/2136595292728484104",
+        "text": "Mostly propagated. Second reset landing tomorrow by 4pm PST. Enjoy the holidays.",
+        "publishedAt": 1798238988,
+        "author": "thsottiaux",
+        "source": "saved-history"
+      }
+    ],
+    "parentStatus": "fetched"
+  },
+  "inputHash": "7332d404781f53c0fd99e1d0c11400e85149378307d3fe4caa34862bbe4ac71a",
+  "requestPreparedAt": 1798569339499
 }
