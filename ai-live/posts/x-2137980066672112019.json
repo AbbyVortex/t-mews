@@ -1,0 +1,58 @@
+{
+  "version": 1,
+  "id": "x:2137980066672112019",
+  "status": "claimed",
+  "createdAt": 1798569329,
+  "updatedAt": 1798569329,
+  "model": "gpt-6.1-sol",
+  "reasoning": "medium",
+  "promptVersion": "tibo-live-20261127",
+  "machine": {
+    "classification": "IRRELEVANT",
+    "notify": false,
+    "reason": "no usage reset or material allowance signal",
+    "allowanceScope": "unknown",
+    "evidence": "Morning."
+  },
+  "candidate": {
+    "id": "x:2137980066672112019",
+    "url": "https://x.com/thsottiaux/status/2137980066672112019",
+    "text": "Morning. What should we improve first thing next year? Anything that is more complicated or not quite working as it should?",
+    "related": [],
+    "publishedAt": 1798569144,
+    "kind": "post",
+    "discoveredAt": 1798569329,
+    "recentContext": [
+      {
+        "id": "x:2136995950824673692",
+        "url": "https://x.com/thsottiaux/status/2136995950824673692",
+        "text": "Plus reset got a bit stuck, but done now. Tomorrow there is another one to celebrate the holidays. Lands by 4pm PST.",
+        "publishedAt": 1798334512,
+        "author": "thsottiaux",
+        "source": "saved-history"
+      },
+      {
+        "id": "x:2137685978311720999",
+        "url": "https://x.com/thsottiaux/status/2137685978311720999",
+        "text": "We thought about shipping some spyware, but instead we're going to stick to the script and ship a reset by 4pm PST. Enjoy.",
+        "publishedAt": 1798499028,
+        "author": "thsottiaux",
+        "source": "saved-history"
+      },
+      {
+        "id": "x:2137714741552595054",
+        "url": "https://x.com/thsottiaux/status/2137714741552595054",
+        "text": "@mgeorgi We will reset again tomorrow",
+        "publishedAt": 1798505885,
+        "author": "thsottiaux",
+        "source": "saved-history"
+      }
+    ],
+    "rule": {
+      "classification": "IRRELEVANT",
+      "notify": false,
+      "display": null
+    }
+  },
+  "queuedAt": 1798569329
+}
