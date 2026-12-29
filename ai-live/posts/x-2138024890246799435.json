@@ -1,9 +1,9 @@
 {
   "version": 1,
   "id": "x:2138024890246799435",
-  "status": "claimed",
+  "status": "decided",
   "createdAt": 1798580131,
-  "updatedAt": 1798580131,
+  "updatedAt": 1798580143,
   "model": "gpt-6.1-sol",
   "reasoning": "medium",
   "promptVersion": "tibo-live-20261127",
@@ -101,5 +101,29 @@
     "parentStatus": "fetched"
   },
   "inputHash": "5f2c61b71194aeab027ff696b54a496e479755ccb258d491be31cbbc81528d5a",
-  "requestPreparedAt": 1798580137524
+  "requestPreparedAt": 1798580137524,
+  "apiStartedAt": 1798580138700,
+  "actualModel": "gpt-6.1-sol",
+  "responseStatus": "completed",
+  "usage": {
+    "input_tokens": 1491,
+    "output_tokens": 95,
+    "total_tokens": 1586,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0
+  },
+  "referenceCostUsd": 0.003932,
+  "result": {
+    "startsResetWatch": false,
+    "allowanceScope": "not_applicable",
+    "category": "unrelated",
+    "rationale": "動画から本棚を索引化するAstraの活用例に対し、食料品にも欲しいと述べた返信。使用枠・リセット・有料プランに関する新情報はない。",
+    "confidence": 0.99,
+    "uncertainty": ""
+  },
+  "apiRequests": 1,
+  "apiCompletedAt": 1798580143135,
+  "elapsedMs": 7459,
+  "decidedAt": 1798580143135,
+  "detectedToDecisionMs": 12135
 }
