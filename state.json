@@ -1227,6 +1227,23 @@
         "detection_latency_seconds": 1016
       },
       {
+        "id": "x:2136713824992731588",
+        "x_status_id": "2136713824992731588",
+        "canonical_url": "https://x.com/thsottiaux/status/2136713824992731588",
+        "fingerprint": "c1c3d881165a5d0542c4fe8fd6cf7ac3164b66f243d95cd13a32b8d5d2b2d5d5",
+        "published_at": 1798267248,
+        "detected_at": 1798569329,
+        "text": "@kimmonismus How about I reset every single day for a few days. Also, merry Christmas Chubby.",
+        "source": "fxtwitter",
+        "kind": "reply",
+        "classification": "CANDIDATE",
+        "reason": "author mentions reset; advisory does not confirm a reset or its timing",
+        "baseline": 0,
+        "notified": 0,
+        "notification_status": "pending",
+        "detection_latency_seconds": 302081
+      },
+      {
         "id": "x:2136714611739308541",
         "x_status_id": "2136714611739308541",
         "canonical_url": "https://x.com/thsottiaux/status/2136714611739308541",
@@ -1531,17 +1548,34 @@
         "notified": 0,
         "notification_status": "not_relevant",
         "detection_latency_seconds": 146
+      },
+      {
+        "id": "x:2137980066672112019",
+        "x_status_id": "2137980066672112019",
+        "canonical_url": "https://x.com/thsottiaux/status/2137980066672112019",
+        "fingerprint": "8d62ced21c6154ad635de66451665efa210f105efd40e5459076ff4da69683f8",
+        "published_at": 1798569144,
+        "detected_at": 1798569329,
+        "text": "Morning. What should we improve first thing next year? Anything that is more complicated or not quite working as it should?",
+        "source": "fxtwitter",
+        "kind": "post",
+        "classification": "IRRELEVANT",
+        "reason": "no usage reset or material allowance signal",
+        "baseline": 0,
+        "notified": 0,
+        "notification_status": "not_relevant",
+        "detection_latency_seconds": 185
       }
     ],
     "source_health": [
       {
         "source": "fxtwitter",
-        "state": "offline",
-        "last_success_at": 1798568135,
+        "state": "online",
+        "last_success_at": 1798569329,
         "last_failure_at": 1798568731,
-        "offline_since": 1798568731,
+        "offline_since": null,
         "failure_episodes": 1612,
-        "error": "http_404"
+        "error": null
       }
     ],
     "state": [
@@ -1555,7 +1589,7 @@
       },
       {
         "key": "aiLiveQueue",
-        "value": "[]"
+        "value": "[{\"id\":\"x:2137980066672112019\",\"queuedAt\":1798569329,\"radar\":true},{\"id\":\"x:2136713824992731588\",\"queuedAt\":1798569329,\"radar\":true}]"
       },
       {
         "key": "baselineAt",
@@ -1571,11 +1605,7 @@
       },
       {
         "key": "lastSuccess",
-        "value": "1798568135"
-      },
-      {
-        "key": "outage",
-        "value": "1798568731"
+        "value": "1798569329"
       },
       {
         "key": "radarPublishedId",
@@ -2020,6 +2050,12 @@
         "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"Got swarmed\"}}"
       },
       {
+        "id": "analysis:x:2136713824992731588",
+        "event_type": "post_analysis",
+        "created_at": 1798569329,
+        "details": "{\"verdict\":{\"classification\":\"CANDIDATE\",\"notify\":true,\"reason\":\"author mentions reset; advisory does not confirm a reset or its timing\",\"display\":\"advisory\",\"evidence\":\"@kimmonismus How about I reset every single day for a few days.\"}}"
+      },
+      {
         "id": "analysis:x:2136714611739308541",
         "event_type": "post_analysis",
         "created_at": 1798267528,
@@ -2126,6 +2162,12 @@
         "event_type": "post_analysis",
         "created_at": 1798506928,
         "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"Still here?\"}}"
+      },
+      {
+        "id": "analysis:x:2137980066672112019",
+        "event_type": "post_analysis",
+        "created_at": 1798569329,
+        "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"Morning.\"}}"
       },
       {
         "id": "notification:post:x:2134161957360218387",
@@ -3133,9 +3175,9 @@
   },
   "publicStatus": {
     "version": 1,
-    "lastRssSuccessAt": 1798568135,
-    "lastRssAttemptAt": 1798568731,
-    "sourceState": "offline",
-    "error": "http_404"
+    "lastRssSuccessAt": 1798569329,
+    "lastRssAttemptAt": 1798569329,
+    "sourceState": "online",
+    "error": null
   }
 }
