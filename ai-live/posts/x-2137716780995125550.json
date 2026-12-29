@@ -1,9 +1,9 @@
 {
   "version": 1,
   "id": "x:2137716780995125550",
-  "status": "claimed",
+  "status": "decided",
   "createdAt": 1798506928,
-  "updatedAt": 1798506928,
+  "updatedAt": 1798506948,
   "model": "gpt-6.1-sol",
   "reasoning": "medium",
   "promptVersion": "tibo-live-20261127",
@@ -101,5 +101,29 @@
     "parentStatus": "fetched"
   },
   "inputHash": "74caa572f2b6edc741c12825965329c76ca0d3d66a72d165b58f9dd6cb7fc4ce",
-  "requestPreparedAt": 1798506944347
+  "requestPreparedAt": 1798506944347,
+  "apiStartedAt": 1798506945620,
+  "actualModel": "gpt-6.1-sol",
+  "responseStatus": "completed",
+  "usage": {
+    "input_tokens": 1585,
+    "output_tokens": 103,
+    "total_tokens": 1688,
+    "cached_tokens": 1082,
+    "reasoning_tokens": 0
+  },
+  "referenceCostUsd": 0.0021442,
+  "result": {
+    "startsResetWatch": false,
+    "allowanceScope": "not_applicable",
+    "category": "unrelated",
+    "rationale": "取得済みの親投稿はAPIモデルのトークン単価比較で、返信もトークン効率を巡る冗談。Codex/ChatGPTの利用枠、リセット、月額プラン条件に関する新情報はない。",
+    "confidence": 0.99,
+    "uncertainty": ""
+  },
+  "apiRequests": 1,
+  "apiCompletedAt": 1798506948835,
+  "elapsedMs": 6391,
+  "decidedAt": 1798506948835,
+  "detectedToDecisionMs": 20835
 }
