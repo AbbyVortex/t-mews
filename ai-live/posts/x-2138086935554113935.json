@@ -56,5 +56,44 @@
       "display": null
     }
   },
-  "queuedAt": 1798595733
+  "queuedAt": 1798595733,
+  "input": {
+    "author": "thsottiaux",
+    "id": "x:2138086935554113935",
+    "url": "https://x.com/thsottiaux/status/2138086935554113935",
+    "publishedAt": 1798594623,
+    "text": "OK. We're going, will be propagated by 6pm PST. Last one for a bit, make it count and happy holidays to you all.",
+    "related": [
+      {
+        "relation": "quote",
+        "text": "When is a good time?",
+        "author": "thsottiaux",
+        "id": "x:2138064766333804799",
+        "url": "https://x.com/thsottiaux/status/2138064766333804799",
+        "publishedAt": 1798589338,
+        "source": "feed"
+      }
+    ],
+    "recentContext": [
+      {
+        "id": "x:2137685978311720999",
+        "url": "https://x.com/thsottiaux/status/2137685978311720999",
+        "text": "We thought about shipping some spyware, but instead we're going to stick to the script and ship a reset by 4pm PST. Enjoy.",
+        "publishedAt": 1798499028,
+        "author": "thsottiaux",
+        "source": "saved-history"
+      },
+      {
+        "id": "x:2137714741552595054",
+        "url": "https://x.com/thsottiaux/status/2137714741552595054",
+        "text": "@mgeorgi We will reset again tomorrow",
+        "publishedAt": 1798505885,
+        "author": "thsottiaux",
+        "source": "saved-history"
+      }
+    ],
+    "parentStatus": "not_applicable;quote:x:2138064766333804799=present"
+  },
+  "inputHash": "7a2a4ddb9925465ae8b04efa20b682a8522cdeb1bd234495b452d01c042612f2",
+  "requestPreparedAt": 1798595738090
 }
