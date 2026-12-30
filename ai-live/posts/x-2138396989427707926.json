@@ -1,9 +1,9 @@
 {
   "version": 1,
   "id": "x:2138396989427707926",
-  "status": "claimed",
+  "status": "decided",
   "createdAt": 1798670131,
-  "updatedAt": 1798670131,
+  "updatedAt": 1798670145,
   "model": "gpt-6.1-sol",
   "reasoning": "medium",
   "promptVersion": "tibo-live-20261127",
@@ -85,5 +85,29 @@
     "parentStatus": "fetched"
   },
   "inputHash": "7378da86fd1d351ec801c29a448a88d673860ffe9d913d7f347b7c42014f2dff",
-  "requestPreparedAt": 1798670138876
+  "requestPreparedAt": 1798670138876,
+  "apiStartedAt": 1798670141087,
+  "actualModel": "gpt-6.1-sol",
+  "responseStatus": "completed",
+  "usage": {
+    "input_tokens": 1412,
+    "output_tokens": 134,
+    "total_tokens": 1546,
+    "cached_tokens": 0,
+    "reasoning_tokens": 44
+  },
+  "referenceCostUsd": 0.004164,
+  "result": {
+    "startsResetWatch": false,
+    "allowanceScope": "not_applicable",
+    "category": "unrelated",
+    "rationale": "Lunaをタイトル生成などの補助タスクに使うという動作説明で、リセット付与や利用枠・有料プラン条件の変更に関する情報ではない。",
+    "confidence": 0.97,
+    "uncertainty": ""
+  },
+  "apiRequests": 1,
+  "apiCompletedAt": 1798670145714,
+  "elapsedMs": 7817,
+  "decidedAt": 1798670145714,
+  "detectedToDecisionMs": 14714
 }
