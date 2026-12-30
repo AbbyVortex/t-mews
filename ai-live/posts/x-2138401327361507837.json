@@ -1,9 +1,9 @@
 {
   "version": 1,
   "id": "x:2138401327361507837",
-  "status": "claimed",
+  "status": "decided",
   "createdAt": 1798670131,
-  "updatedAt": 1798670131,
+  "updatedAt": 1798670146,
   "model": "gpt-6.1-sol",
   "reasoning": "medium",
   "promptVersion": "tibo-live-20261127",
@@ -85,5 +85,29 @@
     "parentStatus": "fetched"
   },
   "inputHash": "19235c9f09b26e1f6b3668d13c42dffa9e46bee88ceb1264d58686d47922e209",
-  "requestPreparedAt": 1798670141864
+  "requestPreparedAt": 1798670141864,
+  "apiStartedAt": 1798670143506,
+  "actualModel": "gpt-6.1-sol",
+  "responseStatus": "completed",
+  "usage": {
+    "input_tokens": 1424,
+    "output_tokens": 103,
+    "total_tokens": 1527,
+    "cached_tokens": 1082,
+    "reasoning_tokens": 0
+  },
+  "referenceCostUsd": 0.0018222,
+  "result": {
+    "startsResetWatch": false,
+    "allowanceScope": "not_applicable",
+    "category": "unrelated",
+    "rationale": "取得済みの親投稿はインフルエンサーへの無料提供に関する批判で、返信は対話とフォロワー獲得への言及。使用枠・有料プラン変更やリセット付与の新情報はない。",
+    "confidence": 0.98,
+    "uncertainty": ""
+  },
+  "apiRequests": 1,
+  "apiCompletedAt": 1798670146815,
+  "elapsedMs": 6757,
+  "decidedAt": 1798670146815,
+  "detectedToDecisionMs": 15815
 }
