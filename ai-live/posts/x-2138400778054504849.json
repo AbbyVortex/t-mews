@@ -1,9 +1,9 @@
 {
   "version": 1,
   "id": "x:2138400778054504849",
-  "status": "claimed",
+  "status": "decided",
   "createdAt": 1798670131,
-  "updatedAt": 1798670131,
+  "updatedAt": 1798670146,
   "model": "gpt-6.1-sol",
   "reasoning": "medium",
   "promptVersion": "tibo-live-20261127",
@@ -85,5 +85,29 @@
     "parentStatus": "fetched"
   },
   "inputHash": "54d05dbc608f794575ed61fa5ab5fd1e48f6e6acc23aeb20e319dd3b7280c9af",
-  "requestPreparedAt": 1798670140680
+  "requestPreparedAt": 1798670140680,
+  "apiStartedAt": 1798670142373,
+  "actualModel": "gpt-6.1-sol",
+  "responseStatus": "completed",
+  "usage": {
+    "input_tokens": 1502,
+    "output_tokens": 93,
+    "total_tokens": 1595,
+    "cached_tokens": 1082,
+    "reasoning_tokens": 0
+  },
+  "referenceCostUsd": 0.0018782,
+  "result": {
+    "startsResetWatch": false,
+    "allowanceScope": "unknown",
+    "category": "chatter",
+    "rationale": "利用上限の引き上げや低価格プランを求める要望まとめへの短い反応で、新たなリセットや上限・料金変更の告知、具体的な示唆はありません。",
+    "confidence": 0.98,
+    "uncertainty": ""
+  },
+  "apiRequests": 1,
+  "apiCompletedAt": 1798670146017,
+  "elapsedMs": 7080,
+  "decidedAt": 1798670146017,
+  "detectedToDecisionMs": 15017
 }
