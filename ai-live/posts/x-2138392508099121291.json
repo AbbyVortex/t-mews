@@ -1,9 +1,9 @@
 {
   "version": 1,
   "id": "x:2138392508099121291",
-  "status": "claimed",
+  "status": "decided",
   "createdAt": 1798667735,
-  "updatedAt": 1798667735,
+  "updatedAt": 1798667756,
   "model": "gpt-6.1-sol",
   "reasoning": "medium",
   "promptVersion": "tibo-live-20261127",
@@ -85,5 +85,29 @@
     "parentStatus": "fetched"
   },
   "inputHash": "a208534b1e28840c3eb66e8d34aa6ae32518ac2e948cc72bd7b756361dc57396",
-  "requestPreparedAt": 1798667748023
+  "requestPreparedAt": 1798667748023,
+  "apiStartedAt": 1798667753152,
+  "actualModel": "gpt-6.1-sol",
+  "responseStatus": "completed",
+  "usage": {
+    "input_tokens": 1407,
+    "output_tokens": 96,
+    "total_tokens": 1503,
+    "cached_tokens": 1082,
+    "reasoning_tokens": 0
+  },
+  "referenceCostUsd": 0.0017182,
+  "result": {
+    "startsResetWatch": false,
+    "allowanceScope": "not_applicable",
+    "category": "unrelated",
+    "rationale": "取得済みの返信先はCodexの動画理解機能の使い方で、Tiboは@タグ指定の必要性を質問している。リセットや利用枠・有料プラン変更の情報ではない。",
+    "confidence": 0.99,
+    "uncertainty": ""
+  },
+  "apiRequests": 1,
+  "apiCompletedAt": 1798667756835,
+  "elapsedMs": 8862,
+  "decidedAt": 1798667756835,
+  "detectedToDecisionMs": 21835
 }
