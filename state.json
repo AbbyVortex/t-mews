@@ -1718,17 +1718,34 @@
         "notified": 0,
         "notification_status": "not_relevant",
         "detection_latency_seconds": 551
+      },
+      {
+        "id": "x:2138418160546218012",
+        "x_status_id": "2138418160546218012",
+        "canonical_url": "https://x.com/thsottiaux/status/2138418160546218012",
+        "fingerprint": "cdcc9cc4788418ba0ccee8cbe7e89115269a94b4ac36e7dc5d855e5609e1507f",
+        "published_at": 1798673594,
+        "detected_at": 1798673727,
+        "text": "A couple things!\n\n- Luna is by itself very cheap (80 times less on a per token basis).\n\n- You are showing the messages part of the dashboard, not the usage part. I doubt that this is translating into much usage, it should be ~ 0.1% of total weekly usage.\n\n- The increase is due to Luna being used for progress labels, which are update summaries shown while the main thread is going and we made some changes to it recently where it is more frequent for long tasks.\n\nAnd I think that should all in all answer your concerns.",
+        "source": "fxtwitter",
+        "kind": "post",
+        "classification": "CANDIDATE",
+        "reason": "possible usage signal without a confirmed change or strong hint",
+        "baseline": 0,
+        "notified": 0,
+        "notification_status": "not_relevant",
+        "detection_latency_seconds": 133
       }
     ],
     "source_health": [
       {
         "source": "fxtwitter",
-        "state": "offline",
-        "last_success_at": 1798672530,
+        "state": "online",
+        "last_success_at": 1798673727,
         "last_failure_at": 1798673128,
-        "offline_since": 1798673128,
+        "offline_since": null,
         "failure_episodes": 1649,
-        "error": "http_404"
+        "error": null
       }
     ],
     "state": [
@@ -1742,7 +1759,7 @@
       },
       {
         "key": "aiLiveQueue",
-        "value": "[]"
+        "value": "[{\"id\":\"x:2138418160546218012\",\"queuedAt\":1798673727,\"radar\":true}]"
       },
       {
         "key": "baselineAt",
@@ -1758,11 +1775,7 @@
       },
       {
         "key": "lastSuccess",
-        "value": "1798672530"
-      },
-      {
-        "key": "outage",
-        "value": "1798673128"
+        "value": "1798673727"
       },
       {
         "key": "radarPublishedId",
@@ -2379,6 +2392,12 @@
         "event_type": "post_analysis",
         "created_at": 1798670131,
         "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"@ishuagra02 Just chit chatting with Taelin to see how we can help.\"}}"
+      },
+      {
+        "id": "analysis:x:2138418160546218012",
+        "event_type": "post_analysis",
+        "created_at": 1798673727,
+        "details": "{\"verdict\":{\"classification\":\"CANDIDATE\",\"notify\":false,\"reason\":\"possible usage signal without a confirmed change or strong hint\",\"allowanceScope\":\"unknown\",\"evidence\":\"A couple things!\"}}"
       },
       {
         "id": "notification:post:x:2134161957360218387",
@@ -3414,9 +3433,9 @@
   },
   "publicStatus": {
     "version": 1,
-    "lastRssSuccessAt": 1798672530,
-    "lastRssAttemptAt": 1798673128,
-    "sourceState": "offline",
-    "error": "http_404"
+    "lastRssSuccessAt": 1798673727,
+    "lastRssAttemptAt": 1798673727,
+    "sourceState": "online",
+    "error": null
   }
 }
