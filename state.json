@@ -1599,17 +1599,51 @@
         "notified": 0,
         "notification_status": "not_relevant",
         "detection_latency_seconds": 394
+      },
+      {
+        "id": "x:2138086935554113935",
+        "x_status_id": "2138086935554113935",
+        "canonical_url": "https://x.com/thsottiaux/status/2138086935554113935",
+        "fingerprint": "3b2ffbd4b87f66fff5e691a3f61a54bdb3e8891bf963198a60196028b05eb944",
+        "published_at": 1798594623,
+        "detected_at": 1798595733,
+        "text": "OK. We're going, will be propagated by 6pm PST. Last one for a bit, make it count and happy holidays to you all.",
+        "source": "fxtwitter",
+        "kind": "post",
+        "classification": "IRRELEVANT",
+        "reason": "no usage reset or material allowance signal",
+        "baseline": 0,
+        "notified": 0,
+        "notification_status": "not_relevant",
+        "detection_latency_seconds": 1110
+      },
+      {
+        "id": "x:2138087855608275015",
+        "x_status_id": "2138087855608275015",
+        "canonical_url": "https://x.com/thsottiaux/status/2138087855608275015",
+        "fingerprint": "6c75009f44c66c9a64aa0bdb72bb6a863274f4d742ce84d0a30d96f7de37fc9a",
+        "published_at": 1798594843,
+        "detected_at": 1798595733,
+        "text": "@Orion_DesignsX ok",
+        "source": "fxtwitter",
+        "kind": "reply",
+        "classification": "IRRELEVANT",
+        "reason": "no usage reset or material allowance signal",
+        "baseline": 0,
+        "notified": 0,
+        "notification_status": "not_relevant",
+        "detection_latency_seconds": 890
       }
     ],
     "source_health": [
       {
         "source": "fxtwitter",
-        "state": "offline",
-        "last_success_at": 1798593938,
+        "state": "online",
+        "last_success_at": 1798595733,
         "last_failure_at": 1798595129,
-        "offline_since": 1798594536,
+        "offline_since": null,
         "failure_episodes": 1619,
-        "error": "http_500"
+        "error": null
       }
     ],
     "state": [
@@ -1623,7 +1657,7 @@
       },
       {
         "key": "aiLiveQueue",
-        "value": "[]"
+        "value": "[{\"id\":\"x:2138087855608275015\",\"queuedAt\":1798595733,\"radar\":true},{\"id\":\"x:2138086935554113935\",\"queuedAt\":1798595733,\"radar\":true}]"
       },
       {
         "key": "baselineAt",
@@ -1639,11 +1673,7 @@
       },
       {
         "key": "lastSuccess",
-        "value": "1798593938"
-      },
-      {
-        "key": "outage",
-        "value": "1798594536"
+        "value": "1798595733"
       },
       {
         "key": "radarPublishedId",
@@ -2218,6 +2248,18 @@
         "event_type": "post_analysis",
         "created_at": 1798589732,
         "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"When is a good time?\"}}"
+      },
+      {
+        "id": "analysis:x:2138086935554113935",
+        "event_type": "post_analysis",
+        "created_at": 1798595733,
+        "details": "{\"related\":[{\"xStatusId\":\"2138064766333804799\",\"url\":\"https://x.com/thsottiaux/status/2138064766333804799\",\"author\":\"thsottiaux\",\"relation\":\"quote\",\"text\":\"When is a good time?\",\"provenance\":\"feed\",\"publishedAt\":1798589338}],\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"OK.\"}}"
+      },
+      {
+        "id": "analysis:x:2138087855608275015",
+        "event_type": "post_analysis",
+        "created_at": 1798595733,
+        "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"@Orion_DesignsX ok\"}}"
       },
       {
         "id": "notification:post:x:2134161957360218387",
@@ -3239,9 +3281,9 @@
   },
   "publicStatus": {
     "version": 1,
-    "lastRssSuccessAt": 1798593938,
-    "lastRssAttemptAt": 1798595129,
-    "sourceState": "offline",
-    "error": "http_500"
+    "lastRssSuccessAt": 1798595733,
+    "lastRssAttemptAt": 1798595733,
+    "sourceState": "online",
+    "error": null
   }
 }
