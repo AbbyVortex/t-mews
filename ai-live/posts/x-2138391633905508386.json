@@ -1,9 +1,9 @@
 {
   "version": 1,
   "id": "x:2138391633905508386",
-  "status": "claimed",
+  "status": "decided",
   "createdAt": 1798667735,
-  "updatedAt": 1798667735,
+  "updatedAt": 1798667755,
   "model": "gpt-6.1-sol",
   "reasoning": "medium",
   "promptVersion": "tibo-live-20261127",
@@ -85,5 +85,29 @@
     "parentStatus": "fetched"
   },
   "inputHash": "79a7fa637e2b841baa72abe090589e780d47107cc13593333797f4102c6e3d0e",
-  "requestPreparedAt": 1798667747610
+  "requestPreparedAt": 1798667747610,
+  "apiStartedAt": 1798667751026,
+  "actualModel": "gpt-6.1-sol",
+  "responseStatus": "completed",
+  "usage": {
+    "input_tokens": 1459,
+    "output_tokens": 104,
+    "total_tokens": 1563,
+    "cached_tokens": 1082,
+    "reasoning_tokens": 0
+  },
+  "referenceCostUsd": 0.0019022,
+  "result": {
+    "startsResetWatch": false,
+    "allowanceScope": "not_applicable",
+    "category": "unrelated",
+    "rationale": "取得済みの親投稿も返信もCodexアプリの使いやすさや改善への評価について。年内の残り日数への言及はあるが、リセット・付与・利用枠・有料プラン変更の新情報はない。",
+    "confidence": 0.99,
+    "uncertainty": ""
+  },
+  "apiRequests": 1,
+  "apiCompletedAt": 1798667755297,
+  "elapsedMs": 8484,
+  "decidedAt": 1798667755297,
+  "detectedToDecisionMs": 20297
 }
