@@ -1599,13 +1599,30 @@
         "notified": 0,
         "notification_status": "not_relevant",
         "detection_latency_seconds": 28
+      },
+      {
+        "id": "x:2138187410047631381",
+        "x_status_id": "2138187410047631381",
+        "canonical_url": "https://x.com/thsottiaux/status/2138187410047631381",
+        "fingerprint": "abe0804b443ef5f61f9c0c6fac121f99a7c3e1f9b8b13151e747db693fa3ed2e",
+        "published_at": 1798618578,
+        "detected_at": 1798619128,
+        "text": "Time of the day should not matter.\n\nIf you can share more details in DM on history on/off then can take a look with the team, it definitely influences behavior based on past feedback and trajectories, but what you’re describing sounds more drastic.\n\nIf you want to truly push it, ask to increase the configuration for max subagents to 16 or 32 and use ultra.",
+        "source": "fxtwitter",
+        "kind": "post",
+        "classification": "IRRELEVANT",
+        "reason": "no usage reset or material allowance signal",
+        "baseline": 0,
+        "notified": 0,
+        "notification_status": "not_relevant",
+        "detection_latency_seconds": 550
       }
     ],
     "source_health": [
       {
         "source": "fxtwitter",
         "state": "online",
-        "last_success_at": 1798618529,
+        "last_success_at": 1798619128,
         "last_failure_at": 1798617328,
         "offline_since": null,
         "failure_episodes": 1627,
@@ -1623,7 +1640,7 @@
       },
       {
         "key": "aiLiveQueue",
-        "value": "[]"
+        "value": "[{\"id\":\"x:2138187410047631381\",\"queuedAt\":1798619128,\"radar\":true}]"
       },
       {
         "key": "baselineAt",
@@ -1639,7 +1656,7 @@
       },
       {
         "key": "lastSuccess",
-        "value": "1798618529"
+        "value": "1798619128"
       },
       {
         "key": "radarPublishedId",
@@ -2214,6 +2231,12 @@
         "event_type": "post_analysis",
         "created_at": 1798617933,
         "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"@norbertbodziony Norbert, what’s going on, why does this have 5 data points, incomplete data and you’re running different tasks for different models.\"}}"
+      },
+      {
+        "id": "analysis:x:2138187410047631381",
+        "event_type": "post_analysis",
+        "created_at": 1798619128,
+        "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"Time of the day should not matter.\"}}"
       },
       {
         "id": "notification:post:x:2134161957360218387",
@@ -3249,8 +3272,8 @@
   },
   "publicStatus": {
     "version": 1,
-    "lastRssSuccessAt": 1798618529,
-    "lastRssAttemptAt": 1798618529,
+    "lastRssSuccessAt": 1798619128,
+    "lastRssAttemptAt": 1798619128,
     "sourceState": "online",
     "error": null
   }
