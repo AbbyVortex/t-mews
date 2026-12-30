@@ -1,9 +1,9 @@
 {
   "version": 1,
   "id": "x:2138391202001297668",
-  "status": "claimed",
+  "status": "decided",
   "createdAt": 1798667735,
-  "updatedAt": 1798667735,
+  "updatedAt": 1798667753,
   "model": "gpt-6.1-sol",
   "reasoning": "medium",
   "promptVersion": "tibo-live-20261127",
@@ -85,5 +85,29 @@
     "parentStatus": "fetched"
   },
   "inputHash": "b565cda4fc50e60e0d7c9f9408bfa0c5ea75edfcba14a8132c70ccece36cd1b3",
-  "requestPreparedAt": 1798667744671
+  "requestPreparedAt": 1798667744671,
+  "apiStartedAt": 1798667749800,
+  "actualModel": "gpt-6.1-sol",
+  "responseStatus": "completed",
+  "usage": {
+    "input_tokens": 1485,
+    "output_tokens": 90,
+    "total_tokens": 1575,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0
+  },
+  "referenceCostUsd": 0.00387,
+  "result": {
+    "startsResetWatch": false,
+    "allowanceScope": "not_applicable",
+    "category": "chatter",
+    "rationale": "リセットへの感謝を含む作品紹介への称賛と、自転車に乗れないことへの感想。新たなリセットや付与、利用枠変更の情報はありません。",
+    "confidence": 0.99,
+    "uncertainty": ""
+  },
+  "apiRequests": 1,
+  "apiCompletedAt": 1798667753379,
+  "elapsedMs": 8770,
+  "decidedAt": 1798667753379,
+  "detectedToDecisionMs": 18379
 }
