@@ -1616,17 +1616,68 @@
         "notified": 0,
         "notification_status": "not_relevant",
         "detection_latency_seconds": 550
+      },
+      {
+        "id": "x:2138391202001297668",
+        "x_status_id": "2138391202001297668",
+        "canonical_url": "https://x.com/thsottiaux/status/2138391202001297668",
+        "fingerprint": "8a7738f874895416fc9bda0bc4a223ce1398ce11cedd22f0575e2fb91d1cedb0",
+        "published_at": 1798667166,
+        "detected_at": 1798667735,
+        "text": "@Economist9527 @ChatGPT @OpenAI @OpenAIDevs Really stunning. Sad you can't ride the bikes.",
+        "source": "fxtwitter",
+        "kind": "reply",
+        "classification": "IRRELEVANT",
+        "reason": "no usage reset or material allowance signal",
+        "baseline": 0,
+        "notified": 0,
+        "notification_status": "not_relevant",
+        "detection_latency_seconds": 569
+      },
+      {
+        "id": "x:2138391633905508386",
+        "x_status_id": "2138391633905508386",
+        "canonical_url": "https://x.com/thsottiaux/status/2138391633905508386",
+        "fingerprint": "2494965d88936c383c4bf4562631a06bf320786c6fab4ec087186ad15c702000",
+        "published_at": 1798667269,
+        "detected_at": 1798667735,
+        "text": "@rileybrown Team has been super hard at it. Improved a lot over the last month. Tell us if there is more you think we should push on, there are still two days in 2026.",
+        "source": "fxtwitter",
+        "kind": "reply",
+        "classification": "IRRELEVANT",
+        "reason": "no usage reset or material allowance signal",
+        "baseline": 0,
+        "notified": 0,
+        "notification_status": "not_relevant",
+        "detection_latency_seconds": 466
+      },
+      {
+        "id": "x:2138392508099121291",
+        "x_status_id": "2138392508099121291",
+        "canonical_url": "https://x.com/thsottiaux/status/2138392508099121291",
+        "fingerprint": "6e862cacd492632e09b9e8c4637249752c23d9f5315a9f0654bfcaf20cc7f166",
+        "published_at": 1798667477,
+        "detected_at": 1798667735,
+        "text": "@jxnlco Do you need to @ tag?",
+        "source": "fxtwitter",
+        "kind": "reply",
+        "classification": "IRRELEVANT",
+        "reason": "no usage reset or material allowance signal",
+        "baseline": 0,
+        "notified": 0,
+        "notification_status": "not_relevant",
+        "detection_latency_seconds": 258
       }
     ],
     "source_health": [
       {
         "source": "fxtwitter",
-        "state": "offline",
-        "last_success_at": 1798664730,
+        "state": "online",
+        "last_success_at": 1798667735,
         "last_failure_at": 1798667130,
-        "offline_since": 1798665132,
+        "offline_since": null,
         "failure_episodes": 1646,
-        "error": "http_500"
+        "error": null
       }
     ],
     "state": [
@@ -1640,7 +1691,7 @@
       },
       {
         "key": "aiLiveQueue",
-        "value": "[]"
+        "value": "[{\"id\":\"x:2138392508099121291\",\"queuedAt\":1798667735,\"radar\":true},{\"id\":\"x:2138391633905508386\",\"queuedAt\":1798667735,\"radar\":true},{\"id\":\"x:2138391202001297668\",\"queuedAt\":1798667735,\"radar\":true}]"
       },
       {
         "key": "baselineAt",
@@ -1656,11 +1707,7 @@
       },
       {
         "key": "lastSuccess",
-        "value": "1798664730"
-      },
-      {
-        "key": "outage",
-        "value": "1798665132"
+        "value": "1798667735"
       },
       {
         "key": "radarPublishedId",
@@ -2241,6 +2288,24 @@
         "event_type": "post_analysis",
         "created_at": 1798619128,
         "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"Time of the day should not matter.\"}}"
+      },
+      {
+        "id": "analysis:x:2138391202001297668",
+        "event_type": "post_analysis",
+        "created_at": 1798667735,
+        "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"@Economist9527 @ChatGPT @OpenAI @OpenAIDevs Really stunning.\"}}"
+      },
+      {
+        "id": "analysis:x:2138391633905508386",
+        "event_type": "post_analysis",
+        "created_at": 1798667735,
+        "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"@rileybrown Team has been super hard at it.\"}}"
+      },
+      {
+        "id": "analysis:x:2138392508099121291",
+        "event_type": "post_analysis",
+        "created_at": 1798667735,
+        "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"@jxnlco Do you need to @ tag?\"}}"
       },
       {
         "id": "notification:post:x:2134161957360218387",
@@ -3276,9 +3341,9 @@
   },
   "publicStatus": {
     "version": 1,
-    "lastRssSuccessAt": 1798664730,
-    "lastRssAttemptAt": 1798667130,
-    "sourceState": "offline",
-    "error": "http_500"
+    "lastRssSuccessAt": 1798667735,
+    "lastRssAttemptAt": 1798667735,
+    "sourceState": "online",
+    "error": null
   }
 }
