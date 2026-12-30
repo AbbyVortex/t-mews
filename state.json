@@ -1667,17 +1667,68 @@
         "notified": 0,
         "notification_status": "not_relevant",
         "detection_latency_seconds": 258
+      },
+      {
+        "id": "x:2138396989427707926",
+        "x_status_id": "2138396989427707926",
+        "canonical_url": "https://x.com/thsottiaux/status/2138396989427707926",
+        "fingerprint": "9bf7620275c5b8f47be4e6eb5ec1456fc919bec0e8eba6667fa486a140df7bac",
+        "published_at": 1798668546,
+        "detected_at": 1798670131,
+        "text": "@RichardAGetz We use Luna for generating the titles and other small tasks that are unrelated to your main agent and its functioning.",
+        "source": "fxtwitter",
+        "kind": "reply",
+        "classification": "IRRELEVANT",
+        "reason": "no usage reset or material allowance signal",
+        "baseline": 0,
+        "notified": 0,
+        "notification_status": "not_relevant",
+        "detection_latency_seconds": 1585
+      },
+      {
+        "id": "x:2138400778054504849",
+        "x_status_id": "2138400778054504849",
+        "canonical_url": "https://x.com/thsottiaux/status/2138400778054504849",
+        "fingerprint": "604ecaf6933b81aa0c77a1efc14b96c7a91fb850e1dab65ca6bc0fa35a4b73ef",
+        "published_at": 1798669449,
+        "detected_at": 1798670131,
+        "text": "@buildwithrajath Thank you codex",
+        "source": "fxtwitter",
+        "kind": "reply",
+        "classification": "IRRELEVANT",
+        "reason": "no usage reset or material allowance signal",
+        "baseline": 0,
+        "notified": 0,
+        "notification_status": "not_relevant",
+        "detection_latency_seconds": 682
+      },
+      {
+        "id": "x:2138401327361507837",
+        "x_status_id": "2138401327361507837",
+        "canonical_url": "https://x.com/thsottiaux/status/2138401327361507837",
+        "fingerprint": "e25f1ab4399d1b2d4ab9da6151023719d3bf7137d768871509f06f61802e537a",
+        "published_at": 1798669580,
+        "detected_at": 1798670131,
+        "text": "@ishuagra02 Just chit chatting with Taelin to see how we can help. But let's get you 100k followers shall we",
+        "source": "fxtwitter",
+        "kind": "reply",
+        "classification": "IRRELEVANT",
+        "reason": "no usage reset or material allowance signal",
+        "baseline": 0,
+        "notified": 0,
+        "notification_status": "not_relevant",
+        "detection_latency_seconds": 551
       }
     ],
     "source_health": [
       {
         "source": "fxtwitter",
-        "state": "offline",
-        "last_success_at": 1798668327,
+        "state": "online",
+        "last_success_at": 1798670131,
         "last_failure_at": 1798669535,
-        "offline_since": 1798668929,
+        "offline_since": null,
         "failure_episodes": 1647,
-        "error": "http_404"
+        "error": null
       }
     ],
     "state": [
@@ -1691,7 +1742,7 @@
       },
       {
         "key": "aiLiveQueue",
-        "value": "[]"
+        "value": "[{\"id\":\"x:2138401327361507837\",\"queuedAt\":1798670131,\"radar\":true},{\"id\":\"x:2138400778054504849\",\"queuedAt\":1798670131,\"radar\":true},{\"id\":\"x:2138396989427707926\",\"queuedAt\":1798670131,\"radar\":true}]"
       },
       {
         "key": "baselineAt",
@@ -1707,11 +1758,7 @@
       },
       {
         "key": "lastSuccess",
-        "value": "1798668327"
-      },
-      {
-        "key": "outage",
-        "value": "1798668929"
+        "value": "1798670131"
       },
       {
         "key": "radarPublishedId",
@@ -2310,6 +2357,24 @@
         "event_type": "post_analysis",
         "created_at": 1798667735,
         "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"@jxnlco Do you need to @ tag?\"}}"
+      },
+      {
+        "id": "analysis:x:2138396989427707926",
+        "event_type": "post_analysis",
+        "created_at": 1798670131,
+        "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"@RichardAGetz We use Luna for generating the titles and other small tasks that are unrelated to your main agent and its functioning.\"}}"
+      },
+      {
+        "id": "analysis:x:2138400778054504849",
+        "event_type": "post_analysis",
+        "created_at": 1798670131,
+        "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"@buildwithrajath Thank you codex\"}}"
+      },
+      {
+        "id": "analysis:x:2138401327361507837",
+        "event_type": "post_analysis",
+        "created_at": 1798670131,
+        "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"@ishuagra02 Just chit chatting with Taelin to see how we can help.\"}}"
       },
       {
         "id": "notification:post:x:2134161957360218387",
@@ -3345,9 +3410,9 @@
   },
   "publicStatus": {
     "version": 1,
-    "lastRssSuccessAt": 1798668327,
-    "lastRssAttemptAt": 1798669535,
-    "sourceState": "offline",
-    "error": "http_404"
+    "lastRssSuccessAt": 1798670131,
+    "lastRssAttemptAt": 1798670131,
+    "sourceState": "online",
+    "error": null
   }
 }
