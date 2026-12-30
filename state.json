@@ -1633,17 +1633,51 @@
         "notified": 0,
         "notification_status": "not_relevant",
         "detection_latency_seconds": 890
+      },
+      {
+        "id": "x:2138183421675569180",
+        "x_status_id": "2138183421675569180",
+        "canonical_url": "https://x.com/thsottiaux/status/2138183421675569180",
+        "fingerprint": "e23456f5b4ca16b36bb9f6724413811ad3c3bbb560b83d00851ead33783d5733",
+        "published_at": 1798617627,
+        "detected_at": 1798617933,
+        "text": "@VictorTaelin Hey Taelin. Let’s get you set up. See DM",
+        "source": "fxtwitter",
+        "kind": "reply",
+        "classification": "IRRELEVANT",
+        "reason": "no usage reset or material allowance signal",
+        "baseline": 0,
+        "notified": 0,
+        "notification_status": "not_relevant",
+        "detection_latency_seconds": 306
+      },
+      {
+        "id": "x:2138184585750180332",
+        "x_status_id": "2138184585750180332",
+        "canonical_url": "https://x.com/thsottiaux/status/2138184585750180332",
+        "fingerprint": "8661fd88d7f8f62acf15703b16eddb53a9774224f84b887c8b93f1b292912822",
+        "published_at": 1798617905,
+        "detected_at": 1798617933,
+        "text": "@norbertbodziony Norbert, what’s going on, why does this have 5 data points, incomplete data and you’re running different tasks for different models. Confused.",
+        "source": "fxtwitter",
+        "kind": "reply",
+        "classification": "IRRELEVANT",
+        "reason": "no usage reset or material allowance signal",
+        "baseline": 0,
+        "notified": 0,
+        "notification_status": "not_relevant",
+        "detection_latency_seconds": 28
       }
     ],
     "source_health": [
       {
         "source": "fxtwitter",
-        "state": "offline",
-        "last_success_at": 1798616141,
+        "state": "online",
+        "last_success_at": 1798617933,
         "last_failure_at": 1798617328,
-        "offline_since": 1798616738,
+        "offline_since": null,
         "failure_episodes": 1627,
-        "error": "http_404"
+        "error": null
       }
     ],
     "state": [
@@ -1657,7 +1691,7 @@
       },
       {
         "key": "aiLiveQueue",
-        "value": "[]"
+        "value": "[{\"id\":\"x:2138184585750180332\",\"queuedAt\":1798617933,\"radar\":true},{\"id\":\"x:2138183421675569180\",\"queuedAt\":1798617933,\"radar\":true}]"
       },
       {
         "key": "baselineAt",
@@ -1673,11 +1707,7 @@
       },
       {
         "key": "lastSuccess",
-        "value": "1798616141"
-      },
-      {
-        "key": "outage",
-        "value": "1798616738"
+        "value": "1798617933"
       },
       {
         "key": "radarPublishedId",
@@ -2264,6 +2294,18 @@
         "event_type": "post_analysis",
         "created_at": 1798595733,
         "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"@Orion_DesignsX ok\"}}"
+      },
+      {
+        "id": "analysis:x:2138183421675569180",
+        "event_type": "post_analysis",
+        "created_at": 1798617933,
+        "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"@VictorTaelin Hey Taelin.\"}}"
+      },
+      {
+        "id": "analysis:x:2138184585750180332",
+        "event_type": "post_analysis",
+        "created_at": 1798617933,
+        "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"@norbertbodziony Norbert, what’s going on, why does this have 5 data points, incomplete data and you’re running different tasks for different models.\"}}"
       },
       {
         "id": "notification:post:x:2134161957360218387",
@@ -3299,9 +3341,9 @@
   },
   "publicStatus": {
     "version": 1,
-    "lastRssSuccessAt": 1798616141,
-    "lastRssAttemptAt": 1798617328,
-    "sourceState": "offline",
-    "error": "http_404"
+    "lastRssSuccessAt": 1798617933,
+    "lastRssAttemptAt": 1798617933,
+    "sourceState": "online",
+    "error": null
   }
 }
