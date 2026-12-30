@@ -1,9 +1,9 @@
 {
   "version": 1,
   "id": "x:2138064766333804799",
-  "status": "claimed",
+  "status": "decided",
   "createdAt": 1798589732,
-  "updatedAt": 1798589732,
+  "updatedAt": 1798589741,
   "model": "gpt-6.1-sol",
   "reasoning": "medium",
   "promptVersion": "tibo-live-20261127",
@@ -91,5 +91,29 @@
     "parentStatus": "not_applicable"
   },
   "inputHash": "3e03f89438431d09ab1c21a3fa85871d5f5a25c34f6afe049f44c0e29152172e",
-  "requestPreparedAt": 1798589736771
+  "requestPreparedAt": 1798589736771,
+  "apiStartedAt": 1798589737751,
+  "actualModel": "gpt-6.1-sol",
+  "responseStatus": "completed",
+  "usage": {
+    "input_tokens": 1386,
+    "output_tokens": 110,
+    "total_tokens": 1496,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0
+  },
+  "referenceCostUsd": 0.003872,
+  "result": {
+    "startsResetWatch": false,
+    "allowanceScope": "not_applicable",
+    "category": "unrelated",
+    "rationale": "「いつがよい？」だけでは対象が不明。過去のリセット投稿との関連を示す証拠がなく、新たな予告とは判断できない。",
+    "confidence": 0.96,
+    "uncertainty": "何の時期を尋ねているのか不明で、関連する返信・引用の証拠もない。"
+  },
+  "apiRequests": 1,
+  "apiCompletedAt": 1798589741693,
+  "elapsedMs": 4922,
+  "decidedAt": 1798589741693,
+  "detectedToDecisionMs": 9693
 }
