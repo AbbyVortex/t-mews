@@ -1,9 +1,9 @@
 {
   "version": 1,
   "id": "x:2138086935554113935",
-  "status": "decided",
+  "status": "complete",
   "createdAt": 1798595733,
-  "updatedAt": 1798595744,
+  "updatedAt": 1798595748,
   "model": "gpt-6.1-sol",
   "reasoning": "medium",
   "promptVersion": "tibo-live-20261127",
@@ -119,5 +119,26 @@
   "apiCompletedAt": 1798595744263,
   "elapsedMs": 6175,
   "decidedAt": 1798595744263,
-  "detectedToDecisionMs": 11263
+  "detectedToDecisionMs": 11263,
+  "delivery": {
+    "kind": "normal",
+    "mismatch": true,
+    "priority": 1,
+    "title": "💣 AIが発見！ [判定不一致]",
+    "message": "🛠機械: — IRRELEVANT\n🤖AI: 💣実施予告・配布 (announcement)\n理由: 前日の「明日またリセットする」という予告に続き、実施開始とPST午後6時までの反映を告知。当面最後のリセットという新たな実施情報。\n\n投稿時刻: 2026/12/30 10:37:03 JST\n検知遅延: 18分30秒\n\n本人: OK.\n本文: OK. We're going, will be propagated by 6pm PST. Last one for a bit, make it count and happy holidays to you all.\nhttps://x.com/thsottiaux/status/2138086935554113935",
+    "id": "post:x:2138086935554113935",
+    "receipts": [
+      {
+        "id": "post:x:2138086935554113935",
+        "post_id": "x:2138086935554113935",
+        "kind": "alert",
+        "created_at": 1798595745,
+        "status": "sent",
+        "sent_at": 1798595746
+      }
+    ],
+    "detectedToFirstSendMs": 13000,
+    "detectedToLastSendMs": 13000,
+    "publishedToFirstSendMs": 1123000
+  }
 }
