@@ -1582,13 +1582,30 @@
         "notified": 0,
         "notification_status": "not_relevant",
         "detection_latency_seconds": 300
+      },
+      {
+        "id": "x:2138064766333804799",
+        "x_status_id": "2138064766333804799",
+        "canonical_url": "https://x.com/thsottiaux/status/2138064766333804799",
+        "fingerprint": "fd91c729c96b289fbd522c26cb34c4925da8b8b12fc4b72b90f3a9234a8b8806",
+        "published_at": 1798589338,
+        "detected_at": 1798589732,
+        "text": "When is a good time?",
+        "source": "fxtwitter",
+        "kind": "post",
+        "classification": "IRRELEVANT",
+        "reason": "no usage reset or material allowance signal",
+        "baseline": 0,
+        "notified": 0,
+        "notification_status": "not_relevant",
+        "detection_latency_seconds": 394
       }
     ],
     "source_health": [
       {
         "source": "fxtwitter",
         "state": "online",
-        "last_success_at": 1798589128,
+        "last_success_at": 1798589732,
         "last_failure_at": 1798586737,
         "offline_since": null,
         "failure_episodes": 1618,
@@ -1606,7 +1623,7 @@
       },
       {
         "key": "aiLiveQueue",
-        "value": "[]"
+        "value": "[{\"id\":\"x:2138064766333804799\",\"queuedAt\":1798589732,\"radar\":true}]"
       },
       {
         "key": "baselineAt",
@@ -1622,7 +1639,7 @@
       },
       {
         "key": "lastSuccess",
-        "value": "1798589128"
+        "value": "1798589732"
       },
       {
         "key": "radarPublishedId",
@@ -2191,6 +2208,12 @@
         "event_type": "post_analysis",
         "created_at": 1798580131,
         "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"@AdamHoltererer Need this for groceries\"}}"
+      },
+      {
+        "id": "analysis:x:2138064766333804799",
+        "event_type": "post_analysis",
+        "created_at": 1798589732,
+        "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"When is a good time?\"}}"
       },
       {
         "id": "notification:post:x:2134161957360218387",
@@ -3212,8 +3235,8 @@
   },
   "publicStatus": {
     "version": 1,
-    "lastRssSuccessAt": 1798589128,
-    "lastRssAttemptAt": 1798589128,
+    "lastRssSuccessAt": 1798589732,
+    "lastRssAttemptAt": 1798589732,
     "sourceState": "online",
     "error": null
   }
