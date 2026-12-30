@@ -3,74 +3,6 @@
   "tables": {
     "posts": [
       {
-        "id": "x:2132860519732462030",
-        "x_status_id": "2132860519732462030",
-        "canonical_url": "https://x.com/thsottiaux/status/2132860519732462030",
-        "fingerprint": "f64b34d1bec7839f54fc4d1eab627986a610336349fae0465411344cf0dce0c5",
-        "published_at": 1797348549,
-        "detected_at": 1797348928,
-        "text": "@johnennis No, we did not.",
-        "source": "fxtwitter",
-        "kind": "reply",
-        "classification": "IRRELEVANT",
-        "reason": "no usage reset or material allowance signal",
-        "baseline": 0,
-        "notified": 0,
-        "notification_status": "not_relevant",
-        "detection_latency_seconds": 379
-      },
-      {
-        "id": "x:2132943121143239029",
-        "x_status_id": "2132943121143239029",
-        "canonical_url": "https://x.com/thsottiaux/status/2132943121143239029",
-        "fingerprint": "8db4778ebd2e2dd4ad8132ef6ac706222bcfe6597acf19de648c362a597b2c5f",
-        "published_at": 1797368242,
-        "detected_at": 1797368735,
-        "text": "Skydive + GPT-6.3 Astra in persistent mode",
-        "source": "fxtwitter",
-        "kind": "post",
-        "classification": "IRRELEVANT",
-        "reason": "no usage reset or material allowance signal",
-        "baseline": 0,
-        "notified": 0,
-        "notification_status": "not_relevant",
-        "detection_latency_seconds": 493
-      },
-      {
-        "id": "x:2132943667291984182",
-        "x_status_id": "2132943667291984182",
-        "canonical_url": "https://x.com/thsottiaux/status/2132943667291984182",
-        "fingerprint": "ded877c5e510fe4069d391226a435a34287314a7abfd4e9b74c6c3ccaa15e36b",
-        "published_at": 1797368373,
-        "detected_at": 1797368735,
-        "text": "@mert_gulsun Cool setup",
-        "source": "fxtwitter",
-        "kind": "reply",
-        "classification": "IRRELEVANT",
-        "reason": "no usage reset or material allowance signal",
-        "baseline": 0,
-        "notified": 0,
-        "notification_status": "not_relevant",
-        "detection_latency_seconds": 362
-      },
-      {
-        "id": "x:2133034930909409477",
-        "x_status_id": "2133034930909409477",
-        "canonical_url": "https://x.com/thsottiaux/status/2133034930909409477",
-        "fingerprint": "03d552e49ddcf19fb8a5404f6df05d95c9d550d16bfce2894678a02b421512f3",
-        "published_at": 1797390132,
-        "detected_at": 1797390330,
-        "text": "@Nonsolay Plot twist would be that top left is also a model",
-        "source": "fxtwitter",
-        "kind": "reply",
-        "classification": "IRRELEVANT",
-        "reason": "no usage reset or material allowance signal",
-        "baseline": 0,
-        "notified": 0,
-        "notification_status": "not_relevant",
-        "detection_latency_seconds": 198
-      },
-      {
         "id": "x:2133345435494523380",
         "x_status_id": "2133345435494523380",
         "canonical_url": "https://x.com/thsottiaux/status/2133345435494523380",
@@ -1673,7 +1605,7 @@
       {
         "source": "fxtwitter",
         "state": "online",
-        "last_success_at": 1798617933,
+        "last_success_at": 1798618529,
         "last_failure_at": 1798617328,
         "offline_since": null,
         "failure_episodes": 1627,
@@ -1703,11 +1635,11 @@
       },
       {
         "key": "lastCleanup",
-        "value": "1798531537"
+        "value": "1798618529"
       },
       {
         "key": "lastSuccess",
-        "value": "1798617933"
+        "value": "1798618529"
       },
       {
         "key": "radarPublishedId",
@@ -1719,30 +1651,6 @@
       }
     ],
     "events": [
-      {
-        "id": "analysis:x:2132860519732462030",
-        "event_type": "post_analysis",
-        "created_at": 1797348928,
-        "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"@johnennis No, we did not.\"}}"
-      },
-      {
-        "id": "analysis:x:2132943121143239029",
-        "event_type": "post_analysis",
-        "created_at": 1797368735,
-        "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"Skydive + GPT-6.3 Astra in persistent mode\"}}"
-      },
-      {
-        "id": "analysis:x:2132943667291984182",
-        "event_type": "post_analysis",
-        "created_at": 1797368735,
-        "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"@mert_gulsun Cool setup\"}}"
-      },
-      {
-        "id": "analysis:x:2133034930909409477",
-        "event_type": "post_analysis",
-        "created_at": 1797390330,
-        "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"@Nonsolay Plot twist would be that top left is also a model\"}}"
-      },
       {
         "id": "analysis:x:2133345435494523380",
         "event_type": "post_analysis",
@@ -3341,8 +3249,8 @@
   },
   "publicStatus": {
     "version": 1,
-    "lastRssSuccessAt": 1798617933,
-    "lastRssAttemptAt": 1798617933,
+    "lastRssSuccessAt": 1798618529,
+    "lastRssAttemptAt": 1798618529,
     "sourceState": "online",
     "error": null
   }
