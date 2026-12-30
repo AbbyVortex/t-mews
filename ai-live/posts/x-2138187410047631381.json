@@ -46,5 +46,34 @@
       "display": null
     }
   },
-  "queuedAt": 1798619128
+  "queuedAt": 1798619128,
+  "input": {
+    "author": "thsottiaux",
+    "id": "x:2138187410047631381",
+    "url": "https://x.com/thsottiaux/status/2138187410047631381",
+    "publishedAt": 1798618578,
+    "text": "Time of the day should not matter.\n\nIf you can share more details in DM on history on/off then can take a look with the team, it definitely influences behavior based on past feedback and trajectories, but what you’re describing sounds more drastic.\n\nIf you want to truly push it, ask to increase the configuration for max subagents to 16 or 32 and use ultra.",
+    "related": [],
+    "recentContext": [
+      {
+        "id": "x:2137685978311720999",
+        "url": "https://x.com/thsottiaux/status/2137685978311720999",
+        "text": "We thought about shipping some spyware, but instead we're going to stick to the script and ship a reset by 4pm PST. Enjoy.",
+        "publishedAt": 1798499028,
+        "author": "thsottiaux",
+        "source": "saved-history"
+      },
+      {
+        "id": "x:2137714741552595054",
+        "url": "https://x.com/thsottiaux/status/2137714741552595054",
+        "text": "@mgeorgi We will reset again tomorrow",
+        "publishedAt": 1798505885,
+        "author": "thsottiaux",
+        "source": "saved-history"
+      }
+    ],
+    "parentStatus": "not_applicable"
+  },
+  "inputHash": "337aed777fcc3c7e886061046417898326b240d13d75be45b0086278311ab50d",
+  "requestPreparedAt": 1798619132488
 }
