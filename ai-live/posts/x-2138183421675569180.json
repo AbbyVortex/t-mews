@@ -1,9 +1,9 @@
 {
   "version": 1,
   "id": "x:2138183421675569180",
-  "status": "claimed",
+  "status": "decided",
   "createdAt": 1798617933,
-  "updatedAt": 1798617933,
+  "updatedAt": 1798617945,
   "model": "gpt-6.1-sol",
   "reasoning": "medium",
   "promptVersion": "tibo-live-20261127",
@@ -85,5 +85,29 @@
     "parentStatus": "fetched"
   },
   "inputHash": "3eee750c9d6ae9a84e86a12575b686e65d04ca69118d62d1a0125afd925ef867",
-  "requestPreparedAt": 1798617941113
+  "requestPreparedAt": 1798617941113,
+  "apiStartedAt": 1798617942621,
+  "actualModel": "gpt-6.1-sol",
+  "responseStatus": "completed",
+  "usage": {
+    "input_tokens": 1443,
+    "output_tokens": 94,
+    "total_tokens": 1537,
+    "cached_tokens": 1082,
+    "reasoning_tokens": 0
+  },
+  "referenceCostUsd": 0.0017702,
+  "result": {
+    "startsResetWatch": false,
+    "allowanceScope": "not_applicable",
+    "category": "unrelated",
+    "rationale": "他社サービスへの不満に対する個別の導入支援とDMの案内。リセット付与やCodex／ChatGPTの利用枠・有料プラン変更を示す情報はない。",
+    "confidence": 0.98,
+    "uncertainty": ""
+  },
+  "apiRequests": 1,
+  "apiCompletedAt": 1798617945975,
+  "elapsedMs": 5744,
+  "decidedAt": 1798617945975,
+  "detectedToDecisionMs": 12975
 }
