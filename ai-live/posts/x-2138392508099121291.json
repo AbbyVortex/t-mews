@@ -1,0 +1,50 @@
+{
+  "version": 1,
+  "id": "x:2138392508099121291",
+  "status": "claimed",
+  "createdAt": 1798667735,
+  "updatedAt": 1798667735,
+  "model": "gpt-6.1-sol",
+  "reasoning": "medium",
+  "promptVersion": "tibo-live-20261127",
+  "machine": {
+    "classification": "IRRELEVANT",
+    "notify": false,
+    "reason": "no usage reset or material allowance signal",
+    "allowanceScope": "unknown",
+    "evidence": "@jxnlco Do you need to @ tag?"
+  },
+  "candidate": {
+    "id": "x:2138392508099121291",
+    "url": "https://x.com/thsottiaux/status/2138392508099121291",
+    "text": "@jxnlco Do you need to @ tag?",
+    "related": [],
+    "publishedAt": 1798667477,
+    "kind": "reply",
+    "discoveredAt": 1798667735,
+    "recentContext": [
+      {
+        "id": "x:2137685978311720999",
+        "url": "https://x.com/thsottiaux/status/2137685978311720999",
+        "text": "We thought about shipping some spyware, but instead we're going to stick to the script and ship a reset by 4pm PST. Enjoy.",
+        "publishedAt": 1798499028,
+        "author": "thsottiaux",
+        "source": "saved-history"
+      },
+      {
+        "id": "x:2137714741552595054",
+        "url": "https://x.com/thsottiaux/status/2137714741552595054",
+        "text": "@mgeorgi We will reset again tomorrow",
+        "publishedAt": 1798505885,
+        "author": "thsottiaux",
+        "source": "saved-history"
+      }
+    ],
+    "rule": {
+      "classification": "IRRELEVANT",
+      "notify": false,
+      "display": null
+    }
+  },
+  "queuedAt": 1798667735
+}
