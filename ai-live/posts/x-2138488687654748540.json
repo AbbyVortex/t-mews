@@ -1,9 +1,9 @@
 {
   "version": 1,
   "id": "x:2138488687654748540",
-  "status": "decided",
+  "status": "complete",
   "createdAt": 1798690526,
-  "updatedAt": 1798690536,
+  "updatedAt": 1798690540,
   "model": "gpt-6.1-sol",
   "reasoning": "medium",
   "promptVersion": "tibo-live-20261127",
@@ -115,5 +115,26 @@
   "apiCompletedAt": 1798690536623,
   "elapsedMs": 4443,
   "decidedAt": 1798690536623,
-  "detectedToDecisionMs": 10623
+  "detectedToDecisionMs": 10623,
+  "delivery": {
+    "kind": "normal",
+    "mismatch": true,
+    "priority": 1,
+    "title": "💣 実施予告・配布 [判定不一致]",
+    "message": "🛠機械: 🍄 CANDIDATE\n🤖AI: 💣実施予告・配布 (announcement)\n理由: 「年内最後」と告知した時点で別のリセットを予約済みだったと明言し、「また明日」と予告。過去の翌日予告とは投稿日が異なり、新たな翌日のリセット告知に当たる。\n\n投稿時刻: 2026/12/31 13:13:28 JST\n検知遅延: 1分58秒\nリセット予定（日本時間）: 未確定（時刻表現はあるが対応範囲外）\nリセット予定（原文）: In the interest of full transparency, at the time of announcing the last reset of the year, I had already scheduled another one.\n\n本人: Humans here decide when to reset your rate limits.\n本文: I want to say that we’re sorry.\n\nThe amount of stuff we shipped in December is something we should have been way more transparent about. Shipping GPT-6.3 Astra, native audio and video understanding, Persistent mode in Codex, Skydive, GPT-Live-1.2 and GPT-Ada all within a couple of weeks was excessive. Whatever our reasons were.\n\nWe gave you 3X the usage on Astra. I then noticed that number was going down as you used it and intervened on several occasions.\n\nYou shouldn’t have to turn on notifications on X to understand whether you’re going to bed tonight. I don…\nhttps://x.com/thsottiaux/status/2138488687654748540",
+    "id": "post:x:2138488687654748540",
+    "receipts": [
+      {
+        "id": "post:x:2138488687654748540",
+        "post_id": "x:2138488687654748540",
+        "kind": "alert",
+        "created_at": 1798690537,
+        "status": "sent",
+        "sent_at": 1798690539
+      }
+    ],
+    "detectedToFirstSendMs": 13000,
+    "detectedToLastSendMs": 13000,
+    "publishedToFirstSendMs": 131000
+  }
 }
