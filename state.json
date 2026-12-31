@@ -1735,13 +1735,30 @@
         "notified": 0,
         "notification_status": "not_relevant",
         "detection_latency_seconds": 133
+      },
+      {
+        "id": "x:2138427656140116438",
+        "x_status_id": "2138427656140116438",
+        "canonical_url": "https://x.com/thsottiaux/status/2138427656140116438",
+        "fingerprint": "84f06e4c165090cca78c77eae8551f349106e2bbebefc5bbe8da26addc8708ad",
+        "published_at": 1798675857,
+        "detected_at": 1798676134,
+        "text": "@TimJayas Not today, not today",
+        "source": "fxtwitter",
+        "kind": "reply",
+        "classification": "IRRELEVANT",
+        "reason": "no usage reset or material allowance signal",
+        "baseline": 0,
+        "notified": 0,
+        "notification_status": "not_relevant",
+        "detection_latency_seconds": 277
       }
     ],
     "source_health": [
       {
         "source": "fxtwitter",
         "state": "online",
-        "last_success_at": 1798675531,
+        "last_success_at": 1798676134,
         "last_failure_at": 1798673128,
         "offline_since": null,
         "failure_episodes": 1649,
@@ -1759,7 +1776,7 @@
       },
       {
         "key": "aiLiveQueue",
-        "value": "[]"
+        "value": "[{\"id\":\"x:2138427656140116438\",\"queuedAt\":1798676134,\"radar\":true}]"
       },
       {
         "key": "baselineAt",
@@ -1775,7 +1792,7 @@
       },
       {
         "key": "lastSuccess",
-        "value": "1798675531"
+        "value": "1798676134"
       },
       {
         "key": "radarPublishedId",
@@ -2398,6 +2415,12 @@
         "event_type": "post_analysis",
         "created_at": 1798673727,
         "details": "{\"verdict\":{\"classification\":\"CANDIDATE\",\"notify\":false,\"reason\":\"possible usage signal without a confirmed change or strong hint\",\"allowanceScope\":\"unknown\",\"evidence\":\"A couple things!\"}}"
+      },
+      {
+        "id": "analysis:x:2138427656140116438",
+        "event_type": "post_analysis",
+        "created_at": 1798676134,
+        "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"@TimJayas Not today, not today\"}}"
       },
       {
         "id": "notification:post:x:2134161957360218387",
@@ -3433,8 +3456,8 @@
   },
   "publicStatus": {
     "version": 1,
-    "lastRssSuccessAt": 1798675531,
-    "lastRssAttemptAt": 1798675531,
+    "lastRssSuccessAt": 1798676134,
+    "lastRssAttemptAt": 1798676134,
     "sourceState": "online",
     "error": null
   }
