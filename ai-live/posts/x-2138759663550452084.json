@@ -1,9 +1,9 @@
 {
   "version": 1,
   "id": "x:2138759663550452084",
-  "status": "claimed",
+  "status": "decided",
   "createdAt": 1798755930,
-  "updatedAt": 1798755930,
+  "updatedAt": 1798755946,
   "model": "gpt-6.1-sol",
   "reasoning": "medium",
   "promptVersion": "tibo-live-20261127",
@@ -107,5 +107,29 @@
     "parentStatus": "not_applicable"
   },
   "inputHash": "1ad12d0844c6d3cb7c2ce595511ae87ac300d2105c5c7aa4d5ff88f44e66df31",
-  "requestPreparedAt": 1798755935859
+  "requestPreparedAt": 1798755935859,
+  "apiStartedAt": 1798755936851,
+  "actualModel": "gpt-6.1-sol",
+  "responseStatus": "completed",
+  "usage": {
+    "input_tokens": 1690,
+    "output_tokens": 422,
+    "total_tokens": 2112,
+    "cached_tokens": 0,
+    "reasoning_tokens": 307
+  },
+  "referenceCostUsd": 0.0076,
+  "result": {
+    "startsResetWatch": true,
+    "allowanceScope": "not_applicable",
+    "category": "attention",
+    "rationale": "前日の「Tomorrow = Reset」に続く時刻提示で、リセットの具体的な予定時刻を示す追加情報と読める。",
+    "confidence": 0.77,
+    "uncertainty": "返信・引用による直接の紐付けや対象の明記はなく、「5pm PST」がリセット時刻かは文脈上の推定。"
+  },
+  "apiRequests": 1,
+  "apiCompletedAt": 1798755946117,
+  "elapsedMs": 10258,
+  "decidedAt": 1798755946117,
+  "detectedToDecisionMs": 16117
 }
