@@ -1,9 +1,9 @@
 {
   "version": 1,
   "id": "x:2138488687654748540",
-  "status": "claimed",
+  "status": "decided",
   "createdAt": 1798690526,
-  "updatedAt": 1798690526,
+  "updatedAt": 1798690536,
   "model": "gpt-6.1-sol",
   "reasoning": "medium",
   "promptVersion": "tibo-live-20261127",
@@ -91,5 +91,29 @@
     "parentStatus": "not_applicable"
   },
   "inputHash": "7f9fa6d35e8a842777cbaa40c4c5e8063c5c89dac029741421964299b2c6cc33",
-  "requestPreparedAt": 1798690532180
+  "requestPreparedAt": 1798690532180,
+  "apiStartedAt": 1798690533222,
+  "actualModel": "gpt-6.1-sol",
+  "responseStatus": "completed",
+  "usage": {
+    "input_tokens": 1739,
+    "output_tokens": 103,
+    "total_tokens": 1842,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0
+  },
+  "referenceCostUsd": 0.004508,
+  "result": {
+    "startsResetWatch": true,
+    "allowanceScope": "not_applicable",
+    "category": "announcement",
+    "rationale": "「年内最後」と告知した時点で別のリセットを予約済みだったと明言し、「また明日」と予告。過去の翌日予告とは投稿日が異なり、新たな翌日のリセット告知に当たる。",
+    "confidence": 0.98,
+    "uncertainty": ""
+  },
+  "apiRequests": 1,
+  "apiCompletedAt": 1798690536623,
+  "elapsedMs": 4443,
+  "decidedAt": 1798690536623,
+  "detectedToDecisionMs": 10623
 }
