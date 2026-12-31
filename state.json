@@ -1786,13 +1786,30 @@
         "notified": 0,
         "notification_status": "not_relevant",
         "detection_latency_seconds": 164
+      },
+      {
+        "id": "x:2138488687654748540",
+        "x_status_id": "2138488687654748540",
+        "canonical_url": "https://x.com/thsottiaux/status/2138488687654748540",
+        "fingerprint": "70cc4ca47f11817ee216e9828961d4f36a99f0e7e5b86e9ea726682a24d43513",
+        "published_at": 1798690408,
+        "detected_at": 1798690526,
+        "text": "I want to say that we’re sorry.\n\nThe amount of stuff we shipped in December is something we should have been way more transparent about. Shipping GPT-6.3 Astra, native audio and video understanding, Persistent mode in Codex, Skydive, GPT-Live-1.2 and GPT-Ada all within a couple of weeks was excessive. Whatever our reasons were.\n\nWe gave you 3X the usage on Astra. I then noticed that number was going down as you used it and intervened on several occasions.\n\nYou shouldn’t have to turn on notifications on X to understand whether you’re going to bed tonight. I don’t think that’s right and you deserve a better developer experience.\n\nMany of you have asked how this happened. Humans here decide when to reset your rate limits. In this particular case, that human was me.\n\nHaving reviewed the logs, I can confirm the rate limit worked exactly as intended until I disabled it.\n\nI know some of you trust me less now when I say that was the last reset of the year. I get it and an apology won’t fix that alone. In the interest of full transparency, at the time of announcing the last reset of the year, I had already scheduled another one. See you tomorrow.",
+        "source": "fxtwitter",
+        "kind": "post",
+        "classification": "CANDIDATE",
+        "reason": "author mentions reset; advisory does not confirm a reset or its timing",
+        "baseline": 0,
+        "notified": 0,
+        "notification_status": "pending",
+        "detection_latency_seconds": 118
       }
     ],
     "source_health": [
       {
         "source": "fxtwitter",
         "state": "online",
-        "last_success_at": 1798689928,
+        "last_success_at": 1798690526,
         "last_failure_at": 1798688128,
         "offline_since": null,
         "failure_episodes": 1654,
@@ -1810,7 +1827,7 @@
       },
       {
         "key": "aiLiveQueue",
-        "value": "[]"
+        "value": "[{\"id\":\"x:2138488687654748540\",\"queuedAt\":1798690526,\"radar\":true}]"
       },
       {
         "key": "baselineAt",
@@ -1826,7 +1843,7 @@
       },
       {
         "key": "lastSuccess",
-        "value": "1798689928"
+        "value": "1798690526"
       },
       {
         "key": "radarPublishedId",
@@ -2467,6 +2484,12 @@
         "event_type": "post_analysis",
         "created_at": 1798677930,
         "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"@itssotsot OpenAI\"}}"
+      },
+      {
+        "id": "analysis:x:2138488687654748540",
+        "event_type": "post_analysis",
+        "created_at": 1798690526,
+        "details": "{\"verdict\":{\"classification\":\"CANDIDATE\",\"notify\":true,\"reason\":\"author mentions reset; advisory does not confirm a reset or its timing\",\"display\":\"advisory\",\"evidence\":\"Humans here decide when to reset your rate limits.\"}}"
       },
       {
         "id": "notification:post:x:2134161957360218387",
@@ -3516,8 +3539,8 @@
   },
   "publicStatus": {
     "version": 1,
-    "lastRssSuccessAt": 1798689928,
-    "lastRssAttemptAt": 1798689928,
+    "lastRssSuccessAt": 1798690526,
+    "lastRssAttemptAt": 1798690526,
     "sourceState": "online",
     "error": null
   }
