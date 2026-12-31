@@ -1803,13 +1803,30 @@
         "notified": 1,
         "notification_status": "sent",
         "detection_latency_seconds": 118
+      },
+      {
+        "id": "x:2138490146693820855",
+        "x_status_id": "2138490146693820855",
+        "canonical_url": "https://x.com/thsottiaux/status/2138490146693820855",
+        "fingerprint": "9247814cb373b0b4d88624b3377b8fc4b055998e571f421fc3c27183373fbdc2",
+        "published_at": 1798690756,
+        "detected_at": 1798691130,
+        "text": "@LDT0545 it’s okay tobi",
+        "source": "fxtwitter",
+        "kind": "reply",
+        "classification": "IRRELEVANT",
+        "reason": "no usage reset or material allowance signal",
+        "baseline": 0,
+        "notified": 0,
+        "notification_status": "not_relevant",
+        "detection_latency_seconds": 374
       }
     ],
     "source_health": [
       {
         "source": "fxtwitter",
         "state": "online",
-        "last_success_at": 1798690526,
+        "last_success_at": 1798691130,
         "last_failure_at": 1798688128,
         "offline_since": null,
         "failure_episodes": 1654,
@@ -1827,7 +1844,7 @@
       },
       {
         "key": "aiLiveQueue",
-        "value": "[]"
+        "value": "[{\"id\":\"x:2138490146693820855\",\"queuedAt\":1798691130,\"radar\":true}]"
       },
       {
         "key": "baselineAt",
@@ -1843,7 +1860,7 @@
       },
       {
         "key": "lastSuccess",
-        "value": "1798690526"
+        "value": "1798691130"
       },
       {
         "key": "radarPublishedId",
@@ -2490,6 +2507,12 @@
         "event_type": "post_analysis",
         "created_at": 1798690526,
         "details": "{\"verdict\":{\"classification\":\"CANDIDATE\",\"notify\":true,\"reason\":\"author mentions reset; advisory does not confirm a reset or its timing\",\"display\":\"advisory\",\"evidence\":\"Humans here decide when to reset your rate limits.\"}}"
+      },
+      {
+        "id": "analysis:x:2138490146693820855",
+        "event_type": "post_analysis",
+        "created_at": 1798691130,
+        "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"@LDT0545 it’s okay tobi\"}}"
       },
       {
         "id": "notification:post:x:2134161957360218387",
@@ -3553,8 +3576,8 @@
   },
   "publicStatus": {
     "version": 1,
-    "lastRssSuccessAt": 1798690526,
-    "lastRssAttemptAt": 1798690526,
+    "lastRssSuccessAt": 1798691130,
+    "lastRssAttemptAt": 1798691130,
     "sourceState": "online",
     "error": null
   }
