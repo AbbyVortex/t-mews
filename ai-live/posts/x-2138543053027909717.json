@@ -1,9 +1,9 @@
 {
   "version": 1,
   "id": "x:2138543053027909717",
-  "status": "claimed",
+  "status": "decided",
   "createdAt": 1798703736,
-  "updatedAt": 1798703736,
+  "updatedAt": 1798703745,
   "model": "gpt-6.1-sol",
   "reasoning": "medium",
   "promptVersion": "tibo-live-20261127",
@@ -117,5 +117,29 @@
     "parentStatus": "fetched"
   },
   "inputHash": "4c9053638168e35a5640b4d3c15108811be5e07e75415f135727b0c8bb2eb8f8",
-  "requestPreparedAt": 1798703740576
+  "requestPreparedAt": 1798703740576,
+  "apiStartedAt": 1798703741607,
+  "actualModel": "gpt-6.1-sol",
+  "responseStatus": "completed",
+  "usage": {
+    "input_tokens": 1777,
+    "output_tokens": 87,
+    "total_tokens": 1864,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0
+  },
+  "referenceCostUsd": 0.004424,
+  "result": {
+    "startsResetWatch": false,
+    "allowanceScope": "not_applicable",
+    "category": "unrelated",
+    "rationale": "支援してくれた人物への「Dream team」という称賛で、取得済みの返信先にもリセット・利用枠・有料プランに関する情報はありません。",
+    "confidence": 0.99,
+    "uncertainty": ""
+  },
+  "apiRequests": 1,
+  "apiCompletedAt": 1798703745379,
+  "elapsedMs": 4842,
+  "decidedAt": 1798703745379,
+  "detectedToDecisionMs": 9379
 }
