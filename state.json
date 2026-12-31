@@ -1800,8 +1800,8 @@
         "classification": "CANDIDATE",
         "reason": "author mentions reset; advisory does not confirm a reset or its timing",
         "baseline": 0,
-        "notified": 0,
-        "notification_status": "pending",
+        "notified": 1,
+        "notification_status": "sent",
         "detection_latency_seconds": 118
       }
     ],
@@ -2604,6 +2604,12 @@
         "event_type": "notification_sent",
         "created_at": 1798676151,
         "details": "{\"kind\":\"alert\",\"postId\":\"x:2138427656140116438\"}"
+      },
+      {
+        "id": "notification:post:x:2138488687654748540",
+        "event_type": "notification_sent",
+        "created_at": 1798690539,
+        "details": "{\"kind\":\"alert\",\"postId\":\"x:2138488687654748540\"}"
       }
     ],
     "notifications": [
@@ -3412,8 +3418,8 @@
         "post_id": "x:2138488687654748540",
         "kind": "alert",
         "created_at": 1798690537,
-        "status": "sending",
-        "sent_at": null
+        "status": "sent",
+        "sent_at": 1798690539
       },
       {
         "id": "recovered:1791101351",
