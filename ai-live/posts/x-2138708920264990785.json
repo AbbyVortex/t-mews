@@ -62,5 +62,50 @@
       "display": null
     }
   },
-  "queuedAt": 1798743336
+  "queuedAt": 1798743336,
+  "input": {
+    "author": "thsottiaux",
+    "id": "x:2138708920264990785",
+    "url": "https://x.com/thsottiaux/status/2138708920264990785",
+    "publishedAt": 1798742916,
+    "text": "Great questions. Let me go through them one by one\n\n> You mentioned the data reached your servers but went unused. Was that data retained anywhere, including logs or backups? And will previously collected data be permanently deleted?\n\nData was stored without processing. All data that unintentionally made it to our servers is in the process of being deleted and that deletion will be completed today.\n\n> Also, when did OpenAI first become aware of this issue?\n\nWe became aware of it a couple of hours ago some time after 7:30am, after which the investigation immediately started to understand the issue. We receive a too many GitHub issues to go through, but I am looking with the team for better ways to surface issues filed that are related to privacy & security.\n\n> Given that this dates back to June, will affected users be able to determine what information was collected from their machines?\n\nWe're deleting the data that made it to the servers by mistake and will not retain the data or any information about the data itself, which means that we won't be able to provide this information.",
+    "related": [],
+    "recentContext": [
+      {
+        "id": "x:2137685978311720999",
+        "url": "https://x.com/thsottiaux/status/2137685978311720999",
+        "text": "We thought about shipping some spyware, but instead we're going to stick to the script and ship a reset by 4pm PST. Enjoy.",
+        "publishedAt": 1798499028,
+        "author": "thsottiaux",
+        "source": "saved-history"
+      },
+      {
+        "id": "x:2138418160546218012",
+        "url": "https://x.com/thsottiaux/status/2138418160546218012",
+        "text": "A couple things!\n\n- Luna is by itself very cheap (80 times less on a per token basis).\n\n- You are showing the messages part of the dashboard, not the usage part. I doubt that this is translating into much usage, it should be ~ 0.1% of total weekly usage.\n\n- The increase is due to Luna being used for progress labels, which are update summaries shown while the main thread is going and we made some changes to it recently where it is more frequent for long tasks.\n\nAnd I think that should all in all answer your concerns.",
+        "publishedAt": 1798673594,
+        "author": "thsottiaux",
+        "source": "saved-history"
+      },
+      {
+        "id": "x:2138488687654748540",
+        "url": "https://x.com/thsottiaux/status/2138488687654748540",
+        "text": "I want to say that we’re sorry.\n\nThe amount of stuff we shipped in December is something we should have been way more transparent about. Shipping GPT-6.3 Astra, native audio and video understanding, Persistent mode in Codex, Skydive, GPT-Live-1.2 and GPT-Ada all within a couple of weeks was excessive. Whatever our reasons were.\n\nWe gave you 3X the usage on Astra. I then noticed that number was going down as you used it and intervened on several occasions.\n\nYou shouldn’t have to turn on notifications on X to understand whether you’re going to bed tonight. I don’t think that’s right and you deserve a better developer experience.\n\nMany of you have asked how this happened. Humans here decide whe",
+        "publishedAt": 1798690408,
+        "author": "thsottiaux",
+        "source": "saved-history"
+      },
+      {
+        "id": "x:2138509638547222619",
+        "url": "https://x.com/thsottiaux/status/2138509638547222619",
+        "text": "@Cowsep Tomorrow = Reset",
+        "publishedAt": 1798695404,
+        "author": "thsottiaux",
+        "source": "saved-history"
+      }
+    ],
+    "parentStatus": "not_applicable"
+  },
+  "inputHash": "f0a15a0c03967d7fedcea34821e27456ca5291380d012e1e6c15505b1219fafb",
+  "requestPreparedAt": 1798743341774
 }
