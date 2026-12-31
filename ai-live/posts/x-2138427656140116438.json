@@ -1,9 +1,9 @@
 {
   "version": 1,
   "id": "x:2138427656140116438",
-  "status": "decided",
+  "status": "complete",
   "createdAt": 1798676134,
-  "updatedAt": 1798676148,
+  "updatedAt": 1798676152,
   "model": "gpt-6.1-sol",
   "reasoning": "medium",
   "promptVersion": "tibo-live-20261127",
@@ -125,5 +125,26 @@
   "apiCompletedAt": 1798676148783,
   "elapsedMs": 6651,
   "decidedAt": 1798676148783,
-  "detectedToDecisionMs": 14783
+  "detectedToDecisionMs": 14783,
+  "delivery": {
+    "kind": "normal",
+    "mismatch": true,
+    "priority": 0,
+    "title": "🍄 AIが発見！ [判定不一致]",
+    "message": "🛠機械: — IRRELEVANT\n🤖AI: 🍄関連注意 (attention)\n理由: Codexの追加リセットを期待する投稿に、本人が「今日はない」と否定。当日の実施期待を修正する重要なフォローだが、新たなリセット予告ではない。\n\n投稿時刻: 2026/12/31 9:10:57 JST\n検知遅延: 4分37秒\n\n本人: @TimJayas Not today, not today\nhttps://x.com/thsottiaux/status/2138427656140116438",
+    "id": "post:x:2138427656140116438",
+    "receipts": [
+      {
+        "id": "post:x:2138427656140116438",
+        "post_id": "x:2138427656140116438",
+        "kind": "alert",
+        "created_at": 1798676149,
+        "status": "sent",
+        "sent_at": 1798676151
+      }
+    ],
+    "detectedToFirstSendMs": 17000,
+    "detectedToLastSendMs": 17000,
+    "publishedToFirstSendMs": 294000
+  }
 }
