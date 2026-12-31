@@ -1,9 +1,9 @@
 {
   "version": 1,
   "id": "x:2138705110570336332",
-  "status": "claimed",
+  "status": "decided",
   "createdAt": 1798742130,
-  "updatedAt": 1798742130,
+  "updatedAt": 1798742138,
   "model": "gpt-6.1-sol",
   "reasoning": "medium",
   "promptVersion": "tibo-live-20261127",
@@ -107,5 +107,29 @@
     "parentStatus": "not_applicable"
   },
   "inputHash": "64233a74b9862fd1f3d720cff673ab8883fd57fe5e1d96e099cb1fc2d566b714",
-  "requestPreparedAt": 1798742134282
+  "requestPreparedAt": 1798742134282,
+  "apiStartedAt": 1798742135222,
+  "actualModel": "gpt-6.1-sol",
+  "responseStatus": "completed",
+  "usage": {
+    "input_tokens": 1965,
+    "output_tokens": 100,
+    "total_tokens": 2065,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0
+  },
+  "referenceCostUsd": 0.00493,
+  "result": {
+    "startsResetWatch": false,
+    "allowanceScope": "not_applicable",
+    "category": "unrelated",
+    "rationale": "Codexの分析設定を迂回したGit差分送信の不具合と、データ収集・学習利用への対応説明。リセット付与や利用枠、有料プラン条件の変更に関する情報ではありません。",
+    "confidence": 0.99,
+    "uncertainty": ""
+  },
+  "apiRequests": 1,
+  "apiCompletedAt": 1798742138933,
+  "elapsedMs": 4652,
+  "decidedAt": 1798742138933,
+  "detectedToDecisionMs": 8933
 }
