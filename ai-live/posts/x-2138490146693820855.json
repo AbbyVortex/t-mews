@@ -1,9 +1,9 @@
 {
   "version": 1,
   "id": "x:2138490146693820855",
-  "status": "claimed",
+  "status": "decided",
   "createdAt": 1798691130,
-  "updatedAt": 1798691130,
+  "updatedAt": 1798691140,
   "model": "gpt-6.1-sol",
   "reasoning": "medium",
   "promptVersion": "tibo-live-20261127",
@@ -117,5 +117,29 @@
     "parentStatus": "fetched"
   },
   "inputHash": "e93f4a9e88c9ac7d38230459905d430c64de2ce1c3983c039ecba3b75da34800",
-  "requestPreparedAt": 1798691136487
+  "requestPreparedAt": 1798691136487,
+  "apiStartedAt": 1798691137462,
+  "actualModel": "gpt-6.1-sol",
+  "responseStatus": "completed",
+  "usage": {
+    "input_tokens": 1773,
+    "output_tokens": 83,
+    "total_tokens": 1856,
+    "cached_tokens": 1082,
+    "reasoning_tokens": 0
+  },
+  "referenceCostUsd": 0.0023202,
+  "result": {
+    "startsResetWatch": false,
+    "allowanceScope": "not_applicable",
+    "category": "unrelated",
+    "rationale": "取得済みの親投稿に対する名前をもじった応酬で、リセット付与や利用枠・プラン変更についての新情報はありません。",
+    "confidence": 0.99,
+    "uncertainty": ""
+  },
+  "apiRequests": 1,
+  "apiCompletedAt": 1798691140258,
+  "elapsedMs": 4401,
+  "decidedAt": 1798691140258,
+  "detectedToDecisionMs": 10258
 }
