@@ -1871,17 +1871,34 @@
         "notified": 0,
         "notification_status": "not_relevant",
         "detection_latency_seconds": 248
+      },
+      {
+        "id": "x:2138543053027909717",
+        "x_status_id": "2138543053027909717",
+        "canonical_url": "https://x.com/thsottiaux/status/2138543053027909717",
+        "fingerprint": "14fae56c7d87bebb7123c773866f4a0576ae650410cd5782980d1380cc7d2fb4",
+        "published_at": 1798703370,
+        "detected_at": 1798703736,
+        "text": "@rileybrown @OpenAI @JustinBleuel Dream team",
+        "source": "fxtwitter",
+        "kind": "reply",
+        "classification": "IRRELEVANT",
+        "reason": "no usage reset or material allowance signal",
+        "baseline": 0,
+        "notified": 0,
+        "notification_status": "not_relevant",
+        "detection_latency_seconds": 366
       }
     ],
     "source_health": [
       {
         "source": "fxtwitter",
-        "state": "offline",
-        "last_success_at": 1798702529,
+        "state": "online",
+        "last_success_at": 1798703736,
         "last_failure_at": 1798703136,
-        "offline_since": 1798703136,
+        "offline_since": null,
         "failure_episodes": 1661,
-        "error": "http_500"
+        "error": null
       }
     ],
     "state": [
@@ -1895,7 +1912,7 @@
       },
       {
         "key": "aiLiveQueue",
-        "value": "[]"
+        "value": "[{\"id\":\"x:2138543053027909717\",\"queuedAt\":1798703736,\"radar\":true}]"
       },
       {
         "key": "baselineAt",
@@ -1911,11 +1928,7 @@
       },
       {
         "key": "lastSuccess",
-        "value": "1798702529"
-      },
-      {
-        "key": "outage",
-        "value": "1798703136"
+        "value": "1798703736"
       },
       {
         "key": "radarPublishedId",
@@ -2586,6 +2599,12 @@
         "event_type": "post_analysis",
         "created_at": 1798698327,
         "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"@rileybrown @OpenAI Hi\"}}"
+      },
+      {
+        "id": "analysis:x:2138543053027909717",
+        "event_type": "post_analysis",
+        "created_at": 1798703736,
+        "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"@rileybrown @OpenAI @JustinBleuel Dream team\"}}"
       },
       {
         "id": "notification:post:x:2134161957360218387",
@@ -3663,9 +3682,9 @@
   },
   "publicStatus": {
     "version": 1,
-    "lastRssSuccessAt": 1798702529,
-    "lastRssAttemptAt": 1798703136,
-    "sourceState": "offline",
-    "error": "http_500"
+    "lastRssSuccessAt": 1798703736,
+    "lastRssAttemptAt": 1798703736,
+    "sourceState": "online",
+    "error": null
   }
 }
