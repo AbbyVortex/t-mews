@@ -1,9 +1,9 @@
 {
   "version": 1,
   "id": "x:2138509638547222619",
-  "status": "claimed",
+  "status": "decided",
   "createdAt": 1798696528,
-  "updatedAt": 1798696528,
+  "updatedAt": 1798696539,
   "model": "gpt-6.1-sol",
   "reasoning": "medium",
   "promptVersion": "tibo-live-20261127",
@@ -117,5 +117,29 @@
     "parentStatus": "fetched"
   },
   "inputHash": "299e2961cd8ec840a238d76af7622e37488c214d6117d443787917ad67e6bc49",
-  "requestPreparedAt": 1798696532886
+  "requestPreparedAt": 1798696532886,
+  "apiStartedAt": 1798696535126,
+  "actualModel": "gpt-6.1-sol",
+  "responseStatus": "completed",
+  "usage": {
+    "input_tokens": 1789,
+    "output_tokens": 135,
+    "total_tokens": 1924,
+    "cached_tokens": 0,
+    "reasoning_tokens": 30
+  },
+  "referenceCostUsd": 0.004928,
+  "result": {
+    "startsResetWatch": true,
+    "allowanceScope": "not_applicable",
+    "category": "announcement",
+    "rationale": "Tibo本人が「明日＝Reset」と明言。過去の「明日」とは投稿日が異なり、新たな翌日のリセット予告に当たる。",
+    "confidence": 0.98,
+    "uncertainty": "具体的な実施時刻や対象範囲は明示されていない。"
+  },
+  "apiRequests": 1,
+  "apiCompletedAt": 1798696539124,
+  "elapsedMs": 6330,
+  "decidedAt": 1798696539124,
+  "detectedToDecisionMs": 11124
 }
