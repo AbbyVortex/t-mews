@@ -1769,17 +1769,34 @@
         "notified": 0,
         "notification_status": "not_relevant",
         "detection_latency_seconds": 366
+      },
+      {
+        "id": "x:2138705110570336332",
+        "x_status_id": "2138705110570336332",
+        "canonical_url": "https://x.com/thsottiaux/status/2138705110570336332",
+        "fingerprint": "6bdf713395a5efe07a2b83285f7e988ddcfddc53c6fda1bbc9c1267a915f748a",
+        "published_at": 1798742008,
+        "detected_at": 1798742130,
+        "text": "On https://github.com/openai/codex/issues/71902\n\nFirst, if you have training turned off in Codex, we don’t use your data to train our models. We enforce this on the server, regardless of what the client sends us. We’ve confirmed that this was respected here as well.\n\nNow, about the Git diffs. I just went through the code with the team. In June, we shipped a bug in the Codex app that caused it to send local code changes after a turn to our servers even when analytics was turned off. The code that handles Git diffs after a turn took a different path from the rest of our analytics and missed the relevant checks. The data reaches the servers, after which it goes unused. Overall, that’s a pretty unfortunate mistake and isn’t what you would expect to happen.\n\nWe’ve disabled the feature and deployed a server-side change to discard these events. We’re also refactoring how we handle these settings so individual features can’t accidentally bypass them.\n\nAs part of this, we’ll do an audit to see if we’ve missed anything else and will follow-up with publication of the list of analytics that is intended to be collected when the settings is on. Our intent here is that you can disable all data collection outside of what’s strictly necessary for the normal functioning of the agent.",
+        "source": "fxtwitter",
+        "kind": "post",
+        "classification": "IRRELEVANT",
+        "reason": "no usage reset or material allowance signal",
+        "baseline": 0,
+        "notified": 0,
+        "notification_status": "not_relevant",
+        "detection_latency_seconds": 122
       }
     ],
     "source_health": [
       {
         "source": "fxtwitter",
-        "state": "offline",
-        "last_success_at": 1798740329,
+        "state": "online",
+        "last_success_at": 1798742130,
         "last_failure_at": 1798741533,
-        "offline_since": 1798740937,
+        "offline_since": null,
         "failure_episodes": 1680,
-        "error": "http_500"
+        "error": null
       }
     ],
     "state": [
@@ -1793,7 +1810,7 @@
       },
       {
         "key": "aiLiveQueue",
-        "value": "[]"
+        "value": "[{\"id\":\"x:2138705110570336332\",\"queuedAt\":1798742130,\"radar\":true}]"
       },
       {
         "key": "baselineAt",
@@ -1809,11 +1826,7 @@
       },
       {
         "key": "lastSuccess",
-        "value": "1798740329"
-      },
-      {
-        "key": "outage",
-        "value": "1798740937"
+        "value": "1798742130"
       },
       {
         "key": "radarPublishedId",
@@ -2448,6 +2461,12 @@
         "event_type": "post_analysis",
         "created_at": 1798703736,
         "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"@rileybrown @OpenAI @JustinBleuel Dream team\"}}"
+      },
+      {
+        "id": "analysis:x:2138705110570336332",
+        "event_type": "post_analysis",
+        "created_at": 1798742130,
+        "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"On https://github.com/openai/codex/issues/71902\"}}"
       },
       {
         "id": "notification:post:x:2134161957360218387",
@@ -3525,9 +3544,9 @@
   },
   "publicStatus": {
     "version": 1,
-    "lastRssSuccessAt": 1798740329,
-    "lastRssAttemptAt": 1798741533,
-    "sourceState": "offline",
-    "error": "http_500"
+    "lastRssSuccessAt": 1798742130,
+    "lastRssAttemptAt": 1798742130,
+    "sourceState": "online",
+    "error": null
   }
 }
