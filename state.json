@@ -3,125 +3,6 @@
   "tables": {
     "posts": [
       {
-        "id": "x:2133345435494523380",
-        "x_status_id": "2133345435494523380",
-        "canonical_url": "https://x.com/thsottiaux/status/2133345435494523380",
-        "fingerprint": "6ad42f4536cdd6b4fdf2d0c971d5d919b40a24bb99be09a55762303e6abb0b19",
-        "published_at": 1797464162,
-        "detected_at": 1797465930,
-        "text": "@amorriscode Welcome back",
-        "source": "fxtwitter",
-        "kind": "reply",
-        "classification": "IRRELEVANT",
-        "reason": "no usage reset or material allowance signal",
-        "baseline": 0,
-        "notified": 0,
-        "notification_status": "not_relevant",
-        "detection_latency_seconds": 1768
-      },
-      {
-        "id": "x:2133437198343274887",
-        "x_status_id": "2133437198343274887",
-        "canonical_url": "https://x.com/thsottiaux/status/2133437198343274887",
-        "fingerprint": "00a5a8712a0972276b2cbcac38ffc073550ddb52fd59ebf0351944b11cda3bc5",
-        "published_at": 1797486040,
-        "detected_at": 1797486937,
-        "text": "@simonbs How about we merge all the input boxes in the universe together",
-        "source": "fxtwitter",
-        "kind": "reply",
-        "classification": "IRRELEVANT",
-        "reason": "no usage reset or material allowance signal",
-        "baseline": 0,
-        "notified": 0,
-        "notification_status": "not_relevant",
-        "detection_latency_seconds": 897
-      },
-      {
-        "id": "x:2133466801183076782",
-        "x_status_id": "2133466801183076782",
-        "canonical_url": "https://x.com/thsottiaux/status/2133466801183076782",
-        "fingerprint": "87643ac4f8f714aca29cae686989b55c852d355aab85fa4e73668f414d630a2a",
-        "published_at": 1797493097,
-        "detected_at": 1797493536,
-        "text": "@jsnnsa Our compute is also shocked",
-        "source": "fxtwitter",
-        "kind": "reply",
-        "classification": "IRRELEVANT",
-        "reason": "no usage reset or material allowance signal",
-        "baseline": 0,
-        "notified": 0,
-        "notification_status": "not_relevant",
-        "detection_latency_seconds": 439
-      },
-      {
-        "id": "x:2133467480266011127",
-        "x_status_id": "2133467480266011127",
-        "canonical_url": "https://x.com/thsottiaux/status/2133467480266011127",
-        "fingerprint": "abd65b003c9c8569e30c3c6bb929d21e611be50c37ca90072ef8fb0ba21c8f38",
-        "published_at": 1797493259,
-        "detected_at": 1797493536,
-        "text": "@Jason It's already super fast, but there is a significantly faster version on the Pro 500 if you want.",
-        "source": "fxtwitter",
-        "kind": "reply",
-        "classification": "IRRELEVANT",
-        "reason": "no usage reset or material allowance signal",
-        "baseline": 0,
-        "notified": 0,
-        "notification_status": "not_relevant",
-        "detection_latency_seconds": 277
-      },
-      {
-        "id": "x:2133468075425227139",
-        "x_status_id": "2133468075425227139",
-        "canonical_url": "https://x.com/thsottiaux/status/2133468075425227139",
-        "fingerprint": "bdcd62433ddf1ce148bd2575009455e9dfccce254b4b0fa327414de14621957f",
-        "published_at": 1797493401,
-        "detected_at": 1797493536,
-        "text": "@simonw Game is on",
-        "source": "fxtwitter",
-        "kind": "reply",
-        "classification": "IRRELEVANT",
-        "reason": "no usage reset or material allowance signal",
-        "baseline": 0,
-        "notified": 0,
-        "notification_status": "not_relevant",
-        "detection_latency_seconds": 135
-      },
-      {
-        "id": "x:2133468245072163001",
-        "x_status_id": "2133468245072163001",
-        "canonical_url": "https://x.com/thsottiaux/status/2133468245072163001",
-        "fingerprint": "24463c1b7cdfb3f81aafd55a6afa116140a82adbdfa98960619f7071cfb52f28",
-        "published_at": 1797493442,
-        "detected_at": 1797493536,
-        "text": "@ajambrosino @brianchew @simonbs Ship it",
-        "source": "fxtwitter",
-        "kind": "reply",
-        "classification": "IRRELEVANT",
-        "reason": "no usage reset or material allowance signal",
-        "baseline": 0,
-        "notified": 0,
-        "notification_status": "not_relevant",
-        "detection_latency_seconds": 94
-      },
-      {
-        "id": "x:2133473420990136781",
-        "x_status_id": "2133473420990136781",
-        "canonical_url": "https://x.com/thsottiaux/status/2133473420990136781",
-        "fingerprint": "2bf3f1feb276f17546bac1a27d4c57a2640ac0e563dfc74f05ebba7543ad6c2e",
-        "published_at": 1797494676,
-        "detected_at": 1797494727,
-        "text": "@bcherny Maybe we should all take 2 months off",
-        "source": "fxtwitter",
-        "kind": "reply",
-        "classification": "IRRELEVANT",
-        "reason": "no usage reset or material allowance signal",
-        "baseline": 0,
-        "notified": 0,
-        "notification_status": "not_relevant",
-        "detection_latency_seconds": 51
-      },
-      {
         "id": "x:2133642033437065443",
         "x_status_id": "2133642033437065443",
         "canonical_url": "https://x.com/thsottiaux/status/2133642033437065443",
@@ -1893,12 +1774,12 @@
     "source_health": [
       {
         "source": "fxtwitter",
-        "state": "offline",
-        "last_success_at": 1798704337,
+        "state": "online",
+        "last_success_at": 1798706127,
         "last_failure_at": 1798705527,
-        "offline_since": 1798704933,
+        "offline_since": null,
         "failure_episodes": 1662,
-        "error": "http_404"
+        "error": null
       }
     ],
     "state": [
@@ -1924,15 +1805,11 @@
       },
       {
         "key": "lastCleanup",
-        "value": "1798618529"
+        "value": "1798706127"
       },
       {
         "key": "lastSuccess",
-        "value": "1798704337"
-      },
-      {
-        "key": "outage",
-        "value": "1798704933"
+        "value": "1798706127"
       },
       {
         "key": "radarPublishedId",
@@ -1944,48 +1821,6 @@
       }
     ],
     "events": [
-      {
-        "id": "analysis:x:2133345435494523380",
-        "event_type": "post_analysis",
-        "created_at": 1797465930,
-        "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"@amorriscode Welcome back\"}}"
-      },
-      {
-        "id": "analysis:x:2133437198343274887",
-        "event_type": "post_analysis",
-        "created_at": 1797486937,
-        "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"@simonbs How about we merge all the input boxes in the universe together\"}}"
-      },
-      {
-        "id": "analysis:x:2133466801183076782",
-        "event_type": "post_analysis",
-        "created_at": 1797493536,
-        "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"@jsnnsa Our compute is also shocked\"}}"
-      },
-      {
-        "id": "analysis:x:2133467480266011127",
-        "event_type": "post_analysis",
-        "created_at": 1797493536,
-        "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"@Jason It's already super fast, but there is a significantly faster version on the Pro 500 if you want.\"}}"
-      },
-      {
-        "id": "analysis:x:2133468075425227139",
-        "event_type": "post_analysis",
-        "created_at": 1797493536,
-        "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"@simonw Game is on\"}}"
-      },
-      {
-        "id": "analysis:x:2133468245072163001",
-        "event_type": "post_analysis",
-        "created_at": 1797493536,
-        "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"@ajambrosino @brianchew @simonbs Ship it\"}}"
-      },
-      {
-        "id": "analysis:x:2133473420990136781",
-        "event_type": "post_analysis",
-        "created_at": 1797494727,
-        "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"@bcherny Maybe we should all take 2 months off\"}}"
-      },
       {
         "id": "analysis:x:2133642033437065443",
         "event_type": "post_analysis",
@@ -3686,9 +3521,9 @@
   },
   "publicStatus": {
     "version": 1,
-    "lastRssSuccessAt": 1798704337,
-    "lastRssAttemptAt": 1798705527,
-    "sourceState": "offline",
-    "error": "http_404"
+    "lastRssSuccessAt": 1798706127,
+    "lastRssAttemptAt": 1798706127,
+    "sourceState": "online",
+    "error": null
   }
 }
