@@ -1786,17 +1786,51 @@
         "notified": 0,
         "notification_status": "not_relevant",
         "detection_latency_seconds": 122
+      },
+      {
+        "id": "x:2138705787627417750",
+        "x_status_id": "2138705787627417750",
+        "canonical_url": "https://x.com/thsottiaux/status/2138705787627417750",
+        "fingerprint": "de6bd98cbfff11e7a26ea2e2736028264cef56237cc93ee2df51a5e35b60ca5c",
+        "published_at": 1798742169,
+        "detected_at": 1798743336,
+        "text": "@danyafobead This is not the right time for jokes, but it is a good one.",
+        "source": "fxtwitter",
+        "kind": "reply",
+        "classification": "IRRELEVANT",
+        "reason": "no usage reset or material allowance signal",
+        "baseline": 0,
+        "notified": 0,
+        "notification_status": "not_relevant",
+        "detection_latency_seconds": 1167
+      },
+      {
+        "id": "x:2138708920264990785",
+        "x_status_id": "2138708920264990785",
+        "canonical_url": "https://x.com/thsottiaux/status/2138708920264990785",
+        "fingerprint": "9f83ce3e3a051783a6273d3c5db17ef8293ebb9f6d9a9e27f2bc5f9faf53964a",
+        "published_at": 1798742916,
+        "detected_at": 1798743336,
+        "text": "Great questions. Let me go through them one by one\n\n> You mentioned the data reached your servers but went unused. Was that data retained anywhere, including logs or backups? And will previously collected data be permanently deleted?\n\nData was stored without processing. All data that unintentionally made it to our servers is in the process of being deleted and that deletion will be completed today.\n\n> Also, when did OpenAI first become aware of this issue?\n\nWe became aware of it a couple of hours ago some time after 7:30am, after which the investigation immediately started to understand the issue. We receive a too many GitHub issues to go through, but I am looking with the team for better ways to surface issues filed that are related to privacy & security.\n\n> Given that this dates back to June, will affected users be able to determine what information was collected from their machines?\n\nWe're deleting the data that made it to the servers by mistake and will not retain the data or any information about the data itself, which means that we won't be able to provide this information.",
+        "source": "fxtwitter",
+        "kind": "post",
+        "classification": "IRRELEVANT",
+        "reason": "no usage reset or material allowance signal",
+        "baseline": 0,
+        "notified": 0,
+        "notification_status": "not_relevant",
+        "detection_latency_seconds": 420
       }
     ],
     "source_health": [
       {
         "source": "fxtwitter",
-        "state": "offline",
-        "last_success_at": 1798742130,
+        "state": "online",
+        "last_success_at": 1798743336,
         "last_failure_at": 1798742735,
-        "offline_since": 1798742735,
+        "offline_since": null,
         "failure_episodes": 1681,
-        "error": "http_500"
+        "error": null
       }
     ],
     "state": [
@@ -1810,7 +1844,7 @@
       },
       {
         "key": "aiLiveQueue",
-        "value": "[]"
+        "value": "[{\"id\":\"x:2138708920264990785\",\"queuedAt\":1798743336,\"radar\":true},{\"id\":\"x:2138705787627417750\",\"queuedAt\":1798743336,\"radar\":true}]"
       },
       {
         "key": "baselineAt",
@@ -1826,11 +1860,7 @@
       },
       {
         "key": "lastSuccess",
-        "value": "1798742130"
-      },
-      {
-        "key": "outage",
-        "value": "1798742735"
+        "value": "1798743336"
       },
       {
         "key": "radarPublishedId",
@@ -2471,6 +2501,18 @@
         "event_type": "post_analysis",
         "created_at": 1798742130,
         "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"On https://github.com/openai/codex/issues/71902\"}}"
+      },
+      {
+        "id": "analysis:x:2138705787627417750",
+        "event_type": "post_analysis",
+        "created_at": 1798743336,
+        "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"@danyafobead This is not the right time for jokes, but it is a good one.\"}}"
+      },
+      {
+        "id": "analysis:x:2138708920264990785",
+        "event_type": "post_analysis",
+        "created_at": 1798743336,
+        "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"Great questions.\"}}"
       },
       {
         "id": "notification:post:x:2134161957360218387",
@@ -3548,9 +3590,9 @@
   },
   "publicStatus": {
     "version": 1,
-    "lastRssSuccessAt": 1798742130,
-    "lastRssAttemptAt": 1798742735,
-    "sourceState": "offline",
-    "error": "http_500"
+    "lastRssSuccessAt": 1798743336,
+    "lastRssAttemptAt": 1798743336,
+    "sourceState": "online",
+    "error": null
   }
 }
