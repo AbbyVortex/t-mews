@@ -1,9 +1,9 @@
 {
   "version": 1,
   "id": "x:2138433617319936035",
-  "status": "claimed",
+  "status": "decided",
   "createdAt": 1798677331,
-  "updatedAt": 1798677331,
+  "updatedAt": 1798677342,
   "model": "gpt-6.1-sol",
   "reasoning": "medium",
   "promptVersion": "tibo-live-20261127",
@@ -91,5 +91,29 @@
     "parentStatus": "unavailable"
   },
   "inputHash": "d7361864211b951ff891db250b37ad77696f3f5848c5da15c6c2845a0ef1e1e1",
-  "requestPreparedAt": 1798677338008
+  "requestPreparedAt": 1798677338008,
+  "apiStartedAt": 1798677339131,
+  "actualModel": "gpt-6.1-sol",
+  "responseStatus": "completed",
+  "usage": {
+    "input_tokens": 1496,
+    "output_tokens": 92,
+    "total_tokens": 1588,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0
+  },
+  "referenceCostUsd": 0.003912,
+  "result": {
+    "startsResetWatch": false,
+    "allowanceScope": "not_applicable",
+    "category": "unrelated",
+    "rationale": "Three.jsとCodexのメディア紹介で、リセット付与や利用枠・有料プラン変更を示す情報はありません。",
+    "confidence": 0.99,
+    "uncertainty": "返信先とメディアの内容は取得されていません。"
+  },
+  "apiRequests": 1,
+  "apiCompletedAt": 1798677342520,
+  "elapsedMs": 4637,
+  "decidedAt": 1798677342520,
+  "detectedToDecisionMs": 11520
 }
