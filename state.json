@@ -1854,17 +1854,34 @@
         "notified": 0,
         "notification_status": "not_relevant",
         "detection_latency_seconds": 1063
+      },
+      {
+        "id": "x:2138520861238043114",
+        "x_status_id": "2138520861238043114",
+        "canonical_url": "https://x.com/thsottiaux/status/2138520861238043114",
+        "fingerprint": "079c15621cab9cc1a51dbab2d8ba2e502a8a64e9f5cc97aa4ef732140a3845e0",
+        "published_at": 1798698079,
+        "detected_at": 1798698327,
+        "text": "@rileybrown @OpenAI Hi",
+        "source": "fxtwitter",
+        "kind": "reply",
+        "classification": "IRRELEVANT",
+        "reason": "no usage reset or material allowance signal",
+        "baseline": 0,
+        "notified": 0,
+        "notification_status": "not_relevant",
+        "detection_latency_seconds": 248
       }
     ],
     "source_health": [
       {
         "source": "fxtwitter",
-        "state": "offline",
-        "last_success_at": 1798696528,
+        "state": "online",
+        "last_success_at": 1798698327,
         "last_failure_at": 1798697733,
-        "offline_since": 1798697134,
+        "offline_since": null,
         "failure_episodes": 1658,
-        "error": "http_500"
+        "error": null
       }
     ],
     "state": [
@@ -1878,7 +1895,7 @@
       },
       {
         "key": "aiLiveQueue",
-        "value": "[]"
+        "value": "[{\"id\":\"x:2138520861238043114\",\"queuedAt\":1798698327,\"radar\":true}]"
       },
       {
         "key": "baselineAt",
@@ -1894,11 +1911,7 @@
       },
       {
         "key": "lastSuccess",
-        "value": "1798696528"
-      },
-      {
-        "key": "outage",
-        "value": "1798697134"
+        "value": "1798698327"
       },
       {
         "key": "radarPublishedId",
@@ -2563,6 +2576,12 @@
         "event_type": "post_analysis",
         "created_at": 1798696528,
         "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"@Cowsep Also, used to love watching your stream.\"}}"
+      },
+      {
+        "id": "analysis:x:2138520861238043114",
+        "event_type": "post_analysis",
+        "created_at": 1798698327,
+        "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"@rileybrown @OpenAI Hi\"}}"
       },
       {
         "id": "notification:post:x:2134161957360218387",
@@ -3640,9 +3659,9 @@
   },
   "publicStatus": {
     "version": 1,
-    "lastRssSuccessAt": 1798696528,
-    "lastRssAttemptAt": 1798697733,
-    "sourceState": "offline",
-    "error": "http_500"
+    "lastRssSuccessAt": 1798698327,
+    "lastRssAttemptAt": 1798698327,
+    "sourceState": "online",
+    "error": null
   }
 }
