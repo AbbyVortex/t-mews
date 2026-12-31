@@ -1,9 +1,9 @@
 {
   "version": 1,
   "id": "x:2138427656140116438",
-  "status": "claimed",
+  "status": "decided",
   "createdAt": 1798676134,
-  "updatedAt": 1798676134,
+  "updatedAt": 1798676148,
   "model": "gpt-6.1-sol",
   "reasoning": "medium",
   "promptVersion": "tibo-live-20261127",
@@ -101,5 +101,29 @@
     "parentStatus": "fetched"
   },
   "inputHash": "b014b55bfa2da17158b3c12ac70fcf07181e65be698de65e8e981ed009badf02",
-  "requestPreparedAt": 1798676142175
+  "requestPreparedAt": 1798676142175,
+  "apiStartedAt": 1798676143278,
+  "actualModel": "gpt-6.1-sol",
+  "responseStatus": "completed",
+  "usage": {
+    "input_tokens": 1566,
+    "output_tokens": 178,
+    "total_tokens": 1744,
+    "cached_tokens": 0,
+    "reasoning_tokens": 87
+  },
+  "referenceCostUsd": 0.004912,
+  "result": {
+    "startsResetWatch": false,
+    "allowanceScope": "not_applicable",
+    "category": "attention",
+    "rationale": "Codexの追加リセットを期待する投稿に、本人が「今日はない」と否定。当日の実施期待を修正する重要なフォローだが、新たなリセット予告ではない。",
+    "confidence": 0.97,
+    "uncertainty": ""
+  },
+  "apiRequests": 1,
+  "apiCompletedAt": 1798676148783,
+  "elapsedMs": 6651,
+  "decidedAt": 1798676148783,
+  "detectedToDecisionMs": 14783
 }
