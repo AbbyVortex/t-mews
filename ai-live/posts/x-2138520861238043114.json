@@ -1,9 +1,9 @@
 {
   "version": 1,
   "id": "x:2138520861238043114",
-  "status": "claimed",
+  "status": "decided",
   "createdAt": 1798698327,
-  "updatedAt": 1798698327,
+  "updatedAt": 1798698339,
   "model": "gpt-6.1-sol",
   "reasoning": "medium",
   "promptVersion": "tibo-live-20261127",
@@ -117,5 +117,29 @@
     "parentStatus": "fetched"
   },
   "inputHash": "38bdc2334d8cfa671501212fa2079329a0083c32287e63592f9e89c1a12fc863",
-  "requestPreparedAt": 1798698334781
+  "requestPreparedAt": 1798698334781,
+  "apiStartedAt": 1798698335898,
+  "actualModel": "gpt-6.1-sol",
+  "responseStatus": "completed",
+  "usage": {
+    "input_tokens": 1796,
+    "output_tokens": 84,
+    "total_tokens": 1880,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0
+  },
+  "referenceCostUsd": 0.004432,
+  "result": {
+    "startsResetWatch": false,
+    "allowanceScope": "not_applicable",
+    "category": "unrelated",
+    "rationale": "プラグインの承認を早めたいという依頼への挨拶。リセットや利用枠・有料プラン変更に関する情報はない。",
+    "confidence": 0.99,
+    "uncertainty": ""
+  },
+  "apiRequests": 1,
+  "apiCompletedAt": 1798698339068,
+  "elapsedMs": 5868,
+  "decidedAt": 1798698339068,
+  "detectedToDecisionMs": 12068
 }
