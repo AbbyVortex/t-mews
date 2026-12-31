@@ -1769,13 +1769,30 @@
         "notified": 0,
         "notification_status": "not_relevant",
         "detection_latency_seconds": 52
+      },
+      {
+        "id": "x:2138435659216089127",
+        "x_status_id": "2138435659216089127",
+        "canonical_url": "https://x.com/thsottiaux/status/2138435659216089127",
+        "fingerprint": "8b938cb44c4ce24a77591c6d026e71e32cda9fc04124b4fe863e73572c589d1b",
+        "published_at": 1798677766,
+        "detected_at": 1798677930,
+        "text": "@itssotsot OpenAI",
+        "source": "fxtwitter",
+        "kind": "reply",
+        "classification": "IRRELEVANT",
+        "reason": "no usage reset or material allowance signal",
+        "baseline": 0,
+        "notified": 0,
+        "notification_status": "not_relevant",
+        "detection_latency_seconds": 164
       }
     ],
     "source_health": [
       {
         "source": "fxtwitter",
         "state": "online",
-        "last_success_at": 1798677331,
+        "last_success_at": 1798677930,
         "last_failure_at": 1798673128,
         "offline_since": null,
         "failure_episodes": 1649,
@@ -1793,7 +1810,7 @@
       },
       {
         "key": "aiLiveQueue",
-        "value": "[]"
+        "value": "[{\"id\":\"x:2138435659216089127\",\"queuedAt\":1798677930,\"radar\":true}]"
       },
       {
         "key": "baselineAt",
@@ -1809,7 +1826,7 @@
       },
       {
         "key": "lastSuccess",
-        "value": "1798677331"
+        "value": "1798677930"
       },
       {
         "key": "radarPublishedId",
@@ -2444,6 +2461,12 @@
         "event_type": "post_analysis",
         "created_at": 1798677331,
         "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"@threejs Three.js 🤜 🤛 Codex\"}}"
+      },
+      {
+        "id": "analysis:x:2138435659216089127",
+        "event_type": "post_analysis",
+        "created_at": 1798677930,
+        "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"@itssotsot OpenAI\"}}"
       },
       {
         "id": "notification:post:x:2134161957360218387",
@@ -3493,8 +3516,8 @@
   },
   "publicStatus": {
     "version": 1,
-    "lastRssSuccessAt": 1798677331,
-    "lastRssAttemptAt": 1798677331,
+    "lastRssSuccessAt": 1798677930,
+    "lastRssAttemptAt": 1798677930,
     "sourceState": "online",
     "error": null
   }
