@@ -1,9 +1,9 @@
 {
   "version": 1,
   "id": "x:2138509638547222619",
-  "status": "decided",
+  "status": "complete",
   "createdAt": 1798696528,
-  "updatedAt": 1798696539,
+  "updatedAt": 1798696543,
   "model": "gpt-6.1-sol",
   "reasoning": "medium",
   "promptVersion": "tibo-live-20261127",
@@ -141,5 +141,26 @@
   "apiCompletedAt": 1798696539124,
   "elapsedMs": 6330,
   "decidedAt": 1798696539124,
-  "detectedToDecisionMs": 11124
+  "detectedToDecisionMs": 11124,
+  "delivery": {
+    "kind": "normal",
+    "mismatch": true,
+    "priority": 1,
+    "title": "💣 実施予告・配布 [判定不一致]",
+    "message": "🛠機械: 🍄 CANDIDATE\n🤖AI: 💣実施予告・配布 (announcement)\n理由: Tibo本人が「明日＝Reset」と明言。過去の「明日」とは投稿日が異なり、新たな翌日のリセット予告に当たる。\n不確実性: 具体的な実施時刻や対象範囲は明示されていない。\n\n投稿時刻: 2026/12/31 14:36:44 JST\n検知遅延: 18分44秒\n\n本人: @Cowsep Tomorrow = Reset\nhttps://x.com/thsottiaux/status/2138509638547222619",
+    "id": "post:x:2138509638547222619",
+    "receipts": [
+      {
+        "id": "post:x:2138509638547222619",
+        "post_id": "x:2138509638547222619",
+        "kind": "alert",
+        "created_at": 1798696540,
+        "status": "sent",
+        "sent_at": 1798696541
+      }
+    ],
+    "detectedToFirstSendMs": 13000,
+    "detectedToLastSendMs": 13000,
+    "publishedToFirstSendMs": 1137000
+  }
 }
