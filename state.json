@@ -1851,7 +1851,7 @@
       },
       {
         "key": "radarWatch",
-        "value": "{\"version\":1,\"id\":\"x:2138086935554113935\",\"kind\":\"announcement\",\"publishedAt\":1798594623000,\"observedAt\":1798595733000,\"dueAt\":null}"
+        "value": "{\"version\":1,\"id\":\"x:2138488687654748540\",\"kind\":\"announcement\",\"publishedAt\":1798690408000,\"observedAt\":1798690526000,\"dueAt\":null}"
       }
     ],
     "events": [
@@ -3406,6 +3406,14 @@
         "created_at": 1798676149,
         "status": "sent",
         "sent_at": 1798676151
+      },
+      {
+        "id": "post:x:2138488687654748540",
+        "post_id": "x:2138488687654748540",
+        "kind": "alert",
+        "created_at": 1798690537,
+        "status": "sending",
+        "sent_at": null
       },
       {
         "id": "recovered:1791101351",
