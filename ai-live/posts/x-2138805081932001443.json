@@ -1,9 +1,9 @@
 {
   "version": 1,
   "id": "x:2138805081932001443",
-  "status": "decided",
+  "status": "complete",
   "createdAt": 1798766730,
-  "updatedAt": 1798766739,
+  "updatedAt": 1798766743,
   "model": "gpt-6.1-sol",
   "reasoning": "medium",
   "promptVersion": "tibo-live-20261127",
@@ -135,5 +135,26 @@
   "apiCompletedAt": 1798766739462,
   "elapsedMs": 4558,
   "decidedAt": 1798766739462,
-  "detectedToDecisionMs": 9462
+  "detectedToDecisionMs": 9462,
+  "delivery": {
+    "kind": "normal",
+    "mismatch": true,
+    "priority": 1,
+    "title": "💣 実施予告・配布 [判定不一致]",
+    "message": "🛠機械: 🍄 CANDIDATE\n🤖AI: 💣実施予告・配布 (announcement)\n理由: 新年に合わせた全使用量リセットを本人が明確に告知。先の「Tomorrow = Reset」という予告から、実施を伝える新たな段階の発信。\n\n投稿時刻: 2027/01/01 10:10:43 JST\n検知遅延: 14分47秒\n\n本人: Enjoy a full usage reset to start the year in style.\n本文: Happy new year to everyone in Europe and Asia. And soon to the rest of the world. Here is to an amazing 2027 ahead of us. Enjoy a full usage reset to start the year in style.\nhttps://x.com/thsottiaux/status/2138805081932001443",
+    "id": "post:x:2138805081932001443",
+    "receipts": [
+      {
+        "id": "post:x:2138805081932001443",
+        "post_id": "x:2138805081932001443",
+        "kind": "alert",
+        "created_at": 1798766740,
+        "status": "sent",
+        "sent_at": 1798766742
+      }
+    ],
+    "detectedToFirstSendMs": 12000,
+    "detectedToLastSendMs": 12000,
+    "publishedToFirstSendMs": 899000
+  }
 }
