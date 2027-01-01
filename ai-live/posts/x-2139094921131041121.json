@@ -1,9 +1,9 @@
 {
   "version": 1,
   "id": "x:2139094921131041121",
-  "status": "claimed",
+  "status": "decided",
   "createdAt": 1798835129,
-  "updatedAt": 1798835129,
+  "updatedAt": 1798835141,
   "model": "gpt-6.1-sol",
   "reasoning": "medium",
   "promptVersion": "tibo-live-20261127",
@@ -117,5 +117,29 @@
     "parentStatus": "fetched"
   },
   "inputHash": "c6fb106c1bfbf7f29faf3ac1d3e42c42bc5194409fa9948da920a4b031559016",
-  "requestPreparedAt": 1798835135560
+  "requestPreparedAt": 1798835135560,
+  "apiStartedAt": 1798835137849,
+  "actualModel": "gpt-6.1-sol",
+  "responseStatus": "completed",
+  "usage": {
+    "input_tokens": 1833,
+    "output_tokens": 91,
+    "total_tokens": 1924,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0
+  },
+  "referenceCostUsd": 0.004576,
+  "result": {
+    "startsResetWatch": false,
+    "allowanceScope": "not_applicable",
+    "category": "chatter",
+    "rationale": "「リセット担当は私」という冗談交じりの役割説明。新たなリセットの予告・付与や、利用枠・プラン条件の変更は示していません。",
+    "confidence": 0.98,
+    "uncertainty": ""
+  },
+  "apiRequests": 1,
+  "apiCompletedAt": 1798835141216,
+  "elapsedMs": 6471,
+  "decidedAt": 1798835141216,
+  "detectedToDecisionMs": 12216
 }
