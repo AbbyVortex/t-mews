@@ -1,9 +1,9 @@
 {
   "version": 1,
   "id": "x:2138919977566765506",
-  "status": "claimed",
+  "status": "decided",
   "createdAt": 1798794330,
-  "updatedAt": 1798794330,
+  "updatedAt": 1798794341,
   "model": "gpt-6.1-sol",
   "reasoning": "medium",
   "promptVersion": "tibo-live-20261127",
@@ -117,5 +117,29 @@
     "parentStatus": "fetched"
   },
   "inputHash": "014d8fabc4ede1b4b792109224e673bd46d0176b86bba3d9cef709242f30986c",
-  "requestPreparedAt": 1798794337209
+  "requestPreparedAt": 1798794337209,
+  "apiStartedAt": 1798794338229,
+  "actualModel": "gpt-6.1-sol",
+  "responseStatus": "completed",
+  "usage": {
+    "input_tokens": 1781,
+    "output_tokens": 94,
+    "total_tokens": 1875,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0
+  },
+  "referenceCostUsd": 0.004502,
+  "result": {
+    "startsResetWatch": false,
+    "allowanceScope": "not_applicable",
+    "category": "unrelated",
+    "rationale": "競争力のあるフロンティア研究所についての投稿に、Theoが研究所を始めたのかと返信しているだけで、リセットや利用枠・有料プランの情報はありません。",
+    "confidence": 0.99,
+    "uncertainty": ""
+  },
+  "apiRequests": 1,
+  "apiCompletedAt": 1798794341486,
+  "elapsedMs": 5692,
+  "decidedAt": 1798794341486,
+  "detectedToDecisionMs": 11486
 }
