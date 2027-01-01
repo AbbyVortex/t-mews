@@ -1,0 +1,66 @@
+{
+  "version": 1,
+  "id": "x:2139094543618515440",
+  "status": "claimed",
+  "createdAt": 1798835129,
+  "updatedAt": 1798835129,
+  "model": "gpt-6.1-sol",
+  "reasoning": "medium",
+  "promptVersion": "tibo-live-20261127",
+  "machine": {
+    "classification": "IRRELEVANT",
+    "notify": false,
+    "reason": "no usage reset or material allowance signal",
+    "allowanceScope": "unknown",
+    "evidence": "It’s 2027 and no new model has dropped yet."
+  },
+  "candidate": {
+    "id": "x:2139094543618515440",
+    "url": "https://x.com/thsottiaux/status/2139094543618515440",
+    "text": "It’s 2027 and no new model has dropped yet. Wonder what the year ahead will look like. Full of opportunities.",
+    "related": [],
+    "publishedAt": 1798834856,
+    "kind": "post",
+    "discoveredAt": 1798835129,
+    "recentContext": [
+      {
+        "id": "x:2138418160546218012",
+        "url": "https://x.com/thsottiaux/status/2138418160546218012",
+        "text": "A couple things!\n\n- Luna is by itself very cheap (80 times less on a per token basis).\n\n- You are showing the messages part of the dashboard, not the usage part. I doubt that this is translating into much usage, it should be ~ 0.1% of total weekly usage.\n\n- The increase is due to Luna being used for progress labels, which are update summaries shown while the main thread is going and we made some changes to it recently where it is more frequent for long tasks.\n\nAnd I think that should all in all answer your concerns.",
+        "publishedAt": 1798673594,
+        "author": "thsottiaux",
+        "source": "saved-history"
+      },
+      {
+        "id": "x:2138488687654748540",
+        "url": "https://x.com/thsottiaux/status/2138488687654748540",
+        "text": "I want to say that we’re sorry.\n\nThe amount of stuff we shipped in December is something we should have been way more transparent about. Shipping GPT-6.3 Astra, native audio and video understanding, Persistent mode in Codex, Skydive, GPT-Live-1.2 and GPT-Ada all within a couple of weeks was excessive. Whatever our reasons were.\n\nWe gave you 3X the usage on Astra. I then noticed that number was going down as you used it and intervened on several occasions.\n\nYou shouldn’t have to turn on notifications on X to understand whether you’re going to bed tonight. I don’t think that’s right and you deserve a better developer experience.\n\nMany of you have asked how this happened. Humans here decide whe",
+        "publishedAt": 1798690408,
+        "author": "thsottiaux",
+        "source": "saved-history"
+      },
+      {
+        "id": "x:2138509638547222619",
+        "url": "https://x.com/thsottiaux/status/2138509638547222619",
+        "text": "@Cowsep Tomorrow = Reset",
+        "publishedAt": 1798695404,
+        "author": "thsottiaux",
+        "source": "saved-history"
+      },
+      {
+        "id": "x:2138805081932001443",
+        "url": "https://x.com/thsottiaux/status/2138805081932001443",
+        "text": "Happy new year to everyone in Europe and Asia. And soon to the rest of the world. Here is to an amazing 2027 ahead of us. Enjoy a full usage reset to start the year in style.",
+        "publishedAt": 1798765843,
+        "author": "thsottiaux",
+        "source": "saved-history"
+      }
+    ],
+    "rule": {
+      "classification": "IRRELEVANT",
+      "notify": false,
+      "display": null
+    }
+  },
+  "queuedAt": 1798835129
+}
