@@ -1922,13 +1922,64 @@
         "notified": 0,
         "notification_status": "not_relevant",
         "detection_latency_seconds": 1094
+      },
+      {
+        "id": "x:2139094543618515440",
+        "x_status_id": "2139094543618515440",
+        "canonical_url": "https://x.com/thsottiaux/status/2139094543618515440",
+        "fingerprint": "18ce93801ccd98cf8df6e085a93f545936da9647ca13b979c2de7c00dcaba47d",
+        "published_at": 1798834856,
+        "detected_at": 1798835129,
+        "text": "It’s 2027 and no new model has dropped yet. Wonder what the year ahead will look like. Full of opportunities.",
+        "source": "fxtwitter",
+        "kind": "post",
+        "classification": "IRRELEVANT",
+        "reason": "no usage reset or material allowance signal",
+        "baseline": 0,
+        "notified": 0,
+        "notification_status": "not_relevant",
+        "detection_latency_seconds": 273
+      },
+      {
+        "id": "x:2139094703127871618",
+        "x_status_id": "2139094703127871618",
+        "canonical_url": "https://x.com/thsottiaux/status/2139094703127871618",
+        "fingerprint": "622d8f00d2cc09e46769bad4acf8fb08316857b5acca7807551e47a2939322de",
+        "published_at": 1798834894,
+        "detected_at": 1798835129,
+        "text": "@gabriel1 Tell me more. What are you hoping for more specifically?",
+        "source": "fxtwitter",
+        "kind": "reply",
+        "classification": "IRRELEVANT",
+        "reason": "no usage reset or material allowance signal",
+        "baseline": 0,
+        "notified": 0,
+        "notification_status": "not_relevant",
+        "detection_latency_seconds": 235
+      },
+      {
+        "id": "x:2139094921131041121",
+        "x_status_id": "2139094921131041121",
+        "canonical_url": "https://x.com/thsottiaux/status/2139094921131041121",
+        "fingerprint": "3b0474059e785197fa9706e4951ea79ecc19f2f2184356221f2be656f3bc50e3",
+        "published_at": 1798834946,
+        "detected_at": 1798835129,
+        "text": "@trq212 @Yuchenj_UW Sir, I’m in charge of resets",
+        "source": "fxtwitter",
+        "kind": "reply",
+        "classification": "CANDIDATE",
+        "reason": "author mentions reset; advisory does not confirm a reset or its timing",
+        "baseline": 0,
+        "notified": 0,
+        "notification_status": "pending",
+        "detection_latency_seconds": 183
       }
     ],
     "source_health": [
       {
         "source": "fxtwitter",
         "state": "online",
-        "last_success_at": 1798834531,
+        "last_success_at": 1798835129,
         "last_failure_at": 1798833928,
         "offline_since": null,
         "failure_episodes": 1722,
@@ -1946,7 +1997,7 @@
       },
       {
         "key": "aiLiveQueue",
-        "value": "[]"
+        "value": "[{\"id\":\"x:2139094921131041121\",\"queuedAt\":1798835129,\"radar\":true},{\"id\":\"x:2139094703127871618\",\"queuedAt\":1798835129,\"radar\":true},{\"id\":\"x:2139094543618515440\",\"queuedAt\":1798835129,\"radar\":true}]"
       },
       {
         "key": "baselineAt",
@@ -1962,7 +2013,7 @@
       },
       {
         "key": "lastSuccess",
-        "value": "1798834531"
+        "value": "1798835129"
       },
       {
         "key": "radarPublishedId",
@@ -2651,6 +2702,24 @@
         "event_type": "post_analysis",
         "created_at": 1798794330,
         "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"@davis7 Theo started a lab?\"}}"
+      },
+      {
+        "id": "analysis:x:2139094543618515440",
+        "event_type": "post_analysis",
+        "created_at": 1798835129,
+        "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"It’s 2027 and no new model has dropped yet.\"}}"
+      },
+      {
+        "id": "analysis:x:2139094703127871618",
+        "event_type": "post_analysis",
+        "created_at": 1798835129,
+        "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"@gabriel1 Tell me more.\"}}"
+      },
+      {
+        "id": "analysis:x:2139094921131041121",
+        "event_type": "post_analysis",
+        "created_at": 1798835129,
+        "details": "{\"verdict\":{\"classification\":\"CANDIDATE\",\"notify\":true,\"reason\":\"author mentions reset; advisory does not confirm a reset or its timing\",\"display\":\"advisory\",\"evidence\":\"@trq212 @Yuchenj_UW Sir, I’m in charge of resets\"}}"
       },
       {
         "id": "notification:post:x:2134161957360218387",
@@ -3756,8 +3825,8 @@
   },
   "publicStatus": {
     "version": 1,
-    "lastRssSuccessAt": 1798834531,
-    "lastRssAttemptAt": 1798834531,
+    "lastRssSuccessAt": 1798835129,
+    "lastRssAttemptAt": 1798835129,
     "sourceState": "online",
     "error": null
   }
