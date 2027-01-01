@@ -1854,17 +1854,34 @@
         "notified": 1,
         "notification_status": "sent",
         "detection_latency_seconds": 887
+      },
+      {
+        "id": "x:2138859167104557308",
+        "x_status_id": "2138859167104557308",
+        "canonical_url": "https://x.com/thsottiaux/status/2138859167104557308",
+        "fingerprint": "eac30aba99c848489583033559f59e93a8072a9d577fdf7111bfa9462496292f",
+        "published_at": 1798778738,
+        "detected_at": 1798779330,
+        "text": "@lpolovets It’s been a pretty expensive but fun week",
+        "source": "fxtwitter",
+        "kind": "reply",
+        "classification": "IRRELEVANT",
+        "reason": "no usage reset or material allowance signal",
+        "baseline": 0,
+        "notified": 0,
+        "notification_status": "not_relevant",
+        "detection_latency_seconds": 592
       }
     ],
     "source_health": [
       {
         "source": "fxtwitter",
-        "state": "offline",
-        "last_success_at": 1798778127,
+        "state": "online",
+        "last_success_at": 1798779330,
         "last_failure_at": 1798778727,
-        "offline_since": 1798778727,
+        "offline_since": null,
         "failure_episodes": 1695,
-        "error": "http_500"
+        "error": null
       }
     ],
     "state": [
@@ -1878,7 +1895,7 @@
       },
       {
         "key": "aiLiveQueue",
-        "value": "[]"
+        "value": "[{\"id\":\"x:2138859167104557308\",\"queuedAt\":1798779330,\"radar\":true}]"
       },
       {
         "key": "baselineAt",
@@ -1894,11 +1911,7 @@
       },
       {
         "key": "lastSuccess",
-        "value": "1798778127"
-      },
-      {
-        "key": "outage",
-        "value": "1798778727"
+        "value": "1798779330"
       },
       {
         "key": "radarPublishedId",
@@ -2563,6 +2576,12 @@
         "event_type": "post_analysis",
         "created_at": 1798766730,
         "details": "{\"related\":[{\"xStatusId\":\"2138759663550452084\",\"url\":\"https://x.com/thsottiaux/status/2138759663550452084\",\"author\":\"thsottiaux\",\"relation\":\"quote\",\"text\":\"5pm PST\",\"provenance\":\"feed\",\"publishedAt\":1798755014}],\"verdict\":{\"classification\":\"CANDIDATE\",\"notify\":true,\"reason\":\"author mentions reset; advisory does not confirm a reset or its timing\",\"display\":\"advisory\",\"evidence\":\"Enjoy a full usage reset to start the year in style.\"}}"
+      },
+      {
+        "id": "analysis:x:2138859167104557308",
+        "event_type": "post_analysis",
+        "created_at": 1798779330,
+        "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"@lpolovets It’s been a pretty expensive but fun week\"}}"
       },
       {
         "id": "notification:post:x:2134161957360218387",
@@ -3668,9 +3687,9 @@
   },
   "publicStatus": {
     "version": 1,
-    "lastRssSuccessAt": 1798778127,
-    "lastRssAttemptAt": 1798778727,
-    "sourceState": "offline",
-    "error": "http_500"
+    "lastRssSuccessAt": 1798779330,
+    "lastRssAttemptAt": 1798779330,
+    "sourceState": "online",
+    "error": null
   }
 }
