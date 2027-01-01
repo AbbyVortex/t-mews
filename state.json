@@ -1990,17 +1990,34 @@
         "notified": 0,
         "notification_status": "not_relevant",
         "detection_latency_seconds": 472
+      },
+      {
+        "id": "x:2139132536202920400",
+        "x_status_id": "2139132536202920400",
+        "canonical_url": "https://x.com/thsottiaux/status/2139132536202920400",
+        "fingerprint": "b30fd0fcb8082b11d09225814ea543e4b48559be6fde0cc18d86bfb8e3880ee3",
+        "published_at": 1798843914,
+        "detected_at": 1798844133,
+        "text": "@nishffx We’re having a look. Also see DM",
+        "source": "fxtwitter",
+        "kind": "reply",
+        "classification": "IRRELEVANT",
+        "reason": "no usage reset or material allowance signal",
+        "baseline": 0,
+        "notified": 0,
+        "notification_status": "not_relevant",
+        "detection_latency_seconds": 219
       }
     ],
     "source_health": [
       {
         "source": "fxtwitter",
-        "state": "offline",
-        "last_success_at": 1798842927,
+        "state": "online",
+        "last_success_at": 1798844133,
         "last_failure_at": 1798843527,
-        "offline_since": 1798843527,
+        "offline_since": null,
         "failure_episodes": 1727,
-        "error": "http_500"
+        "error": null
       }
     ],
     "state": [
@@ -2014,7 +2031,7 @@
       },
       {
         "key": "aiLiveQueue",
-        "value": "[]"
+        "value": "[{\"id\":\"x:2139132536202920400\",\"queuedAt\":1798844133,\"radar\":true}]"
       },
       {
         "key": "baselineAt",
@@ -2030,11 +2047,7 @@
       },
       {
         "key": "lastSuccess",
-        "value": "1798842927"
-      },
-      {
-        "key": "outage",
-        "value": "1798843527"
+        "value": "1798844133"
       },
       {
         "key": "radarPublishedId",
@@ -2747,6 +2760,12 @@
         "event_type": "post_analysis",
         "created_at": 1798842927,
         "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"@JamesPoetzscher I suspect that you suspect without knowing much\"}}"
+      },
+      {
+        "id": "analysis:x:2139132536202920400",
+        "event_type": "post_analysis",
+        "created_at": 1798844133,
+        "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"@nishffx We’re having a look.\"}}"
       },
       {
         "id": "notification:post:x:2134161957360218387",
@@ -3866,9 +3885,9 @@
   },
   "publicStatus": {
     "version": 1,
-    "lastRssSuccessAt": 1798842927,
-    "lastRssAttemptAt": 1798843527,
-    "sourceState": "offline",
-    "error": "http_500"
+    "lastRssSuccessAt": 1798844133,
+    "lastRssAttemptAt": 1798844133,
+    "sourceState": "online",
+    "error": null
   }
 }
