@@ -1,9 +1,9 @@
 {
   "version": 1,
   "id": "x:2138880616880095266",
-  "status": "claimed",
+  "status": "decided",
   "createdAt": 1798784734,
-  "updatedAt": 1798784734,
+  "updatedAt": 1798784749,
   "model": "gpt-6.1-sol",
   "reasoning": "medium",
   "promptVersion": "tibo-live-20261127",
@@ -117,5 +117,29 @@
     "parentStatus": "fetched"
   },
   "inputHash": "4063247824146b60392bb22be78021657deb0f23b686f03bd9133485a895e00b",
-  "requestPreparedAt": 1798784743562
+  "requestPreparedAt": 1798784743562,
+  "apiStartedAt": 1798784745667,
+  "actualModel": "gpt-6.1-sol",
+  "responseStatus": "completed",
+  "usage": {
+    "input_tokens": 1821,
+    "output_tokens": 139,
+    "total_tokens": 1960,
+    "cached_tokens": 0,
+    "reasoning_tokens": 38
+  },
+  "referenceCostUsd": 0.005032,
+  "result": {
+    "startsResetWatch": false,
+    "allowanceScope": "excluded",
+    "category": "chatter",
+    "rationale": "月額200ドルプランの週間枠消費への不満に、6.3の利用を勧めた返信。新たな利用枠変更やリセットの告知はなく、話題の対象も200ドルプランのみ。",
+    "confidence": 0.97,
+    "uncertainty": ""
+  },
+  "apiRequests": 1,
+  "apiCompletedAt": 1798784749569,
+  "elapsedMs": 7148,
+  "decidedAt": 1798784749569,
+  "detectedToDecisionMs": 15569
 }
