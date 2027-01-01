@@ -1,9 +1,9 @@
 {
   "version": 1,
   "id": "x:2139094921131041121",
-  "status": "decided",
+  "status": "complete",
   "createdAt": 1798835129,
-  "updatedAt": 1798835141,
+  "updatedAt": 1798835146,
   "model": "gpt-6.1-sol",
   "reasoning": "medium",
   "promptVersion": "tibo-live-20261127",
@@ -141,5 +141,26 @@
   "apiCompletedAt": 1798835141216,
   "elapsedMs": 6471,
   "decidedAt": 1798835141216,
-  "detectedToDecisionMs": 12216
+  "detectedToDecisionMs": 12216,
+  "delivery": {
+    "kind": "diagnostic",
+    "mismatch": true,
+    "priority": -1,
+    "title": "🔎 判定不一致",
+    "message": "🛠機械: 🍄 CANDIDATE\n🤖AI: 雑談・通知価値なし (chatter)\n理由: 「リセット担当は私」という冗談交じりの役割説明。新たなリセットの予告・付与や、利用枠・プラン条件の変更は示していません。\n\n投稿時刻: 2027/01/02 5:22:26 JST\n検知遅延: 3分3秒\n\n本人: @trq212 @Yuchenj_UW Sir, I’m in charge of resets\nhttps://x.com/thsottiaux/status/2139094921131041121",
+    "id": "post:x:2139094921131041121",
+    "receipts": [
+      {
+        "id": "post:x:2139094921131041121",
+        "post_id": "x:2139094921131041121",
+        "kind": "ai-diagnostic",
+        "created_at": 1798835142,
+        "status": "sent",
+        "sent_at": 1798835144
+      }
+    ],
+    "detectedToFirstSendMs": 15000,
+    "detectedToLastSendMs": 15000,
+    "publishedToFirstSendMs": 198000
+  }
 }
