@@ -1,9 +1,9 @@
 {
   "version": 1,
   "id": "x:2138859167104557308",
-  "status": "claimed",
+  "status": "decided",
   "createdAt": 1798779330,
-  "updatedAt": 1798779330,
+  "updatedAt": 1798779338,
   "model": "gpt-6.1-sol",
   "reasoning": "medium",
   "promptVersion": "tibo-live-20261127",
@@ -117,5 +117,29 @@
     "parentStatus": "fetched"
   },
   "inputHash": "971857e972477a3dfb059f0ce63837520d7dbe0261a899dc0576d5a07d95bcfe",
-  "requestPreparedAt": 1798779334527
+  "requestPreparedAt": 1798779334527,
+  "apiStartedAt": 1798779335510,
+  "actualModel": "gpt-6.1-sol",
+  "responseStatus": "completed",
+  "usage": {
+    "input_tokens": 1849,
+    "output_tokens": 89,
+    "total_tokens": 1938,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0
+  },
+  "referenceCostUsd": 0.004588,
+  "result": {
+    "startsResetWatch": false,
+    "allowanceScope": "not_applicable",
+    "category": "chatter",
+    "rationale": "リセットの費用に関する質問への感想で、既存の配布を振り返る内容。新たなリセットや付与、利用枠変更の情報はありません。",
+    "confidence": 0.99,
+    "uncertainty": ""
+  },
+  "apiRequests": 1,
+  "apiCompletedAt": 1798779338690,
+  "elapsedMs": 4280,
+  "decidedAt": 1798779338690,
+  "detectedToDecisionMs": 8690
 }
