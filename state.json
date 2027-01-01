@@ -1837,17 +1837,34 @@
         "notified": 1,
         "notification_status": "sent",
         "detection_latency_seconds": 916
+      },
+      {
+        "id": "x:2138805081932001443",
+        "x_status_id": "2138805081932001443",
+        "canonical_url": "https://x.com/thsottiaux/status/2138805081932001443",
+        "fingerprint": "32bc9905ed15092a13de031fe48b086098d58b22eee879dc9ea282352ec0d466",
+        "published_at": 1798765843,
+        "detected_at": 1798766730,
+        "text": "Happy new year to everyone in Europe and Asia. And soon to the rest of the world. Here is to an amazing 2027 ahead of us. Enjoy a full usage reset to start the year in style.",
+        "source": "fxtwitter",
+        "kind": "post",
+        "classification": "CANDIDATE",
+        "reason": "author mentions reset; advisory does not confirm a reset or its timing",
+        "baseline": 0,
+        "notified": 0,
+        "notification_status": "pending",
+        "detection_latency_seconds": 887
       }
     ],
     "source_health": [
       {
         "source": "fxtwitter",
-        "state": "offline",
-        "last_success_at": 1798761929,
+        "state": "online",
+        "last_success_at": 1798766730,
         "last_failure_at": 1798766133,
-        "offline_since": 1798762528,
+        "offline_since": null,
         "failure_episodes": 1690,
-        "error": "http_500"
+        "error": null
       }
     ],
     "state": [
@@ -1861,7 +1878,7 @@
       },
       {
         "key": "aiLiveQueue",
-        "value": "[]"
+        "value": "[{\"id\":\"x:2138805081932001443\",\"queuedAt\":1798766730,\"radar\":true}]"
       },
       {
         "key": "baselineAt",
@@ -1877,11 +1894,7 @@
       },
       {
         "key": "lastSuccess",
-        "value": "1798761929"
-      },
-      {
-        "key": "outage",
-        "value": "1798762528"
+        "value": "1798766730"
       },
       {
         "key": "radarPublishedId",
@@ -2540,6 +2553,12 @@
         "event_type": "post_analysis",
         "created_at": 1798755930,
         "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"5pm PST\"}}"
+      },
+      {
+        "id": "analysis:x:2138805081932001443",
+        "event_type": "post_analysis",
+        "created_at": 1798766730,
+        "details": "{\"related\":[{\"xStatusId\":\"2138759663550452084\",\"url\":\"https://x.com/thsottiaux/status/2138759663550452084\",\"author\":\"thsottiaux\",\"relation\":\"quote\",\"text\":\"5pm PST\",\"provenance\":\"feed\",\"publishedAt\":1798755014}],\"verdict\":{\"classification\":\"CANDIDATE\",\"notify\":true,\"reason\":\"author mentions reset; advisory does not confirm a reset or its timing\",\"display\":\"advisory\",\"evidence\":\"Enjoy a full usage reset to start the year in style.\"}}"
       },
       {
         "id": "notification:post:x:2134161957360218387",
@@ -3631,9 +3650,9 @@
   },
   "publicStatus": {
     "version": 1,
-    "lastRssSuccessAt": 1798761929,
-    "lastRssAttemptAt": 1798766133,
-    "sourceState": "offline",
-    "error": "http_500"
+    "lastRssSuccessAt": 1798766730,
+    "lastRssAttemptAt": 1798766730,
+    "sourceState": "online",
+    "error": null
   }
 }
