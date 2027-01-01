@@ -1888,17 +1888,68 @@
         "notified": 0,
         "notification_status": "not_relevant",
         "detection_latency_seconds": 483
+      },
+      {
+        "id": "x:2138880492208574536",
+        "x_status_id": "2138880492208574536",
+        "canonical_url": "https://x.com/thsottiaux/status/2138880492208574536",
+        "fingerprint": "9d260993774a24d08603b37e354d7e8db7d023086a813879611b7ee566ea0f80",
+        "published_at": 1798783822,
+        "detected_at": 1798784734,
+        "text": "@stephendayai Update on deletion, we've gone through the setup and have started batch deletion. This will take an estimate of 5 days to complete at current pace and we're looking at ways to speed it up.",
+        "source": "fxtwitter",
+        "kind": "reply",
+        "classification": "IRRELEVANT",
+        "reason": "no usage reset or material allowance signal",
+        "baseline": 0,
+        "notified": 0,
+        "notification_status": "not_relevant",
+        "detection_latency_seconds": 912
+      },
+      {
+        "id": "x:2138880616880095266",
+        "x_status_id": "2138880616880095266",
+        "canonical_url": "https://x.com/thsottiaux/status/2138880616880095266",
+        "fingerprint": "eec4df3250db4872a24ca5673a70f7fd56ab30d7bf563918ef3c5351c9d58198",
+        "published_at": 1798783852,
+        "detected_at": 1798784734,
+        "text": "@LH You're supposed to use 6.3",
+        "source": "fxtwitter",
+        "kind": "reply",
+        "classification": "IRRELEVANT",
+        "reason": "no usage reset or material allowance signal",
+        "baseline": 0,
+        "notified": 0,
+        "notification_status": "not_relevant",
+        "detection_latency_seconds": 882
+      },
+      {
+        "id": "x:2138881242385063951",
+        "x_status_id": "2138881242385063951",
+        "canonical_url": "https://x.com/thsottiaux/status/2138881242385063951",
+        "fingerprint": "ed7d31cb7e1c17f1fc95d3d5433ae127fa77110dcfbc26ee62eabcdb7cb09629",
+        "published_at": 1798784001,
+        "detected_at": 1798784734,
+        "text": "@KritiDiaries Hello, feedback please.",
+        "source": "fxtwitter",
+        "kind": "reply",
+        "classification": "IRRELEVANT",
+        "reason": "no usage reset or material allowance signal",
+        "baseline": 0,
+        "notified": 0,
+        "notification_status": "not_relevant",
+        "detection_latency_seconds": 733
       }
     ],
     "source_health": [
       {
         "source": "fxtwitter",
-        "state": "offline",
-        "last_success_at": 1798782929,
+        "state": "online",
+        "last_success_at": 1798784734,
         "last_failure_at": 1798784131,
-        "offline_since": 1798783531,
+        "offline_since": null,
         "failure_episodes": 1698,
-        "error": "http_500"
+        "error": null
       }
     ],
     "state": [
@@ -1912,7 +1963,7 @@
       },
       {
         "key": "aiLiveQueue",
-        "value": "[]"
+        "value": "[{\"id\":\"x:2138881242385063951\",\"queuedAt\":1798784734,\"radar\":true},{\"id\":\"x:2138880616880095266\",\"queuedAt\":1798784734,\"radar\":true},{\"id\":\"x:2138880492208574536\",\"queuedAt\":1798784734,\"radar\":true}]"
       },
       {
         "key": "baselineAt",
@@ -1928,11 +1979,7 @@
       },
       {
         "key": "lastSuccess",
-        "value": "1798782929"
-      },
-      {
-        "key": "outage",
-        "value": "1798783531"
+        "value": "1798784734"
       },
       {
         "key": "radarPublishedId",
@@ -2609,6 +2656,24 @@
         "event_type": "post_analysis",
         "created_at": 1798779931,
         "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"@mridultharejaa Keep the mystery alive\"}}"
+      },
+      {
+        "id": "analysis:x:2138880492208574536",
+        "event_type": "post_analysis",
+        "created_at": 1798784734,
+        "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"@stephendayai Update on deletion, we've gone through the setup and have started batch deletion.\"}}"
+      },
+      {
+        "id": "analysis:x:2138880616880095266",
+        "event_type": "post_analysis",
+        "created_at": 1798784734,
+        "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"@LH You're supposed to use 6.3\"}}"
+      },
+      {
+        "id": "analysis:x:2138881242385063951",
+        "event_type": "post_analysis",
+        "created_at": 1798784734,
+        "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"@KritiDiaries Hello, feedback please.\"}}"
       },
       {
         "id": "notification:post:x:2134161957360218387",
@@ -3714,9 +3779,9 @@
   },
   "publicStatus": {
     "version": 1,
-    "lastRssSuccessAt": 1798782929,
-    "lastRssAttemptAt": 1798784131,
-    "sourceState": "offline",
-    "error": "http_500"
+    "lastRssSuccessAt": 1798784734,
+    "lastRssAttemptAt": 1798784734,
+    "sourceState": "online",
+    "error": null
   }
 }
