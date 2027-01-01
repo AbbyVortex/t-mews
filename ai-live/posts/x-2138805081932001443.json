@@ -1,9 +1,9 @@
 {
   "version": 1,
   "id": "x:2138805081932001443",
-  "status": "claimed",
+  "status": "decided",
   "createdAt": 1798766730,
-  "updatedAt": 1798766730,
+  "updatedAt": 1798766739,
   "model": "gpt-6.1-sol",
   "reasoning": "medium",
   "promptVersion": "tibo-live-20261127",
@@ -111,5 +111,29 @@
     "parentStatus": "not_applicable;quote:x:2138759663550452084=present"
   },
   "inputHash": "ec12b6c9137e417325daa356db65ae86faed52cb7805c3d88c0ebc865e8b0662",
-  "requestPreparedAt": 1798766734905
+  "requestPreparedAt": 1798766734905,
+  "apiStartedAt": 1798766735957,
+  "actualModel": "gpt-6.1-sol",
+  "responseStatus": "completed",
+  "usage": {
+    "input_tokens": 1722,
+    "output_tokens": 88,
+    "total_tokens": 1810,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0
+  },
+  "referenceCostUsd": 0.004324,
+  "result": {
+    "startsResetWatch": true,
+    "allowanceScope": "not_applicable",
+    "category": "announcement",
+    "rationale": "新年に合わせた全使用量リセットを本人が明確に告知。先の「Tomorrow = Reset」という予告から、実施を伝える新たな段階の発信。",
+    "confidence": 0.99,
+    "uncertainty": ""
+  },
+  "apiRequests": 1,
+  "apiCompletedAt": 1798766739462,
+  "elapsedMs": 4558,
+  "decidedAt": 1798766739462,
+  "detectedToDecisionMs": 9462
 }
