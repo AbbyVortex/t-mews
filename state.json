@@ -1871,13 +1871,30 @@
         "notified": 0,
         "notification_status": "not_relevant",
         "detection_latency_seconds": 592
+      },
+      {
+        "id": "x:2138862147052646419",
+        "x_status_id": "2138862147052646419",
+        "canonical_url": "https://x.com/thsottiaux/status/2138862147052646419",
+        "fingerprint": "fbf4c0dfacdc50acaf66cc003c467775172da98aebacc401c8d2aeb8289001f5",
+        "published_at": 1798779448,
+        "detected_at": 1798779931,
+        "text": "@mridultharejaa Keep the mystery alive",
+        "source": "fxtwitter",
+        "kind": "reply",
+        "classification": "IRRELEVANT",
+        "reason": "no usage reset or material allowance signal",
+        "baseline": 0,
+        "notified": 0,
+        "notification_status": "not_relevant",
+        "detection_latency_seconds": 483
       }
     ],
     "source_health": [
       {
         "source": "fxtwitter",
         "state": "online",
-        "last_success_at": 1798779330,
+        "last_success_at": 1798779931,
         "last_failure_at": 1798778727,
         "offline_since": null,
         "failure_episodes": 1695,
@@ -1895,7 +1912,7 @@
       },
       {
         "key": "aiLiveQueue",
-        "value": "[]"
+        "value": "[{\"id\":\"x:2138862147052646419\",\"queuedAt\":1798779931,\"radar\":true}]"
       },
       {
         "key": "baselineAt",
@@ -1911,7 +1928,7 @@
       },
       {
         "key": "lastSuccess",
-        "value": "1798779330"
+        "value": "1798779931"
       },
       {
         "key": "radarPublishedId",
@@ -2582,6 +2599,12 @@
         "event_type": "post_analysis",
         "created_at": 1798779330,
         "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"@lpolovets It’s been a pretty expensive but fun week\"}}"
+      },
+      {
+        "id": "analysis:x:2138862147052646419",
+        "event_type": "post_analysis",
+        "created_at": 1798779931,
+        "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"@mridultharejaa Keep the mystery alive\"}}"
       },
       {
         "id": "notification:post:x:2134161957360218387",
@@ -3687,8 +3710,8 @@
   },
   "publicStatus": {
     "version": 1,
-    "lastRssSuccessAt": 1798779330,
-    "lastRssAttemptAt": 1798779330,
+    "lastRssSuccessAt": 1798779931,
+    "lastRssAttemptAt": 1798779931,
     "sourceState": "online",
     "error": null
   }
