@@ -3,40 +3,6 @@
   "tables": {
     "posts": [
       {
-        "id": "x:2133642033437065443",
-        "x_status_id": "2133642033437065443",
-        "canonical_url": "https://x.com/thsottiaux/status/2133642033437065443",
-        "fingerprint": "a82005ad3eb779e77f8801b14c9810fcff516197f3a8b851489990575e010cf9",
-        "published_at": 1797534876,
-        "detected_at": 1797534927,
-        "text": "Send this to your admin",
-        "source": "fxtwitter",
-        "kind": "post",
-        "classification": "IRRELEVANT",
-        "reason": "no usage reset or material allowance signal",
-        "baseline": 0,
-        "notified": 0,
-        "notification_status": "not_relevant",
-        "detection_latency_seconds": 51
-      },
-      {
-        "id": "x:2133735828254077216",
-        "x_status_id": "2133735828254077216",
-        "canonical_url": "https://x.com/thsottiaux/status/2133735828254077216",
-        "fingerprint": "7de007737328d89d877f4bbbc0950fe7c78117af2e95fab2a33200ecd44eab1d",
-        "published_at": 1797557239,
-        "detected_at": 1797557735,
-        "text": "So many tokens, such little time",
-        "source": "fxtwitter",
-        "kind": "post",
-        "classification": "IRRELEVANT",
-        "reason": "no usage reset or material allowance signal",
-        "baseline": 0,
-        "notified": 0,
-        "notification_status": "not_relevant",
-        "detection_latency_seconds": 496
-      },
-      {
         "id": "x:2134008577266188647",
         "x_status_id": "2134008577266188647",
         "canonical_url": "https://x.com/thsottiaux/status/2134008577266188647",
@@ -1939,17 +1905,34 @@
         "notified": 0,
         "notification_status": "not_relevant",
         "detection_latency_seconds": 733
+      },
+      {
+        "id": "x:2138919977566765506",
+        "x_status_id": "2138919977566765506",
+        "canonical_url": "https://x.com/thsottiaux/status/2138919977566765506",
+        "fingerprint": "08032ffe057a33614c8042b91c12799db2d7e6153da2d540df167e9b742f0d19",
+        "published_at": 1798793236,
+        "detected_at": 1798794330,
+        "text": "@davis7 Theo started a lab?",
+        "source": "fxtwitter",
+        "kind": "reply",
+        "classification": "IRRELEVANT",
+        "reason": "no usage reset or material allowance signal",
+        "baseline": 0,
+        "notified": 0,
+        "notification_status": "not_relevant",
+        "detection_latency_seconds": 1094
       }
     ],
     "source_health": [
       {
         "source": "fxtwitter",
-        "state": "offline",
-        "last_success_at": 1798791930,
+        "state": "online",
+        "last_success_at": 1798794330,
         "last_failure_at": 1798793732,
-        "offline_since": 1798792536,
+        "offline_since": null,
         "failure_episodes": 1704,
-        "error": "http_500"
+        "error": null
       }
     ],
     "state": [
@@ -1963,7 +1946,7 @@
       },
       {
         "key": "aiLiveQueue",
-        "value": "[]"
+        "value": "[{\"id\":\"x:2138919977566765506\",\"queuedAt\":1798794330,\"radar\":true}]"
       },
       {
         "key": "baselineAt",
@@ -1975,15 +1958,11 @@
       },
       {
         "key": "lastCleanup",
-        "value": "1798706127"
+        "value": "1798794330"
       },
       {
         "key": "lastSuccess",
-        "value": "1798791930"
-      },
-      {
-        "key": "outage",
-        "value": "1798792536"
+        "value": "1798794330"
       },
       {
         "key": "radarPublishedId",
@@ -1995,18 +1974,6 @@
       }
     ],
     "events": [
-      {
-        "id": "analysis:x:2133642033437065443",
-        "event_type": "post_analysis",
-        "created_at": 1797534927,
-        "details": "{\"related\":[{\"xStatusId\":\"2133637258947235851\",\"url\":\"https://x.com/DaniyalMohaa/status/2133637258947235851\",\"author\":\"DaniyalMohaa\",\"relation\":\"quote\",\"text\":\"We’re launching managed authorization for supported plugins in ChatGPT, dots, and Codex. Admins can now auto-connect their teams to 20+ plugins, including @SlackHQ, @NotionHQ, and @figma, with @OpenAI-issued identity, @okta Cross App Access, and soon for @Microsoft Entra Agent I…\",\"provenance\":\"feed\"}],\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"Send this to your admin\"}}"
-      },
-      {
-        "id": "analysis:x:2133735828254077216",
-        "event_type": "post_analysis",
-        "created_at": 1797557735,
-        "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"So many tokens, such little time\"}}"
-      },
       {
         "id": "analysis:x:2134008577266188647",
         "event_type": "post_analysis",
@@ -2678,6 +2645,12 @@
         "event_type": "post_analysis",
         "created_at": 1798784734,
         "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"@KritiDiaries Hello, feedback please.\"}}"
+      },
+      {
+        "id": "analysis:x:2138919977566765506",
+        "event_type": "post_analysis",
+        "created_at": 1798794330,
+        "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"@davis7 Theo started a lab?\"}}"
       },
       {
         "id": "notification:post:x:2134161957360218387",
@@ -3783,9 +3756,9 @@
   },
   "publicStatus": {
     "version": 1,
-    "lastRssSuccessAt": 1798791930,
-    "lastRssAttemptAt": 1798793732,
-    "sourceState": "offline",
-    "error": "http_500"
+    "lastRssSuccessAt": 1798794330,
+    "lastRssAttemptAt": 1798794330,
+    "sourceState": "online",
+    "error": null
   }
 }
