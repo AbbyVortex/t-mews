@@ -1,9 +1,9 @@
 {
   "version": 1,
   "id": "x:2139132536202920400",
-  "status": "claimed",
+  "status": "decided",
   "createdAt": 1798844133,
-  "updatedAt": 1798844133,
+  "updatedAt": 1798844143,
   "model": "gpt-6.1-sol",
   "reasoning": "medium",
   "promptVersion": "tibo-live-20261127",
@@ -117,5 +117,29 @@
     "parentStatus": "fetched"
   },
   "inputHash": "b936584685254b8ae0909dd8e36355a57f15ce824917f441fcb27fcabfb9c890",
-  "requestPreparedAt": 1798844139262
+  "requestPreparedAt": 1798844139262,
+  "apiStartedAt": 1798844140226,
+  "actualModel": "gpt-6.1-sol",
+  "responseStatus": "completed",
+  "usage": {
+    "input_tokens": 1896,
+    "output_tokens": 96,
+    "total_tokens": 1992,
+    "cached_tokens": 1082,
+    "reasoning_tokens": 0
+  },
+  "referenceCostUsd": 0.0026962,
+  "result": {
+    "startsResetWatch": false,
+    "allowanceScope": "not_applicable",
+    "category": "unrelated",
+    "rationale": "Windows版Codexのリモート操作時の切断・送信障害について、調査中でDMも確認するよう案内した返信。リセット付与や利用枠・プラン変更の情報ではない。",
+    "confidence": 0.99,
+    "uncertainty": ""
+  },
+  "apiRequests": 1,
+  "apiCompletedAt": 1798844143551,
+  "elapsedMs": 4369,
+  "decidedAt": 1798844143551,
+  "detectedToDecisionMs": 10551
 }
