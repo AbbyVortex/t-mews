@@ -1,9 +1,9 @@
 {
   "version": 1,
   "id": "x:2138862147052646419",
-  "status": "claimed",
+  "status": "decided",
   "createdAt": 1798779931,
-  "updatedAt": 1798779931,
+  "updatedAt": 1798779943,
   "model": "gpt-6.1-sol",
   "reasoning": "medium",
   "promptVersion": "tibo-live-20261127",
@@ -117,5 +117,29 @@
     "parentStatus": "fetched"
   },
   "inputHash": "02cf08e3919118b7434c1daf8ed2d07e609826daadbd1f7cee6b696ca00b3a31",
-  "requestPreparedAt": 1798779939078
+  "requestPreparedAt": 1798779939078,
+  "apiStartedAt": 1798779940007,
+  "actualModel": "gpt-6.1-sol",
+  "responseStatus": "completed",
+  "usage": {
+    "input_tokens": 1847,
+    "output_tokens": 90,
+    "total_tokens": 1937,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0
+  },
+  "referenceCostUsd": 0.004594,
+  "result": {
+    "startsResetWatch": false,
+    "allowanceScope": "not_applicable",
+    "category": "chatter",
+    "rationale": "日々のリセットに気づいた利用者の話への冗談めいた返答。既報のリセットを超える新たな付与・予告や重要な説明はない。",
+    "confidence": 0.97,
+    "uncertainty": ""
+  },
+  "apiRequests": 1,
+  "apiCompletedAt": 1798779943414,
+  "elapsedMs": 6420,
+  "decidedAt": 1798779943414,
+  "detectedToDecisionMs": 12414
 }
