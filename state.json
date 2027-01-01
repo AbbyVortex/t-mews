@@ -1929,10 +1929,10 @@
         "source": "fxtwitter",
         "state": "offline",
         "last_success_at": 1798830934,
-        "last_failure_at": 1798831535,
+        "last_failure_at": 1798832138,
         "offline_since": 1798831535,
         "failure_episodes": 1721,
-        "error": "http_500"
+        "error": "http_404"
       }
     ],
     "state": [
@@ -3761,8 +3761,8 @@
   "publicStatus": {
     "version": 1,
     "lastRssSuccessAt": 1798830934,
-    "lastRssAttemptAt": 1798831535,
+    "lastRssAttemptAt": 1798832138,
     "sourceState": "offline",
-    "error": "http_500"
+    "error": "http_404"
   }
 }
