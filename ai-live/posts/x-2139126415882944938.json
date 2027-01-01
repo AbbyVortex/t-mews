@@ -1,9 +1,9 @@
 {
   "version": 1,
   "id": "x:2139126415882944938",
-  "status": "claimed",
+  "status": "decided",
   "createdAt": 1798842927,
-  "updatedAt": 1798842927,
+  "updatedAt": 1798842937,
   "model": "gpt-6.1-sol",
   "reasoning": "medium",
   "promptVersion": "tibo-live-20261127",
@@ -117,5 +117,29 @@
     "parentStatus": "fetched"
   },
   "inputHash": "0dc5b2a0bc8b2aa2fd96dce8dcb6cb4d78e358daf2690bef9a9ef54b845dc50a",
-  "requestPreparedAt": 1798842933393
+  "requestPreparedAt": 1798842933393,
+  "apiStartedAt": 1798842934545,
+  "actualModel": "gpt-6.1-sol",
+  "responseStatus": "completed",
+  "usage": {
+    "input_tokens": 1936,
+    "output_tokens": 95,
+    "total_tokens": 2031,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0
+  },
+  "referenceCostUsd": 0.004822,
+  "result": {
+    "startsResetWatch": false,
+    "allowanceScope": "not_applicable",
+    "category": "unrelated",
+    "rationale": "取得済みの親投稿はモデル性能と学習計算量の推測で、Tiboの返信もその推測への反論です。利用枠・リセット・有料プラン変更の情報はありません。",
+    "confidence": 0.99,
+    "uncertainty": ""
+  },
+  "apiRequests": 1,
+  "apiCompletedAt": 1798842937924,
+  "elapsedMs": 4643,
+  "decidedAt": 1798842937924,
+  "detectedToDecisionMs": 10924
 }
