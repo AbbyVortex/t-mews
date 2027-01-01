@@ -1973,17 +1973,34 @@
         "notified": 1,
         "notification_status": "sent",
         "detection_latency_seconds": 183
+      },
+      {
+        "id": "x:2139126415882944938",
+        "x_status_id": "2139126415882944938",
+        "canonical_url": "https://x.com/thsottiaux/status/2139126415882944938",
+        "fingerprint": "7efca9f9aaaf19a6db333fab4e70d8fd9e75b0c5003c95292b0a36c7a264b8c0",
+        "published_at": 1798842455,
+        "detected_at": 1798842927,
+        "text": "@JamesPoetzscher I suspect that you suspect without knowing much",
+        "source": "fxtwitter",
+        "kind": "reply",
+        "classification": "IRRELEVANT",
+        "reason": "no usage reset or material allowance signal",
+        "baseline": 0,
+        "notified": 0,
+        "notification_status": "not_relevant",
+        "detection_latency_seconds": 472
       }
     ],
     "source_health": [
       {
         "source": "fxtwitter",
-        "state": "offline",
-        "last_success_at": 1798841130,
+        "state": "online",
+        "last_success_at": 1798842927,
         "last_failure_at": 1798842329,
-        "offline_since": 1798841729,
+        "offline_since": null,
         "failure_episodes": 1726,
-        "error": "http_404"
+        "error": null
       }
     ],
     "state": [
@@ -1997,7 +2014,7 @@
       },
       {
         "key": "aiLiveQueue",
-        "value": "[]"
+        "value": "[{\"id\":\"x:2139126415882944938\",\"queuedAt\":1798842927,\"radar\":true}]"
       },
       {
         "key": "baselineAt",
@@ -2013,11 +2030,7 @@
       },
       {
         "key": "lastSuccess",
-        "value": "1798841130"
-      },
-      {
-        "key": "outage",
-        "value": "1798841729"
+        "value": "1798842927"
       },
       {
         "key": "radarPublishedId",
@@ -2724,6 +2737,12 @@
         "event_type": "post_analysis",
         "created_at": 1798835129,
         "details": "{\"verdict\":{\"classification\":\"CANDIDATE\",\"notify\":true,\"reason\":\"author mentions reset; advisory does not confirm a reset or its timing\",\"display\":\"advisory\",\"evidence\":\"@trq212 @Yuchenj_UW Sir, I’m in charge of resets\"}}"
+      },
+      {
+        "id": "analysis:x:2139126415882944938",
+        "event_type": "post_analysis",
+        "created_at": 1798842927,
+        "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"@JamesPoetzscher I suspect that you suspect without knowing much\"}}"
       },
       {
         "id": "notification:post:x:2134161957360218387",
@@ -3843,9 +3862,9 @@
   },
   "publicStatus": {
     "version": 1,
-    "lastRssSuccessAt": 1798841130,
-    "lastRssAttemptAt": 1798842329,
-    "sourceState": "offline",
-    "error": "http_404"
+    "lastRssSuccessAt": 1798842927,
+    "lastRssAttemptAt": 1798842927,
+    "sourceState": "online",
+    "error": null
   }
 }
