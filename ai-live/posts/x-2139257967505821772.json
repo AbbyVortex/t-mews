@@ -62,5 +62,50 @@
       "display": null
     }
   },
-  "queuedAt": 1798874735
+  "queuedAt": 1798874735,
+  "input": {
+    "author": "thsottiaux",
+    "id": "x:2139257967505821772",
+    "url": "https://x.com/thsottiaux/status/2139257967505821772",
+    "publishedAt": 1798873819,
+    "text": "What would you like to see us fix or ship in January? Let's see how many we can make happen.",
+    "related": [],
+    "recentContext": [
+      {
+        "id": "x:2138418160546218012",
+        "url": "https://x.com/thsottiaux/status/2138418160546218012",
+        "text": "A couple things!\n\n- Luna is by itself very cheap (80 times less on a per token basis).\n\n- You are showing the messages part of the dashboard, not the usage part. I doubt that this is translating into much usage, it should be ~ 0.1% of total weekly usage.\n\n- The increase is due to Luna being used for progress labels, which are update summaries shown while the main thread is going and we made some changes to it recently where it is more frequent for long tasks.\n\nAnd I think that should all in all answer your concerns.",
+        "publishedAt": 1798673594,
+        "author": "thsottiaux",
+        "source": "saved-history"
+      },
+      {
+        "id": "x:2138488687654748540",
+        "url": "https://x.com/thsottiaux/status/2138488687654748540",
+        "text": "I want to say that we’re sorry.\n\nThe amount of stuff we shipped in December is something we should have been way more transparent about. Shipping GPT-6.3 Astra, native audio and video understanding, Persistent mode in Codex, Skydive, GPT-Live-1.2 and GPT-Ada all within a couple of weeks was excessive. Whatever our reasons were.\n\nWe gave you 3X the usage on Astra. I then noticed that number was going down as you used it and intervened on several occasions.\n\nYou shouldn’t have to turn on notifications on X to understand whether you’re going to bed tonight. I don’t think that’s right and you deserve a better developer experience.\n\nMany of you have asked how this happened. Humans here decide whe",
+        "publishedAt": 1798690408,
+        "author": "thsottiaux",
+        "source": "saved-history"
+      },
+      {
+        "id": "x:2138805081932001443",
+        "url": "https://x.com/thsottiaux/status/2138805081932001443",
+        "text": "Happy new year to everyone in Europe and Asia. And soon to the rest of the world. Here is to an amazing 2027 ahead of us. Enjoy a full usage reset to start the year in style.",
+        "publishedAt": 1798765843,
+        "author": "thsottiaux",
+        "source": "saved-history"
+      },
+      {
+        "id": "x:2139094921131041121",
+        "url": "https://x.com/thsottiaux/status/2139094921131041121",
+        "text": "@trq212 @Yuchenj_UW Sir, I’m in charge of resets",
+        "publishedAt": 1798834946,
+        "author": "thsottiaux",
+        "source": "saved-history"
+      }
+    ],
+    "parentStatus": "not_applicable"
+  },
+  "inputHash": "8b98ee4a369d906a7540d1599f61edb60e59f7035c8c9fed149aea79c5b22d42",
+  "requestPreparedAt": 1798874741298
 }
