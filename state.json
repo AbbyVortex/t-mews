@@ -2024,17 +2024,34 @@
         "notified": 0,
         "notification_status": "not_relevant",
         "detection_latency_seconds": 435
+      },
+      {
+        "id": "x:2139257967505821772",
+        "x_status_id": "2139257967505821772",
+        "canonical_url": "https://x.com/thsottiaux/status/2139257967505821772",
+        "fingerprint": "4952bfe776242c302fab5960f11a34c1a5f567850df3907124d9d79f6cfc2663",
+        "published_at": 1798873819,
+        "detected_at": 1798874735,
+        "text": "What would you like to see us fix or ship in January? Let's see how many we can make happen.",
+        "source": "fxtwitter",
+        "kind": "post",
+        "classification": "IRRELEVANT",
+        "reason": "no usage reset or material allowance signal",
+        "baseline": 0,
+        "notified": 0,
+        "notification_status": "not_relevant",
+        "detection_latency_seconds": 916
       }
     ],
     "source_health": [
       {
         "source": "fxtwitter",
-        "state": "offline",
-        "last_success_at": 1798873531,
+        "state": "online",
+        "last_success_at": 1798874735,
         "last_failure_at": 1798874135,
-        "offline_since": 1798874135,
+        "offline_since": null,
         "failure_episodes": 1740,
-        "error": "http_500"
+        "error": null
       }
     ],
     "state": [
@@ -2048,7 +2065,7 @@
       },
       {
         "key": "aiLiveQueue",
-        "value": "[]"
+        "value": "[{\"id\":\"x:2139257967505821772\",\"queuedAt\":1798874735,\"radar\":true}]"
       },
       {
         "key": "baselineAt",
@@ -2064,11 +2081,7 @@
       },
       {
         "key": "lastSuccess",
-        "value": "1798873531"
-      },
-      {
-        "key": "outage",
-        "value": "1798874135"
+        "value": "1798874735"
       },
       {
         "key": "radarPublishedId",
@@ -2793,6 +2806,12 @@
         "event_type": "post_analysis",
         "created_at": 1798855529,
         "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"@mattyp Is that a Google model you're inhaling?\"}}"
+      },
+      {
+        "id": "analysis:x:2139257967505821772",
+        "event_type": "post_analysis",
+        "created_at": 1798874735,
+        "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"What would you like to see us fix or ship in January?\"}}"
       },
       {
         "id": "notification:post:x:2134161957360218387",
@@ -3912,9 +3931,9 @@
   },
   "publicStatus": {
     "version": 1,
-    "lastRssSuccessAt": 1798873531,
-    "lastRssAttemptAt": 1798874135,
-    "sourceState": "offline",
-    "error": "http_500"
+    "lastRssSuccessAt": 1798874735,
+    "lastRssAttemptAt": 1798874735,
+    "sourceState": "online",
+    "error": null
   }
 }
