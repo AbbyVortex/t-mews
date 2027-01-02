@@ -1,9 +1,9 @@
 {
   "version": 1,
   "id": "x:2139179427842183326",
-  "status": "claimed",
+  "status": "decided",
   "createdAt": 1798855529,
-  "updatedAt": 1798855529,
+  "updatedAt": 1798855538,
   "model": "gpt-6.1-sol",
   "reasoning": "medium",
   "promptVersion": "tibo-live-20261127",
@@ -117,5 +117,29 @@
     "parentStatus": "fetched"
   },
   "inputHash": "6499fbcbf04d074bc479ceb95edb3373047fe45a2f7ab44837dd6e20de188f85",
-  "requestPreparedAt": 1798855534608
+  "requestPreparedAt": 1798855534608,
+  "apiStartedAt": 1798855535653,
+  "actualModel": "gpt-6.1-sol",
+  "responseStatus": "completed",
+  "usage": {
+    "input_tokens": 1790,
+    "output_tokens": 103,
+    "total_tokens": 1893,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0
+  },
+  "referenceCostUsd": 0.00461,
+  "result": {
+    "startsResetWatch": false,
+    "allowanceScope": "not_applicable",
+    "category": "unrelated",
+    "rationale": "Googleモデルに関する冗談で、使用枠・リセット付与・有料プラン変更への関連や新情報は確認できません。",
+    "confidence": 0.99,
+    "uncertainty": "取得済みの返信先はメンションのみで、冗談の詳しい背景は不明です。"
+  },
+  "apiRequests": 1,
+  "apiCompletedAt": 1798855538776,
+  "elapsedMs": 4268,
+  "decidedAt": 1798855538776,
+  "detectedToDecisionMs": 9776
 }
