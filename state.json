@@ -3,193 +3,6 @@
   "tables": {
     "posts": [
       {
-        "id": "x:2134008577266188647",
-        "x_status_id": "2134008577266188647",
-        "canonical_url": "https://x.com/thsottiaux/status/2134008577266188647",
-        "fingerprint": "0dd143a1c876d9709f2bccd80433216d9c0cb373450bf205cc421d9b4fa1658e",
-        "published_at": 1797622267,
-        "detected_at": 1797622529,
-        "text": "What would make your team or company insta switch to GPT-6.3 Astra?",
-        "source": "fxtwitter",
-        "kind": "post",
-        "classification": "IRRELEVANT",
-        "reason": "no usage reset or material allowance signal",
-        "baseline": 0,
-        "notified": 0,
-        "notification_status": "not_relevant",
-        "detection_latency_seconds": 262
-      },
-      {
-        "id": "x:2134009075126161575",
-        "x_status_id": "2134009075126161575",
-        "canonical_url": "https://x.com/thsottiaux/status/2134009075126161575",
-        "fingerprint": "e322e984d11edc20274722a103c87faedb04534ab0ef820dbbd13e2ef7c3c07e",
-        "published_at": 1797622386,
-        "detected_at": 1797622529,
-        "text": "Live video and audio rolling out to ChatGPT across all paid plans. It's also a big upgrade in quality of voice and intelligence. Future is now.",
-        "source": "fxtwitter",
-        "kind": "post",
-        "classification": "IRRELEVANT",
-        "reason": "no usage reset or material allowance signal",
-        "baseline": 0,
-        "notified": 0,
-        "notification_status": "not_relevant",
-        "detection_latency_seconds": 143
-      },
-      {
-        "id": "x:2134009320413020164",
-        "x_status_id": "2134009320413020164",
-        "canonical_url": "https://x.com/thsottiaux/status/2134009320413020164",
-        "fingerprint": "a401a3e908fab3a0365731ddeed54b5e921a10ab7eac77919cfa276fe84f1be4",
-        "published_at": 1797622444,
-        "detected_at": 1797622529,
-        "text": "@ChatGPT Ask skydive to do this for you",
-        "source": "fxtwitter",
-        "kind": "reply",
-        "classification": "IRRELEVANT",
-        "reason": "no usage reset or material allowance signal",
-        "baseline": 0,
-        "notified": 0,
-        "notification_status": "not_relevant",
-        "detection_latency_seconds": 85
-      },
-      {
-        "id": "x:2134010976093561292",
-        "x_status_id": "2134010976093561292",
-        "canonical_url": "https://x.com/thsottiaux/status/2134010976093561292",
-        "fingerprint": "9724fcc8c4d54231ba4870a4c8b6bd75f948d841c253749a0a471b205cbf4a08",
-        "published_at": 1797622839,
-        "detected_at": 1797623138,
-        "text": "@Xentrilo Welcome",
-        "source": "fxtwitter",
-        "kind": "reply",
-        "classification": "IRRELEVANT",
-        "reason": "no usage reset or material allowance signal",
-        "baseline": 0,
-        "notified": 0,
-        "notification_status": "not_relevant",
-        "detection_latency_seconds": 299
-      },
-      {
-        "id": "x:2134014569794417020",
-        "x_status_id": "2134014569794417020",
-        "canonical_url": "https://x.com/thsottiaux/status/2134014569794417020",
-        "fingerprint": "72dbb3898610aa3f3e62616dd361bd909886c4e98d1c00cce94633eae9e1acae",
-        "published_at": 1797623696,
-        "detected_at": 1797623731,
-        "text": "@ajambrosino pls fix",
-        "source": "fxtwitter",
-        "kind": "reply",
-        "classification": "IRRELEVANT",
-        "reason": "no usage reset or material allowance signal",
-        "baseline": 0,
-        "notified": 0,
-        "notification_status": "not_relevant",
-        "detection_latency_seconds": 35
-      },
-      {
-        "id": "x:2134015428137558171",
-        "x_status_id": "2134015428137558171",
-        "canonical_url": "https://x.com/thsottiaux/status/2134015428137558171",
-        "fingerprint": "38ebdfee1429898af355ae289dfada90a62057c02cc9894886496abef9c644af",
-        "published_at": 1797623900,
-        "detected_at": 1797624940,
-        "text": "@AdamHoltererer Persistent is persistent. Mild shock.",
-        "source": "fxtwitter",
-        "kind": "reply",
-        "classification": "IRRELEVANT",
-        "reason": "no usage reset or material allowance signal",
-        "baseline": 0,
-        "notified": 0,
-        "notification_status": "not_relevant",
-        "detection_latency_seconds": 1040
-      },
-      {
-        "id": "x:2134161957360218387",
-        "x_status_id": "2134161957360218387",
-        "canonical_url": "https://x.com/thsottiaux/status/2134161957360218387",
-        "fingerprint": "539c8f65f45cbc213282b9c06b3eb3c9459b76396103247d929fb5ec377c415f",
-        "published_at": 1797658836,
-        "detected_at": 1797660332,
-        "text": "Microsoft Windows",
-        "source": "fxtwitter",
-        "kind": "post",
-        "classification": "IRRELEVANT",
-        "reason": "no usage reset or material allowance signal",
-        "baseline": 0,
-        "notified": 1,
-        "notification_status": "sent",
-        "detection_latency_seconds": 1496
-      },
-      {
-        "id": "x:2134162240869916889",
-        "x_status_id": "2134162240869916889",
-        "canonical_url": "https://x.com/thsottiaux/status/2134162240869916889",
-        "fingerprint": "ecc04cc403bdff95bd350c84c3a35a426f51b6a3f3d4253ce1b015570bb57bbd",
-        "published_at": 1797658903,
-        "detected_at": 1797660332,
-        "text": "OK fine. Reset landing tomorrow by 4pm PST. Merry GPT-6.3 Astra.",
-        "source": "fxtwitter",
-        "kind": "post",
-        "classification": "CANDIDATE",
-        "reason": "author mentions reset; advisory does not confirm a reset or its timing",
-        "baseline": 0,
-        "notified": 1,
-        "notification_status": "sent",
-        "detection_latency_seconds": 1429
-      },
-      {
-        "id": "x:2134177160902721911",
-        "x_status_id": "2134177160902721911",
-        "canonical_url": "https://x.com/thsottiaux/status/2134177160902721911",
-        "fingerprint": "086de8696a0c5360382400dedabb3d137bfd30abab83b28931ccb8cdd591167a",
-        "published_at": 1797662460,
-        "detected_at": 1797662729,
-        "text": "@heyraj__ You forgot persistent mode. And then don't forget to megacook.",
-        "source": "fxtwitter",
-        "kind": "reply",
-        "classification": "IRRELEVANT",
-        "reason": "no usage reset or material allowance signal",
-        "baseline": 0,
-        "notified": 0,
-        "notification_status": "not_relevant",
-        "detection_latency_seconds": 269
-      },
-      {
-        "id": "x:2134177788513161531",
-        "x_status_id": "2134177788513161531",
-        "canonical_url": "https://x.com/thsottiaux/status/2134177788513161531",
-        "fingerprint": "8ec04eaf38c0783f775e2da390fd7d9d0c3338a801b1216c603e37a1243e62c8",
-        "published_at": 1797662610,
-        "detected_at": 1797662729,
-        "text": "@AdamHoltererer Careful. You're spitting facts.",
-        "source": "fxtwitter",
-        "kind": "reply",
-        "classification": "IRRELEVANT",
-        "reason": "no usage reset or material allowance signal",
-        "baseline": 0,
-        "notified": 0,
-        "notification_status": "not_relevant",
-        "detection_latency_seconds": 119
-      },
-      {
-        "id": "x:2134177924639232227",
-        "x_status_id": "2134177924639232227",
-        "canonical_url": "https://x.com/thsottiaux/status/2134177924639232227",
-        "fingerprint": "74ee73096650a8536fe6704d215121f53f2859d8eb2804dae76468547e2e45fa",
-        "published_at": 1797662642,
-        "detected_at": 1797662729,
-        "text": "@_samirism Fav update",
-        "source": "fxtwitter",
-        "kind": "reply",
-        "classification": "IRRELEVANT",
-        "reason": "no usage reset or material allowance signal",
-        "baseline": 0,
-        "notified": 0,
-        "notification_status": "not_relevant",
-        "detection_latency_seconds": 87
-      },
-      {
         "id": "x:2134354170841055365",
         "x_status_id": "2134354170841055365",
         "canonical_url": "https://x.com/thsottiaux/status/2134354170841055365",
@@ -2046,12 +1859,12 @@
     "source_health": [
       {
         "source": "fxtwitter",
-        "state": "offline",
-        "last_success_at": 1798878933,
+        "state": "online",
+        "last_success_at": 1798881929,
         "last_failure_at": 1798881335,
-        "offline_since": 1798879529,
+        "offline_since": null,
         "failure_episodes": 1742,
-        "error": "http_500"
+        "error": null
       }
     ],
     "state": [
@@ -2077,15 +1890,11 @@
       },
       {
         "key": "lastCleanup",
-        "value": "1798794330"
+        "value": "1798881929"
       },
       {
         "key": "lastSuccess",
-        "value": "1798878933"
-      },
-      {
-        "key": "outage",
-        "value": "1798879529"
+        "value": "1798881929"
       },
       {
         "key": "radarPublishedId",
@@ -2097,72 +1906,6 @@
       }
     ],
     "events": [
-      {
-        "id": "analysis:x:2134008577266188647",
-        "event_type": "post_analysis",
-        "created_at": 1797622529,
-        "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"What would make your team or company insta switch to GPT-6.3 Astra?\"}}"
-      },
-      {
-        "id": "analysis:x:2134009075126161575",
-        "event_type": "post_analysis",
-        "created_at": 1797622529,
-        "details": "{\"related\":[{\"xStatusId\":\"2133960979360985268\",\"url\":\"https://x.com/OpenAI/status/2133960979360985268\",\"author\":\"OpenAI\",\"relation\":\"quote\",\"text\":\"A voice model that can listen, speak, and see—all at the same time. GPT-Live-1.2 brings: - Live video to talk about what you’re seeing - Better reasoning and instruction following - Screen sharing to show what’s happening on your phone - 15 new voices in ChatGPT and more natural…\",\"provenance\":\"feed\"}],\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"Live video and audio rolling out to ChatGPT across all paid plans.\"}}"
-      },
-      {
-        "id": "analysis:x:2134009320413020164",
-        "event_type": "post_analysis",
-        "created_at": 1797622529,
-        "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"@ChatGPT Ask skydive to do this for you\"}}"
-      },
-      {
-        "id": "analysis:x:2134010976093561292",
-        "event_type": "post_analysis",
-        "created_at": 1797623138,
-        "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"@Xentrilo Welcome\"}}"
-      },
-      {
-        "id": "analysis:x:2134014569794417020",
-        "event_type": "post_analysis",
-        "created_at": 1797623731,
-        "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"@ajambrosino pls fix\"}}"
-      },
-      {
-        "id": "analysis:x:2134015428137558171",
-        "event_type": "post_analysis",
-        "created_at": 1797624940,
-        "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"@AdamHoltererer Persistent is persistent.\"}}"
-      },
-      {
-        "id": "analysis:x:2134161957360218387",
-        "event_type": "post_analysis",
-        "created_at": 1797660332,
-        "details": "{\"related\":[{\"xStatusId\":\"2134029835479499198\",\"url\":\"https://x.com/ChatGPT/status/2134029835479499198\",\"author\":\"ChatGPT\",\"relation\":\"quote\",\"text\":\"Skydive into the ChatGPT desktop app for Windows. And a little holiday treat rolling out today: Plus and Business Standard users on both Windows and Mac can take Skydive for a spin for up to an hour a week, free (usage included!), until January 2.\",\"provenance\":\"feed\"}],\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"Microsoft Windows\"}}"
-      },
-      {
-        "id": "analysis:x:2134162240869916889",
-        "event_type": "post_analysis",
-        "created_at": 1797660332,
-        "details": "{\"related\":[{\"xStatusId\":\"2133941874406859131\",\"url\":\"https://x.com/kimmonismus/status/2133941874406859131\",\"author\":\"kimmonismus\",\"relation\":\"quote\",\"text\":\"Now that 6.3 is my daily driver, is miss @thsottiaux daily resets more than ever.\",\"provenance\":\"feed\"}],\"verdict\":{\"classification\":\"CANDIDATE\",\"notify\":true,\"reason\":\"author mentions reset; advisory does not confirm a reset or its timing\",\"display\":\"advisory\",\"evidence\":\"Reset landing tomorrow by 4pm PST.\"}}"
-      },
-      {
-        "id": "analysis:x:2134177160902721911",
-        "event_type": "post_analysis",
-        "created_at": 1797662729,
-        "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"@heyraj__ You forgot persistent mode.\"}}"
-      },
-      {
-        "id": "analysis:x:2134177788513161531",
-        "event_type": "post_analysis",
-        "created_at": 1797662729,
-        "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"@AdamHoltererer Careful.\"}}"
-      },
-      {
-        "id": "analysis:x:2134177924639232227",
-        "event_type": "post_analysis",
-        "created_at": 1797662729,
-        "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"@_samirism Fav update\"}}"
-      },
       {
         "id": "analysis:x:2134354170841055365",
         "event_type": "post_analysis",
@@ -2816,18 +2559,6 @@
         "event_type": "post_analysis",
         "created_at": 1798874735,
         "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"What would you like to see us fix or ship in January?\"}}"
-      },
-      {
-        "id": "notification:post:x:2134161957360218387",
-        "event_type": "notification_sent",
-        "created_at": 1797660349,
-        "details": "{\"kind\":\"alert\",\"postId\":\"x:2134161957360218387\"}"
-      },
-      {
-        "id": "notification:post:x:2134162240869916889",
-        "event_type": "notification_sent",
-        "created_at": 1797660345,
-        "details": "{\"kind\":\"alert\",\"postId\":\"x:2134162240869916889\"}"
       },
       {
         "id": "notification:post:x:2134413765903069224",
@@ -3935,9 +3666,9 @@
   },
   "publicStatus": {
     "version": 1,
-    "lastRssSuccessAt": 1798878933,
-    "lastRssAttemptAt": 1798881335,
-    "sourceState": "offline",
-    "error": "http_500"
+    "lastRssSuccessAt": 1798881929,
+    "lastRssAttemptAt": 1798881929,
+    "sourceState": "online",
+    "error": null
   }
 }
