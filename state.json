@@ -2007,17 +2007,34 @@
         "notified": 0,
         "notification_status": "not_relevant",
         "detection_latency_seconds": 219
+      },
+      {
+        "id": "x:2139179427842183326",
+        "x_status_id": "2139179427842183326",
+        "canonical_url": "https://x.com/thsottiaux/status/2139179427842183326",
+        "fingerprint": "270ca1adddc83992ec231ba37fbc14d5643ba61406381fd5091d5186a88121d0",
+        "published_at": 1798855094,
+        "detected_at": 1798855529,
+        "text": "@mattyp Is that a Google model you're inhaling?",
+        "source": "fxtwitter",
+        "kind": "reply",
+        "classification": "IRRELEVANT",
+        "reason": "no usage reset or material allowance signal",
+        "baseline": 0,
+        "notified": 0,
+        "notification_status": "not_relevant",
+        "detection_latency_seconds": 435
       }
     ],
     "source_health": [
       {
         "source": "fxtwitter",
-        "state": "offline",
-        "last_success_at": 1798853736,
+        "state": "online",
+        "last_success_at": 1798855529,
         "last_failure_at": 1798854935,
-        "offline_since": 1798854335,
+        "offline_since": null,
         "failure_episodes": 1732,
-        "error": "http_500"
+        "error": null
       }
     ],
     "state": [
@@ -2031,7 +2048,7 @@
       },
       {
         "key": "aiLiveQueue",
-        "value": "[]"
+        "value": "[{\"id\":\"x:2139179427842183326\",\"queuedAt\":1798855529,\"radar\":true}]"
       },
       {
         "key": "baselineAt",
@@ -2047,11 +2064,7 @@
       },
       {
         "key": "lastSuccess",
-        "value": "1798853736"
-      },
-      {
-        "key": "outage",
-        "value": "1798854335"
+        "value": "1798855529"
       },
       {
         "key": "radarPublishedId",
@@ -2770,6 +2783,12 @@
         "event_type": "post_analysis",
         "created_at": 1798844133,
         "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"@nishffx We’re having a look.\"}}"
+      },
+      {
+        "id": "analysis:x:2139179427842183326",
+        "event_type": "post_analysis",
+        "created_at": 1798855529,
+        "details": "{\"verdict\":{\"classification\":\"IRRELEVANT\",\"notify\":false,\"reason\":\"no usage reset or material allowance signal\",\"allowanceScope\":\"unknown\",\"evidence\":\"@mattyp Is that a Google model you're inhaling?\"}}"
       },
       {
         "id": "notification:post:x:2134161957360218387",
@@ -3889,9 +3908,9 @@
   },
   "publicStatus": {
     "version": 1,
-    "lastRssSuccessAt": 1798853736,
-    "lastRssAttemptAt": 1798854935,
-    "sourceState": "offline",
-    "error": "http_500"
+    "lastRssSuccessAt": 1798855529,
+    "lastRssAttemptAt": 1798855529,
+    "sourceState": "online",
+    "error": null
   }
 }
